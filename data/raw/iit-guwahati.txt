@@ -1,0 +1,589 @@
+COLLEGE|IIT Guwahati
+URL|https://www.iitg.ac.in/acad/CourseStructure/Btech2018/CSE.htm
+BATCH|July 2018 onwards course structure
+B|CSE|Computer Science and Engineering
+S1|CH101|Chemistry|8
+S1|CH110|Chemistry Laboratory|3
+S1|EE101|Basic Electronics|8
+S1|MA101|Mathematics I|8
+S1|CE101|Engineering Drawing|7|L
+S1|PH101|Physics I|6
+S1|PH110/ME110|Physics Laboratory / Workshop|3|L
+S2|ME101|Engineering Mechanics|8
+S2|BT101|Introductory Biology|6
+S2|CS101|Introduction to Computing|6
+S2|CS110|Computing Laboratory|3
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|PH102|Physics II|6
+S2|ME110/PH110|Workshop / Physics Laboratory|3|L
+S2|HS101|English Communication|0
+S3|MA222|Elementary Number Theory and Algebra|6
+S3|MA225|Probability Theory and Random Processes|8
+S3|CS201|Discrete Mathematics|6
+S3|CS203|Algorithms and Data Structures|6
+S3|CS204|Algorithms and Data Structures Laboratory|5
+S3|CS245|Database Management Systems|6
+S3|CS242|System Software Laboratory|5
+S3|HS200|Sustainable Development Goals|0
+S4|CS205|Formal Languages, Automata Theory and Computation|6
+S4|CS207|Design and Analysis of Algorithms|6
+S4|CS221|Digital Design|6
+S4|CS223|Computer Architecture and Organization|6
+S4|CS224|Hardware Laboratory|6
+S4|CS246|Database Management Systems Laboratory|4
+S4|-|HSS Elective I (Level I)|6
+S4|-|Minor I|6
+S4|-|Minor II|6
+S5|MA321|Optimization|6
+S5|CS341|Computer Networks|6
+S5|CS342|Computer Networks Laboratory|4
+S5|CS343|Operating Systems|6
+S5|CS344|Operating Systems Laboratory|4
+S5|-|Departmental Elective I|6
+S5|-|Departmental Elective II|6
+S6|CS345|Software Engineering|4
+S6|CS346|Software Engineering Laboratory|3
+S6|CS348|Implementation of Programming Languages Laboratory|7
+S6|CS361|Machine Learning|6
+S6|-|Departmental Elective III|6
+S6|-|HSS Elective II (Level I)|6
+S6|-|Departmental Elective IV|5
+S6|-|Minor III|6
+S6|-|Minor IV|6
+S7|-|Open Elective|6
+S7|-|Open Elective / Departmental Elective V|6
+S7|-|Departmental Elective VI|6
+S7|-|Departmental Elective VII|6
+S7|-|Departmental Elective VIII|6
+S7|-|HSS Elective I (Level II)|6
+S7|CS498|B.Tech Project I|12
+S8|-|Open Elective 1|6
+S8|-|Open Elective 2|6
+S8|-|Departmental Elective IX|6
+S8|-|Departmental Elective X|6
+S8|-|Departmental Elective XI|6
+S8|-|HSS Elective II (Level II)|6
+S8|CS499|B.Tech Project II|12
+S8|-|Minor V|6
+URL|https://iitg.ac.in/acad/CourseStructure/Btech2018/EEE.htm
+BATCH|July 2018 onwards course structure
+B|EE|Electronics and Electrical Engineering
+S1|CH101|Chemistry|8
+S1|CH110|Chemistry Laboratory|3
+S1|EE101|Basic Electronics|8
+S1|MA101|Mathematics I|8
+S1|ME111|Engineering Drawing|7|L
+S1|PH101|Physics I|6
+S1|PH110/ME110|Physics Laboratory / Workshop|3|L
+S2|BT101|Introduction to Biology|6
+S2|CS101|Introduction to Computing|6
+S2|CS110|Computing Laboratory|3
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|ME101|Engineering Mechanics|8
+S2|PH102|Physics II|6
+S2|ME110/PH110|Workshop / Physics Laboratory|3|L
+S2|HS101|English Communication|0
+S3|MA201|Mathematics III|8
+S3|EE203|Semiconductor Devices|6
+S3|EE205|Principles of Electrical Engineering|8
+S3|EE210|Digital Circuits|6
+S3|EE211|Digital Circuits Laboratory|3
+S3|EE220|Signals and Systems|8
+S3|-|Minor Course I|6
+S4|EE206|Analog Circuits|8
+S4|EE207|Analog Circuits Laboratory|3
+S4|EE230|Probability and Random Processes|8
+S4|EE250|Control Systems|8
+S4|EE252|Measurement and Instrumentation|6
+S4|EE253|Instrumentation Laboratory|3
+S4|HS1xx|HSS Elective I (Level I)|6
+S4|-|Minor Course II|6
+S4|HS200|Sustainable Development Goals|0
+S5|EE312|Embedded Systems|7
+S5|EE380|Electrical Machines|6
+S5|EE370|Electrical Power Systems|6
+S5|EE331|Principles of Communication|8
+S5|EE340|Electromagnetic Theory|6
+S5|EE351|Control and Robotics Laboratory|3
+S5|-|Department Elective I / EE396 Design Laboratory|6|E
+S6|EE360|Power Electronics|6
+S6|EE371|Advanced Electrical Engineering Laboratory|3
+S6|EE381|Electrical Machines Laboratory|3
+S6|EE390|Data Structures and Algorithms|6
+S6|-|Open Elective I|6
+S6|-|Open Elective II|6
+S6|-|Department Elective II|6
+S6|-|HSS Elective II (Level I)|6
+S6|EE398|B.Tech Project I|3|P
+S6|EE399|B.Tech Project II|3|P
+S6|-|Minor Course III|6
+S6|-|Minor Course IV|6
+S7|-|Department Elective III|6
+S7|-|Department Elective IV|6
+S7|-|Department Elective V|6
+S7|-|Open Elective III|6
+S7|-|HSS Elective I (Level II)|6
+S8|-|Department Elective VI|6
+S8|-|Department Elective VII|6
+S8|-|Department Elective VIII|6
+S8|-|Open Elective IV|6
+S8|-|HSS Elective II (Level II)|6
+S8|EE498|B.Tech Project III|6|P
+S8|EE499|B.Tech Project IV|6|P
+URL|https://www.iitg.ac.in/acad/CourseStructure/Btech2018/ME.htm
+BATCH|July 2018 onwards course structure
+B|ME|Mechanical Engineering
+S1|CH101|Chemistry|8
+S1|CH110|Chemistry Laboratory|3
+S1|EE101|Basic Electronics|8
+S1|MA101|Mathematics I|8
+S1|CE101|Engineering Drawing|7|L
+S1|PH101|Physics I|6
+S1|PH110/ME110|Physics Laboratory / Workshop|3|L
+S2|ME101|Engineering Mechanics|8
+S2|BT101|Introductory Biology|6
+S2|CS101|Introduction to Computing|6
+S2|CS110|Computing Laboratory|3
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|PH102|Physics II|6
+S2|ME110/PH110|Workshop / Physics Laboratory|3|L
+S2|HS101|English Communication|0
+S3|MA201|Mathematics III|8
+S3|ME211|Thermodynamics|6
+S3|ME212|Solid Mechanics I|6
+S3|ME213|Engineering Materials|6
+S3|ME214|Fluid Mechanics I|6
+S3|ME215|Machine Drawing|3|L
+S3|ME216|Mechanical Engineering Laboratory I|3
+S4|-|HSS Elective I (Level I)|6
+S4|ME221|Fluid Mechanics II|6
+S4|ME222|Manufacturing Technology I|6
+S4|ME223|Solid Mechanics II|6
+S4|ME224|Kinematics of Machinery|6
+S4|ME225|Mechanical Workshop|6
+S4|ME226|Mechanical Engineering Laboratory II|3
+S4|-|Minor Course I|6
+S4|-|Minor Course II|6
+S4|HS200|Sustainable Development Goals|0
+S5|ME311|Heat Transfer|6
+S5|ME312|Manufacturing Technology II|6
+S5|ME313|Dynamics of Machinery|6
+S5|ME314|Design of Machine Elements|6
+S5|EE380|Electrical Machines|6
+S5|ME315|Mechanical Engineering Laboratory III|3
+S5|ME398|B.Tech Project I|3|P
+S5|-|HSS Elective II (Level I)|6
+S6|-|Departmental Elective I|6
+S6|ME399|B.Tech Project II|3|P
+S6|ME321|Applied Thermodynamics|6
+S6|ME322|Machine Design|6
+S6|ME323|Mechanical Measurements|6
+S6|ME324|Industrial Engineering and Operations Research|6
+S6|ME325|Control Systems|6
+S6|ME326|Mechanical Engineering Laboratory IV|3
+S6|-|Minor Course III|6
+S6|-|Minor Course IV|6
+S7|-|Open Elective|6
+S7|-|Open Elective|6
+S7|-|Open Elective|6
+S7|-|Departmental Elective II|6
+S7|ME498|B.Tech Project III|6|P
+S7|ME401|Summer Training|0|P
+S7|-|HSS Elective I (Level II)|6
+S8|-|Open Elective|6
+S8|-|Departmental Elective III|6
+S8|-|Departmental Elective IV|6
+S8|ME499|B.Tech Project IV|12|P
+S8|-|HSS Elective II (Level II)|6
+S8|-|Minor Course V|6
+URL|https://iitg.ac.in/acad/CourseStructure/Btech2018/CE.htm
+BATCH|July 2018 onwards course structure
+B|CE|Civil Engineering
+S1|CH101|Chemistry|8
+S1|CH110|Chemistry Laboratory|3
+S1|CE101|Engineering Drawing|7|L
+S1|MA101|Mathematics I|8
+S1|PH101|Physics I|6
+S1|ME101|Engineering Mechanics|8
+S1|PH110/ME110|Physics Laboratory / Workshop|3|L
+S2|BT101|Introduction to Biology|6
+S2|CS101|Introduction to Computing|6
+S2|CS110|Computing Laboratory|3
+S2|EE101|Basic Electronics|8
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|PH102|Physics II|6
+S2|ME110/PH110|Workshop / Physics Laboratory|3|L
+S2|HS101|English Communication|0
+S3|MA201|Mathematics III|8
+S3|CE202|Solid Mechanics|8
+S3|CE211|Civil Engineering Materials|6
+S3|CE212|Civil Engineering Materials Laboratory|3
+S3|CE206|Geotechnical Engineering I|6
+S3|CE203|Fluid Mechanics|6
+S3|CE215|Geotechnical Engineering Laboratory I|2
+S3|CE214|Fluid Mechanics Laboratory|2
+S4|CE205|Structural Analysis I|6
+S4|CE201|Surveying|6
+S4|CE213|Surveying Laboratory|2
+S4|CE222|Environmental Engineering I|6
+S4|CE207|Engineering Geology|6
+S4|CE223|Environmental Engineering Laboratory I|2
+S4|CE208|Engineering Geology Laboratory|2
+S4|CE220|Hydraulics and Hydraulic Structures|6
+S4|CE221|Hydraulics and Hydraulic Structures Laboratory|2
+S4|-|HSS Elective I (Level I)|6
+S4|-|Minor Course I|6
+S4|-|Minor Course II|6
+S4|HS200|Sustainable Development Goals|0
+S5|CE302|Structural Analysis II|8
+S5|CE305|Reinforced Concrete Design|8
+S5|CE303|Geotechnical Engineering II|6
+S5|CE313|Geotechnical Engineering II Laboratory|2
+S5|CE304|Transportation Engineering I|6
+S5|CE314|Transportation Engineering I Laboratory|2
+S5|CE316|Environmental Engineering II|6
+S5|-|HSS Elective II (Level I)|6
+S6|CE308|Construction Technology and Management|6
+S6|CE309|Design of Steel Structures|8
+S6|CE322|Transportation Engineering II|6
+S6|CE323|Transportation Engineering II Laboratory|2
+S6|CE320|Engineering Hydrology|6
+S6|CE321|Hydrology Laboratory|2
+S6|CE324|Mathematical Concepts and Applications in Civil Engineering|8
+S6|-|Minor Course III|6
+S6|-|Minor Course IV|6
+S7|CE498|B.Tech Project I|6|P
+S7|CE402|Design Project|5|P
+S7|-|Departmental Elective II|6
+S7|-|Departmental Elective IV|6
+S7|-|Departmental Elective V|6
+S7|-|Open Elective II|6
+S8|CE499|B.Tech Project II|6|P
+S8|-|Departmental Elective III|6
+S8|-|Open Elective I|6
+S8|-|HSS Elective I (Level II)|6
+S8|-|HSS Elective II (Level II)|6
+S8|-|Minor Course V|6
+URL|https://www.iitg.ac.in/acad/CourseStructure/Btech2018/CL_updated_23032020.htm
+BATCH|July 2018 onwards course structure (updated 23.03.2020)
+B|CHE|Chemical Engineering
+S1|CH101|Chemistry|8
+S1|CH110|Chemistry Laboratory|3
+S1|EE101|Basic Electronics|8
+S1|MA101|Mathematics I|8
+S1|CE101|Engineering Drawing|7|L
+S1|PH101|Physics I|6
+S1|PH110/ME110|Physics Laboratory / Workshop|3|L
+S1|HS101|English Communication|0
+S2|BT101|Introductory Biology|6
+S2|CS101|Introduction to Computing|6
+S2|CS110|Computing Laboratory|3
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|ME101|Engineering Mechanics|8
+S2|PH102|Physics II|6
+S2|ME110/PH110|Workshop / Physics Laboratory|3|L
+S3|MA201|Mathematics III|8
+S3|ME212|Solid Mechanics I|6
+S3|CL201|Chemical Process Calculations|6
+S3|CL202|Fluid Mechanics|6
+S3|CL203|Chemical Engineering Thermodynamics|8
+S3|CL204|Heat Transfer|6
+S3|-|Minor Course I|6
+S3|HS200|Sustainable Development Goals|0
+S4|CL205|Mass Transfer I|8
+S4|CL206|Solid Fluid Operations|6
+S4|CL207|Computer Aided Numerical Methods|8
+S4|CL208|Chemical Reaction Engineering I|6
+S4|CL209|Process Equipment Design|5
+S4|CL210H|Laboratory 1 - Fluid Mechanics|1.5|L
+S4|CL211H|Laboratory 2 - Heat Transfer|1.5|L
+S4|HS1xx|HSS Elective I (Level I)|6
+S4|-|Minor Course II|6
+S5|CL301|Mass Transfer II|8
+S5|CL302|Chemical Reaction Engineering II|6
+S5|CL303|Process Control and Instrumentation|8
+S5|-|Open Elective|6
+S5|CL310|Laboratory 3 - Solid Fluid Operations|3|L
+S5|CL311|Technical Writing and Presentation|2
+S5|HS1xx|HSS Elective II (Level I)|6
+S5|-|Minor Course III|6
+S5|CL398|General Learning of Chemical Engineering Research Project I|3|P
+S6|-|Departmental Elective I|6
+S6|CL304|Chemical Process Technology|6
+S6|CL305|Transport Phenomena|6
+S6|CL306|Process Engineering and Economics|6
+S6|CL312|Computer Aided Process Equipment Design|3
+S6|CL313|Laboratory 4 - Mass Transfer|3|L
+S6|CL314H|Laboratory 5 - Reaction Engineering|1.5|L
+S6|CL315H|Laboratory 6 - Process Control|1.5|L
+S6|-|Open Elective|6
+S6|-|Minor Course IV|6
+S6|CL399|General Learning of Chemical Engineering Research Project II|3|P
+S7|-|Departmental Elective II|6
+S7|-|Departmental Elective III|6
+S7|-|Departmental Elective IV|6
+S7|-|Departmental Elective V|6
+S7|CL4xx|B.Tech Project I|12|P
+S7|-|Open Elective|6
+S7|HS2xx|HSS Elective I (Level II)|6
+S8|-|Departmental Elective VI|6
+S8|-|Departmental Elective VII|6
+S8|-|Departmental Elective VIII|6
+S8|-|Departmental Elective IX|6
+S8|-|B.Tech Project II|12|P
+S8|-|Open Elective|6
+S8|HS2xx|HSS Elective II (Level II)|6
+S8|-|Minor Course V|6
+URL|https://iitg.ac.in/acad/CourseStructure/Btech2018/BT.htm
+BATCH|July 2018 onwards course structure
+B|BT|Biosciences and Bioengineering
+S1|CH101|Chemistry|8
+S1|CH110|Chemistry Laboratory|3
+S1|MA101|Mathematics I|8
+S1|CE101|Engineering Drawing|7|L
+S1|PH101|Physics I|6
+S1|ME101|Engineering Mechanics|8
+S1|PH110/ME110|Physics Laboratory / Workshop I|3|L
+S2|BT101|Introductory Biology|6
+S2|CS101|Introduction to Computing|6
+S2|EE101|Basic Electronics|8
+S2|CS110|Computing Laboratory|3
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|PH102|Physics II|6
+S2|ME110/PH110|Workshop I / Physics Laboratory|3|L
+S2|HS101|English Communication|0
+S3|MA201|Mathematics III|8
+S3|BT201|Biochemical Process Calculations|6
+S3|BT202|Bio-Thermodynamics|6
+S3|BT203|Biochemistry|6
+S3|BT204|Genetics|6
+S3|BT205|Cell and Molecular Biology|6
+S3|HS200|Sustainable Development Goals|0
+S4|BT206|Microbiology|6
+S4|BT207|Genetic Engineering|6
+S4|BT208|Transport Phenomenon in Bioprocesses|8
+S4|BT209|Bio-Reaction Engineering|6
+S4|BT211|Basic Biotechnology Laboratory|6
+S4|-|HSS Elective I (Level I)|6
+S4|-|Minor Course I|6
+S4|-|Minor Course II|6
+S5|BT301|Biophysics|6
+S5|BT302|Bioinformatics|6
+S5|BT303|Biochemical Engineering|6
+S5|BT304|Immunology|6
+S5|-|Open Elective|6
+S5|BT311|Biochemical Engineering Laboratory|6
+S5|BT312|Analytical Biotechnology Laboratory|6
+S6|BT305|Computational Biology|6
+S6|BT306|Bio-Separation Engineering|8
+S6|BT307|Biological Data Analysis|6
+S6|BT308|Bioengineering|6
+S6|-|Departmental Elective I|6
+S6|-|HSS Elective II (Level I)|6
+S6|-|Minor Course III|6
+S6|-|Minor Course IV|6
+S7|-|Departmental Elective II|6
+S7|-|Departmental Elective III|6
+S7|-|Open Elective|6
+S7|-|Open Elective|6
+S7|BT401|B.Tech Project I|6|P
+S7|-|HSS Elective I (Level II)|6
+S8|-|Departmental Elective IV|6
+S8|-|Departmental Elective V|6
+S8|-|Departmental Elective VI|6
+S8|-|Open Elective|6
+S8|BT402|B.Tech Project II|6|P
+S8|-|HSS Elective II (Level II)|6
+S8|-|Minor Course V|6
+URL|https://iitg.ac.in/acad/CourseStructure/Btech2018/CST.htm
+BATCH|July 2018 onwards course structure
+B|CST|Chemical Science and Technology
+S1|CH101|Chemistry|8
+S1|EE101|Basic Electronics|8
+S1|MA101|Mathematics I|8
+S1|CE101|Engineering Drawing|7|L
+S1|PH101|Physics I|6
+S1|CH110|Chemistry Laboratory|3
+S1|PH110/ME110|Physics Laboratory / Workshop|3|L
+S2|BT101|Introductory Biology|6
+S2|CS101|Introduction to Computing|6
+S2|CS110|Computing Laboratory|3
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|PH102|Physics II|6
+S2|ME101|Engineering Mechanics|8
+S2|ME110/PH110|Workshop / Physics Laboratory|3|L
+S2|HS101|English Communication|0
+S3|MA201|Mathematics III|8
+S3|CH212|Inorganic Chemistry|6
+S3|CH221|Organic Chemistry|8
+S3|CH211|Industrial Chemistry|6
+S3|CH231|Introduction to Quantum Chemistry|6
+S3|CL201|Chemical Process Calculations|6
+S4|CH222|Applied Organic Chemistry|6
+S4|CH2xx|Group Theory|6
+S4|CH233|Spectroscopic Techniques in Chemistry|6
+S4|CL202|Fluid Mechanics|6
+S4|CH223|Chemical Technology Laboratory I|6
+S4|HS1xx|HSS Elective I (Level I)|6
+S4|-|Minor Course I|6
+S4|-|Minor Course II|6
+S4|HS200|Sustainable Development Goals|0
+S5|CH301|Environmental Chemistry|6
+S5|CH331|Chemical Kinetics and Electrochemistry|6
+S5|CH302|Technical Report Presentation|3|P
+S5|CH314|Chemical Technology Laboratory II|6
+S5|OE3xx|Open Elective|6
+S5|OE3xx|Open Elective|6
+S5|HS1xx|HSS Elective II (Level I)|6
+S6|CH332|Computational Chemistry|6
+S6|CH335|Application of Nanomaterials|6
+S6|CH323|Polymer Chemistry|6
+S6|CH316|Frontiers of Coordination Chemistry|6
+S6|CH334|Chemical Technology Laboratory III|6
+S6|-|Minor Course III|6
+S6|-|Minor Course IV|6
+S7|CH401|Modern Chemical Technology|6
+S7|CH498|B.Tech Project I|12|P
+S7|CH4xx|Departmental Elective I|6
+S7|OExxx|Open Elective|6
+S7|HS2xx|HSS Elective I (Level II)|6
+S7|-|Minor Course V|6
+S8|CH4xx|Departmental Elective III|6
+S8|CH4xx|Departmental Elective IV|6
+S8|CH4xx|Departmental Elective V|6
+S8|CH499|B.Tech Project II|12|P
+S8|OExxx|Open Elective|6
+S8|HS2xx|HSS Elective II (Level II)|6
+URL|https://iitg.ac.in/acad/CourseStructure/Btech2018/EPH.htm
+BATCH|July 2018 onwards course structure
+B|EP|Engineering Physics
+S1|CH101|Chemistry|8
+S1|CH110|Chemistry Laboratory|3
+S1|EE101|Basic Electronics|8
+S1|MA101|Mathematics I|8
+S1|CE101|Engineering Drawing|7|L
+S1|PH101|Physics I|6
+S1|PH110/ME110|Physics Laboratory / Workshop|3|L
+S1|HS101|English Communication|0
+S2|BT101|Introductory Biology|6
+S2|CS101|Introduction to Computing|6
+S2|CS110|Computing Laboratory|3
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|ME101|Engineering Mechanics|8
+S2|PH102|Physics II|6
+S2|ME110/PH110|Workshop / Physics Laboratory|3|L
+S3|PH201|Mathematical Physics|8
+S3|PH203|Classical Mechanics|6
+S3|PH205|Semiconductor Devices|6
+S3|PH207|Heat and Thermodynamics|6
+S3|PH209|Analog Electronics|6
+S3|PH211|Electronics Laboratory I|4
+S3|EE220|Signals and Systems|8
+S3|-|Minor Course I|6
+S4|PH202|Electromagnetics|8
+S4|PH204|Quantum Mechanics I|6
+S4|PH206|Computational Physics|6
+S4|PH208|Digital Electronics and Microprocessors|6
+S4|PH210|General Physics Laboratory|6
+S4|-|HSS Elective I (Level I)|6
+S4|-|Minor Course II|6
+S4|HS200|Sustainable Development Goals|0
+S5|PH301|Statistical Mechanics|8
+S5|PH303|Quantum Mechanics II|6
+S5|PH305|Engineering Optics|6
+S5|PH307|Atomic and Molecular Spectroscopy|6
+S5|PH309|Electronics Laboratory II|4
+S5|-|HSS Elective II (Level I)|6
+S5|-|Minor Course III|6
+S6|PH302|Solid State Physics|6
+S6|PH304|Measurement Techniques|6
+S6|PH306|Lasers and Ultrafast Optics|6
+S6|PH308|Nuclear Science and Engineering|6
+S6|PH310|Advanced Physics Laboratory|6
+S6|-|Mini Project / Departmental Elective I|6|E
+S6|-|Open Elective|6
+S6|-|Minor Course IV|6
+S7|PH411|Materials Science and Engineering|6
+S7|PH413|Nanoelectronics and Nanophotonics|6
+S7|PH415|Simulation Techniques|6
+S7|-|B.Tech Project I / Departmental Elective II|6|E
+S7|-|Open Elective II|6
+S7|-|HSS Elective I (Level II)|6
+S7|-|Minor Course V|6
+S8|-|Departmental Elective III|6
+S8|-|Departmental Elective IV|6
+S8|-|Departmental Elective V|6
+S8|-|B.Tech Project II / Departmental Elective VI|6|E
+S8|-|Open Elective|6
+S8|-|HSS Elective II (Level II)|6
+URL|https://iitg.ac.in/acad/CourseStructure/Btech2018/MC.htm
+BATCH|July 2018 onwards course structure
+B|MNC|Mathematics and Computing
+S1|CH101|Chemistry|8
+S1|CH110|Chemistry Laboratory|3
+S1|EE101|Basic Electronics|8
+S1|MA101|Mathematics I|8
+S1|CE101|Engineering Drawing|7|L
+S1|PH101|Physics I|6
+S1|ME101|Engineering Mechanics|8
+S1|PH110/ME110|Physics Laboratory / Workshop|3|L
+S2|BT101|Introductory Biology|6
+S2|CS101|Introduction to Computing|6
+S2|CS110|Computing Laboratory|3
+S2|EE102|Basic Electronics Laboratory|3
+S2|MA102|Mathematics II|8
+S2|PH102|Physics II|6
+S2|ME110/PH110|Workshop / Physics Laboratory|3|L
+S2|HS101|English Communication|0
+S3|MA201|Mathematics III|8
+S3|MA221|Discrete Mathematics|6
+S3|MA222|Elementary Number Theory and Algebra|6
+S3|MA225|Probability Theory and Random Processes|8
+S3|MA251|Data Structures|6
+S3|CS221|Digital Design|6
+S3|HS200|Sustainable Development Goals|0
+S4|MA224|Real Analysis|6
+S4|MA252|Design and Analysis of Algorithms|6
+S4|MA271|Financial Engineering I|6
+S4|CS223|Computer Organization and Architecture|6
+S4|CS245|Database Management Systems|6
+S4|CS246|Database Management Systems Laboratory|4
+S4|HS1xx|HSS Elective I (Level I)|6
+S4|-|Minor Course I|6
+S4|-|Minor Course II|6
+S5|MA321|Optimization|6
+S5|MA323|Monte Carlo Simulation|4
+S5|MA324|Statistical Inference and Multivariate Analysis|6
+S5|MA372|Stochastic Calculus for Finance|6
+S5|MA351|Theory of Computation|8
+S5|-|Departmental Elective I|6
+S5|HS1xx|HSS Elective II (Level I)|6
+S5|-|Minor Course III|6
+S6|CS341|Computer Networks|6
+S6|CS342|Computer Networks Laboratory|4
+S6|CS343|Operating Systems|6
+S6|CS344|Operating Systems Laboratory|4
+S6|MA322|Scientific Computing|8
+S6|MA373|Financial Engineering II|6
+S6|MA374|Financial Engineering Laboratory|3
+S6|-|Minor Course IV|6
+S7|MA423|Matrix Computations|8
+S7|MA473|Computational Finance|8
+S7|-|Departmental Elective II|6
+S7|HS2xx|HSS Elective I (Level II)|6
+S7|MA498|Project I|6|P
+S8|-|Departmental Elective IV|6
+S8|-|Departmental Elective III|6
+S8|OExxx|Open Elective|6
+S8|MA499|Project II|10|P
+S8|HS2xx|HSS Elective II (Level II)|6
+S8|-|Minor Course V|6
+

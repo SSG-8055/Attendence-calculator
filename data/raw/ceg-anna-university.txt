@@ -1,0 +1,299 @@
+COLLEGE|College of Engineering Guindy (Anna University)
+BATCH|Regulations 2023 (Revision 2, 2026), University Departments, effective AY 2026-27
+URL|https://cac.annauniv.edu/uddetails/udug_2023_revision%202/CSIE/B.E.%20CSE.pdf
+B|CSE|B.E. Computer Science and Engineering
+S1|EN23C05|Foundation English|3
+S1|MA23C11|Calculus|4
+S1|PH23C11|Engineering Physics|4
+S1|EE23C02|Fundamentals Of Electrical And Electronics Engineering|3
+S1|CS23C04|Programming In C|4
+S1|CS23101|Computational Thinking|2
+S1|UC23H01|Heritage Of Tamils (Tamilar Marabu)|1
+S2|EN23C04|Professional Communication|3
+S2|MA23C04|Discrete Mathematics|4
+S2|CY23C10|Engineering Chemistry|4
+S2|ME23C01|Engineering Drawing And 3D Modelling|4
+S2|ME23C04|Makerspace|3
+S2|UC23H02|Tamils And Technology|1
+S2|CS23201|Object Oriented Programming|3
+S2|-|Audit Course - I||
+S3|MA23C05|Probability And Statistics|4
+S3|CS23301|Software Engineering|3
+S3|CS23302|Data Structures|5
+S3|CS23303|Digital System Design|5
+S3|CS23304|Java Programming|5
+S3|-|Skill Development Course - I|2
+S3|CS23U01|Standards - Computer Science & Engineering|1
+S3|UC23U01|Universal Human Values|2
+S4|MA23C03|Linear Algebra And Numerical Methods|4
+S4|CS23401|Database Management Systems|5
+S4|CS23402|Computer Architecture|4
+S4|CS23403|Full Stack Technologies|4
+S4|CS23404|Design And Analysis Of Algorithms|3
+S4|-|Skill Development Course - II|2
+S4|-|Audit Course - II||
+S4|-|Industry Oriented Course - I|1
+S5|CS23501|Operating Systems|5
+S5|CS23502|Networks And Data Communication|5
+S5|CS23503|Theory Of Computation|3
+S5|-|Professional Elective - I|3|E
+S5|-|Open Elective - I|3|E
+S5|CS23L01|Self Learning Course|1
+S5|-|Industry Oriented Course - II|1
+S5|UC23E01|Engineering Entrepreneurship Development|3
+S5|-|Skill Development Course - III|2
+S6|CS23601|Cryptography And System Security|4
+S6|CS23602|Compiler Design|4
+S6|CS23603|Machine Learning|5
+S6|-|Professional Elective - II|3|E
+S6|-|Professional Elective - III|3|E
+S6|-|Open Elective - II|3|E
+S6|CS23U02|Perspectives Of Sustainable Development|3
+S6|CS23604|Creative And Innovative Project|2|P
+S7|-|Emerging Technology Course - I|4|E
+S7|-|Emerging Technology Course - II|3|E
+S7|-|Professional Elective - IV|3|E
+S7|-|Professional Elective - V|3|E
+S7|-|Professional Elective - VI|3|E
+S7|-|Industry Oriented Course - III|1
+S8|CS23801|Project Work / Internship Cum Project Work|8|P
+URL|https://cac.annauniv.edu/uddetails/udug_2023_revision%202/ECE/B.E.%20ECE.pdf
+B|ECE|B.E. Electronics and Communication Engineering
+S1|EN23C05|Foundation English|3
+S1|MA23C11|Calculus|4
+S1|PH23C11|Engineering Physics|4
+S1|ME23C01|Engineering Drawing And 3D Modelling|4
+S1|CS23C04|Programming In C|4
+S1|ME23C04|Makerspace|3
+S1|UC23H01|Heritage Of Tamils (Tamilar Marabu)|1
+S2|EN23C04|Professional Communication|3
+S2|MA23C02|Ordinary Differential Equations And Transform Techniques|4
+S2|EC23C03|Electronic Devices|4
+S2|CY23C10|Engineering Chemistry|4
+S2|EC23C06|Data Structures And Programming In C++|4
+S2|EC23C04|Circuit Analysis|4
+S2|UC23H02|Tamils And Technology|1
+S2|-|Audit Course - I||
+S3|MA23C03|Linear Algebra And Numerical Methods|4
+S3|EC23301|Electromagnetic Fields|3
+S3|EC23C13|Digital Electronics And System Design|4
+S3|EC23302|Signals And Systems|3
+S3|EC23C02|Analog Circuits Design|4
+S3|-|Skill Development Course - I|2
+S3|UC23U01|Universal Human Values|2
+S4|EC23401|Digital Signal Processing|4
+S4|EC23402|Transmission Lines|3
+S4|EC23403|Analog And Baseband Communication|4
+S4|EC23C05|Analog Electronic System Design|4
+S4|EC23C10|Computer Architecture And Organization|3
+S4|EC23C11|Control Systems|3
+S4|-|Skill Development Course - II|2
+S4|EC23L01|Self Learning Course|1
+S4|-|Audit Course - II||
+S5|EC23501|Antenna And Wave Propagation|4
+S5|EC23502|Digital Communication|4
+S5|EC23C21|Microprocessors And Microcontrollers|4
+S5|EC23503|Communication Networks|4
+S5|-|Professional Elective - I|3|E
+S5|-|Industry Oriented Course I / Summer Internship - I|1
+S5|UC23E01|Engineering Entrepreneurship Development|3
+S6|EC23C14|Digital VLSI Design|4
+S6|EC23601|Wireless Communications|4
+S6|EC23602|Machine Learning|3
+S6|-|Emerging Technology Course - I|3|E
+S6|-|Open Elective - I|3|E
+S6|-|Skill Development Course - III|2
+S6|-|Industry Oriented Course - II|1
+S6|EC23U02|Perspectives Of Sustainable Development|3
+S7|EC23701|Millimeter Wave And Optical Communication|4
+S7|-|Professional Elective - II|3|E
+S7|-|Professional Elective - III|3|E
+S7|-|Professional Elective - IV|3|E
+S7|-|Emerging Technology Course - II|3|E
+S7|-|Open Elective - II|3|E
+S7|EC23702|Mini Project|2|P
+S7|EC23703|Industry Oriented Course III / Summer Internship - II|1|P
+S7|EC23U01|Standards - Electronics And Communication Engineering|1
+S8|EC23801|Project Work / Internship Cum Project Work|8|P
+URL|https://cac.annauniv.edu/uddetails/udug_2023_revision%202/EEE/B.E.%20EEE.pdf
+B|EE|B.E. Electrical and Electronics Engineering
+S1|EN23C05|Foundation English|3
+S1|MA23C11|Calculus|4
+S1|PH23C11|Engineering Physics|4
+S1|ME23C01|Engineering Drawing And 3D Modelling|4
+S1|ME23C05|Basics Of Mechanical Engineering|2
+S1|CE23C03|Basic Civil Engineering|2
+S1|UC23H01|Heritage Of Tamils (Tamilar Marabu)|1
+S1|CS23C04|Programming In C|4
+S2|EN23C04|Professional Communication|3
+S2|MA23C02|Ordinary Differential Equations And Transform Techniques|4
+S2|CY23C10|Engineering Chemistry|4
+S2|PH23C10|Electronic Properties Of Materials|3
+S2|ME23C03|Engineering Mechanics|4
+S2|UC23H02|Tamils And Technology|1
+S2|ME23C04|Makerspace|3
+S2|-|Audit Course - I||
+S3|MA23C03|Linear Algebra And Numerical Methods|4
+S3|EE23301|Electric Circuit Analysis|4
+S3|EE23302|Electromagnetic Theory|4
+S3|EE23303|Digital Electronics|4
+S3|EE23304|Analog Electronics|4
+S3|-|Skill Development Course - I|2
+S3|UC23U01|Universal Human Values|2
+S4|EE23401|Signal And Systems For Electrical Engineers|4
+S4|EE23402|Electrical Machines - I|3
+S4|EE23403|Measurement And Instrumentation|4
+S4|EE23404|Microprocessors And Microcontrollers|4
+S4|EE23405|Transmission And Distribution|3
+S4|-|Emerging Technology Course - I|4|E
+S4|-|Skill Development Course - II|2
+S4|-|Audit Course - II||
+S4|EE23406|Electrical Machines Laboratory - I|2
+S5|EE23501|Electrical Machines - II|3
+S5|EE23502|Control Systems Design|4
+S5|EE23503|Power System Analysis|4
+S5|EE23504|Power Electronics|4
+S5|-|Professional Elective - I|3|E
+S5|-|Industry Oriented Course - I|1
+S5|UC23E01|Engineering Entrepreneurship Development|3
+S5|EE23L01|Self-Learning Course|1
+S5|EE23505|Electrical Machines Laboratory - II|2
+S6|EE23601|Power System Operation And Control|4
+S6|EE23602|Protection And Switchgear|4
+S6|EE23U02|Sustainable Development - Electrical Engineering|3
+S6|-|Professional Elective - II|3|E
+S6|-|Professional Elective - III|3|E
+S6|-|Open Elective - I|3|E
+S6|-|Skill Development Course - III|2
+S6|-|Industry Oriented Course - II|1
+S7|EE23701|High Voltage Engineering|4
+S7|-|Emerging Technology Course - II|4|E
+S7|-|Professional Elective - IV|3|E
+S7|-|Professional Elective - V|3|E
+S7|-|Professional Elective - VI|3|E
+S7|-|Open Elective - II|3|E
+S7|-|Industry Oriented Course - III|1
+S7|EE23U01|Standards - Electrical Engineering|1
+S8|EE23801|Project Work / Internship Cum Project Work|8|P
+URL|https://cac.annauniv.edu/uddetails/udug_2023_revision%202/Civil/01.B.E.%20Civil%20Engineering.pdf
+B|CE|B.E. Civil Engineering
+S1|EN23C05|Foundation English|3
+S1|MA23C11|Calculus|4
+S1|CY23C10|Engineering Chemistry|4
+S1|EE23C02|Fundamentals Of Electrical And Electronics Engineering|3
+S1|ME23C01|Engineering Drawing And 3D Modelling|4
+S1|ME23C04|Makerspace|3
+S1|UC23H01|Heritage Of Tamils (Tamilar Marabu)|1
+S1|-|Audit Course - I||
+S2|EN23C04|Professional Communication|3
+S2|MA23C02|Ordinary Differential Equations And Transform Techniques|4
+S2|PH23C11|Engineering Physics|4
+S2|CS23C04|Programming In C|4
+S2|GY23C01|Engineering Geology|3
+S2|ME23C03|Engineering Mechanics|4
+S2|UC23H02|Tamils And Technology|1
+S3|CE23301|Strength Of Materials - I|4
+S3|CE23302|Construction Engineering|4
+S3|CE23303|Fluid Mechanics|4
+S3|CE23304|Railways, Airports And Harbour Engineering|3
+S3|CE23305|Water Supply Engineering|4
+S3|CE23C04|Principles Of Surveying|5
+S3|-|Audit Course - II||
+S3|-|Skill Development Course - I|2
+S4|CE23401|Strength Of Materials - II|3
+S4|CE23402|Soil Mechanics|5
+S4|CE23403|Applied Hydraulic Engineering|4
+S4|CE23404|Highway Engineering|5
+S4|CE23405|Waste Water Engineering|4
+S4|CE23U01|Standards - Civil Engineering|1
+S4|UC23U01|Universal Human Values|2
+S4|-|Skill Development Course - II|2
+S5|CE23501|Structural Analysis - I|3
+S5|CE23502|Design Of Reinforced Cement Concrete Structures|3
+S5|CE23503|Foundation Engineering|3
+S5|-|Professional Elective - I|3|E
+S5|-|Professional Elective - II|3|E
+S5|CE23504|Environmental Engineering Drawing|1|L
+S5|-|Open Elective - I|3|E
+S5|CE23U02|Perspectives Of Sustainable Development|3
+S5|-|Skill Development Course - III|2
+S5|-|Industry Oriented Course - I|1
+S6|CE23601|Structural Analysis - II|3
+S6|CE23602|Design Of Steel Structures|3
+S6|CE23603|Building And Structural Drawing|2|L
+S6|-|Professional Elective - III|3|E
+S6|-|Open Elective - II|3|E
+S6|UC23E01|Engineering Entrepreneurship Development|3
+S6|-|Industry Oriented Course|1
+S6|-|Emerging Technology Course - I|3|E
+S7|CE23701|Irrigation Engineering|4
+S7|CE23702|Estimation, Costing And Valuation Engineering|3
+S7|-|Professional Elective - IV|3|E
+S7|-|Professional Elective - V|3|E
+S7|-|Professional Elective - VI|3|E
+S7|-|Industry Oriented Course - III|1
+S7|-|Emerging Technology Course - II|3|E
+S7|CE23L01|Self-Learning Course|1
+S8|CE23801|Project Work / Internship Cum Project Work|8|P
+URL|https://cac.annauniv.edu/uddetails/udug_2023_revision%202/Mech/B.E.%20Mech%20Engg.pdf
+B|ME|B.E. Mechanical Engineering
+S1|EN23C05|Foundation English|3
+S1|MA23C11|Calculus|4
+S1|CY23C10|Engineering Chemistry|4
+S1|ME23C01|Engineering Drawing And 3D Modelling|4
+S1|ME23C03|Engineering Mechanics|4
+S1|ME23C04|Makerspace|3
+S1|UC23H01|Heritage Of Tamils (Tamilar Marabu)|1
+S1|-|Audit Course - I||
+S2|EN23C04|Professional Communication|3
+S2|MA23C02|Ordinary Differential Equations And Transform Techniques|4
+S2|PH23C11|Engineering Physics|4
+S2|CS23C02|Computer Programming In Python|4
+S2|EE23C03|Basics Of Electrical And Electronics Engineering|3
+S2|ME23C06|Design Thinking|3
+S2|UC23H02|Tamils And Technology|1
+S3|MA23C06|Partial Differential Equations And Complex Functions|4
+S3|ME23C11|Kinematics And Dynamics Of Machinery|4
+S3|ME23C08|Engineering Thermodynamics|4
+S3|ME23301|Manufacturing Technology|4
+S3|MS23C01|Engineering Materials And Metallurgy|3
+S3|CE23C01|Mechanics Of Materials|4
+S3|-|Audit Course - II||
+S3|-|Skill Development Course - I|2
+S4|ME23401|Metal Cutting And Machine Tools|4
+S4|ME23402|Thermal Engineering - I|4
+S4|CE23C02|Fluid Mechanics And Machinery|4
+S4|ME23C15|Design Of Machine Elements|3
+S4|ME23403|Fluid Power Automation|4
+S4|ME23404|Product Design And Development|3
+S4|-|Skill Development Course - II|2
+S4|-|Industry Oriented Course - I / Industrial Lecture|1
+S5|ME23501|Metrology And Measurements|4
+S5|ME23502|Thermal Engineering - II|4
+S5|ME23503|Project And Financial Management|3
+S5|ME23504|Design Of Transmission Systems|3
+S5|ME23U02|Perspectives Of Sustainable Development|3
+S5|-|Professional Elective - I|3|E
+S5|-|Industry Oriented Course - II|1
+S5|ME23L01|Self-Learning Course|1
+S5|-|Skill Development Course - III|2
+S5|ME23U01|Standards - Mechanical Engineering|1
+S5|ME23505|Computer Aided Machine Drawing|2|L
+S6|-|Professional Elective - II|3|E
+S6|-|Professional Elective - III|3|E
+S6|-|Professional Elective - IV|3|E
+S6|-|Professional Elective - V|3|E
+S6|-|Open Elective - I|3|E
+S6|-|Emerging Technology Course - I|3|E
+S6|-|Industry Oriented Course - III|1
+S6|UC23U01|Universal Human Values|2
+S7|ME23C12|Mechatronics And IoT|4
+S7|ME23C09|Finite Element Analysis|3
+S7|ME23701|Heat And Mass Transfer|4
+S7|-|Emerging Technology Course - II|3|E
+S7|-|Professional Elective - VI|3|E
+S7|-|Open Elective - II|3|E
+S7|UC23E01|Engineering Entrepreneurship Development|3
+S7|ME23702|Simulation And Analysis Laboratory|2
+S7|ME23703|Summer Internship|1|P
+S8|ME23801|Project Work / Internship Cum Project Work|8|P

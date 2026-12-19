@@ -1,0 +1,178 @@
+COLLEGE|IIITDM Kancheepuram
+BATCH|B.Tech curriculum 2020 (as published under curriculum/2024)
+URL|https://old.iiitdm.ac.in/img/academics/curriculum/2024/BT-CSE.pdf
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MA1000|Calculus|4
+S1|PH1000|Engineering Electromagnetics|3
+S1|EC1000|Electrical Circuits for Engineers|4
+S1|CS1000|Problem Solving and Programming|3
+S1|ME1000|Materials for Engineers|3
+S1|DS1000|Foundation for Engineering and Product Design|3
+S1|PH1001|Engineering Electromagnetics Practice|1.5|L
+S1|CS1001|Problem Solving and Programming Practice|1.5|L
+S1|HS1000|Effective Language and Communication Skills|2
+S2|MA1001|Differential Equations|4
+S2|-|Science Elective Course 1|4|E
+S2|ME1001|Engineering Graphics|4
+S2|CS1004|Data Structures and Algorithms|3
+S2|DS1001|Sociology of Design|3
+S2|ID1000|Design and Manufacturing Lab|1
+S2|CS1005|Discrete Structures for Computer Science|4
+S2|CS1006|Data Structures and Algorithms Practice|2|L
+S2|NC1008|Earth, Environment and Design|0
+S3|-|Science Elective Course 2|4|E
+S3|DS2000|Systems Thinking for Design|3
+S3|CS2000|Object Oriented Programming|4
+S3|CS2001|Digital System Design|4
+S3|CS2002|Design and Analysis of Algorithms|4
+S3|CS2003|Digital System Design Practice|2|L
+S3|CS2004|Design and Analysis of Algorithms Practice|2|L
+S3|NC2000|Indian Constitution, Essence of Indian Traditional Knowledge|0
+S4|-|Science Elective Course 3|4|E
+S4|DS2001|Smart Product Design|3
+S4|CS2007|Computer Organization and Architecture|4
+S4|CS2008|Database Systems|4
+S4|CS2009|Theory of Computation|4
+S4|CS2010|Computer Organization and Architecture Practice|2|L
+S4|CS2011|Database Systems Practice|2|L
+S4|NC2001|Human Values and Stress Management|0
+S5|CS3006|Introduction to Data Science for Engineers|4
+S5|DS3000|Entrepreneurship and Management Functions|3
+S5|CS3000|Operating Systems|4
+S5|CS3001|Computer Networks|4
+S5|CS3002|Compiler Design|4
+S5|CS3003|Operating Systems Practice|2|L
+S5|CS3004|Computer Networks Practice|2|L
+S5|CS3005|Compiler Design Practice|2|L
+S5|NC3000|Professional Ethics and Organizational Behaviour|0
+S6|DS3001|Prototyping and Testing|3
+S6|-|Professional Elective Course 1|4|E
+S6|-|Professional Elective Course 2|4|E
+S6|-|Professional Elective Course 3|4|E
+S6|-|Free Elective Course 1|4|E
+S6|-|Free Elective Course 2|4|E
+S6|HS3000|Professional Communication|2
+S6|NC3001|Intellectual Property Rights|0
+S7|-|Free Elective Course 3|4|E
+S7|-|Free Elective Course 4|4|E
+S7|-|Free Elective Course 5|4|E
+S7|CS4000|Summer Internship (May-Jul)|0|P
+S8|-|Free Elective Course 6|4|E
+S8|CS4002|Project / Course Work|8|P
+URL|https://old.iiitdm.ac.in/img/academics/curriculum/2024/BT-ECE.pdf
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MA1000|Calculus|4
+S1|PH1000|Engineering Electromagnetics|3
+S1|EC1000|Electrical Circuits for Engineers|4
+S1|CS1000|Problem Solving and Programming|3
+S1|ME1000|Materials for Engineers|3
+S1|DS1000|Foundation for Engineering and Product Design|3
+S1|PH1001|Engineering Electromagnetics Practice|1.5|L
+S1|CS1001|Problem Solving and Programming Practice|1.5|L
+S1|HS1000|Effective Language and Communication Skills|2
+S2|MA1001|Differential Equations|4
+S2|-|Science Elective Course 1|4|E
+S2|ME1001|Engineering Graphics|4
+S2|CS1002|Elementary Data Structures and Logical Thinking|3
+S2|DS1001|Sociology of Design|3
+S2|ID1000|Design and Manufacturing Lab|1
+S2|EC1001|Digital Circuits|4
+S2|CS1003|Elementary Data Structures and Logical Thinking Practice|2|L
+S2|NC1008|Earth, Environment and Design|0
+S3|-|Science Elective Course 2|4|E
+S3|DS2000|Systems Thinking for Design|3
+S3|EC2000|Solid State Electronic Devices|4
+S3|EC2001|Network Theory|4
+S3|EC2002|Signals and Systems|4
+S3|EC2003|Microprocessors and Microcontrollers|3.5
+S3|EC2004|Digital Circuits Practice|1.5|L
+S3|NC2000|Indian Constitution, Essence of Indian Traditional Knowledge|0
+S4|-|Science Elective Course 3|4|E
+S4|DS2001|Smart Product Design|3
+S4|EC2007|Digital Signal Processing|4
+S4|EC2008|Electromagnetic Waves|4
+S4|EC2009|Analog Circuits|4
+S4|EC2010|Sensing and Instrumentation Practice|2.5|L
+S4|EC2011|Embedded Systems Practice|2.5|L
+S4|NC2001|Human Values and Stress Management|0
+S5|CS3006|Introduction to Data Science for Engineers|4
+S5|DS3000|Entrepreneurship and Management Functions|3
+S5|EC3000|Control Systems|4
+S5|EC3001|Communication Systems|4
+S5|-|Professional Elective Course 1|4|E
+S5|EC3002|Digital Signal Processing Practice|1.5|L
+S5|EC3003|Analog Circuits Practice|1.5|L
+S5|NC3000|Professional Ethics and Organizational Behaviour|0
+S6|DS3001|Prototyping and Testing|3
+S6|EC3004|Digital Communication|4
+S6|-|Professional Elective Course 2|4|E
+S6|-|Free Elective Course 1|4|E
+S6|-|Free Elective Course 2|4|E
+S6|EC3005|Communication Systems Practice|1|L
+S6|HS3000|Professional Communication|2
+S6|NC3001|Intellectual Property Rights|0
+S7|-|Free Elective Course 3|4|E
+S7|-|Free Elective Course 4|4|E
+S7|-|Free Elective Course 5|4|E
+S7|EC4000|Summer Internship (May-Jul)|0|P
+S8|-|Free Elective Course 6|4|E
+S8|EC4001|Project|8|P
+URL|https://old.iiitdm.ac.in/img/academics/curriculum/2024/BT-ME.pdf
+B|ME|B.Tech. Mechanical Engineering
+S1|MA1000|Calculus|4
+S1|PH1000|Engineering Electromagnetics|3
+S1|EC1000|Electrical Circuits for Engineers|4
+S1|CS1000|Problem Solving and Programming|3
+S1|ME1000|Materials for Engineers|3
+S1|DS1000|Foundation for Engineering and Product Design|3
+S1|PH1001|Engineering Electromagnetics Practice|1.5|L
+S1|CS1001|Problem Solving and Programming Practice|1.5|L
+S1|HS1000|Effective Language and Communication Skills|2
+S2|MA1001|Differential Equations|4
+S2|-|Science Elective Course 1|4|E
+S2|ME1001|Engineering Graphics|4
+S2|CS1002|Elementary Data Structures and Logical Thinking|3
+S2|DS1001|Sociology of Design|3
+S2|ID1000|Design and Manufacturing Lab|1
+S2|ME1004|Engineering Mechanics|3
+S2|CS1003|Elementary Data Structures and Logical Thinking Practice|2|L
+S2|ME1005|Mechanics and Materials Practice|1|L
+S2|NC1008|Earth, Environment and Design|0
+S3|-|Science Elective Course 2|4|E
+S3|DS2000|Systems Thinking for Design|3
+S3|ME2000|Engineering Thermodynamics|4
+S3|ME2001|Fluid Mechanics and Fluid Machinery|4
+S3|ME2002|Mechanics of Materials|4
+S3|ME2003|Manufacturing Processes - 1|4
+S3|ME2004|Manufacturing Processes Practice - 1|2|L
+S3|NC2000|Indian Constitution, Essence of Indian Traditional Knowledge|0
+S4|-|Science Elective Course 3|4|E
+S4|DS2001|Smart Product Design|3
+S4|ME2005|Heat Transfer|4
+S4|ME2006|Kinematics and Dynamics of Machinery|4
+S4|ME2007|Manufacturing Processes - 2|4
+S4|ME2008|Fluid Mechanics and Heat Transfer Practice|1.5|L
+S4|ME2009|Mechanical Design Practice|2|L
+S4|ME2010|Manufacturing Processes Practice - 2|1.5|L
+S4|NC2001|Human Values and Stress Management|0
+S5|CS3006|Introduction to Data Science for Engineers|4
+S5|DS3000|Entrepreneurship and Management Functions|3
+S5|ME3000|Design of Machine Elements|4
+S5|ME3001|Measurement and Automation|4
+S5|ME3002|Thermal Engineering Practice|1.5|L
+S5|ME3003|Production Drawing and Inspection Practice|1.5|L
+S5|-|Professional Elective Course 1|4|E
+S5|NC3000|Professional Ethics and Organizational Behaviour|0
+S6|DS3001|Prototyping and Testing|3
+S6|-|Professional Elective Course 2|4|E
+S6|-|Professional Elective Course 3|4|E
+S6|-|Free Elective Course 1|4|E
+S6|-|Free Elective Course 2|4|E
+S6|HS3000|Professional Communication|2
+S6|NC3001|Intellectual Property Rights|0
+S7|-|Free Elective Course 3|4|E
+S7|-|Free Elective Course 4|4|E
+S7|-|Free Elective Course 5|4|E
+S7|ME4000|Summer Internship (May-Jul)|0|P
+S8|-|Free Elective Course 6|4|E
+S8|ME4002|Project|8|P

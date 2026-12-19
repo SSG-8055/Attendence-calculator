@@ -1,0 +1,99 @@
+COLLEGE|NIT Delhi
+URL|https://old.nitdelhi.ac.in/wp-content/uploads/2025/07/B.-Tech-CSE-Scheme-and-Syllabus_1.pdf
+BATCH|B.Tech CSE scheme and syllabus (published July 2025; batch year not stated in document)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|CSBB 103|Problem Solving & Computer Programming|3
+S1|CSBB 102|Introduction to Computer Systems|4
+S1|MALB 101|Advanced Calculus|4
+S1|HMBB 101|Theory and Practices of Human Ethics|3
+S1|MEBB 162|Engineering Visualization|4
+S1|HMPB 102|Communication Skills|1
+S1|HSPB 150|Holistic Health and Sports|
+S2|CSBB 151|Data Structures|4
+S2|CSLB 152|Discrete Structures|4
+S2|CSLB 154|System Programming|3
+S2|MALB 152|Applied Linear Algebra|4
+S2|CSPB 154|Introduction to Hardware|1
+S2|CELB 101|Environmental Sciences|2
+S2|CSPB 100|Project I|2|P
+S3|CSBB 202|Design and Analysis of Algorithms|4
+S3|CSBB 203|Operating System|4
+S3|CSBB 204|Database Management Systems|4
+S3|MALB 202|Probability and Statistics|4
+S3|ECBB 206|Digital Electronics and Logic Design|4
+S3|CSPB 200|Project II|1|P
+S4|CSBB 251|Computer Architecture and Organization|4
+S4|CSBB 252|Artificial Intelligence|4
+S4|CSBB 254|Software Engineering|4
+S4|HMBB 251|Professional Communication|3
+S4|ECBB 254|Communication Systems|4
+S5|CSBB 301|Computer Networks|4
+S5|CSLB 302|Theory of Computation|4
+S5|CSBB 303|Data Mining|4
+S5|CSBB 304|Quantum Computing|4
+S5|-|Elective 1|4
+S5|CSPB 300|Project III|2|P
+S6|CSBB 351|Compiler Design|4
+S6|CSBB 352|Theory of App Development|3
+S6|-|Open Elective|3
+S6|-|Elective 2|4
+S6|-|Elective 3|4
+S7|-|Elective 4|4
+S7|-|Elective 5|4
+S7|-|Elective 6|4
+S7|-|Elective 7|4
+S7|HMLB 401|Management Principles and Practices|3
+S8|CSPB 400|B.Tech Project (Internship Inside or Outside NIT Delhi)|16|P
+S8|CSPB 401|MOOC Course|3
+S8|CSPB 402|Seminar|1|P
+S8|CSPB 301|Internship (Completed in Last Summer Break)|1|P
+URL|https://old.nitdelhi.ac.in/wp-content/uploads/2026/01/B_TECH_ECE_2025_2026_ONWARDS.pdf
+BATCH|2025-26 onwards
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MALB 101|Advanced Calculus|4
+S1|PHBB 101|Engineering Physics|4
+S1|CYBB 100|Engineering Chemistry|3
+S1|ECBB 102|Basics of Electronics and Electrical Engineering|3
+S1|MEPB 121|Product Design and Realization Laboratory|1
+S1|HMBB 101|Theory and Practices of Human Ethics|3
+S1|CELB 101|Environmental Sciences|2
+S2|MALB 151|Linear Algebra and Complex Analysis|4
+S2|ECLB153|Basic Communication Systems|2
+S2|CSBB 181|Problem Solving and Computer Programming|4
+S2|MEBB 162|Engineering Visualization|4
+S2|ECBB 152|Digital Electronics & Logic Design|4
+S2|HMPB 152|Communication Skills|1
+S2|HSPB 150|Holistic Health and Sports|1
+S3|ECBB 201|Solid State Devices|4
+S3|ECLB 202|Network Analysis and Synthesis|4
+S3|ECLB 203|Electromagnetic Theory|4
+S3|ECBB 204|Signals and Systems|4
+S3|ECLB 205|Control Theory|3
+S3|HMPB 103|Technical Report Writing|1
+S4|ECBB 251|Analog Electronics|4
+S4|ECBB 252|Analog Communication|4
+S4|ECBB 253|Electronic Measurement and Instrumentation|4
+S4|CSBB 255|Data Structures|4
+S4|HMBB 251|Professional Communication|3
+S4|ECPB 251|Mini Project|1|P
+S5|ECBB 301|Microprocessor and Microcontroller|4
+S5|ECBB 302|Computer Networks|4
+S5|ECBB 303|Digital Communication|4
+S5|ECBB 304|IC Applications|4
+S5|-|Elective I|3
+S5|ECPB 301|Seminar / Summer Internship I|1|P
+S6|ECLB 351|Antenna and Wave Propagation|3
+S6|ECBB 352|Basics of VLSI|4
+S6|ECBB 353|Digital Signal Processing|4
+S6|-|Elective II|3
+S6|-|Open Elective - I|3
+S6|ECPB 351|Project|3|P
+S7|ECBB 401|RF and Microwave Engineering|4
+S7|-|Elective III|3
+S7|-|Elective IV|3
+S7|-|Elective V|3
+S7|-|Open Elective - II|3
+S7|HMLB 401|Management Principles and Practices|3
+S7|ECPB 402|Seminar / Summer Internship II|1|P
+S8|ECPB 451|Project|16|P
+S8|ECPB 452|Independent Study and Seminar|4|P

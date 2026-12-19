@@ -1,0 +1,428 @@
+COLLEGE|IIT Delhi
+URL|https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf
+BATCH|Courses of Study 2024-25 (programme structures)
+B|CSE|B.Tech. Computer Science and Engineering (CS1)
+S1|ELL101|Introduction to Electrical Engineering|4
+S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
+S1|MCP100|Introduction to Engineering Visualization|2
+S1|PYL101|Electromagnetism & Quantum Mechanics|4
+S1|MTL100|Calculus|4
+S1|PYP100|Physics Laboratory|2
+S1|MCP101|Product Realization through Manufacturing|2
+S1|NIN100|Introduction to Engineering (Non-Graded)|1
+S1|NEN110|Professional Ethics and Social Responsibility-1 (Non-Graded)|0.25
+S1|NLN100|Language and Writing Skills-1 (Non-Graded)|1
+S2|APL100|Engineering Mechanics|4
+S2|COL100|Introduction to Computer Science|4
+S2|CML101|Introduction to Chemistry|4
+S2|MTL101|Linear Algebra and Differential Equations|4
+S2|CMP100|Chemistry Laboratory|2
+S2|NEN111|Professional Ethics and Social Responsibility-2 (Non-Graded)|0.25
+S2|NLN101|Language and Writing Skills-2 (Non-Graded)|1
+S3|COL202|Discrete Mathematical Structures|4
+S3|COL215|Digital Logic & System Design|5
+S3|COL106|Data Structures & Algorithms|5
+S3|PYL102|Principles of Electronic Materials|3
+S3|MTL106|Probability and Stochastic Processes|4
+S4|COL226|Programming Languages|5
+S4|COL216|Computer Architecture|4
+S4|ELL205|Signals and Systems|4
+S4|CVL100|Environmental Science|2
+S4|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S4|COP290|Design Practices|3
+S5|-|COL333 / Departmental Elective 1 (DE 1)|4|E
+S5|COL334|Computer Networks|4
+S5|COL351|Analysis and Design of Algorithms|4
+S5|SBL100|Introductory Biology for Engineers|4
+S5|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S5|COD3XX|Design Project (Non-Graded)|2|P
+S6|-|COL362 / Departmental Elective 1 (DE 1)|4|E
+S6|COL331|Operating Systems|5
+S6|COL352|Introduction to Automata and Theory of Computation|3
+S6|-|Programme-Linked Course in Mathematics|3|E
+S6|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S6|COL380|Introduction to Parallel and Distributed Programming|3
+S7|-|Departmental Elective 2 (DE 2)|3|E
+S7|-|Open Category Elective 1 (OC 1)|3|E
+S7|COD490 / 492|B.Tech. Project Part-I|6
+S8|-|Open Category Elective 2 (OC 2)|4|E
+S8|-|Open Category Elective 3 (OC 3)|3|E
+S8|-|Departmental Elective 3 (DE 3)|4|E
+S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
+B|EE|B.Tech. Electrical Engineering (EE1)
+S1|ELL101|Introduction to Electrical Engineering|4
+S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
+S1|MCP100|Introduction to Engineering Visualization|2
+S1|PYL101|Electromagnetism & Quantum Mechanics|4
+S1|MTL100|Calculus|4
+S1|PYP100|Physics Laboratory|2
+S1|MCP101|Product Realization through Manufacturing|2
+S1|NIN100|Introduction to Engineering (Non-Graded)|1
+S1|NEN110|Professional Ethics and Social Responsibility-1 (Non-Graded)|0.25
+S1|NLN100|Language and Writing Skills-1 (Non-Graded)|1
+S2|APL100|Engineering Mechanics|4
+S2|COL100|Introduction to Computer Science|4
+S2|CML101|Introduction to Chemistry|4
+S2|MTL101|Linear Algebra and Differential Equations|4
+S2|CMP100|Chemistry Laboratory|2
+S2|NEN111|Professional Ethics and Social Responsibility-2 (Non-Graded)|0.25
+S2|NLN101|Language and Writing Skills-2 (Non-Graded)|1
+S3|ELL202|Circuit Theory|4
+S3|COL106|Data Structures & Algorithms|5
+S3|ELL203|Electromechanics|4
+S3|ELL211|Physical Electronics|3
+S3|ELL205|Signals and Systems|4
+S3|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S4|ELL201|Digital Electronics|4.5
+S4|ELL212|Engineering Electromagnetics|4
+S4|SBL100|Introductory Biology for Engineers|4
+S4|MTL106|Probability and Stochastic Processes|4
+S4|ELL225|Control Engineering-I|4
+S4|ELP203|Electromechanics Laboratory|1.5
+S5|ELL304|Analog Electronic Circuits|5.5
+S5|ELL311|Communication Engineering|4
+S5|CVL100|Environmental Science|2
+S5|ELL302|Power Electronics|3
+S5|ELL305|Computer Architecture|3
+S5|ELP212|Electromagnetics Laboratory|1.5
+S5|ELP225|Control Engineering Laboratory|1.5
+S6|MCL142|Thermal Science for Electrical Engineers|3
+S6|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S6|PYL102|Principles of Electronic Materials|3
+S6|ELL303|Power Engineering-I|4
+S6|-|Departmental Elective 1 (DE 1)|4|E
+S6|ELP311|Communication Engineering Laboratory|1
+S6|ELP305|Design and System Laboratory|1.5
+S6|ELP302|Power Electronics Laboratory|1.5
+S7|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S7|-|Departmental Elective 2 (DE 2)|3|E
+S7|-|Open Category Elective 1 (OC 1)|4|E
+S7|ELD411|B.Tech. Project-I|3
+S7|ELP303|Power Engineering Laboratory|1.5
+S8|-|Departmental Elective 3 (DE 3)|3|E
+S8|-|Open Category Elective 2 (OC 2)|3|E
+S8|-|Open Category Elective 3 (OC 3)|3|E
+S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
+B|EE_PA|B.Tech. Electrical Engineering (Power and Automation) (EE3)
+S1|ELL101|Introduction to Electrical Engineering|4
+S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
+S1|MCP100|Introduction to Engineering Visualization|2
+S1|PYL101|Electromagnetism & Quantum Mechanics|4
+S1|MTL100|Calculus|4
+S1|PYP100|Physics Laboratory|2
+S1|MCP101|Product Realization through Manufacturing|2
+S1|NIN100|Introduction to Engineering (Non-Graded)|1
+S1|NEN110|Professional Ethics and Social Responsibility-1 (Non-Graded)|0.25
+S1|NLN100|Language and Writing Skills-1 (Non-Graded)|1
+S2|APL100|Engineering Mechanics|4
+S2|COL100|Introduction to Computer Science|4
+S2|CML101|Introduction to Chemistry|4
+S2|MTL101|Linear Algebra and Differential Equations|4
+S2|CMP100|Chemistry Laboratory|2
+S2|NEN111|Professional Ethics and Social Responsibility-2 (Non-Graded)|0.25
+S2|NLN101|Language and Writing Skills-2 (Non-Graded)|1
+S3|ELL202|Circuit Theory|4
+S3|COL106|Data Structures and Algorithms|5
+S3|ELL203|Electromechanics|4
+S3|SBL100|Introductory Biology for Engineers|4
+S3|ELL205|Signals and Systems|4
+S4|ELL201|Digital Electronics|4.5
+S4|ELL231|Power Electronics and Energy Devices|3
+S4|CVL100|Environmental Science|2
+S4|MTL106|Probability and Stochastic Processes|4
+S4|ELL225|Control Engineering-I|4
+S4|ELP203|Electromechanics Laboratory|1.5
+S4|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S5|ELL304|Analog Electronic Circuits|5.5
+S5|-|Departmental Elective 1 (DE 1)|4|E
+S5|ELL302|Power Electronics|3
+S5|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S5|ELL305|Computer Architecture|3
+S5|ELP225|Control Engineering Laboratory|1.5
+S6|MCL142|Thermal Science for Electrical Engineers|3
+S6|ELL365|Embedded Systems|3
+S6|PYL102|Principles of Electronic Materials|3
+S6|ELL303|Power Engineering-I|4
+S6|ELL332|Electric Drives|3
+S6|ELP305|Design and System Laboratory|1.5
+S6|ELP302|Power Electronics Laboratory|1.5
+S7|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S7|ELL363|Power Engineering-II|3
+S7|-|Open Category Elective 1 (OC 1)|4|E
+S7|ELD431|B.Tech. Project-I|3
+S7|ELP303|Power Engineering Laboratory|1.5
+S7|ELP332|Electric Drives Laboratory|1.5
+S8|-|Departmental Elective 2 (DE 2)|3|E
+S8|-|Departmental Elective 3 (DE 3)|3|E
+S8|-|Open Category Elective 2 (OC 2)|3|E
+S8|-|Open Category Elective 3 (OC 3)|3|E
+S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
+B|CE|B.Tech. Civil Engineering (CE1)
+S1|ELL101|Introduction to Electrical Engineering|4
+S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
+S1|MCP100|Introduction to Engineering Visualization|2
+S1|PYL101|Electromagnetism & Quantum Mechanics|4
+S1|MTL100|Calculus|4
+S1|PYP100|Physics Laboratory|2
+S1|MCP101|Product Realization through Manufacturing|2
+S1|NIN100|Introduction to Engineering (Non-Graded)|1
+S1|NEN110|Professional Ethics and Social Responsibility-1 (Non-Graded)|0.25
+S1|NLN100|Language and Writing Skills-1 (Non-Graded)|1
+S2|APL100|Engineering Mechanics|4
+S2|COL100|Introduction to Computer Science|4
+S2|CML101|Introduction to Chemistry|4
+S2|MTL101|Linear Algebra and Differential Equations|4
+S2|CMP100|Chemistry Laboratory|2
+S2|NEN111|Professional Ethics and Social Responsibility-2 (Non-Graded)|0.25
+S2|NLN101|Language and Writing Skills-2 (Non-Graded)|1
+S3|CVL111|Elements of Surveying|4
+S3|CVL121+CVP121|Engineering Geology + Lab|4
+S3|CVL141|Civil Engineering Materials|3
+S3|APL107|Mechanics of Fluids|5
+S3|APL108|Mechanics of Solids|5
+S3|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S4|CVL222+CVP222|Soil Mechanics + Lab|4
+S4|CVL242+CVP242|Structural Analysis-I + Lab|4
+S4|CVL261+CVP261|Introduction to Transportation Engineering + Lab|4
+S4|CVL281+CVP281|Hydraulics + Lab|5
+S4|CVL100|Environmental Science|2
+S4|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S5|CVL243+CVP243|RC Design + Lab|4.5
+S5|CVL245|Construction Management|2
+S5|CVL282|Engineering Hydrology|4
+S5|CVL321+CVP321|Geotechnical Engineering + Lab|5
+S5|CVL341|Structural Analysis-II|3
+S5|SBL100|Introductory Biology for Engineers|4
+S6|CVL212|Environmental Engineering|4
+S6|CVL244|Construction Practices|2
+S6|CVL342+CVP342|Steel Design + Lab|4
+S6|CVL381|Design of Hydraulic Structures|4
+S6|-|Open Category Elective 1 (OC 1)|3|E
+S6|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S7|-|Departmental Elective 1 (DE 1)|3|E
+S7|-|Departmental Elective 2 (DE 2)|3|E
+S7|-|Departmental Elective 3 (DE 3) / Open Category Elective 2 (OC 2)|3|E
+S7|CVP441|Structural Design & Detailing|1.5
+S7|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
+S7|CVD411|B.Tech. Project Part-I|4
+S8|-|Departmental Elective 4 (DE 4)|3|E
+S8|-|Departmental Elective 5 (DE 5)|3|E
+S8|-|Open Category Elective 2 (OC 2) / Departmental Elective 3 (DE 3)|3|E
+S8|-|Open Category Elective 3 (OC 3)|4|E
+B|CHE|B.Tech. Chemical Engineering (CH1)
+S1|ELL101|Introduction to Electrical Engineering|4
+S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
+S1|MCP100|Introduction to Engineering Visualization|2
+S1|PYL101|Electromagnetism & Quantum Mechanics|4
+S1|MTL100|Calculus|4
+S1|PYP100|Physics Laboratory|2
+S1|MCP101|Product Realization through Manufacturing|2
+S1|NIN100|Introduction to Engineering (Non-Graded)|1
+S1|NEN110|Professional Ethics and Social Responsibility-1 (Non-Graded)|0.25
+S1|NLN100|Language and Writing Skills-1 (Non-Graded)|1
+S2|APL100|Engineering Mechanics|4
+S2|COL100|Introduction to Computer Science|4
+S2|CML101|Introduction to Chemistry|4
+S2|MTL101|Linear Algebra and Differential Equations|4
+S2|CMP100|Chemistry Laboratory|2
+S2|NEN111|Professional Ethics and Social Responsibility-2 (Non-Graded)|0.25
+S2|NLN101|Language and Writing Skills-2 (Non-Graded)|1
+S3|CLL110|Transport Phenomena|4
+S3|CLL111|Material and Energy Balances|4
+S3|CLL113|Numerical Methods in Chemical Engineering|4
+S3|CML103|Applied Chemistry - Chemistry at Interfaces|3
+S3|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S4|CLL121|Chemical Engineering Thermodynamics|4
+S4|CLL122|Chemical Reaction Engineering-I|4
+S4|CLL231|Fluid Mechanics for Chemical Engineers|4
+S4|CLL251|Heat Transfer for Chemical Engineers|4
+S4|SBL100|Introductory Biology for Engineers|4
+S4|MLL100|Introduction to Materials Science and Engineering|4
+S5|CLL252|Mass Transfer-I|3
+S5|CLL222|Chemical Reaction Engineering-II|3
+S5|CLL331|Fluid-Particle Mechanics|4
+S5|CLL141|Introduction to Materials for Chemical Engineers|3
+S5|CLL261|Process Dynamics and Control|4
+S5|CVL100|Environmental Science|2
+S5|CLP301|Chemical Engineering Laboratory-I|1.5
+S6|CLL352|Mass Transfer-II|4
+S6|-|Departmental Elective 1 (DE 1)|3|E
+S6|CLL271|Introduction to Industrial Biotechnology|3
+S6|CLL371|Chemical Process Technology and Economics|4
+S6|CLL361|Instrumentation and Automation|2.5
+S6|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S6|CLP302|Chemical Engineering Laboratory-II|1.5
+S7|-|Departmental Elective 2 (DE 2)|3|E
+S7|-|Departmental Elective 3 (DE 3) / Open Category Elective 1 (OC 1)|3|E
+S7|-|Open Category Elective 2 (OC 2)|4|E
+S7|CLP303|Chemical Engineering Laboratory-III|1.5
+S7|CLD411|B.Tech. Project|4
+S7|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S8|-|Open Category Elective 1 (OC 1) / Departmental Elective 3 (DE 3)|3|E
+S8|-|Departmental Elective 4 (DE 4)|3|E
+S8|-|Open Category Elective 3 (OC 3)|3|E
+S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
+B|MME|B.Tech. Materials Engineering (MS1)
+S1|ELL101|Introduction to Electrical Engineering|4
+S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
+S1|MCP100|Introduction to Engineering Visualization|2
+S1|PYL101|Electromagnetism & Quantum Mechanics|4
+S1|MTL100|Calculus|4
+S1|PYP100|Physics Laboratory|2
+S1|MCP101|Product Realization through Manufacturing|2
+S1|NIN100|Introduction to Engineering (Non-Graded)|1
+S1|NEN110|Professional Ethics and Social Responsibility-1 (Non-Graded)|0.25
+S1|NLN100|Language and Writing Skills-1 (Non-Graded)|1
+S2|APL100|Engineering Mechanics|4
+S2|COL100|Introduction to Computer Science|4
+S2|CML101|Introduction to Chemistry|4
+S2|MTL101|Linear Algebra and Differential Equations|4
+S2|CMP100|Chemistry Laboratory|2
+S2|NEN111|Professional Ethics and Social Responsibility-2 (Non-Graded)|0.25
+S2|NLN101|Language and Writing Skills-2 (Non-Graded)|1
+S3|APL104|Solid Mechanics|4
+S3|SBL100|Introductory Biology for Engineers|4
+S3|MLL100|Introduction to Materials Science & Engineering|4
+S3|MLL103|Introduction to Thermodynamics of Materials|4
+S3|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S4|MLL102|Structure of Materials|3
+S4|MLL104|Characterization of Materials-I|4.5
+S4|MLL202|Phase Equilibria and Transformations|3
+S4|MLL212|Mathematical Methods in Materials Engineering|3
+S4|MLL242|Introduction to Polymeric Materials|4
+S4|MTL107|Numerical Methods and Computation|3
+S5|CLL110|Transport Phenomena|4
+S5|MLL251|Mechanical Behavior of Materials|4
+S5|MLL253|Electronic, Optical & Magnetic Properties of Materials|3
+S5|MLL371|Materials Processing|3
+S5|MLL213|Materials Modelling|3
+S5|CVL100|Environmental Science|2
+S5|-|Departmental Elective 1 (DE 1)|3|E
+S6|-|Departmental Elective 2 (DE 2)|3|E
+S6|MLL452|Corrosion and Degradation of Materials|4
+S6|MLL372|Materials Selection and Design|3
+S6|MLL264|Glass and Ceramics|2
+S6|MLS302|Research Practice for Beginners|1|P
+S6|MLP352|Mechanical Behavior of Materials Lab|1.5
+S6|MLP354|Functional Materials Lab|1.5
+S6|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S7|MLP473|Materials Selection and Design Lab|1.5
+S7|MLL181|Materials and Sustainable Development|3
+S7|MLD411|B.Tech. Project-I|4
+S7|MLL262|Principles of Metal Extraction|4
+S7|-|Departmental Elective 3 (DE 3)|3|E
+S7|-|Open Category Elective 1 (OC 1)|3|E
+S7|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S8|-|Departmental Elective 4 (DE 4)|3|E
+S8|-|Open Category Elective 2 (OC 2)|3|E
+S8|-|Open Category Elective 3 (OC 3)|4|E
+S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
+B|BT|B.Tech. Biochemical Engineering and Biotechnology (BB1)
+S1|ELL101|Introduction to Electrical Engineering|4
+S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
+S1|MCP100|Introduction to Engineering Visualization|2
+S1|PYL101|Electromagnetism & Quantum Mechanics|4
+S1|MTL100|Calculus|4
+S1|PYP100|Physics Laboratory|2
+S1|MCP101|Product Realization through Manufacturing|2
+S1|NIN100|Introduction to Engineering (Non-Graded)|1
+S1|NEN110|Professional Ethics and Social Responsibility-1 (Non-Graded)|0.25
+S1|NLN100|Language and Writing Skills-1 (Non-Graded)|1
+S2|APL100|Engineering Mechanics|4
+S2|COL100|Introduction to Computer Science|4
+S2|CML101|Introduction to Chemistry|4
+S2|MTL101|Linear Algebra and Differential Equations|4
+S2|CMP100|Chemistry Laboratory|2
+S2|NEN111|Professional Ethics and Social Responsibility-2 (Non-Graded)|0.25
+S2|NLN101|Language and Writing Skills-2 (Non-Graded)|1
+S3|MLL100|Introduction to Materials Science and Engineering|4
+S3|CLL110|Transport Phenomena|4
+S3|SBL100|Introductory Biology for Engineers|4
+S3|BBL131|Principles of Biochemistry|4.5
+S3|BBL132|General Microbiology|4.5
+S3|BBL133|Mass and Energy Balances in Biochemical Engineering|3
+S4|CLL251|Heat Transfer for Chemical Engineers|4
+S4|CLL122|Chemical Reaction Engineering-I|4
+S4|CLL231|Fluid Mechanics for Chemical Engineers|4
+S4|CVL100|Environmental Science|2
+S4|MTL102|Differential Equations|3
+S4|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S5|BBL231|Molecular Biology and Genetics|4.5
+S5|CLL252|Mass Transfer-I|3
+S5|CLL261|Process Dynamics and Control|4
+S5|CLP301|Chemical Engineering Laboratory-I|1.5
+S5|BBP332|Bioprocess Engineering Laboratory|1.5
+S5|BBL331|Bioprocess Engineering|3
+S5|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S6|CLP302|Chemical Engineering Laboratory-II|1.5
+S6|-|Humanities and Social Sciences Elective (HUL2XX)|4|E
+S6|BBL432|Fluid Solid Systems|2
+S6|BBL434|Bioinformatics|3
+S6|BBL433|Enzyme Science and Engineering|4
+S6|BBL431|Bioprocess Technology|2
+S7|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
+S7|-|Open Category Elective 1 (OC 1)|4|E
+S7|BBD451|Major Project Part-I|3
+S7|BBL731|Bioseparation Engineering|4.5
+S7|BBL732|Bioprocess Plant Design|4
+S7|BBL733|Recombinant DNA Technology|3.5
+S8|-|Departmental Elective 1 (DE 1)|4|E
+S8|-|Departmental Elective 2 (DE 2)|3|E
+S8|-|Departmental Elective 3 (DE 3)|3|E
+S8|-|Open Category Elective 2 (OC 2)|3|E
+S8|-|Open Category Elective 3 (OC 3)|3|E
+B|ECM|B.Tech. Engineering and Computational Mechanics (AM1)
+S1|ELL101|Introduction to Electrical Engineering|4
+S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
+S1|MCP100|Introduction to Engineering Visualization|2
+S1|PYL101|Electromagnetism & Quantum Mechanics|4
+S1|MTL100|Calculus|4
+S1|PYP100|Physics Laboratory|2
+S1|MCP101|Product Realization through Manufacturing|2
+S1|NIN100|Introduction to Engineering (Non-Graded)|1
+S1|NEN110|Professional Ethics and Social Responsibility-1 (Non-Graded)|0.25
+S1|NLN100|Language and Writing Skills-1 (Non-Graded)|1
+S2|APL100|Engineering Mechanics|4
+S2|COL100|Introduction to Computer Science|4
+S2|CML101|Introduction to Chemistry|4
+S2|MTL101|Linear Algebra and Differential Equations|4
+S2|CMP100|Chemistry Laboratory|2
+S2|NEN111|Professional Ethics and Social Responsibility-2 (Non-Graded)|0.25
+S2|NLN101|Language and Writing Skills-2 (Non-Graded)|1
+S3|MLL100|Introduction to Materials Science and Engineering|4
+S3|APL106|Fluid Mechanics|4
+S3|APL104|Solid Mechanics|4
+S3|APL101|Applied Mathematics for Engineers|3
+S3|SBL100|Introductory Biology for Engineers|4
+S3|-|Humanities and Social Sciences Elective (HUL)|4|E
+S4|APL103|Experimental Methods|4
+S4|COL106|Data Structures and Algorithms|5
+S4|MTL107|Numerical Methods and Computations|3
+S4|ELL201|Digital Electronics|4.5
+S4|CVL100|Environmental Science|2
+S4|APL206|Engineering Thermodynamics|2
+S5|APL203|Dynamics of Mechanical Systems|4
+S5|APL205|Basics of Computer Aided Design|2
+S5|AMP262|Solid & Fluids Lab|2
+S5|APL302|Basics of Product Design|4
+S5|APL380|Bio-Mechanics|3
+S5|-|Humanities and Social Sciences Elective (HUL)|4|E
+S5|APL207|Heat Transfer|2
+S6|APL331|Advanced Mechanics of Solids|3
+S6|APL321|Introduction to Computational Fluid Dynamics|4
+S6|APL311|Introduction to Finite Element Method|4
+S6|-|Open Category Elective 1 (OC 1)|3|E
+S6|APL405|Machine Learning in Mechanics|3
+S6|-|Humanities and Social Sciences Elective (HUL)|4|E
+S7|-|Departmental Elective 1 (DE 1)|3|E
+S7|APL410|Multi-Scale Modeling and Computation|3
+S7|APL361|Advanced Fluid Dynamics|3
+S7|APL390|Experimental Techniques in Fluids and Solids|3.5
+S7|-|Departmental Elective 2 (DE 2)|3|E
+S7|-|Humanities and Social Sciences Elective (HUL)|3|E
+S7|APD411|B.Tech. Project-I|4
+S8|-|Departmental Elective 3 (DE 3)|3|E
+S8|-|Departmental Elective 4 (DE 4)|3|E
+S8|-|Open Category Elective 3 (OC 3)|2|E
+S8|-|Open Category Elective 4 (OC 4)|2|E
+S8|-|Open Category Elective 2 (OC 2)|3|E

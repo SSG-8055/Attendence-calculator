@@ -1,0 +1,431 @@
+COLLEGE|IIT Kharagpur
+BATCH|Current UG curriculum on IIT Kharagpur ERP (year not stated). First-year subjects are common; sections take them in Autumn or Spring, so the same first-year list appears under semester 1 and 2 (Maths I in S1, Maths II in S2) - students remove the ones not taken that semester.
+URL|https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?stuType=UG&splCode=CS
+B|CSE|B.Tech. (Hons.) Computer Science and Engineering
+S1|MA10001|Mathematics-I|4
+S1|PH11001|Physics|4
+S1|PH19001|Physics Lab.|2
+S1|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S1|HS13001|English for Communication|4
+S1|CE13001|Engineering Drawing and Computer Graphics|3
+S1|CS10001|Programming and Data Structures|3
+S1|EE19001|Electrical Technology Lab.|2
+S1|ME19001|Introduction to Manufacturing Processes|2
+S1|EE11001|Electrical Technology|4
+S1|CY19001|Chemistry Lab.|2
+S1|CY11001|Chemistry|4
+S1|ME10001|Mechanics|4
+S2|MA10002|Mathematics-II|4
+S2|PH11001|Physics|4
+S2|PH19001|Physics Lab.|2
+S2|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S2|HS13001|English for Communication|4
+S2|CE13001|Engineering Drawing and Computer Graphics|3
+S2|CS10001|Programming and Data Structures|3
+S2|EE19001|Electrical Technology Lab.|2
+S2|ME19001|Introduction to Manufacturing Processes|2
+S2|EE11001|Electrical Technology|4
+S2|CY19001|Chemistry Lab.|2
+S2|CY11001|Chemistry|4
+S2|ME10001|Mechanics|4
+S3|CS21001|Discrete Structures|4
+S3|EC29003|Introduction to Electronics Lab.|2
+S3|EC21103|Introduction to Electronics|4
+S3|EE29001|Signals and Networks Lab.|2
+S3|CS21003|Algorithms - I|4
+S3|CS29003|Algorithms Laboratory|2
+S3|EE21101|Signals and Networks|4
+S3|-|HSS Elective||E
+S4|CS21004|Formal Language and Automata Theory|4
+S4|CS29002|Switching Circuits Laboratory|2
+S4|CS29006|Software Engineering Laboratory|2
+S4|MA20104|Probability and Statistics|3
+S4|CS20006|Software Engineering|3
+S4|CS21002|Switching Circuits and Logic Design|4
+S4|-|HSS (Core) Elective||E
+S5|CS39001|Computer Organization Laboratory|4
+S5|CS31005|Algorithms - II|4
+S5|CS39003|Compilers Laboratory|2
+S5|CS31003|Compilers|3
+S5|CS31007|Computer Organization and Architecture|4
+S5|-|Breadth Elective II||E
+S5|-|Elective I (Math)||E
+S6|CS30002|Operating Systems|3
+S6|CS39006|Networks Lab.|2
+S6|EV20001|Environmental Science|2
+S6|CS39002|Operating Systems Laboratory|2
+S6|CS31006|Computer Networks|3
+S6|BS20001|Science of Living System|2
+S6|CS39008|Project Seminar|2|P
+S6|-|Elective II||E
+S6|-|Elective III||E
+S7|CS48003|Summer Training|2|P
+S7|CS41001|Theory of Computation|4
+S7|-|Elective IV||E
+S7|-|Elective V||E
+S7|-|Elective VI||E
+S7|-|Elective VII (Open)||E
+S7|-|Project I||P
+S8|CS48004|Comprehensive Viva|2|P
+S8|-|Elective VIII||E
+S8|-|Elective IX||E
+S8|-|Elective X (Open)||E
+S8|-|IEM (Breadth Elective)||E
+S8|-|Project II||P
+URL|https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?stuType=UG&splCode=EE
+B|EE|B.Tech. (Hons.) Electrical Engineering
+S1|MA10001|Mathematics-I|4
+S1|PH11001|Physics|4
+S1|PH19001|Physics Lab.|2
+S1|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S1|HS13001|English for Communication|4
+S1|CE13001|Engineering Drawing and Computer Graphics|3
+S1|CS10001|Programming and Data Structures|3
+S1|EE19001|Electrical Technology Lab.|2
+S1|ME19001|Introduction to Manufacturing Processes|2
+S1|EE11001|Electrical Technology|4
+S1|CY19001|Chemistry Lab.|2
+S1|CY11001|Chemistry|4
+S1|ME10001|Mechanics|4
+S2|MA10002|Mathematics-II|4
+S2|PH11001|Physics|4
+S2|PH19001|Physics Lab.|2
+S2|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S2|HS13001|English for Communication|4
+S2|CE13001|Engineering Drawing and Computer Graphics|3
+S2|CS10001|Programming and Data Structures|3
+S2|EE19001|Electrical Technology Lab.|2
+S2|ME19001|Introduction to Manufacturing Processes|2
+S2|EE11001|Electrical Technology|4
+S2|CY19001|Chemistry Lab.|2
+S2|CY11001|Chemistry|4
+S2|ME10001|Mechanics|4
+S3|PH20003|Physics-II|4
+S3|EE21101|Signals and Networks|4
+S3|EE29001|Signals and Networks Lab.|2
+S3|MA20101|Transform Calculus|3
+S3|EC21103|Introduction to Electronics|4
+S3|EC29003|Introduction to Electronics Lab.|2
+S3|-|HSS Elective||E
+S4|EE29004|Measurements and Electronic Instruments Lab.|2
+S4|EE21004|Measurements and Electronic Instruments|4
+S4|EE21002|Electrical Machines|4
+S4|EV20001|Environmental Science|2
+S4|EE29002|Electrical Machines Lab.|2
+S4|EC21008|Analog Electronic Circuits|4
+S4|EC29008|Analog Circuits Lab.|2
+S4|BS20001|Science of Living System|2
+S4|-|HSS (Core) Elective||E
+S5|EE39009|Control and Instrumentation Lab.|2
+S5|EE31011|Power Electronics|4
+S5|EC39003|Digital Electronic Circuits Lab.|2
+S5|EE39006|Power Electronics Lab.|2
+S5|EC31003|Digital Electronic Circuits|4
+S5|EE31009|Control System Engineering|4
+S5|-|Elective I||E
+S5|-|IEM (Breadth Elective)||E
+S6|EE39002|Power Systems Lab.|2
+S6|EE31002|Power Systems|4
+S6|MA20106|Probability and Stochastic Processes|3
+S6|EE30004|Embedded Systems|3
+S6|CS31702|Computer Architecture and Operating System|4
+S6|EE39004|Embedded Systems Lab.|2
+S6|-|Breadth Elective III (IT/SC/ENT/IPL)||E
+S6|-|Elective II||E
+S7|EE48001|Industrial Training|2|P
+S7|EE49001|Control and Electronic System Design|2
+S7|EE41001|Industrial Instrumentation|4
+S7|-|Elective III||E
+S7|-|Elective IV||E
+S7|-|Elective V (Flexi)||E
+S7|-|Project I||P
+S8|EE48002|Comprehensive Viva Voce|2|P
+S8|EE40002|Electric Drives|3
+S8|EE49004|Power Apparatus and System Design|2
+S8|-|Elective VI (Flexi)||E
+S8|-|Project II||P
+URL|https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?stuType=UG&splCode=EC
+B|ECE|B.Tech. (Hons.) Electronics and Electrical Communication Engineering
+S1|MA10001|Mathematics-I|4
+S1|PH11001|Physics|4
+S1|PH19001|Physics Lab.|2
+S1|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S1|HS13001|English for Communication|4
+S1|CE13001|Engineering Drawing and Computer Graphics|3
+S1|CS10001|Programming and Data Structures|3
+S1|EE19001|Electrical Technology Lab.|2
+S1|ME19001|Introduction to Manufacturing Processes|2
+S1|EE11001|Electrical Technology|4
+S1|CY19001|Chemistry Lab.|2
+S1|CY11001|Chemistry|4
+S1|ME10001|Mechanics|4
+S2|MA10002|Mathematics-II|4
+S2|PH11001|Physics|4
+S2|PH19001|Physics Lab.|2
+S2|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S2|HS13001|English for Communication|4
+S2|CE13001|Engineering Drawing and Computer Graphics|3
+S2|CS10001|Programming and Data Structures|3
+S2|EE19001|Electrical Technology Lab.|2
+S2|ME19001|Introduction to Manufacturing Processes|2
+S2|EE11001|Electrical Technology|4
+S2|CY19001|Chemistry Lab.|2
+S2|CY11001|Chemistry|4
+S2|ME10001|Mechanics|4
+S3|EC21107|Semiconductor Devices|4
+S3|EC29005|Network Theory Lab.|2
+S3|EC29003|Introduction to Electronics Lab.|2
+S3|MA20107|Matrix Algebra|3
+S3|EC21103|Introduction to Electronics|4
+S3|EC21005|Network Theory|4
+S3|-|Breadth Elective (SC.)||E
+S4|EC29008|Analog Circuits Lab.|2
+S4|BS20001|Science of Living System|2
+S4|MA20106|Probability and Stochastic Processes|3
+S4|EC29004|Devices Laboratory|2
+S4|EC21004|Signals and Systems|4
+S4|EC21006|Electromagnetic Engineering|4
+S4|EV20001|Environmental Science|2
+S4|EC21008|Analog Electronic Circuits|4
+S5|EE31009|Control System Engineering|4
+S5|EC31003|Digital Electronic Circuits|4
+S5|EC31001|Analog Communication|4
+S5|EC39001|Analog Communications Lab.|2
+S5|EC39003|Digital Electronic Circuits Lab.|2
+S5|EC39005|Microwave Laboratory|2
+S5|EC31005|RF and Microwave Engineering|4
+S5|-|HSS Elective||E
+S6|EC31002|Digital Communication|4
+S6|EC39002|Digital Communication Laboratory|2
+S6|EC39006|DSP Laboratory|2
+S6|EC31006|Microcontroller and Embedded Systems|3
+S6|EC31008|Digital Signal Processing|4
+S6|EC31004|VLSI Engg.|3
+S6|EC39004|VLSI Laboratory|2
+S6|-|IEM (Breadth Elective)||E
+S7|EC49001|Microcontroller Systems Laboratory|2
+S7|EC48001|Industrial Training|2|P
+S7|-|Elective I||E
+S7|-|Elective II||E
+S7|-|Elective III||E
+S7|-|Elective IV (Flexi)||E
+S7|-|Project I||P
+S8|EC48002|Comprehensive Viva-Voce|2|P
+S8|-|Elective V||E
+S8|-|Elective VI||E
+S8|-|Elective VII (Flexi)||E
+S8|-|HSS Elective||E
+S8|-|Project II||P
+URL|https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?stuType=UG&splCode=ME
+B|ME|B.Tech. (Hons.) Mechanical Engineering
+S1|MA10001|Mathematics-I|4
+S1|PH11001|Physics|4
+S1|PH19001|Physics Lab.|2
+S1|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S1|HS13001|English for Communication|4
+S1|CE13001|Engineering Drawing and Computer Graphics|3
+S1|CS10001|Programming and Data Structures|3
+S1|EE19001|Electrical Technology Lab.|2
+S1|ME19001|Introduction to Manufacturing Processes|2
+S1|EE11001|Electrical Technology|4
+S1|CY19001|Chemistry Lab.|2
+S1|CY11001|Chemistry|4
+S1|ME10001|Mechanics|4
+S2|MA10002|Mathematics-II|4
+S2|PH11001|Physics|4
+S2|PH19001|Physics Lab.|2
+S2|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S2|HS13001|English for Communication|4
+S2|CE13001|Engineering Drawing and Computer Graphics|3
+S2|CS10001|Programming and Data Structures|3
+S2|EE19001|Electrical Technology Lab.|2
+S2|ME19001|Introduction to Manufacturing Processes|2
+S2|EE11001|Electrical Technology|4
+S2|CY19001|Chemistry Lab.|2
+S2|CY11001|Chemistry|4
+S2|ME10001|Mechanics|4
+S3|MA20101|Transform Calculus|3
+S3|ME21101|Fluid Mechanics|4
+S3|MA20103|Partial Differential Equations|3
+S3|ME20001|Dynamics|4
+S3|EV20001|Environmental Science|2
+S3|ME29701|Workshop Process-II|2
+S3|BS20001|Science of Living System|2
+S4|EC29001|Basic Electronics Lab.|2
+S4|ME21008|Kinematics of Machines|3
+S4|EC21101|Basic Electronics|4
+S4|HS20001|Economics|4
+S4|ME22002|Thermodynamics|4
+S4|ME29002|Mechanism Sessional|2|L
+S4|-|Breadth Elective I (IT/SC./ENT/IPL)||E
+S5|ME30005|Heat Transfer|4
+S5|ME31007|Casting, Forming and Welding|4
+S5|ME39013|Mechanics of Solids Laboratory|2
+S5|MT30001|Materials Engineering|3
+S5|ME39007|Casting, Forming and Welding Lab.|2
+S5|ME31013|Mechanics of Solids|4
+S5|-|HSS Elective||E
+S6|ME39606|Thermo Fluids Lab. - I|2
+S6|ME30604|Machines Tools and Machining|4
+S6|ME39604|Machines Tools and Machining Lab.|2
+S6|ME39602|Machine Design Practice|2|L
+S6|ME30602|Design of Machine Elements|4
+S6|ME41001|Applied Thermo-Fluids I|4
+S6|ME22004|Dynamics of Machines|4
+S7|ME48701|Summer Training|2|P
+S7|ME49601|Thermo Fluids Lab-II|2
+S7|ME40601|Systems and Control|4
+S7|ME40701|Applied Thermo Fluids-II|5
+S7|-|Elective I||E
+S7|-|Elective II (Open)||E
+S7|-|Project I||P
+S8|ME48602|Comprehensive Viva|2|P
+S8|-|Elective III||E
+S8|-|Elective IV||E
+S8|-|Elective V||E
+S8|-|Elective VI (Open)||E
+S8|-|IEM (Breadth Elective)||E
+S8|-|Project II||P
+URL|https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?stuType=UG&splCode=CE
+B|CE|B.Tech. (Hons.) Civil Engineering
+S1|MA10001|Mathematics-I|4
+S1|PH11001|Physics|4
+S1|PH19001|Physics Lab.|2
+S1|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S1|HS13001|English for Communication|4
+S1|CE13001|Engineering Drawing and Computer Graphics|3
+S1|CS10001|Programming and Data Structures|3
+S1|EE19001|Electrical Technology Lab.|2
+S1|ME19001|Introduction to Manufacturing Processes|2
+S1|EE11001|Electrical Technology|4
+S1|CY19001|Chemistry Lab.|2
+S1|CY11001|Chemistry|4
+S1|ME10001|Mechanics|4
+S2|MA10002|Mathematics-II|4
+S2|PH11001|Physics|4
+S2|PH19001|Physics Lab.|2
+S2|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S2|HS13001|English for Communication|4
+S2|CE13001|Engineering Drawing and Computer Graphics|3
+S2|CS10001|Programming and Data Structures|3
+S2|EE19001|Electrical Technology Lab.|2
+S2|ME19001|Introduction to Manufacturing Processes|2
+S2|EE11001|Electrical Technology|4
+S2|CY19001|Chemistry Lab.|2
+S2|CY11001|Chemistry|4
+S2|ME10001|Mechanics|4
+S3|CE20101|Introduction to Civil Engg. and Materials|3
+S3|CE20105|Surveying|3
+S3|MA20101|Transform Calculus|3
+S3|CE20103|Transportation Engg.|4
+S3|CE20006|Water Resources Engg.|3
+S3|CE21005|Solid Mechanics|4
+S3|CE29003|Transportation Engg. Lab|2
+S4|CE21003|Hydraulics|4
+S4|EC21101|Basic Electronics|4
+S4|EC29001|Basic Electronics Lab.|2
+S4|CE21004|Structural Analysis|4
+S4|CE29002|Surveying Practice|2|L
+S4|MA20104|Probability and Statistics|3
+S4|CE29006|Water Resources Engg. Laboratory|2
+S4|-|HSS (Core) Elective||E
+S5|CE31003|Soil Mechanics|3
+S5|CE31001|Design of Rc Structure|4
+S5|CE39007|Concrete Laboratory|2
+S5|CE31005|Water and W.W. Engineering|4
+S5|EV20001|Environmental Science|2
+S5|BS20001|Science of Living System|2
+S5|CE39011|W and W.W. Engineering Laboratory|2
+S5|CE39009|Soil Mechanics Laboratory|2
+S5|-|Elective I||E
+S6|CE39006|Structural Detailing|2|L
+S6|CE31004|Design of Steel Structures|3
+S6|CE31002|Foundation Engineering|3
+S6|CE39008|Civil Engg. Drawing and Est.|2|L
+S6|CE39004|Design Sessional|4|L
+S6|-|Breadth Elective (IT/SC/IPL)||E
+S6|-|Elective II||E
+S6|-|Elective III||E
+S7|CE48001|Industrial Training|2|P
+S7|CE69021|CAD Lab|2
+S7|CE41003|Structural Dynamics and Earthquake Engg.|3
+S7|-|Elective IV||E
+S7|-|Elective V (Flexi)||E
+S7|-|HSS Elective||E
+S7|-|Project I||P
+S8|CE48004|Comprehensive Viva-Voce|2|P
+S8|-|Elective VI||E
+S8|-|Elective VII (Flexi)||E
+S8|-|Elective VIII||E
+S8|-|IEM (Breadth Elective)||E
+S8|-|Project II||P
+URL|https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?stuType=UG&splCode=CH
+B|CHE|B.Tech. (Hons.) Chemical Engineering
+S1|MA10001|Mathematics-I|4
+S1|PH11001|Physics|4
+S1|PH19001|Physics Lab.|2
+S1|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S1|HS13001|English for Communication|4
+S1|CE13001|Engineering Drawing and Computer Graphics|3
+S1|CS10001|Programming and Data Structures|3
+S1|EE19001|Electrical Technology Lab.|2
+S1|ME19001|Introduction to Manufacturing Processes|2
+S1|EE11001|Electrical Technology|4
+S1|CY19001|Chemistry Lab.|2
+S1|CY11001|Chemistry|4
+S1|ME10001|Mechanics|4
+S2|MA10002|Mathematics-II|4
+S2|PH11001|Physics|4
+S2|PH19001|Physics Lab.|2
+S2|CS19101|Programming and Data Structures Tutorial and Laboratory|3
+S2|HS13001|English for Communication|4
+S2|CE13001|Engineering Drawing and Computer Graphics|3
+S2|CS10001|Programming and Data Structures|3
+S2|EE19001|Electrical Technology Lab.|2
+S2|ME19001|Introduction to Manufacturing Processes|2
+S2|EE11001|Electrical Technology|4
+S2|CY19001|Chemistry Lab.|2
+S2|CY11001|Chemistry|4
+S2|ME10001|Mechanics|4
+S3|EC29001|Basic Electronics Lab.|2
+S3|CH20001|Fluid Mechanics|4
+S3|CH21103|Chemical Process Calculations|4
+S3|MA20101|Transform Calculus|3
+S3|EC21101|Basic Electronics|4
+S3|-|HSS Elective||E
+S4|MA20102|Numerical Solution of Ordinary and PDE|3
+S4|CH21004|Heat Transfer|4
+S4|HS20001|Economics|4
+S4|EV20001|Environmental Science|2
+S4|CH29006|Fluid Flow Laboratory and Design|2
+S4|CH21008|Chemical Engineering Thermodynamics|4
+S4|CH29008|Fuel Laboratory|2
+S4|BS20001|Science of Living System|2
+S5|CH31009|Reaction Engineering|4
+S5|CH31001|Mass Transfer I|4
+S5|CH39023|Process Equipment Design-I|3|L
+S5|CH31007|Mechanical Operations|4
+S5|CH31011|Instrumentation and Process Control|4
+S5|CH39015|Mechanical Operations and Heat Transfer Laboratory|2
+S5|-|IEM (Breadth Elective)||E
+S6|CH39020|Instrumentation and Process Control Laboratory|2
+S6|CH30016|Computer Aided Process Engineering|3
+S6|CH31010|Mass Transfer II|4
+S6|CH30014|Chemical Process Technology|3
+S6|CH39006|Mass Transfer Laboratory|2
+S6|CH39022|Process Equipment Design-II|2|L
+S6|CH30012|Transport Phenomena|4
+S6|-|Elective I||E
+S7|CH49019|Computer Aided Process Engineering Lab.|2
+S7|CH49015|Reaction Engineering Laboratory|2
+S7|CH48013|Industrial Training|2|P
+S7|CH40001|Biochemical Engineering|3
+S7|-|Breadth Elective III (IT/SC/ENT/IPL)||E
+S7|-|Elective II||E
+S7|-|Elective III (Flexi)||E
+S7|-|Project I||P
+S8|CH48014|Comprehensive Viva-Voce|2|P
+S8|-|Elective IV||E
+S8|-|Elective V||E
+S8|-|Elective VI (Flexi)||E
+S8|-|Project II||P

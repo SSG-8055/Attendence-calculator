@@ -1,0 +1,448 @@
+COLLEGE|NIT Karnataka, Surathkal
+URL|https://civil.l4.nitk.ac.in/sites/default/files/uploads/Course%20Curriculum_B.Tech_._Civil%20Engineering_2022-2023.pdf
+BATCH|UG Curriculum 2022 (2021 admission onwards)
+B|CE|Civil Engineering
+S1|MA110|Engineering Mathematics I|3
+S1|PH110|Physics|4
+S1|PH111|Physics Lab|1
+S1|EC100|Elements of Electronics and Communication|2
+S1|EE110|Elements of Electrical Engineering|2
+S1|ME110|Elements of Mechanical Engineering|2
+S1|ME111|Engineering Graphics|3
+S1|SM110|Professional Communication|3
+S1|SM111|Professional Ethics and Human Values|1
+S2|MA111|Engineering Mathematics II|3
+S2|CY110|Chemistry|3
+S2|CY111|Chemistry Lab|2
+S2|CS110|Computer Programming|4
+S2|CS111|Computer Programming Lab|1
+S2|WO110|Engineering Mechanics|3
+S2|CV100|Civil Engineering Materials and Construction|4
+S2|CV110|Environmental Studies|1
+S2|ME100|Introduction to Design Thinking|2
+S3|CV201|Elements of Surveying|3
+S3|CV202|Engineering Geology|3
+S3|CV216|Civil Engineering Materials Lab|2
+S3|WO200|Mechanics of Materials|3
+S3|WO216|Strength of Materials Lab|2
+S3|WO218|Mechanics of Fluids|3
+S3|WO219|Hydraulics Lab|2
+S3|MA207|Numerical Methods|3
+S3|-|Elective||E
+S4|CV251|Design of RCC Structures|3
+S4|CV252|Soil Mechanics|3
+S4|CV253|Structural Analysis|3
+S4|CV254|Highway and Traffic Engineering|3
+S4|CV265|Surveying Practice|2|L
+S4|CV266|Geology Lab|2
+S4|CV267|Soil Mechanics Lab|2
+S4|WO260|Water Resources Engineering|3
+S5|CV301|Environmental Engineering|3
+S5|CV316|Building Design and Drawing|3|L
+S5|SM302|Principles of Management|3
+S5|-|Elective I||E
+S5|-|Elective II||E
+S5|-|Elective III||E
+S5|-|Elective IV||E
+S5|-|Elective V||E
+S6|CV351|Design of Steel Structures|3
+S6|CV366|Environmental Engineering Lab|2
+S6|CV367|Highway Materials and Concrete Testing Lab|2
+S6|SM300|Engineering Economics|3
+S6|CV390|Seminar|1|P
+S6|-|Elective I||E
+S6|-|Elective II||E
+S6|-|Elective III||E
+S7|CV401|Estimation, Costing and Specifications|3
+S7|CV417|Structural Design and Drawing|3|L
+S7|CV440|Practical Training|1|P
+S7|CV449|Major Project I|2|P
+S7|-|Elective I||E
+S7|-|Elective II||E
+S7|-|Elective III||E
+S7|-|Elective IV||E
+S8|CV499|Major Project II|4|P
+S8|-|Elective I||E
+S8|-|Elective II||E
+POOL|CV321|Applied Soil Engineering
+POOL|CV322|Concrete Technology
+POOL|CV323|Architecture and Town Planning
+POOL|CV324|Analysis of Indeterminate Structures
+POOL|CV325|Structural Masonry and Alternative Building Technologies
+POOL|CV326|Disaster Management and Mitigation
+POOL|CV371|Railways, Tunnels, Harbors and Airports
+POOL|CV372|Design of PSC Structures
+POOL|CV373|Probability Methods in Civil Engineering
+POOL|CV376|Disaster Management with Spatial Methods
+POOL|CV385|Geoinformatics
+POOL|CV386|Rock Mechanics
+POOL|CV387|Applied Geology
+POOL|CV388|Advanced Surveying
+POOL|CV389|Advanced Structural Analysis
+POOL|CV400|Cornerstone, Capstone Project
+POOL|CV421|Bridge Engineering
+POOL|CV422|Advanced Design of Structures I
+POOL|CV423|Design of Foundation, Earth and Earth Retaining Structures
+POOL|CV424|Advanced Environmental Engineering
+POOL|CV425|Computer Aided Design and Applications in Civil Engineering
+POOL|CV426|Solid Waste Management
+POOL|CV427|Structural Dynamics and Wind Engineering
+POOL|CV471|Advanced Design of Structures II
+POOL|CV472|Ground Improvement Techniques
+POOL|CV473|FEM Applications in Civil Engineering
+POOL|CV474|Elements of Earthquake Engineering
+POOL|CV475|Oil and Natural Gas Exploration
+POOL|CV477|Seismo Resistant Concrete Structures
+POOL|CV485|Air Pollution and Noise Pollution
+POOL|CV486|Environmental Impact Assessment
+POOL|CV487|Construction Project Management
+POOL|CV488|Ground Water Development and Management
+POOL|CV489|Retrofitting and Rehabilitation of Structures
+POOL|CV490|Non-Destructive Testing and Evaluation for Concrete Structures
+POOL|CV491|Bituminous Materials, Mixtures and Pavements
+POOL|AM371|Open Channel Flow and Sediment Transport
+POOL|AM372|Civil Engineering Systems
+POOL|AM400|Geographic Information Systems
+POOL|AM401|Satellite Digital Image Analysis
+POOL|AM402|Introduction to Geospatial Technology and Application
+POOL|AM403|Global Positioning Systems
+POOL|AM421|Design and Drawing of Hydraulic Systems
+POOL|AM422|Fundamentals of Coastal Engineering
+POOL|AM423|Basics of Offshore Engineering
+POOL|AM424|Coastal Erosion and Its Mitigation
+POOL|AM445|Fundamentals of Finite Element Method
+POOL|AM455|Engineering Optimization
+POOL|AM473|Water Resources Excess Management
+POOL|AM474|Computational Methods in Hydrology
+POOL|AM475|Groundwater Engineering
+POOL|AM477|Open Source Virtual Instrumentation
+POOL|AM478|Theory of Isotropic Elasticity
+URL|https://infotech.l1.nitk.ac.in/sites/default/files/2023ITcurriculum.pdf
+BATCH|UG Curriculum 2023
+B|IT|Information Technology
+S1|CY110|Chemistry|3
+S1|CY111|Chemistry Laboratory|2
+S1|MA110|Engineering Mathematics I|3
+S1|CS110|C Programming|3
+S1|CS111|C Programming Lab|2
+S1|WO110|Engineering Mechanics|3
+S1|IT110|Digital System Design|4
+S1|CV110|Environmental Studies|1
+S1|UC100|Introduction to Design Thinking|2
+S2|MA111|Engineering Mathematics II|3
+S2|PH110|Physics|4
+S2|PH111|Physics Laboratory|1
+S2|ME110|Elements of Mechanical Engineering|2
+S2|ME111|Engineering Graphics|3
+S2|SM110|Professional Communication|3
+S2|IT150|Object Oriented Programming|4
+S2|SM111|Professional Ethics and Human Values|1
+S3|IT200|Computer Communication and Networking|4
+S3|IT201|Computer Organization and Architecture|3
+S3|IT202|Data Structures and Algorithms I|3
+S3|IT203|Discrete Mathematics|3
+S3|IT204|Signals and Systems|4
+S3|IT205|Computer Networking Lab|2
+S3|IT206|Data Structures and Algorithms I Lab|2
+S4|IT250|Automata and Compiler Design|4
+S4|IT251|Data Structures and Algorithms II|4
+S4|IT252|Database Systems|4
+S4|IT253|Operating Systems|4
+S4|IT254|Web Technologies and Applications|4
+S4|IT290|Seminar|1|P
+S5|SM300|Engineering Economics|3
+S5|IT300|Design and Analysis of Algorithms|4
+S5|IT301|Parallel Computing|4
+S5|IT302|Probability and Statistics|4
+S5|IT303|Software Engineering|4
+S6|SM302|Principles of Management|3
+S6|IT350|Data Analytics|4
+S6|IT351|Human Computer Interaction|4
+S6|IT352|Information Assurance and Security|4
+S6|-|Elective||E
+S7|-|Elective I||E
+S7|-|Elective II||E
+S7|-|Elective III||E
+S7|-|Elective IV||E
+S7|IT449|Major Project I|2|P
+S8|-|Elective I||E
+S8|-|Elective II||E
+S8|-|Elective III||E
+S8|IT499|Major Project II|4|P
+POOL|IT360|Information Systems
+POOL|IT361|Paradigms of Programming
+POOL|IT362|Computer Graphics
+POOL|IT363|Microprocessors and Interfacing
+POOL|IT364|Performance Modeling
+POOL|IT365|Advanced Computer Networks
+POOL|IT366|Object Oriented Analysis and Design
+POOL|IT372|Mobile Networks
+POOL|IT400|Perceptual Audio Processing
+POOL|IT401|Perceptual Video Processing
+POOL|IT402|Soft Computing
+POOL|IT403|Genetic Algorithms
+POOL|IT404|Artificial Neural Networks
+POOL|IT405|Fuzzy System Models
+POOL|IT406|Distributed Computing Systems
+POOL|IT407|Technologies for Internet of Things
+POOL|IT408|Mobile Computing
+POOL|IT409|Embedded Systems
+POOL|IT410|Bioinformatics
+POOL|IT411|Knowledge Management
+POOL|IT412|Time Series Analysis
+POOL|IT413|System Integration
+POOL|IT414|Data Warehousing and Data Mining
+POOL|IT415|Middleware Technologies
+POOL|IT416|Computer Vision
+POOL|IT417|Pattern Recognition
+POOL|IT418|Cloud Computing
+POOL|IT419|Wireless Sensor Networks
+POOL|IT420|Mobile Adhoc Networks
+POOL|IT421|Semantic Web Technologies
+POOL|IT422|Virtual Reality
+POOL|IT423|Rich Internet Applications
+POOL|IT450|Web Services
+POOL|IT451|Software Architecture
+POOL|IT452|Advanced Computer Architecture
+POOL|IT453|Transaction Processing
+POOL|IT454|Software Quality Assurance
+POOL|IT455|Information Technology for Healthcare
+POOL|IT456|Enterprise Resource Planning and Systems
+POOL|IT457|Natural Language Processing
+POOL|IT458|Information Retrieval
+POOL|IT459|Simulation and Modelling
+POOL|IT460|E-Commerce
+POOL|IT461|Advanced Database Systems
+POOL|IT462|Number Theory and Cryptography
+POOL|IT463|Linux Kernel Internals
+POOL|IT464|Foundations of Machine Learning
+POOL|IT465|Cryptocurrencies and Blockchain Technologies
+POOL|IT466|Fundamentals of 5G
+POOL|IT467|Robotic Process Automation
+POOL|IT468|Quantum Computing
+POOL|IT470|Cornerstone/Capstone Project
+POOL|IT482|Social Network Analysis
+POOL|IT483|Narrowband Internet of Things
+URL|https://infotech.l1.nitk.ac.in/sites/default/files/2023AIcurriculum.pdf
+BATCH|UG Curriculum 2023
+B|AIDS|Artificial Intelligence
+S1|CY110|Chemistry|3
+S1|CY111|Chemistry Laboratory|2
+S1|MA110|Engineering Mathematics I|3
+S1|CS110|C Programming|3
+S1|CS111|C Programming Lab|2
+S1|WO110|Engineering Mechanics|3
+S1|IT111|Fundamentals of Computer Systems|4
+S1|IT112|Computer Systems Lab|1
+S1|CV110|Environmental Studies|1
+S1|UC100|Introduction to Design Thinking|2
+S2|MA111|Engineering Mathematics II|3
+S2|PH110|Physics|4
+S2|PH111|Physics Laboratory|1
+S2|EC100|Elements of Electronics & Communication Engineering|2
+S2|ME111|Engineering Graphics|3
+S2|SM110|Professional Communication|3
+S2|IT151|Python Programming|3
+S2|IT152|Python Programming Lab|1
+S2|SM111|Professional Ethics and Human Values|1
+S3|IT207|Human Intelligence|3
+S3|IT208|Discrete Mathematics|4
+S3|IT209|Data Structures and Algorithms|4
+S3|IT211|Probability and Statistics|4
+S3|-|Professional Elective I|4
+S3|-|Professional Elective II|4
+S4|IT255|Artificial Intelligence|4
+S4|IT256|Applied Linear Algebra|4
+S4|IT257|Design and Analysis of Algorithms|4
+S4|IT258|Data Science|4
+S4|IT289|Seminar|1|P
+S4|-|Professional Elective III|4
+S5|SM300|Engineering Economics|3
+S5|IT304|Optimization Techniques|4
+S5|IT305|Game Theory|4
+S5|IT306|Parallel and Distributed Problem Solving|4
+S5|IT307|Machine Learning|4
+S6|SM302|Principles of Management|3
+S6|IT353|Deep Learning|4
+S6|IT354|Reinforcement Learning|4
+S6|-|Professional Elective IV|4
+S6|-|Professional Elective V|4
+S7|-|Professional Elective VI|4
+S7|-|Professional Elective VII|4
+S7|-|Professional Elective VIII|4
+S7|IT448|Major Project I|2|P
+S7|IT447|Practical Training|1|P
+S8|-|Professional Elective IX|4
+S8|-|Professional Elective X|4
+S8|IT498|Major Project II|4|P
+POOL|IT213|Database Systems
+POOL|IT355|Autonomous Agents
+POOL|IT371|Operating Systems
+POOL|IT431|Distributed Computing
+POOL|IT436|Cloud Computing
+POOL|IT437|Quantum Computing
+POOL|IT472|Computer Networks
+POOL|IT473|Cognitive Networks
+POOL|IT474|Formal Languages & Automata Theory
+POOL|IT475|Computer Organisation & Architecture
+POOL|IT477|Digital System Design
+POOL|IT479|Signals and Systems
+POOL|IT308|Brain Computer Interfaces
+POOL|IT356|Natural Language Processing
+POOL|IT357|Computer Vision
+POOL|IT424|Computational Auditory Perception
+POOL|IT425|Computational Visual Perception
+POOL|IT432|Computational Photography
+POOL|IT439|Sentiment Analysis
+POOL|IT445|User Experience Design
+POOL|IT476|Human Centered Computing
+POOL|IT260|Robotics Programming
+POOL|IT358|Soft Computing
+POOL|IT359|Pattern Recognition
+POOL|IT427|Genetic Algorithms
+POOL|IT435|Computational Biology
+POOL|IT443|Stochastic Processes
+POOL|IT469|AI in Healthcare
+POOL|IT212|Intelligent Data Management
+POOL|IT259|Data Visualization
+POOL|IT367|Information Retrieval
+POOL|IT369|Performance Modeling
+POOL|IT370|Time Series Analysis
+POOL|IT438|Big Data Analytics
+POOL|IT480|Social Computing
+POOL|IT478|Data Mining
+POOL|IT481|Cornerstone/Capstone Project
+POOL|IT368|Internet of Things
+POOL|IT426|Smart Systems Development
+POOL|IT428|Industry 4.0
+POOL|IT429|Number Theory and Cryptography
+POOL|IT430|Quantum Cryptography
+POOL|IT433|Blockchain Technology
+POOL|IT434|Digital Forensics
+POOL|IT442|Autonomous Cyber Physical Systems
+POOL|IT471|Cyber Security
+URL|https://www.nitk.ac.in/document/attachments/8305/Btech_Curriculum_2023.pdf
+BATCH|UG Curriculum 2023 (Suggested Plan of Study); only semesters 1-2 readable in the official document, later semesters not found; one 2-credit course UC100 omitted because its title is not given
+B|CSE|Computer Science and Engineering
+S1|CY110|Chemistry|3
+S1|CY111|Chemistry Laboratory|2
+S1|MA110|Engineering Mathematics - I|3
+S1|CS110|C Programming|3
+S1|CS111|C Programming Lab|2
+S1|WO110|Engineering Mechanics|3
+S1|CV110|Environmental Studies|1
+S1|CS112|Discrete Mathematical Structures|4
+S2|MA111|Engineering Mathematics - II|3
+S2|PH110|Physics|4
+S2|PH111|Physics Laboratory|1
+S2|ME110|Elements of Mechanical Engineering|2
+S2|ME111|Engineering Graphics|3|L
+S2|SM110|Professional Communication|3
+S2|SM111|Professional Ethics and Human Values|1
+S2|MA208|Probability Theory and Applications|3
+B|ECE|Electronics and Communication Engineering
+S1|CY110|Chemistry|3
+S1|CY111|Chemistry Laboratory|2
+S1|MA110|Engineering Mathematics - I|3
+S1|CS110|C Programming|3
+S1|CS111|C Programming Lab|2
+S1|WO110|Engineering Mechanics|3
+S1|CV110|Environmental Studies|1
+S1|EC101|Joy of Electronics and Communication|4
+S2|MA111|Engineering Mathematics - II|3
+S2|PH110|Physics|4
+S2|PH111|Physics Laboratory|1
+S2|ME110|Elements of Mechanical Engineering|2
+S2|ME111|Engineering Graphics|3|L
+S2|SM110|Professional Communication|3
+S2|SM111|Professional Ethics and Human Values|1
+S2|EC102|Circuits and Systems|4
+B|EE|Electrical and Electronics Engineering
+S1|CY110|Chemistry|3
+S1|CY111|Chemistry Laboratory|2
+S1|MA110|Engineering Mathematics - I|3
+S1|CS100|Python Programming|3
+S1|CS101|Python Programming Lab|2
+S1|WO110|Engineering Mechanics|3
+S1|CV110|Environmental Studies|1
+S1|EE101|Analysis of Electric Circuits|4
+S2|MA111|Engineering Mathematics - II|3
+S2|PH110|Physics|4
+S2|PH111|Physics Laboratory|1
+S2|ME110|Elements of Mechanical Engineering|2
+S2|ME111|Engineering Graphics|3|L
+S2|SM110|Professional Communication|3
+S2|SM111|Professional Ethics and Human Values|1
+S2|EE143|Mathematics for Electrical Engineers|4
+B|ME|Mechanical Engineering
+S1|MA110|Engineering Mathematics - I|3
+S1|PH110|Physics|4
+S1|PH111|Physics Laboratory|1
+S1|EC100|Elements of Electronics & Communication Engineering|2
+S1|EE110|Elements of Electrical Engineering|2
+S1|ME111|Engineering Graphics|3|L
+S1|SM110|Professional Communication|3
+S1|SM111|Professional Ethics and Human Values|1
+S1|ME112|Materials Science and Engineering|3
+S2|CY110|Chemistry|3
+S2|CY111|Chemistry Laboratory|2
+S2|MA111|Engineering Mathematics - II|3
+S2|CS100|Python Programming|3
+S2|CS101|Python Programming Lab|2
+S2|WO110|Engineering Mechanics|3
+S2|CV110|Environmental Studies|1
+S2|ME113|Mechanics of Deformable Bodies|3
+B|CHE|Chemical Engineering
+S1|MA110|Engineering Mathematics - I|3
+S1|PH110|Physics|4
+S1|PH111|Physics Laboratory|1
+S1|EC100|Elements of Electronics & Communication Engineering|2
+S1|EE110|Elements of Electrical Engineering|2
+S1|ME111|Engineering Graphics|3|L
+S1|SM110|Professional Communication|3
+S1|SM111|Professional Ethics and Human Values|1
+S1|ME110|Elements of Mechanical Engineering|2
+S2|CY110|Chemistry|3
+S2|CY111|Chemistry Laboratory|2
+S2|MA111|Engineering Mathematics - II|3
+S2|CS100|Python Programming|3
+S2|CS101|Python Programming Lab|2
+S2|WO110|Engineering Mechanics|3
+S2|CV110|Environmental Studies|1
+S2|CH150|Process Calculations|4
+B|MME|Metallurgical and Materials Engineering
+S1|MA110|Engineering Mathematics - I|3
+S1|PH110|Physics|4
+S1|PH111|Physics Laboratory|1
+S1|EC100|Elements of Electronics & Communication Engineering|2
+S1|EE110|Elements of Electrical Engineering|2
+S1|ME111|Engineering Graphics|3|L
+S1|SM110|Professional Communication|3
+S1|SM111|Professional Ethics and Human Values|1
+S1|ME110|Elements of Mechanical Engineering|2
+S2|CY110|Chemistry|3
+S2|CY111|Chemistry Laboratory|2
+S2|MA111|Engineering Mathematics - II|3
+S2|CS100|Python Programming|3
+S2|CS101|Python Programming Lab|2
+S2|WO110|Engineering Mechanics|3
+S2|CV110|Environmental Studies|1
+S2|MT160|Introduction to Material Science & Technology|4
+B|MIN|Mining Engineering
+S1|MA110|Engineering Mathematics - I|3
+S1|PH110|Physics|4
+S1|PH111|Physics Laboratory|1
+S1|EC100|Elements of Electronics & Communication Engineering|2
+S1|EE110|Elements of Electrical Engineering|2
+S1|ME111|Engineering Graphics|3|L
+S1|SM110|Professional Communication|3
+S1|SM111|Professional Ethics and Human Values|1
+S1|ME110|Elements of Mechanical Engineering|2
+S2|CY110|Chemistry|3
+S2|CY111|Chemistry Laboratory|2
+S2|MA111|Engineering Mathematics - II|3
+S2|CS100|Python Programming|3
+S2|CS101|Python Programming Lab|2
+S2|WO110|Engineering Mechanics|3
+S2|CV110|Environmental Studies|1
+S2|MI101|Introduction to Mining Engineering|3

@@ -1,0 +1,438 @@
+COLLEGE|SVNIT Surat
+URL|https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-CSE-2023-24-Curriculum-First-Year-Syllabus.pdf
+BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|CS101|Introduction to Computer Science|4
+S1|CS103|Introduction to Programming|4
+S1|EE103|Electrical Network Analysis|4
+S1|HS110|English and Professional Communication|4
+S1|MA105|Fundamentals of Engineering Mathematics|4
+S2|CS102|Data Structures|5
+S2|CS104|Web Programming and Python|4
+S2|EC106|Digital Electronics and Logic Design|4
+S2|EG110|Energy and Environmental Engineering|4
+S2|MA106|Linear Algebra and Statistics|4
+S2|HS120|Indian Value System and Social Consciousness|2
+S3|CS201|Computer Organization|4
+S3|CS203|Database Management Systems|4
+S3|CS205|Design and Analysis of Algorithms|4
+S3|CS207|Discrete Mathematics|4
+S3|CS231|Object Oriented Programming|4
+S4|CS202|Microprocessor and Interfacing Techniques|4
+S4|CS204|Operating Systems|4
+S4|CS206|Automata and Formal Languages|4
+S4|CS208|Computer Networks|4
+S4|CS232|Information Security and Cryptography|4
+S5|CS301|System Software|4
+S5|CS331|Machine Learning|4
+S5|MG210|Professional Ethics, Economics and Business Management|4
+S5|CS3AA|Elective||E
+S5|CS3BB|Elective (Specialization 1)||E
+S6|CS332|Artificial Intelligence|4
+S6|CS333|Distributed Computing|4
+S6|MG110|Innovation, Incubation and Entrepreneurship|4
+S6|CS3DD|Elective||E
+S6|CS3EE|Elective (Specialization 2)||E
+S7|CS431|Cyber Physical Systems|4
+S7|CS4AA|Elective||E
+S7|CS4BB|Elective||E
+S7|CS4CC|Elective (Specialization 3)||E
+S7|CS4DD|Elective (Specialization 4)||E
+S8|CSP08|Industrial Internship / Professional Experience|20|P
+POOL|CS351|Software Engineering
+POOL|CS352|Modern Cryptography
+POOL|CS353|Unmanned Aerial Vehicle Technology
+POOL|CS355|Network Security
+POOL|CS356|Social Network Analysis
+POOL|CS357|High Performance Computing
+POOL|CS358|Unmanned Aerial Vehicles Information Systems
+POOL|CS360|Blockchain Technology
+POOL|CS361|Data Science
+POOL|CS451|Cyber Laws and Forensic Tools
+POOL|CS452|Big Data Analytics
+POOL|CS453|Unmanned Aerial Vehicles Forensics
+POOL|CS454|Software Security and Defensive Programming
+POOL|CS455|System Analysis and Simulation
+POOL|CS457|Security in Cyber Physical Systems
+POOL|CS458|Deep Learning
+POOL|CS460|Machine Learning for Security
+POOL|CS461|Natural Language Processing
+URL|https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-ECE-2023-24-Curriculum-First-Year-Syllabus.pdf
+BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023)
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|EC101|Semiconductor Physics and Devices|4
+S1|MA117|Mathematics-I|4
+S1|CS110|Fundamentals of Computer and Programming|4
+S1|EE110|Fundamentals of Electrical Engineering|4
+S1|HS110|English and Professional Communication|4
+S2|MA116|Mathematics-II|4
+S2|EC102|Electronic Circuits|4
+S2|EC104|Digital Logic Design|4
+S2|EE104|Network Analysis and Synthesis|4
+S2|EG110|Energy and Environmental Engineering|4
+S2|HS120|Indian Value System and Social Consciousness|2
+S3|EC201|Analog Circuits|4
+S3|EC203|Signals and Systems|4
+S3|EC205|Microprocessors and Microcontrollers|4
+S3|EC207|Principles of Communication Systems|4
+S3|EE205|Control Systems|4
+S4|EC202|Statistical Signal Analysis|4
+S4|EC204|Linear IC Applications|4
+S4|EC206|Electromagnetic Waves|4
+S4|EC208|Digital Integrated Circuits|4
+S4|EC212|Digital Communication|4
+S5|EC301|Digital Signal Processing|4
+S5|-|Optional Core I||E
+S5|MG210|Professional Ethics, Economics and Business Management|4
+S5|-|Elective I||E
+S5|-|Elective (Specialization 1)||E
+S6|-|Optional Core II||E
+S6|-|Optional Core III||E
+S6|-|Elective II||E
+S6|-|Elective III||E
+S6|-|Elective (Specialization 2)||E
+S7|EC401|UG Project|4
+S7|-|Optional Core IV||E
+S7|-|Elective IV||E
+S7|-|Elective (Specialization 3)||E
+S7|-|Elective (Specialization 4)||E
+S8|ECP08|Industrial Internship / Professional Experience|20|P
+POOL|EC351|Sensors and Transducers
+POOL|EC352|Neural Networks
+POOL|EC353|Multimedia Communication
+POOL|EC354|Solar Photovoltaic Technology
+POOL|EC355|High-Performance Computing
+POOL|EC356|Computer Vision
+POOL|EC357|MEMS
+POOL|EC358|Spectrum Engineering
+POOL|EC359|VLSI Design
+POOL|EC360|Digital Image Processing
+POOL|EC361|5G Wireless & Mobile Communication
+POOL|EC362|Embedded Systems
+POOL|EC363|Speech Processing and Human-Machine Communication
+POOL|EC364|MIMO Communication Systems
+POOL|EC365|VLSI Technology
+POOL|EC366|Machine Learning
+POOL|EC451|Microwave Engineering
+POOL|EC452|Processor Architecture
+POOL|EC453|Quantum Computing
+POOL|EC454|Advanced Electronic Circuits
+POOL|EC455|Global Navigation Satellite System
+POOL|EC456|Biomedical Instrumentation
+POOL|EC457|Real-Time Systems
+POOL|EC458|Cognitive Radio
+POOL|EC459|Intelligent Systems and Robotics
+POOL|EC460|EM Interference and Compatibility
+POOL|EC461|Estimation and Detection Theory
+POOL|EC462|Ad-Hoc Networks
+POOL|EC463|Drone Systems
+POOL|EC464|VLSI Systems
+POOL|EC465|Deep Learning
+POOL|EC466|IoT and Applications
+URL|https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-CH-2023-24-Curriculum-First-Year-Syllabus.pdf
+BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023)
+B|CHE|B.Tech. Chemical Engineering
+S1|CH101|Introduction to Chemical Engineering|4
+S1|EG111|Energy and Environment in Chemical Engineering|4
+S1|MA107|Mathematics|4
+S1|ME110|Engineering Drawing|4
+S1|CY107|Applied Chemistry|4
+S1|ME105|Workshop Practice|2
+S1|HS120|Indian Value System and Social Consciousness|2
+S2|CH102|Process Calculations|4
+S2|CH104|Unit Processes|3
+S2|CS110|Fundamentals of Computer and Programming|4
+S2|HS110|English and Professional Communication|4
+S2|CH106|Numerical Methods in Chemical Engineering|4
+S3|CH201|Mechanical Operations|5
+S3|CH203|Fluid Flow Operations|5
+S3|CH205|Heat Transfer Operations|5
+S3|CH207|Mass Transfer Operations-I|4
+S3|-|Elective||E
+S4|CH202|Chemical Engineering Thermodynamics-I|4
+S4|CH204|Mass Transfer Operations-II|5
+S4|CH206|Chemical Reaction Engineering-I|5
+S4|MG210|Professional Ethics, Economics and Business Management|4
+S4|-|Elective||E
+S5|CH301|General Chemical Technology|5
+S5|CH303|Chemical Engineering Thermodynamics-II|4
+S5|CH305|Chemical Reaction Engineering-II|4
+S5|-|Elective||E
+S5|-|Elective (Specialization 1)||E
+S5|CH307|Seminar|1
+S6|CH302|Instrumentation and Process Control|5
+S6|CH304|Process Equipment Design|4
+S6|CH306|Chemical Engineering Plant Design and Economics|3
+S6|-|Elective||E
+S6|-|Elective (Specialization 2)||E
+S6|CH308|Project-I|2
+S7|CH401|Process Modelling and Simulation|5
+S7|CH403|Elements of Transport Phenomena|4
+S7|MG110|Innovation, Incubation and Entrepreneurship|4
+S7|-|Elective (Specialization 3)||E
+S7|-|Elective (Specialization 4)||E
+S7|CH405|Project-II|2
+S8|CHP08|Industrial Internship / Professional Experience|20|P
+POOL|CH251|Introduction to Engineering Statistics
+POOL|CH252|Electrochemistry and Energy
+POOL|CH253|Computational Heat Transfer and Fluid Flow
+POOL|CH254|Polymer Engineering
+POOL|CH255|Corrosion Science and Engineering
+POOL|CH256|Material Science and Technology
+POOL|CH351|Bioprocess Engineering
+POOL|CH352|Fuel and Combustion
+POOL|CH353|Cleaner Technologies in Chemical Process Industries
+POOL|CH354|Fundamentals of Colloid and Interfacial Science
+POOL|CH355|Petroleum Refinery Engineering
+POOL|CH356|Waste to Energy Conversion
+POOL|CH357|Biomass Conversion and Biorefinery
+POOL|CH358|Heterogeneous Catalysis
+POOL|CH359|Micro Process Engineering
+POOL|CH360|Safety and Pollution Control
+POOL|CH361|New Separation Techniques
+POOL|CH362|Computational Fluid Dynamics
+POOL|CH451|Process Plant Safety
+POOL|CH452|Sustainability, Green Chemistry and Engineering
+POOL|CH453|Pharmaceutical Technology
+POOL|CH454|Computer Aided Design in Chemical Engineering
+URL|https://www.svnit.ac.in/web/department/civil/pdf/btech/B.%20Tech._Civil%20Engg_NEP_Scheme.pdf
+BATCH|NEP curriculum (58th Senate 31 May 2023, from 2023-24); semester 8 not listed in source
+B|CE|B.Tech. Civil Engineering
+S1|CE101|Engineering Graphics|4
+S1|CE103|Surveying-I|5
+S1|CE105|Environmental Pollution and Management|3
+S1|MA109|Mathematics-I|4
+S1|HS120|Indian Value System and Social Consciousness|2
+S2|CE102|Mechanics of Materials|4
+S2|CE104|Building Technology|4
+S2|CY108|Material Science|4
+S2|MA108|Mathematics II|4
+S2|MG110|Innovation, Incubation and Entrepreneurship|4
+S2|HS110|English and Professional Communication|4
+S3|CE201|Hydraulic Engineering|5
+S3|CE203|Environmental Engineering|5
+S3|CE231|Building Planning|5
+S3|CE207|Surveying II|5
+S3|-|Elective 1||E
+S4|CE202|Concrete Technology|4
+S4|CE204|Highway Materials & Construction|4
+S4|CE232|Soil Mechanics|5
+S4|CE206|Elementary Structural Mechanics|4
+S4|-|Elective 2||E
+S5|CE301|Design of Steel Structures|4
+S5|CE303|Structural Analysis|5
+S5|CE305|Transport System Design|4
+S5|-|Elective 3||E
+S5|-|Elective 4 (Global Elective)||E
+S6|CE331|Estimation & Cost Analysis|4
+S6|CE302|Water Resources Engineering|5
+S6|CE332|Design of Concrete Structures|5
+S6|-|Elective 5||E
+S6|-|Elective 6 (Global Elective)||E
+S7|CE401|Construction Project Management|4
+S7|-|Elective 7|4
+S7|-|Elective 8|4
+S7|-|Elective 9|4
+S7|-|Elective 10|4
+POOL|CE2AA|Environmental Management
+POOL|CE2AA|Engineering Geology
+POOL|CE2AA|Airport Planning
+POOL|CE2AA|Integrated Watershed Management
+POOL|CE2BB|Advanced Construction Technology
+POOL|CE2BB|Building Maintenance
+POOL|CE2BB|Advanced Water and Wastewater Treatment
+POOL|CE2BB|Environmental Health and Risk Management
+POOL|CE2BB|Environmental Geotechnology
+POOL|CE2BB|Rock Mechanics
+POOL|CE2BB|Pavement Construction & Evaluation
+POOL|CE2BB|Railway Engineering
+POOL|CE2BB|Traffic Engineering & Management
+POOL|CE2BB|Town Planning
+POOL|CE2BB|Sustainable Building Planning
+POOL|CE2BB|Regional Planning
+POOL|CE2BB|Channel Hydraulics
+URL|https://www.svnit.ac.in/web/department/Electrical/pdf/btech/BTech-EE-2023-24-Curriculum-First-Year-Syllabus.pdf
+BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023)
+B|EE|B.Tech. Electrical Engineering
+S1|EE101|Basic Electrical Engineering|5
+S1|ME110|Engineering Drawing|4
+S1|PH109|Fundamentals of Physics|4
+S1|MA113|Mathematics-I|4
+S1|HS110|English and Professional Communication|4
+S2|EE102|Electrical Circuits|4
+S2|EC108|Electronics Devices and Circuits|4
+S2|CS110|Fundamentals of Computers and Programming|4
+S2|ME108|Applied Thermal Engineering|4
+S2|MA114|Mathematics II|4
+S2|HS120|Indian Value System and Social Consciousness|2
+S2|-|Electrical Workshop|
+S3|EE201|Electrical Machines I|5
+S3|EE203|Signals & Systems|4
+S3|EE231|Electromagnetic Theory|4
+S3|EC209|Digital Circuits|4
+S3|-|Elective||E
+S4|EE202|Electrical Machines-II|5
+S4|EE204|Elements of Power Systems|5
+S4|EE232|Numerical Methods and Applications to Electrical Engineering|5
+S4|MG210|Professional Ethics, Economics and Business Management|4
+S4|-|Elective||E
+S5|EE301|Control Systems|5
+S5|EE303|Power Electronic Converters|5
+S5|EE331|Power System Analysis|5
+S5|-|Elective||E
+S5|-|Elective (Specialization 1)||E
+S6|EE302|Electrical and Electronic Measurements|5
+S6|EE304|Microprocessors & Microcontrollers|5
+S6|EE332|Electrical Machine Design|4
+S6|-|Elective||E
+S6|-|Elective (Specialization 2)||E
+S7|MG110|Innovation, Incubation and Entrepreneurship|4
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective (Specialization 3)||E
+S7|-|Elective (Specialization 4)||E
+S8|EEP08|Industrial Internship / Professional Experience|20|P
+POOL|EE251|Forecasting and Planning Methods
+POOL|EE252|Renewable Energy Sources
+POOL|EE253|Modern Material for Electrical Engineering
+POOL|EE254|Optimization Methods
+POOL|EE255|Data Structures
+POOL|CY211|Principles and Applications of Electrochemistry
+POOL|EE256|Special Machines
+POOL|EE257|Power Plant Engineering
+POOL|EE259|Energy Audit and Management
+POOL|EE260|Reliability Evaluation of Electrical Systems
+POOL|EE281|Modeling of Electrical Machines
+POOL|EE282|Computer Methods for Power Systems
+POOL|EE283|State Variable Analysis
+POOL|EE351|Electrical Traction and Linear Machines
+POOL|EE352|Utilization of Electrical Energy
+POOL|EE354|Power System Operation and Control
+POOL|EE355|Random Processes
+POOL|EE381|Power Electronic Systems and Electrical Drives
+POOL|EE382|Switch Gear and Protection
+POOL|EE383|Discrete-Time Control Systems
+POOL|EE356|Robotics
+POOL|EE357|Advanced Industrial Automation
+POOL|EE358|Instrumentation
+POOL|EE359|Cryptography and Cyber Security for Smart Grid
+POOL|EE360|Restructuring and Deregulation of Power Systems
+POOL|EE361|Wind and Solar Energy Conversion
+POOL|EE451|Power Quality Disturbances and Mitigation
+POOL|EE452|Advanced Electrical Drives
+POOL|EE453|Power System Transients
+POOL|EE454|HVDC Transmission
+POOL|EE455|Nonlinear Control
+POOL|EE456|Advanced Optimization Methods
+POOL|EE457|Electric Vehicles
+POOL|EE458|Switched Mode Power Supply
+POOL|EE459|Power Filter Technology
+POOL|EE460|EHV AC Transmission
+POOL|EE461|Distributed Power Generation and Micro-Grid
+POOL|EE462|Smart Grid Technologies
+POOL|EE481|Advanced Power Electronics
+POOL|EE482|Flexible AC Transmission
+POOL|EE483|High Voltage Engineering
+POOL|EE484|Optimal Control
+POOL|EE485|Advanced Industrial Instrumentation
+URL|https://www.svnit.ac.in/web/department/Mechanical/pdf/btech/Sheme%20and%20Syllabus%20DoME%201st%20Yr.pdf
+BATCH|NEP curriculum (2023-24 onward; batch year not printed in source); semester 8 not listed in source
+B|ME|B.Tech. Mechanical Engineering
+S1|ME101|Elements of Thermal and Fluid Systems|4
+S1|ME103|Engineering Mechanics|4
+S1|EG110|Energy and Environmental Engineering|4
+S1|CS110|Fundamentals of Computer and Programming|4
+S1|MA117|Engineering Mathematics|4
+S1|ME105|Workshop Practice|2
+S2|ME102|Engineering Thermodynamics|4
+S2|ME110|Engineering Drawing|4
+S2|ME106|Elements of Materials and Manufacturing|4
+S2|EE106|Applied Electrical and Electronics Engineering|4
+S2|HS110|English and Professional Communication|4
+S3|ME201|Measurement and Instrumentation|4
+S3|ME203|Theory of Machines|5
+S3|ME205|Metallurgy|4
+S3|ME207|Fluid Mechanics|5
+S3|-|Elective-I|3
+S4|ME202|Fluid Machines|4
+S4|ME204|Heat Transfer|4
+S4|ME206|Industrial Engineering|4
+S4|ME208|Dynamics of Machines|5
+S4|-|Elective-II|3
+S5|ME301|Thermal Power Plant|4
+S5|ME303|Tribology and Mechanical Vibration|4
+S5|ME305|Machining Processes|4
+S5|ME307|Fundamentals of Machine Design|5
+S5|-|Elective-III|3
+S6|ME302|Production Technology|4
+S6|ME304|Design of Machine Components|5
+S6|ME306|Applied Thermal Engineering|5
+S6|-|Elective-IV|3
+S6|-|Elective-V|3
+S7|ME401|CAD-CAM|5
+S7|ME403|Industrial Management Techniques|4
+S7|-|Elective-VI|3
+S7|-|Elective-VII|3
+S7|-|Elective-VIII|3
+S7|ME405|Project|2
+POOL|ME251|Numerical Methods for Mechanical Engineers
+POOL|ME252|Energy and Exergy Analysis of Thermal System
+POOL|ME253|Maintenance and Safety Engineering
+POOL|ME254|Theory of Elasticity and Plasticity
+POOL|ME255|Engineering Estimating & Costing
+POOL|ME256|Plastics & Ceramics
+POOL|ME257|Advance Engineering Materials
+POOL|ME351|Computational Fluid Dynamics
+POOL|ME352|Elements of Micro Hydro Plant and Pumping Systems
+POOL|ME353|Renewable Energy
+POOL|ME354|Gas Dynamics
+POOL|ME355|Smart Materials and Structures
+POOL|ME356|Control Engineering
+POOL|ME357|Total Quality Management
+POOL|ME358|Experimental Fluid Mechanics
+POOL|ME359|Numerical Methods for Engineers
+POOL|ME360|Experimental Stress Analysis
+POOL|ME361|Condition Monitoring
+POOL|ME362|Additive Manufacturing
+POOL|ME363|Corrosion Engineering
+POOL|ME364|Risk, Reliability & Life Testing
+POOL|ME358|Design for Additive Manufacturing
+POOL|ME359|Powder Processing Techniques
+POOL|ME360|Electric Vehicles
+POOL|ME361|Fundamentals of Combustion
+POOL|ME362|Elements of Gas Turbine
+POOL|ME363|Finite Element Method
+POOL|ME364|Product Design and Development
+POOL|ME365|Unconventional Machining Processes
+POOL|ME366|Logistics & Supply Chain
+POOL|ME367|Tooling for Manufacturing
+POOL|ME368|Automobile Engineering
+POOL|ME369|Energy and Buildings
+POOL|ME370|Jet Propulsion
+POOL|ME371|Robotics
+POOL|ME372|Mechanics of Composite Materials
+POOL|ME373|Welding Technology
+POOL|ME374|Production Planning & Control
+POOL|ME375|Plant Layout & Material Handling
+POOL|ME451|Design of Heat Exchanger
+POOL|ME452|Energy Efficiency in Industrial Utilities
+POOL|ME453|Rocket Propulsion
+POOL|ME454|Fatigue, Fracture and Failure Analysis
+POOL|ME455|Computer Aided Machine Design
+POOL|ME456|Metal Forming Technology
+POOL|ME457|Production and Operations Management
+POOL|ME458|Mechatronics & Industrial Automation
+POOL|ME459|Radiative Heat Transfer
+POOL|ME460|Advanced Refrigeration and Air Conditioning Systems
+POOL|ME461|Design of Material Handling Equipment
+POOL|ME462|Lubrication Engineering
+POOL|ME463|Foundry Technology
+POOL|ME464|Processing of Composites
+POOL|ME465|Computer Integrated Manufacturing
+POOL|ME466|Two Phase Flow
+POOL|ME467|Theory and Analysis of Cryogenics System
+POOL|ME468|Design of Pressure Vessels
+POOL|ME469|Rotodynamics
+POOL|ME470|Industry 5.0
+POOL|ME471|Micro & Nano Manufacturing
+POOL|ME472|Surface Engineering & Heat Treatment

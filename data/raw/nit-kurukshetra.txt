@@ -1,0 +1,373 @@
+COLLEGE|NIT Kurukshetra
+URL|https://www.nitkkr.ac.in/wp-content/uploads/2025/06/BTech-Mathematics-and-Computing-Scheme-and-Syllabi-with-effect-from-2023-batch-onwards.pdf
+BATCH|Scheme w.e.f. 2023-24 (2023 batch onwards)
+B|MNC|B.Tech. Mathematics and Computing
+S1|MAIC 101|Differential Calculus and Differential Equations|3
+S1|HSIC 101|Communication Skills in English|3
+S1|PHIC 101|Physics-I|4
+S1|MEIC 102|Engineering Practice|2|L
+S1|CSIC 101|Problem Solving and Programming Skills-I|4
+S1|CHIC 101|Energy and Environmental Science|3
+S1|HSNC 101|Human Values and Social Responsibility|2
+S2|MAIC 102|Integral Calculus and Difference Equations|3
+S2|HSIC 102|Economics for Engineers|3
+S2|CSIC 102|Engineering Graphics (Web Designing)|2
+S2|CSIC 104|Programming Using Python|4
+S2|CSIC 100|Digital System Design|3
+S2|CSPC 100|Data Structures|4
+S2|HSNC 106|Indian Knowledge Systems|2
+S3|MAPC 201|Linear Algebra and Applications|3
+S3|MAPC 203|Discrete Mathematics|4
+S3|MAPC 205|Probability & Statistics|4
+S3|CSPC 201|Design and Analysis of Algorithms|4
+S3|CSPC 203|Computer Organization and Architecture|3
+S3|CSPC 205|Object Oriented Programming Using Java|4
+S4|MAPC 202|Real and Complex Analysis|3
+S4|MAPC 204|Computer Oriented Numerical Methods|4
+S4|MAPC 206|Theory of Computation|3
+S4|CSPC 200|Operating Systems|4
+S4|CSPC 204|Artificial Intelligence and Soft Computing|4
+S4|CSPC 206|Database Management Systems|4
+S5|MAPC 301|Operations Research|3
+S5|MAPC 303|Scientific Computing|4
+S5|-|Program Elective I (Mathematics)|3
+S5|CSPC 204|Distributed Computing|3
+S5|-|Data Mining and Data Warehousing|4|T
+S5|CSIC301|Machine Learning|4
+S6|MAPC 302|Algebra and Computational Number Theory|4
+S6|MAPC 304|Graph Theory|3
+S6|CSPC 302|Big Data Analytics|4
+S6|-|Program Elective II (Mathematics)|3
+S6|-|Study Track Course I (Computing)|4|E
+S6|-|Multidisciplinary/Open Elective|3
+S7|-|Program Elective IV (Mathematics)|3
+S7|-|Study Track Course II (Computing)|4|E
+S7|-|Multidisciplinary/Open Elective-II|3
+S7|-|Multidisciplinary/Open Elective-III|3
+S7|-|Entrepreneurship and Start-Ups|3|T
+S7|MAPC 401|Project|6
+S8|MAPC 402|Internship|17
+POOL|MAPE 301|Fluid Dynamics
+POOL|MAPE 303|Mathematics of Data Science
+POOL|MAPE 305|Numerical Linear Algebra
+POOL|MAPE 307|Matrix Computation
+POOL|MAPE 309|Mathematical Modelling and Simulation
+POOL|MAPE 311|Game Theory and Applications
+POOL|MAPE 313|Abstract Algebra
+POOL|MAPE 315|Applied Measure Theory
+POOL|MAPE 302|Computational Fluid Dynamics
+POOL|MAPE 304|Finite Element Theory and Algorithms
+POOL|MAPE 306|Finite Volume Methods
+POOL|MAPE 308|Symbolic Computing
+POOL|MAPE 310|Cryptography
+POOL|MAPE 312|Fuzzy Mathematics
+POOL|MAPE 314|Optimization Techniques
+POOL|MAPE 401|Financial Mathematics
+POOL|MAPE 403|Approximation Theory
+POOL|MAPE 405|Differential Geometry
+POOL|MAPE 407|Algebraic Coding Theory
+POOL|MAPE 409|Functional Analysis
+POOL|MAPE 411|Topology
+POOL|MAPE 413|Spectral Methods
+POOL|MAPE 415|Stochastic Process and Queueing Theory
+POOL|MAPE 417|Stochastic Differential Equations
+POOL|MAPE 419|Numerical Optimization
+POOL|MAPE 421|Statistical Simulation and Data Analytics
+POOL|-|Multigrid Methods
+POOL|-|Time Series Analysis
+POOL|-|Mathematics for Visual Computing
+POOL|CSPE 407|Medical Image Computing
+POOL|CSPE 302|Advanced Database Management Systems
+POOL|-|Internet of Things
+POOL|-|Information Security
+URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Scheme-Syllabi-of-B.Tech_.-1st-year-2023-batch-onwards-All-Programs.pdf
+BATCH|1st year: 2023 batch onwards (common scheme); 2nd year: Dec 2023 scheme; Sem 2 programme-specific course not named in source
+B|CE|B.Tech. Civil Engineering|https://nitkkr.ac.in/wp-content/uploads/2023/12/Scheme-Syllabi-of-B.Tech_.-2nd-Year-Civil.pdf
+S1|HSIC102 / HSIC104|Economics for Engineers / Business Studies|3
+S1|MAIC101|Differential Calculus and Differential Equations|3
+S1|PHIC101|Engineering Physics|4
+S1|CEIC101|Engineering Graphics|2|L
+S1|CSIC103|Problem Solving and Programming Using C|4
+S1|CHIC101|Energy and Environmental Science|3
+S2|HSIC101 / HSIC103|Communication Skills in English / Financial Education|3
+S2|MAIC102|Integral Calculus and Difference Equations|3
+S2|PHIC102|Advanced Engineering Physics|4
+S2|MEIC102|Engineering Practice|2|L
+S2|CHIC102|Chemistry|4
+S3|CSIC 221|Machine Learning & Data Analytics|4
+S3|CEPC201|Fluid Mechanics-I|3
+S3|CEPC202|Building Construction and Materials|3
+S3|CEPC203|Structural Analysis-I|3
+S3|CEPC204|Surveying-I|3
+S3|CEPC205|Design of Steel Structures-I|4
+S3|CEPC206|Fluid Mechanics-I (Practical)|1|L
+S3|CEPC207|Surveying-I (Practical)|1|L
+S4|MAIC 202|Applied Numerical and Statistical Methods|3
+S4|CEPC208|Soil Mechanics|3
+S4|CEPC209|Fluid Mechanics-II|3
+S4|CEPC210|Surveying-II|3
+S4|CEPC211|Structural Analysis-II|3
+S4|CEPC212|Soil Mechanics (Practical)|1|L
+S4|CEPC213|Fluid Mechanics-II (Practical)|1|L
+S4|CEPC214|Surveying-II (Practical)|1|L
+S4|CEPC215|Structural Analysis (Practical)|1|L
+S4|CEPE201|Programme Elective-I (Computational Practical)|1|E
+B|EE|B.Tech. Electrical Engineering|https://nitkkr.ac.in/wp-content/uploads/2023/12/Scheme-Syllabi-of-B.Tech_.-2nd-Year-EE-1.pdf
+S1|HSIC102 / HSIC104|Economics for Engineers / Business Studies|3
+S1|MAIC101|Differential Calculus and Differential Equations|3
+S1|PHIC101|Engineering Physics|4
+S1|CEIC101|Engineering Graphics|2|L
+S1|CSIC103|Problem Solving and Programming Using C|4
+S1|CHIC101|Energy and Environmental Science|3
+S2|HSIC101 / HSIC103|Communication Skills in English / Financial Education|3
+S2|MAIC102|Integral Calculus and Difference Equations|3
+S2|PHIC104|Advanced Engineering Physics|4
+S2|MEIC102|Engineering Practice|2|L
+S2|CHIC103|Chemistry|4
+S3|CSIC221|Machine Learning and Data Analytics|4
+S3|EEPC201|AC Machines|3
+S3|EEPC202|Analog and Digital Electronics|3
+S3|EEPC203|Generation, Transmission and Distribution|3
+S3|EEPC204|Signals and Systems|3
+S3|EEPC205|Network Synthesis and Filters|3
+S3|EEPC206|Linear System Theory|3
+S3|EEPC207|Computational Techniques Lab|1
+S4|MAIC203|Mathematics III|3
+S4|EEPC208|Control Systems|3
+S4|EEPC209|Power System Analysis|3
+S4|EEPC210|Power Electronics-I|3
+S4|EEPC211|DC and Synchronous Machines|3
+S4|EEPC212|Measurement and Instrumentation|3
+S4|EEPC213|Analog and Digital Electronics Lab|1
+S4|EEPC214|Electrical Machines Lab|1
+S4|EEPC215|Measurement and Instrumentation Lab|1
+B|ECE|B.Tech. Electronics and Communication Engineering|https://nitkkr.ac.in/wp-content/uploads/2023/12/Scheme-Syllabi-of-B.Tech_.-2nd-Year-ECE-1.pdf
+S1|HSIC102 / HSIC104|Economics for Engineers / Business Studies|3
+S1|MAIC101|Differential Calculus and Differential Equations|3
+S1|PHIC101|Engineering Physics|4
+S1|MEIC102|Engineering Practice|2|L
+S1|CSIC103|Problem Solving and Programming Using C|4
+S1|CHIC101|Energy and Environmental Science|3
+S2|HSIC101 / HSIC103|Communication Skills in English / Financial Education|3
+S2|MAIC102|Integral Calculus and Difference Equations|3
+S2|PHIC103|Advanced Engineering Physics|4
+S2|CSIC102|Engineering Graphics (Web Design)|2|L
+S2|CHIC103|Chemistry|4
+S3|ECPC-201|Electronic Devices and Circuits|3
+S3|ECPC-202|Digital Design|3
+S3|ECPC-203|Signals, Systems & Random Variables|3
+S3|ECPC-204|Fields and Waves|3
+S3|ECPC-205|Communication Engineering|3
+S3|MAIC-xxx|Machine Learning & Data Analytics|3
+S3|ECPC-206|Electronics-I Lab|1
+S3|ECPC-207|Digital Design Lab|1
+S3|ECPC-208|MATLAB Programming Lab|1
+S4|ECPC-209|Analog Electronics|3
+S4|ECPC-210|Digital Communication|3
+S4|ECPC-211|Computer Architecture|3
+S4|ECPC-212|Information Theory and Coding|3
+S4|XXIC-XX|Applied Linear Algebra (Maths-III)|3
+S4|ECPC-213|Electronics-II Lab|1
+S4|ECPC-214|Communication Engineering Lab (Comm. Lab-I)|1
+S4|ECPC-215|Digital Communication Lab (Comm. Lab-II)|1
+S4|CSLR-xxx|Object Oriented Programming Lab|2
+B|ME|B.Tech. Mechanical Engineering|https://nitkkr.ac.in/wp-content/uploads/2023/12/Scheme-Syllabi-of-B.Tech_.-2nd-Year-Mechanical-1.pdf
+S1|HSIC102 / HSIC104|Economics for Engineers / Business Studies|3
+S1|MAIC101|Differential Calculus and Differential Equations|3
+S1|PHIC101|Engineering Physics|4
+S1|MEIC101|Engineering Graphics|2|L
+S1|CSIC103|Problem Solving and Programming Using C|4
+S1|CHIC101|Energy and Environmental Science|3
+S2|HSIC101 / HSIC103|Communication Skills in English / Financial Education|3
+S2|MAIC102|Integral Calculus and Difference Equations|3
+S2|PHIC102|Advanced Engineering Physics|4
+S2|MEIC102|Engineering Practice|2|L
+S2|CHIC102|Chemistry|4
+S3|MEPC201|Manufacturing Processes|3
+S3|MEPC202|Fluid Mechanics|3
+S3|MEPC203|Strength of Materials-I|3
+S3|MEPC204|Machine Drawing|3
+S3|MEPC205|Kinematics of Machines|3
+S3|IC*|Machine Learning and Data Analytics|4
+S3|MEPC206|Fluid Mechanics (Practical)|1|L
+S3|MEPC207|Strength of Materials (Practical)|1|L
+S4|MEPC208|Dynamics of Machines|3
+S4|MEPC209|Strength of Materials-II|3
+S4|MEPC210|Fluid Machines|3
+S4|MEPC211|Production Technology-I|3
+S4|MEPC212|Industrial Engineering|3
+S4|MEPC213|Introduction to MATLAB Programming|3
+S4|MEPC214|Theory of Machines (Practical)|1|L
+S4|MEPC215|Fluid Machines (Practical)|1|L
+S4|MEPC216|Production Technology-I (Practical)|1|L
+BATCH|1st year: 2023 batch onwards (common scheme); 2nd year: draft CoE scheme w.e.f. 2022-23 (Sem III table unlabelled in source, placed by course numbering); semesters 5-8 not found; Sem 2 programme-specific course not named
+B|CSE|B.Tech. Computer Engineering|https://nitkkr.ac.in/wp-content/uploads/2023/12/Scheme-Syllabi-of-B.Tech_.-2nd-Year-COE-1.pdf
+S1|HSIC101 / HSIC103|Communication Skills in English / Financial Education|3
+S1|MAIC101|Differential Calculus and Differential Equations|3
+S1|PHIC101|Engineering Physics|4
+S1|MEIC102|Engineering Practice|2|L
+S1|CSIC101|Problem Solving and Programming Using C|4
+S1|CHIC101|Energy and Environmental Science|3
+S2|HSIC102 / HSIC104|Economics for Engineers / Business Studies|3
+S2|MAIC102|Integral Calculus and Difference Equations|3
+S2|CSIC100|Digital System Design|4
+S2|CSIC102|Engineering Graphics (Web Design)|2|L
+S2|CSIC104|Programming Using Python|4
+S3|MAIC 201|Mathematics III|4
+S3|CSPC 201|Design and Analysis of Algorithms|4
+S3|CSPC 203|Computer Organization and Architecture|3
+S3|CSPC 205|Object-Oriented Programming Using Java|4
+S3|CSPC 207|Software Engineering|4
+S3|CSPC 209|IoT Programming|2
+S4|CSPC 200|Operating Systems|4
+S4|CSPC 202|Computer Networks|4
+S4|CSPC 204|Artificial Intelligence and Soft Computing|4
+S4|-|Department Elective-I|4
+S4|CSPC 206|Database Management Systems|4
+POOL|CSPE 210|Software Development Using UML and Agile Methodology
+POOL|CSPE 212|Competitive Programming and Efficient Coding
+POOL|CSPE 214|Scripting Language
+URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Proposed-Scheme-Syllabi-B.Tech_.-Civil-5-8-sem.pdf
+BATCH|Semesters 5-8: PROPOSED scheme (Dec 2023, marked "proposed, feedback awaited" on official page); course codes not given
+B|CE|B.Tech. Civil Engineering
+S5|-|Geotechnical Engineering - I|3
+S5|-|Water Supply & Treatment|3
+S5|-|Engineering Hydrology|3
+S5|-|Design of Concrete Structures - I|4
+S5|-|Geotechnology (P)|1|L
+S5|-|Environmental Engineering - I (P)|1|L
+S5|-|Programme Elective - II (Seminar)|1|E
+S5|-|Open Elective - I|3
+S6|-|Transportation Engineering - I|3
+S6|-|Sewerage & Sewage Treatment|3
+S6|-|Irrigation Engineering - I|3
+S6|-|Design of Steel Structures - II|4
+S6|-|Transportation Engineering - I (P)|1|L
+S6|-|Environmental Engineering - II (P)|1|L
+S6|-|Programme Elective - III (Theory)|3
+S6|-|Open Elective - II|3
+S7|-|Entrepreneurship and Start-ups|3
+S7|-|Transportation Engineering - II|3
+S7|-|Industrial Waste Water Treatment|2
+S7|-|Design of Concrete Structures - II|4
+S7|-|Transportation Engineering - II (P)|1|L
+S7|-|Programme Elective - IV (Project-I)|2|E
+S7|-|Open Elective - III|3
+S7|-|Industrial Training / Internship|3|P
+S8|-|Construction Management, Estimating and Costing|3
+S8|-|Railway & Airport Engineering|3
+S8|-|Irrigation Engineering - II|3
+S8|-|Geotechnical Engineering - II|3
+S8|-|Programme Elective - V (Project-II)|3|E
+S8|-|Open Elective - IV|3
+URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Proposed-Scheme-Syllabi-B.Tech_.-Electrical-5-8-Semester.pdf
+BATCH|Semesters 5-8: PROPOSED scheme (Dec 2023, marked "proposed, feedback awaited" on official page)
+B|EE|B.Tech. Electrical Engineering
+S5|EEPC301|Power System Protection|3
+S5|EEPC302|Microprocessors and Microcontrollers|3
+S5|EEPC303|Digital and Nonlinear Control Systems|3
+S5|EEPC304|Power Electronics-II|3
+S5|EEPC305|Electrical Machines Lab-II|1
+S5|EEPC306|Control Systems Lab-I|1
+S5|EEPC307|Power Engineering Lab-I|1
+S5|EEPC308|Power Electronics Lab-I|1
+S5|EEPC309|Summer Internship|1|P
+S5|-|Program Elective 1|3
+S5|-|Open Elective 1|3
+S5|SWAU12|Sports / Clubs / Technical Societies|1
+S6|EEPC311|Power Systems Operation and Control|3
+S6|EEPC312|Power Quality|3
+S6|EEPC313|Industrial Control and Automation|3
+S6|EEPC314|Microprocessors and Microcontrollers Lab|1
+S6|EEPC315|Power Engineering Lab-II|1
+S6|EEPC316|Power Electronics Lab-II|1
+S6|EEPC317|Control Systems Lab-II|1
+S6|-|Program Elective 2|3
+S6|-|Open Elective 2|3
+S6|SWAU12|Sports / Clubs / Technical Societies|1
+S7|-|Entrepreneurship and Start-up|3
+S7|EEPC401|Electric Drives|3
+S7|EEPC402|Drives Lab|1
+S7|EEPC403|Summer Internship|1|P
+S7|EEPC404|Design Project|1|P
+S7|-|Program Elective 3|3
+S7|-|Program Elective 4|3
+S7|-|Open Elective 3|3
+S8|EEPC407|Electric Vehicles|3
+S8|EEPC408|Seminar|1|P
+S8|EEPC409|Major Project|2|P
+S8|EEPC410|Comprehensive Viva|1|P
+S8|-|Program Elective 5|3
+S8|-|Program Elective 6|3
+S8|-|Open Elective 4|3
+URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Proposed-Scheme-Syllabi-of-B.Tech_.-ECE-5-8-Semester.pdf
+BATCH|Semesters 5-8: PROPOSED scheme (Dec 2023, marked "proposed, feedback awaited" on official page)
+B|ECE|B.Tech. Electronics and Communication Engineering
+S5|ECPC 301|Digital Signal Processing|3
+S5|ECPC 302|Antenna & Wave Propagation|3
+S5|-|Program Elective - I|3
+S5|-|Program Elective - II|3
+S5|-|Open Elective - I|3
+S5|ECPC 303|DSP Lab|1
+S5|ECPC 304|HDL Lab|1
+S5|ECPC 305|Transmission Lines & Antenna Lab (Comm. Lab - III)|1
+S5|ECPC 306|Seminar|1|P
+S5|ECPC 307|Summer Training|1|P
+S6|ECPC 308|Computer Networks|3
+S6|ECPC 309|Processor Design|3
+S6|ECPC 310|Wireless & Mobile Communication|3
+S6|-|Program Elective - III|3
+S6|-|Program Elective - IV|3
+S6|-|Open Elective - II|3
+S6|ECPC 311|Processors Lab|1
+S6|ECPC 312|Embedded System Lab|1
+S6|ECPC 313|Machine Learning Lab|1
+S7|-|Entrepreneurship & Start Ups|3
+S7|ECPC-401|Microelectronics & VLSI Design|3
+S7|-|Program Elective - V|3
+S7|-|Program Elective - VI|3
+S7|-|Open Elective - III|3
+S7|ECPC-402|Project - I|2|P
+S7|ECPC-403|Summer Training|1|P
+S8|-|Professional Ethics & IPR|3
+S8|ECPC-404|Microwave Theory & Devices|3
+S8|-|Program Elective - VII|3
+S8|-|Program Elective - VIII|3
+S8|-|Open Elective - IV|3
+S8|ECPC-405|Microwave Lab|2
+S8|ECPC-406|Project - II|3|P
+URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Proposed-Scheme-Syllabi-of-B.Tech_.-Mechanical-5-8-Semester.pdf
+BATCH|Semesters 5-8: PROPOSED scheme (Dec 2023, marked "proposed, feedback awaited" on official page)
+B|ME|B.Tech. Mechanical Engineering
+S5|MEPC301|Machine Design I|4
+S5|MEPC302|Production Technology - II|3
+S5|MEPC303|Heat Transfer|3
+S5|-|Elective: Any One Subject From Group III|3|E
+S5|-|Elective: Any One Subject From Group IV|3|E
+S5|-|Open Elective|3
+S5|MEPC312|Production Technology - II (P)|1|L
+S5|MEPC313|Heat Transfer (P)|1|L
+S5|MEIC314|Internship / Industrial Training / Project Viva-Voce|2|P
+S6|MEPC315|Machine Design II|4
+S6|MEPC316|Refrigeration & Air Conditioning|3
+S6|-|Elective: Any One Subject From Group V|3|E
+S6|-|Elective: Any One Subject From Group VI|3|E
+S6|-|Open Elective|3
+S6|MEPC327|Refrigeration & Air Conditioning (P)|1|L
+S6|MEPC328|Technical Discussions|1|P
+S7|MEPC401|IC Engines and Gas Turbines|3
+S7|MEPC402|Mechanical Vibrations|3
+S7|MEPC403|Computer Aided Design|3
+S7|-|Elective: Any One Subject From Group VII|3|E
+S7|-|Elective: Any One Subject From Group VIII|3|E
+S7|-|Open Elective|3
+S7|MEPC412|IC Engines and Gas Turbines (P)|1|L
+S7|MEPC413|Mechanical Vibrations (P)|1|L
+S7|MEPC414|Computer Aided Design (P)|1|L
+S7|MEIC415|Internship / Industrial Training / Project Viva-Voce|2|P
+S8|MEIC416|Entrepreneurship and Start-ups|3
+S8|MEIC417|Metrology & Measurements|3
+S8|-|Elective: Any One Subject From Group IX|3|E
+S8|-|Elective: Any One Subject From Group X|3|E
+S8|-|Open Elective|3
+S8|MEIC426|Metrology & Measurements (P)|1|L

@@ -1,0 +1,430 @@
+COLLEGE|BITS Pilani, Pilani Campus
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/DETAILS_OF_PROGRAMMES.pdf
+BATCH|Programme pattern for students admitted August 2011 onwards
+B|CHE|B.E. Chemical Engineering
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|-|Humanities Elective||E
+S3|CHE F211|Chemical Process Calculations|3
+S3|CHE F214|Engineering Chemistry|3
+S3|CHE F213|Chemical Engineering Thermodynamics|3
+S3|CHE F212|Fluid Mechanics|3
+S3|BITS F225|Environmental Studies|3
+S4|ECON F211 / MGTS F211|Principles of Economics / Principles of Management|3
+S4|-|Humanities Elective||E
+S4|CHE F241|Heat Transfer|3
+S4|CHE F242|Numerical Methods for Chemical Engineers|3
+S4|CHE F243|Material Science & Engineering|3
+S4|CHE F244|Separation Processes I|3
+S5|-|Open/Humanities Elective||E
+S5|CHE F312|Chemical Engineering Laboratory I|3
+S5|CHE F313|Separation Processes II|3
+S5|CHE F311|Kinetics & Reactor Design|3
+S5|CHE F314|Process Design Principles I|3
+S5|-|Discipline Elective|3|E
+S6|-|Open/Humanities Elective||E
+S6|CHE F341|Chemical Engineering Laboratory II|3
+S6|CHE F342|Process Dynamics & Control|3
+S6|CHE F343|Process Design Principles II|3
+S6|-|Discipline Electives|6|E
+S7|-|Open Electives||E
+S7|-|Discipline Electives|6|E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/DETAILS_OF_PROGRAMMES.pdf
+BATCH|Programme pattern for students admitted August 2011 onwards
+B|CE|B.E. Civil Engineering
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|-|Humanities Elective||E
+S3|CE F211|Mechanics of Solids|3
+S3|CE F231|Fluid Mechanics|3
+S3|CE F213|Surveying|4
+S3|CE F230|Civil Engineering Materials|4
+S4|ECON F211 / MGTS F211|Principles of Economics / Principles of Management|3
+S4|-|Humanities Elective||E
+S4|CE F241|Analysis of Structures|3
+S4|CE F242|Construction Planning & Technology|3
+S4|CE F243|Soil Mechanics|4
+S4|CE F244|Highway Engineering|4
+S4|BITS F225|Environmental Studies|3
+S5|-|Open/Humanities Elective||E
+S5|CE F320|Design of Reinforced Concrete Structures|3
+S5|CE F312|Hydraulic Engineering|4
+S5|CE F313|Foundation Engineering|3
+S5|-|Discipline Electives|6|E
+S6|-|Open/Humanities Elective||E
+S6|CE F342|Water & Waste Water Treatment|4
+S6|CE F321|Engineering Hydrology|3
+S6|CE F343|Design of Steel Structures|3
+S6|-|Discipline Electives|6|E
+S7|-|Open Electives||E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/DETAILS_OF_PROGRAMMES.pdf
+BATCH|Programme pattern for students admitted August 2011 onwards
+B|EE|B.E. Electrical & Electronics
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|-|Humanities Elective||E
+S3|EEE F211|Electrical Machines|4
+S3|EEE F212|Electromagnetic Theory|3
+S3|EEE F215|Digital Design|4
+S3|EEE F214|Electronic Devices|3
+S3|BITS F225|Environmental Studies|3
+S4|ECON F211 / MGTS F211|Principles of Economics / Principles of Management|3
+S4|-|Humanities Elective||E
+S4|EEE F241|Microprocessors & Interfacing|4
+S4|EEE F242|Control Systems|3
+S4|EEE F243|Signals & Systems|3
+S4|EEE F244|Microelectronic Circuits|3
+S5|-|Open/Humanities Elective||E
+S5|EEE F311|Communication Systems|4
+S5|MATH F212 / ME F344|Optimization / Engineering Optimization||
+S5|EEE F313|Analog & Digital VLSI Design|3
+S5|-|Discipline Elective||E
+S6|-|Open/Humanities Elective||E
+S6|EEE F341|Analog Electronics|4
+S6|EEE F342|Power Electronics|4
+S6|EEE F312|Power Systems|3
+S6|-|Discipline Elective||E
+S7|-|Open Elective||E
+S7|-|Discipline Elective||E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/DETAILS_OF_PROGRAMMES.pdf
+BATCH|Programme pattern for students admitted August 2019 onwards
+B|ME|B.E. Mechanical
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|ME F211|Mechanics of Solids|3
+S3|ME F212|Fluid Mechanics|3
+S3|ME F216|Materials Science & Engineering|3
+S3|ME F217|Applied Thermodynamics|4
+S3|-|Humanities Elective||E
+S4|BITS F225|Environmental Studies|3
+S4|ECON F211 / MGTS F211|Principles of Economics / Principles of Management|3
+S4|ME F218|Advanced Mechanics of Solids|2
+S4|ME F219|Manufacturing Processes|4
+S4|ME F220|Heat Transfer|4
+S4|ME F221|Mechanisms and Machines|3
+S4|-|Humanities Elective||E
+S5|-|Open/Humanities Elective||E
+S5|ME F314|Design of Machine Elements|3
+S5|ME F315|Advanced Manufacturing Processes|3
+S5|ME F316|Manufacturing Management|2
+S5|ME F317|Engines, Motors, and Mobility|2
+S5|-|Discipline Elective||E
+S6|-|Open/Humanities Elective||E
+S6|ME F318|Computer-Aided Design|3
+S6|ME F319|Vibrations & Control|3
+S6|ME F320|Engineering Optimization|3
+S6|ME F341|Prime Movers & Fluid Machines|3
+S6|-|Discipline Elective||E
+S7|-|Open Elective||E
+S7|-|Discipline Elective||E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/DETAILS_OF_PROGRAMMES.pdf
+BATCH|Programme pattern for students admitted August 2011 onwards
+B|CSE|B.E. Computer Science
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|-|Humanities Elective||E
+S3|CS F214|Logic in Computer Science|3
+S3|CS F222|Discrete Structures for Computer Science|3
+S3|CS F213|Object Oriented Programming|4
+S3|CS F215|Digital Design|4
+S3|CS F212|Database Systems|4
+S3|BITS F225|Environmental Studies|3
+S4|ECON F211 / MGTS F211|Principles of Economics / Principles of Management|3
+S4|-|Humanities Elective||E
+S4|CS F211|Data Structures & Algorithms|4
+S4|CS F241|Microprocessors & Interfacing|4
+S5|-|Open/Humanities Elective||E
+S5|CS F351|Theory of Computation|3
+S5|CS F372|Operating Systems|3
+S5|CS F301|Principles of Programming Languages|2
+S5|CS F342|Computer Architecture|4
+S5|-|Discipline Elective||E
+S6|-|Open/Humanities Elective||E
+S6|CS F363|Compiler Construction|3
+S6|CS F364|Design & Analysis of Algorithms|3
+S6|CS F303|Computer Networks|4
+S6|-|Discipline Electives||E
+S7|-|Open Electives||E
+S7|-|Discipline Elective||E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/DETAILS_OF_PROGRAMMES.pdf
+BATCH|Programme pattern for students admitted August 2011 onwards
+B|IN|B.E. Electronics & Instrumentation
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|-|Humanities Elective||E
+S3|INSTR F211|Electrical Machines|4
+S3|INSTR F212|Electromagnetic Theory|3
+S3|INSTR F215|Digital Design|4
+S3|INSTR F214|Electronic Devices|3
+S3|BITS F225|Environmental Studies|3
+S4|ECON F211 / MGTS F211|Principles of Economics / Principles of Management|3
+S4|-|Humanities Elective||E
+S4|INSTR F241|Microprocessors & Interfacing|4
+S4|INSTR F242|Control Systems|3
+S4|INSTR F243|Signals & Systems|3
+S4|INSTR F244|Microelectronic Circuits|3
+S5|-|Open/Humanities Elective||E
+S5|INSTR F311|Electronic Instruments & Instrumentation Technology|4
+S5|INSTR F312|Transducers & Measurement Systems|3
+S5|INSTR F313|Analog & Digital VLSI Design|3
+S5|-|Discipline Elective||E
+S6|-|Open/Humanities Elective||E
+S6|INSTR F341|Analog Electronics|4
+S6|INSTR F342|Power Electronics|4
+S6|INSTR F343|Industrial Instrumentation & Control|3
+S6|-|Discipline Elective||E
+S7|-|Open Elective||E
+S7|-|Discipline Elective|3|E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/DETAILS_OF_PROGRAMMES.pdf
+BATCH|Programme pattern for students admitted August 2011 onwards
+B|ECE|B.E. Electronics & Communication
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|-|Humanities Elective||E
+S3|ECE F211|Electrical Machines|4
+S3|ECE F212|Electromagnetic Theory|3
+S3|ECE F215|Digital Design|4
+S3|ECE F214|Electronic Devices|3
+S3|BITS F225|Environmental Studies|3
+S4|ECON F211 / MGTS F211|Principles of Economics / Principles of Management|3
+S4|-|Humanities Elective||E
+S4|ECE F241|Microprocessors and Interfacing|4
+S4|ECE F242|Control Systems|3
+S4|ECE F243|Signals & Systems|3
+S4|ECE F244|Microelectronic Circuits|3
+S5|-|Open/Humanities Elective||E
+S5|ECE F311|Communication Systems|4
+S5|ECE F314|Electromagnetic Fields & Microwave Engineering|3
+S5|ECE F434|Digital Signal Processing|4
+S5|-|Discipline Elective||E
+S6|-|Open/Humanities Elective||E
+S6|ECE F341|Analog Electronics|4
+S6|ECE F343|Communication Networks|3
+S6|ECE F344|Information Theory & Coding|3
+S6|-|Discipline Elective||E
+S7|-|Open Elective||E
+S7|-|Discipline Elective|3|E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/DETAILS_OF_PROGRAMMES.pdf
+BATCH|Programme pattern for students admitted August 2019 onwards
+B|MANU|B.E. Manufacturing Engineering
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|MF F211|Mechanics of Solids|3
+S3|MF F216|Materials Science & Engineering|3
+S3|MF F217|Machine Drawing|2
+S3|MF F218|Transport Phenomena in Manufacturing|4
+S3|-|Humanities Elective||E
+S4|BITS F225|Environmental Studies|3
+S4|ECON F211 / MGTS F211|Principles of Economics / Principles of Management|3
+S4|MF F219|Operations Management|3
+S4|MF F220|Metrology and Quality Assurance|3
+S4|MF F221|Mechanisms and Machines|3
+S4|MF F222|Casting, Forming and Welding|4
+S4|-|Humanities Elective||E
+S5|-|Open/Humanities Elective||E
+S5|MF F314|Design of Machine Elements|3
+S5|MF F315|Automation and Control|4
+S5|MF F316|Machining and Machine Tools|4
+S5|-|Discipline Elective||E
+S6|-|Open/Humanities Elective||E
+S6|MF F317|Computer Aided Design and Manufacturing|3
+S6|MF F318|Non Traditional Manufacturing Processes|3
+S6|MF F319|Supply Chain Management|3
+S6|MF F320|Engineering Optimization|3
+S6|-|Discipline Elective||E
+S7|-|Open Elective||E
+S7|-|Discipline Elective||E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+URL|https://www.bits-pilani.ac.in/wp-content/uploads/BE-MAC-COURSE-PACKAGE.pdf
+BATCH|Current B.E. Mathematics and Computing course package
+B|MNC|B.E. Mathematics and Computing
+S1|BIO F110|Biology Laboratory|1
+S1|BIO F111|General Biology|3
+S1|CHEM F110|Chemistry Laboratory|1
+S1|CHEM F111|General Chemistry|3
+S1|MATH F111|Mathematics I|3
+S1|PHY F110|Physics Laboratory|1
+S1|PHY F111|Mechanics, Oscillations and Waves|3
+S1|BITS F110|Engineering Graphics|2
+S2|MATH F112|Mathematics II|3
+S2|ME F112|Workshop Practice|2|L
+S2|CS F111|Computer Programming|4
+S2|EEE F111|Electrical Sciences|3
+S2|BITS F112|Technical Report Writing|2
+S2|MATH F113|Probability and Statistics|3
+S2|BITS F111|Thermodynamics|3
+S3|MATH F211|Mathematics III|3
+S3|ECON F211|Principles of Economics|3
+S3|MAC F211|Linear Algebra and Applications|3
+S3|MAC F212|Object Oriented Programming|4
+S3|MAC F213|Discrete Mathematics|3
+S3|MAC F214|Elementary Real Analysis|3
+S3|BITS F225|Environmental Studies|3
+S3|-|Humanities Elective|3|E
+S4|MGTS F211|Principles of Management|3
+S4|MAC F241|Numerical Analysis|3
+S4|MAC F242|Data Structures & Algorithms|4
+S4|MAC F243|Numerical Optimization|3
+S4|MAC F244|Stochastic Calculus and Application to Finance|3
+S4|MAC F245|Scientific Computing Laboratory|1
+S5|MAC F311|Algebra I|3
+S5|MAC F312|Foundations of Data Science|3
+S5|MAC F313|Statistical Data Analysis|4
+S5|MAC F314|Mathematical Modelling|4
+S5|-|Discipline Elective|3|E
+S5|-|Humanities Elective|3|E
+S6|MAC F341|Design and Analysis of Algorithms|3
+S6|MAC F342|Computational Partial Differential Equations|4
+S6|-|Discipline Electives|6|E
+S6|-|Humanities Elective|2|E
+S6|-|Open Elective|3|E
+S7|-|Open Electives|12|E
+S7|-|Discipline Elective|3|E
+S8|BITS F412 / BITS F421T|Practice School-II / Thesis (or Thesis and Electives)||P
+POOL|BITS F311|Image Processing
+POOL|BITS F316|Nonlinear Dynamics and Chaos
+POOL|BITS F386|Quantum Information and Computation
+POOL|BITS F463|Cryptography
+POOL|BITS F464|Machine Learning
+POOL|CS F212|Database Systems
+POOL|CS F402|Computational Geometry
+POOL|CS F407|Artificial Intelligence
+POOL|CS F415|Data Mining
+POOL|CS F422|Parallel Computing
+POOL|CS F425|Deep Learning
+POOL|CS F426|Graph Mining
+POOL|CS G513|Network Security
+POOL|ECON F354|Derivatives and Risk Management
+POOL|IS F311|Computer Graphics
+POOL|MAC F266|Study Project
+POOL|MAC F366|Laboratory Project
+POOL|MAC F367|Laboratory Project
+POOL|MAC F376|Design Project
+POOL|MAC F377|Design Project
+POOL|MAC F411|Computation of Option Pricing Models
+POOL|MAC F491|Special Project
+POOL|MATH F243|Graphs and Networks
+POOL|MATH F315|Introduction to Statistical Inference
+POOL|MATH F424|Applied Stochastic Process
+POOL|MATH F425|Numerical Linear Algebra
+POOL|MATH F426|Mathematical Theory of Finite Element Methods
+POOL|MATH F428|Time Series Analysis and Forecasting

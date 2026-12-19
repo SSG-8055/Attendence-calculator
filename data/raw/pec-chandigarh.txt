@@ -1,0 +1,312 @@
+COLLEGE|Punjab Engineering College (PEC), Chandigarh
+BATCH|2023 batch onwards
+URL|https://pec.ac.in/sites/default/files/2024-11/ece_2023.pdf
+B|ECE|Electronics and Communication Engineering
+S1|OR2301|Orientation|1
+S1|OR2302|Introduction To Discipline Engineering|1
+S1|MA2301|Calculus|4
+S1|CH2301|Applied Chemistry - I|4
+S1|GS2302|Universal Human Values|1
+S1|ES2302|Engineering Drawing With CAD Software|4
+S1|ES2303|Skill Development Workshop|2
+S1|ES2307|Introduction To Product Design|2
+S1|ES2304|Introduction To Mechatronics|4
+S2|MA2302|Linear Algebra, Differential Equations And Vector Calculus|4
+S2|PY2301|Electromagnetic Theory And Quantum Physics|4
+S2|ES2301|Introduction To Computer Programming|4
+S2|GS2301|Introduction To Environmental Sciences|1
+S2|HS2351|Communication Skills|3
+S2|ES2305|Introduction To Electronics & Electrical Engineering|4
+S3|ECN3001|Digital Logic Design|4
+S3|ECN3002|Electronic Devices And Circuits|4
+S3|ECN3003|Probability And Random Processes|4
+S3|ECN3004|Circuit Theory|4
+S3|-|HSM - II|3
+S4|ECN4001|Analog And Digital Communication|4
+S4|ECN4002|Analog Electronics|4
+S4|ECN4003|Signals And Systems|4
+S4|ECN4004|Control Systems|4
+S4|ECN4005|CMOS Digital VLSI Design|4
+S4|ECN4006|Microprocessors And Microcontrollers|4
+S5|ECN5001|Microwave And Radar|4
+S5|ECN5002|Computer Architecture|4
+S5|ECN5003|Digital Signal Processing|4
+S5|ECN5004|Mobile Communication|4
+S5|ECP5101|Minor Project|4|P
+S6|ECN6001|Internship Training Part - I|6|P
+S6|ECN6002|Internship Training Part - II|2|P
+S6|ECN6003|Internship Training Part - III|4|P
+S6|-|Department Elective Course - V|4|E
+S6|-|Open Elective|4|E
+S6|ECP6001|Project Work|4|P
+S7|-|HSM - III / HSM - IV|3
+S7|-|Department Elective Course - I|4|E
+S7|-|Department Elective Course - II|4|E
+S7|-|Open Elective - I|4|E
+S7|-|Open Elective - II|4|E
+S7|ECP7001|Major Project - I|4|P
+S8|-|HSM - IV / HSM - III|3
+S8|-|Department Elective Course - III|4|E
+S8|-|Department Elective Course - IV|4|E
+S8|-|Open Elective - III|4|E
+S8|-|Proficiency|2|P
+S8|ECP8001|Major Project - II|4|P
+POOL|ECE1001|Information Theory And Coding
+POOL|ECE1002|Semiconductor Device Modelling
+POOL|ECE1003|Measurement Techniques
+POOL|ECE1004|FPGA And ASICs
+POOL|ECE1005|Computer Networks
+POOL|ECE1006|Semiconductor Material Synthesis & Characterization
+POOL|ECE1007|Analog & Mixed IC Design
+POOL|ECE1008|Neural Networks
+POOL|ECE1009|Optical Communication
+POOL|ECE1010|Semiconductor Memories
+POOL|ECE1011|VLSI Technology
+POOL|ECE1012|Advanced Microprocessors And Microcontrollers
+POOL|ECE1013|Antenna Theory
+POOL|ECE1014|Semiconductor Package Manufacturing
+POOL|ECE1015|HDL Based System Design
+POOL|ECE1016|Embedded Systems Design
+POOL|ECE1017|Satellite Communication
+POOL|ECE1018|MEMS-Based Sensors And Actuators
+POOL|ECE1019|VLSI Verification & Testing
+POOL|ECE1020|Digital Image Processing
+POOL|ECO1001|Arduino Programming And Raspberry Pi
+POOL|ECO1002|Computer Networks
+POOL|ECO1003|Semiconductor Package Manufacturing
+POOL|ECO1004|Neural Networks
+URL|https://pec.ac.in/sites/default/files/2024-10/Electrical_syllabus_24.pdf
+B|EE|Electrical Engineering (semesters 1-2 not listed in the source)
+S3|EEN3001|Networks And Systems|4
+S3|EEN3002|Measurement And Instrumentation|4
+S3|EEN3003|Electrical Machine - I|4
+S3|EEN3004|Power System Engineering|4
+S3|-|HSM - II / Analog And Digital Electronics||
+S4|EEN4001|Analog And Digital Electronics / HSM - II||
+S4|EEN4002|Electrical Machine - II|4
+S4|EEN4003|Power System Analysis|4
+S4|EEN4004|Power Electronics|4
+S4|EEN4005|Control System|4
+S4|EEN4006|Renewable Energy Technologies|4
+S5|EEN5001|Power System Protection And Switchgear|4
+S5|EEN5002|Electric Drives|4
+S5|EEN5003|Electric Vehicles|4
+S5|EEN5004|Microprocessor & Microcontroller|4
+S5|EEP5101|Minor Project|4|P
+S6|EEN6001|Internship Part - I|6|P
+S6|EEN6002|Internship Part - II|2|P
+S6|EEN6003|Internship Part - III|4|P
+S6|-|Department Elective Course|4|E
+S6|-|Open Elective|4|E
+S6|EEP6001|Project Work|4|P
+S7|-|HSM - III / HSM - IV|3
+S7|-|Department Elective Course - I|4|E
+S7|-|Department Elective Course - II|4|E
+S7|-|Open Elective - I|4|E
+S7|-|Open Elective - II|4|E
+S7|EEP7001|Major Project - I|4|P
+S8|-|HSM - IV / HSM - III|3
+S8|-|Department Elective Course - III|4|E
+S8|-|Department Elective Course - IV|4|E
+S8|-|Open Elective - III|4|E
+S8|-|Proficiency|2|P
+S8|EEP8001|Major Project - II|4|P
+URL|https://pec.ac.in/sites/default/files/2024-10/Mechanical_syllabus_24_0.pdf
+B|ME|Mechanical Engineering
+S1|OR2301|Orientation|1
+S1|OR2302|Introduction To Mechanical Engineering|1
+S1|MA2301|Calculus|4
+S1|CH2302|Applied Chemistry - II|4
+S1|GS2302|Universal Human Values|1
+S1|ES2302|Engineering Drawing With CAD Software|4
+S1|ES2303|Skill Development Workshop|2
+S1|ES2307|Introduction To Product Design|2
+S1|ES2304|Introduction To Mechatronics|4
+S2|MA2302|Linear Algebra, Differential Equations And Vector Calculus|4
+S2|PY2302|Mechanics And Optics|4
+S2|ES2301|Introduction To Computer Programming|4
+S2|GS2301|Introduction To Environmental Sciences|1
+S2|HS2351|Communication Skills|3
+S2|ES2306|Strength Of Materials|4
+S3|MEN3001|Elements Of Manufacturing Processes|4
+S3|MEN3002|Elements Of Thermodynamics|4
+S3|MEN3003|Mechanics Of Materials|3
+S3|MEN3004|Kinematics Of Machines|3
+S3|MEN3005|Physical Metallurgy And Heat Treatment|3
+S3|MEN3006|Fluid Mechanics|3
+S4|-|HSM - II|3
+S4|MEN4001|Manufacturing Processes|4
+S4|MEN4002|Applied Thermodynamics|4
+S4|MEN4003|Refrigeration And Air Conditioning|4
+S4|MEN4004|Mechanical Vibrations|4
+S4|MEN4005|Dynamics Of Machines|4
+S5|MEN5001|Production And Operations Management|3
+S5|MEN5002|Heat And Mass Transfer|4
+S5|MEN5003|Design Of Mechanical Systems|3
+S5|MEN5004|Mechanical Measurements And Control|3
+S5|MEN5005|CAD/CAM|3
+S5|MEP5101|Minor Project|4|P
+S6|MEN6001|Internship Training Part - I|6|P
+S6|MEN6002|Internship Training Part - II|2|P
+S6|MEN6003|Internship Training Part - III|4|P
+S6|-|Department Elective Course - V|4|E
+S6|MEO1001|Open Elective|4|E
+S6|MEP6001|Project Work|4|P
+S7|-|HSM - IV|3
+S7|-|Department Elective Course - I|4|E
+S7|-|Department Elective Course - II|4|E
+S7|MEO1002|Open Elective - I|4|E
+S7|MEO1004|Open Elective - II|4|E
+S7|MEP7001|Major Project - I|4|P
+S8|-|HSM - III|3
+S8|-|Department Elective Course - III|4|E
+S8|-|Department Elective Course - IV|4|E
+S8|MEO1003|Open Elective - III|4|E
+S8|-|Proficiency|2|P
+S8|MEP8001|Major Project - II|4|P
+URL|https://pec.ac.in/sites/default/files/2024-10/CSE_AI_syllabus_24.pdf
+B|AIDS|Computer Science & Engineering (Artificial Intelligence)
+S1|OR 2301|Orientation|1
+S1|OR 2302|Introduction To Computer Science & Engineering (Artificial Intelligence)|1
+S1|MA 2301|Calculus|4
+S1|PY 2301|Electromagnetic Theory And Quantum Physics|4
+S1|GS 2301|Introduction To Environmental Sciences|1
+S1|ES 2301|Introduction To Computer Programming|4
+S1|HS 2351|Communication Skills|3
+S1|ES 2305|Introduction To Electronics And Electrical Engineering|4
+S2|MA 2302|Linear Algebra, Differential Equations And Vector Calculus|4
+S2|CH 2301|Applied Chemistry - I|4
+S2|GS 2302|Universal Human Values|1
+S2|ES 2302|Engineering Drawing With CAD Software|4
+S2|ES 2303|Workshop (Siemens Skill Centre)|4
+S2|ES 2304|Introduction To Mechatronics|4
+S3|-|HSM - II|3
+S3|AIN 3001|Data Structures|4
+S3|AIN 3002|Object Oriented Programming|4
+S3|AIN 3003|Data Science & Machine Learning|4
+S3|AIN 3004|Mathematical Foundations Of AI|4
+S4|AIN 4001|Operating Systems|4
+S4|AIN 4002|Data Analytics And Visualization|4
+S4|AIN 4003|Software Engineering|4
+S4|AIN 4004|Modern Database Systems|4
+S4|AIN 4005|Artificial Intelligence|4
+S4|AIN 4006|Data Exploration For AI|4
+S5|AIN 5001|Theory Of Computation|4
+S5|AIN 5002|Deep Learning|4
+S5|AIN 5003|Human Machine Interaction|4
+S5|AIN 5004|Computer Networks|4
+S5|AIP 5101|Minor Project|4|P
+S6|AIN 6001|Internship Part - I|6|P
+S6|AIN 6002|Internship Part - II|2|P
+S6|AIN 6003|Internship Part - III|4|P
+S6|-|Department Elective Course - V|4|E
+S6|AIO 1001|Open Elective|4|E
+S6|AIP 6001|Project Work|4|P
+S7|-|HSM - III / HSM - IV|3
+S7|-|Department Elective Course - I|4|E
+S7|-|Department Elective Course - II|4|E
+S7|AIO 1002|Open Elective - I|4|E
+S7|AIO 1003|Open Elective - II|4|E
+S7|AIP 7001|Major Project - I|4|P
+S8|-|HSM - IV / HSM - III|3
+S8|-|Department Elective Course - III|4|E
+S8|-|Department Elective Course - IV|4|E
+S8|AIO 1004|Open Elective - III|4|E
+S8|-|Proficiency|2|P
+S8|AIP 8001|Major Project - II|4|P
+URL|https://pec.ac.in/sites/default/files/2024-10/Aerospace_syllabus_24.pdf
+B|AE|Aerospace Engineering (semester 2 omitted: course list could not be read unambiguously)
+S1|OR2301|Orientation|1
+S1|OR2302|Introduction To Aerospace Engineering|1
+S1|MA2301|Calculus|4
+S1|CH2302|Applied Chemistry - II|4
+S1|GS2302|Universal Human Values|1
+S1|ES2302|Engineering Drawing With CAD Software|4
+S1|ES2303|Skill Development Workshop|2
+S1|ES2307|Introduction To Product Design|2
+S1|ES2304|Introduction To Mechatronics|4
+S3|AEN3001|Aerodynamics|4
+S3|AEN3002|Engineering Fundamentals|4
+S3|AEN3003|Aircraft Performance|4
+S3|AEN3004|Aerospace Materials|4
+S3|AEN3005|Aerospace Systems|4
+S3|-|HSM - I|3
+S4|AEN4001|High Speed Aerodynamics|4
+S4|AEN4002|Aerospace Structures|4
+S4|AEN4003|Gas Turbine Propulsion|4
+S4|AEN4004|Aircraft Stability And Control|4
+S4|AEN4005|Computational Fluid Dynamics|4
+S4|-|HSM - II|3
+S5|AEN5001|Automatic Flight Control|4
+S5|AEN5002|Aerospace Structural Analysis|4
+S5|AEN5003|Aerospace Propulsion|4
+S5|AEN5004|Flight Vehicle Design|4
+S5|AEP5101|Minor Project|4|P
+S6|AEN6001|Internship Part - I|6|P
+S6|AEN6002|Internship Part - II|2|P
+S6|AEN6003|Internship Part - III|4|P
+S6|-|Department Elective Course - V|4|E
+S6|-|Open Elective|4|E
+S6|AEP6001|Project Work|4|P
+S7|-|Department Elective Course - I|4|E
+S7|-|Department Elective Course - II|4|E
+S7|-|Open Elective - I|4|E
+S7|-|Open Elective - II|4|E
+S7|-|HSM - III / HSM - IV|3
+S7|AEP7001|Major Project - I|4|P
+S8|-|Department Elective Course - III|4|E
+S8|-|Department Elective Course - IV|4|E
+S8|-|Open Elective - III|4|E
+S8|-|HSM - III / HSM - IV|3
+S8|-|Proficiency|2|P
+S8|AEP8001|Major Project - II|4|P
+S8|AEP8002|Flight Lab Training|0|L
+URL|https://pec.ac.in/sites/default/files/2024-11/Mettalurgical&Materials_syllabus_23-24.pdf
+B|MME|Metallurgical and Materials Engineering
+S1|OR 2301|Orientation|1
+S1|OR 2302|Introduction To Discipline Engineering|1
+S1|MA 2301|Calculus|4
+S1|CH 2302|Applied Chemistry|4
+S1|GS 2302|Universal Human Values|1
+S1|ES 2302|Engineering Drawing With CAD Software|4
+S1|ES 2303|Skill Development Workshop|2
+S1|ES 2307|Introduction To Product Design|2
+S1|ES 2304|Introduction To Mechatronics|4
+S2|MA 2302|Linear Algebra, Differential Equations And Vector Calculus|4
+S2|PY 2303|Condensed Matter Physics|4
+S2|ES 2301|Introduction To Computer Programming|4
+S2|GS 2301|Introduction To Environmental Sciences|1
+S2|HS 2351|Communication Skills|3
+S2|ES 2306|Strength Of Materials|4
+S3|MMN 3001|Special Materials & Their Applications|4
+S3|MMN 3002|Physical Metallurgy|4
+S3|MMN 3003|Extractive Metallurgy Of Non-Ferrous Metals|4
+S3|MMN 3004|Metallurgical Thermodynamics And Kinetics|4
+S3|MMN 3005|Electric Vehicle Materials|4
+S4|-|HSM - II|3
+S4|MMN 4001|Mechanical Behaviour Of Materials|4
+S4|MMN 4002|Iron Making Technology|4
+S4|MMN 4003|Phase Transformations & Heat Treatment|4
+S4|MMN 4004|Corrosion And Its Control|4
+S4|MMN 4005|Metal Casting Technology|4
+S5|MMN 5001|Steel Making Technology|4
+S5|MMN 5002|Advanced Materials Processing|4
+S5|MMN 5003|Welding Technology|4
+S5|MMN 5004|Materials Characterization & Testing|4
+S5|MMP 5101|Minor Project|4|P
+S6|MMN 6001/6002/6003|Internship Training|12|P
+S6|-|Department Elective Course - V|4|E
+S6|-|Open Elective Course|4|E
+S6|-|Project Work|4|P
+S7|-|HSM - III / HSM - IV|3
+S7|-|Department Elective Course - I|4|E
+S7|-|Department Elective Course - II|4|E
+S7|-|Open Elective - I|4|E
+S7|-|Open Elective - II|4|E
+S7|MMP 7001|Major Project - I|4|P
+S8|-|HSM - IV / HSM - III|3
+S8|-|Department Elective Course - III|4|E
+S8|-|Department Elective Course - IV|4|E
+S8|-|Open Elective - III|4|E
+S8|MMO 1009|Proficiency|2|P
+S8|MMO 8001|Major Project - II|4|P

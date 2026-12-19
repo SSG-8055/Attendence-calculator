@@ -1,0 +1,14 @@
+COLLEGE|IIIT Delhi
+URL|https://iiitd.ac.in/sites/default/files/docs/education/2024/2024-May-BTech(CSE)-Regulations.pdf
+BATCH|B.Tech (CSE) Regulations, May 2024 (2019 batch onwards; first year only, later semesters are flexible/indicative)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|-|Introduction to Programming|4
+S1|-|Digital Circuits|4
+S1|-|Maths I|4
+S1|-|Prototyping Interactive Systems|4
+S1|-|Communication Skills|
+S2|-|Data Structures and Algorithms|4
+S2|-|Basic Electronics|4
+S2|-|Probability and Statistics|4
+S2|-|Computer Organization|4
+S2|-|SSH Elective|4|E

@@ -1,0 +1,427 @@
+COLLEGE|NIT Rourkela
+URL|https://www.nitrkl.ac.in/EC/Curriculum/?id=10
+BATCH|Current curriculum on NITR website (year not stated)
+B|ECE|Electronics and Communication Engineering
+S1|CH1400|Environment and Safety Engineering|3
+S1|CY1001|Electrochemistry and Conducting Polymers|3
+S1|EC1000|Basic Electronics Engineering|3
+S1|MA1003|Mathematics I|3
+S1|HS1300|Communicative English|2
+S1|CE1010|Computer Aided Drawing and Graphics|2|L
+S1|CY1170|Chemistry Laboratory|2
+S2|EE1000|Basic Electrical Engineering|3
+S2|MA1004|Mathematics II|3
+S2|ME1002|Basic Thermal Engineering|3
+S2|PH1004|Electromagnetic and Quantum Physics|3
+S2|LS1001|Biology|2
+S2|EA1270|Value Education and Ethics|1
+S2|CS1010|Programming for Problem Solving|2
+S2|ME1000|Workshop Practice|2
+S2|PH1070|Physics Laboratory|2
+S3|EC2003|Signals and Networks|3
+S3|EC2007|Analog Electronics|3
+S3|MA2001|Probability and Statistics|3
+S3|CS2011|Introduction to AI and ML|2
+S3|EC2703|Analog Electronics Laboratory|2
+S3|EC2707|Circuit Simulation Laboratory|2
+S3|EE2700|Basic Electrical Engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|EC2002|Digital Electronics|3
+S4|EC2302|Electrical and Electronic Measurements|3
+S4|EC2502|Electromagnetic Theory|3
+S4|EC2702|Digital Electronics and HDL Laboratory|2
+S4|EC2708|Microprocessors Laboratory|2
+S4|CS2672|AI and ML Laboratory|1
+S4|EC2710|System Modelling and Design Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|EC3501|Principles of Communication Systems|3
+S5|EC3601|Digital Signal Processing|3
+S5|EC3703|Communication Engineering Laboratory|2
+S5|EC3705|Digital Signal Processing Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|EC3502|Digital Communication|3
+S6|EC3702|Embedded Systems Design Laboratory|2
+S6|EC3704|Digital Communication Laboratory|2
+S6|EC3716|Microwave Engineering Laboratory|2
+S6|EC3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|EC4095|Capstone Project I|4|P
+S7|EC4555|Special Topics by Industry Experts|1
+S7|EC4901|Seminar and Technical Writing|1|P
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|EC4908|Comprehensive Viva Voce|2|P
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+URL|https://nitrkl.ac.in/CS/Curriculum/8
+BATCH|Current curriculum on NITR website (year not stated)
+B|CSE|Computer Science and Engineering
+S1|CH1400|Environment and Safety Engineering|3
+S1|CY1001|Electrochemistry and Conducting Polymers|3
+S1|EC1000|Basic Electronics Engineering|3
+S1|MA1003|Mathematics I|3
+S1|HS1300|Communicative English|2
+S1|CE1010|Computer Aided Drawing and Graphics|2
+S1|CY1170|Chemistry Laboratory|2
+S2|CE1100|Engineering Mechanics|3
+S2|EE1000|Basic Electrical Engineering|3
+S2|MA1004|Mathematics II|3
+S2|PH1004|Electromagnetic and Quantum Physics|3
+S2|LS1001|Biology|2
+S2|EA1270|Value Education and Ethics|1
+S2|CS1010|Programming for Problem Solving|2
+S2|ME1000|Workshop Practice|2
+S2|PH1070|Physics Laboratory|2
+S3|CS2001|Digital System Design|3
+S3|CS2013|Data Structures|3
+S3|MA2001|Probability and Statistics|3
+S3|CS2011|Introduction to AI and ML|2
+S3|CS2073|Digital System Design Laboratory|2
+S3|CS2075|Data Structures Laboratory|2
+S3|EC2700|Basic Electronics Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|CS2002|Computer Organization and Architecture|3
+S4|CS2006|Design and Analysis of Algorithms|3
+S4|CS2008|Database Engineering|3
+S4|CS2064|Database Design Laboratory|2
+S4|CS2066|Algorithm Design Laboratory|2
+S4|CS2074|Computer Organization Laboratory|2
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|CS3009|Operating Systems|3
+S5|CS3011|Formal Language and Automata Theory|3
+S5|CS3071|Operating Systems Laboratory|2
+S5|CS3065|IoT Prototyping Laboratory|1
+S5|-|Stream / Cluster Elective I||E
+S5|-|Stream / Cluster Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|CS3002|Computer Networks|3
+S6|CS3066|Machine Learning Laboratory|2
+S6|CS3068|Compiler Design Laboratory|2
+S6|CS3072|Data Comm and Computer Networks Laboratory|2
+S6|CS3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream / Cluster Elective III||E
+S6|-|Stream / Cluster Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|CS4095|Capstone Project I|4|P
+S7|CS4555|Special Topics by Industry Experts|1
+S7|CS4901|Seminar and Technical Writing|1|P
+S7|-|Stream / Cluster Laboratory Elective I||E
+S7|-|Stream / Cluster Laboratory Elective II||E
+S7|-|Stream / Cluster Laboratory Elective III||E
+S7|-|Stream / Cluster Elective V||E
+S7|-|Stream / Cluster Elective VI||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|CS4908|Comprehensive Viva Voce|2|P
+S8|-|Stream / Cluster Elective VII||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+URL|https://www.nitrkl.ac.in/EE/Curriculum/?id=12
+BATCH|Current curriculum on NITR website (year not stated)
+B|EE|Electrical Engineering
+S1|CH1400|Environment and Safety Engineering|3
+S1|CY1001|Electrochemistry and Conducting Polymers|3
+S1|EE1000|Basic Electrical Engineering|3
+S1|MA1003|Mathematics I|3
+S1|HS1300|Communicative English|2
+S1|CE1010|Computer Aided Drawing and Graphics|2
+S1|CY1170|Chemistry Laboratory|2
+S2|CE1100|Engineering Mechanics|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|MA1004|Mathematics II|3
+S2|PH1004|Electromagnetic and Quantum Physics|3
+S2|LS1001|Biology|2
+S2|EA1270|Value Education and Ethics|1
+S2|CS1010|Programming for Problem Solving|2
+S2|ME1000|Workshop Practice|2
+S2|PH1070|Physics Laboratory|2
+S3|EE2201|Electrical Machines|3
+S3|EE2407|Signals and Networks|3
+S3|MA2001|Probability and Statistics|3
+S3|CS2011|Introduction to AI and ML|2
+S3|EE2071|Electrical Network Simulation Laboratory|2
+S3|EE2271|Electrical Machines Laboratory|2
+S3|EE2700|Basic Electrical Engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|EE2202|Power Electronics|3
+S4|EE2304|Instrumentation and Sensors|3
+S4|EE2406|Electronic Circuits|3
+S4|EE2272|Power Electronics Laboratory|2
+S4|EE2472|Electronic Circuits Laboratory|2
+S4|CS2672|AI and ML Laboratory|1
+S4|EE2370|Sensors and Data Acquisition Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|EE3103|Power Generation, Transmission and Distribution|3
+S5|EE3301|Principles of Control Systems Engineering|3
+S5|EE3177|Power Systems Laboratory|2
+S5|EE3371|Control Systems Laboratory|2
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|EE3408|Embedded Systems|3
+S6|EE3174|Power Systems Simulation Laboratory|2
+S6|EE3272|Machine Drives Laboratory|2
+S6|EE3472|Embedded Systems Laboratory|2
+S6|EE3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|EE4095|Capstone Project I|4|P
+S7|EE4555|Special Topics by Industry Experts|1
+S7|EE4901|Seminar and Technical Writing|1|P
+S7|-|Stream Elective V||E
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|EE4908|Comprehensive Viva Voce|2|P
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+URL|https://www.nitrkl.ac.in/ME/Curriculum/?id=16
+BATCH|Current curriculum on NITR website (year not stated)
+B|ME|Mechanical Engineering
+S1|EE1000|Basic Electrical Engineering|3
+S1|MA1003|Mathematics I|3
+S1|PH1003|Waves and Optics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S2|CE1100|Engineering Mechanics|3
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1002|Chemistry of Materials for Energy Applications|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|MA2001|Probability and Statistics|3
+S3|ME2105|Mechanics of Solids|3
+S3|ME2303|Engineering Thermodynamics|3
+S3|CS2011|Introduction to AI and ML|2
+S3|ME2171|Machine Drawing and Solid Modelling|2
+S3|ME2271|Advanced Manufacturing Practice|2
+S3|EE2700|Basic Electrical Engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|ME2104|Kinematics of Machines|3
+S4|ME2202|Primary Production Processes|3
+S4|ME2302|Fluid Mechanics|3
+S4|ME2072|Mechanical Engineering Testing Laboratory|2
+S4|ME2074|Mechanical Engineering Foundation Laboratory|2
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|ME2076|Mechanical Engineering DIY Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|ME3101|Design of Machine Elements|3
+S5|ME3201|Metal Machining and Automation|3
+S5|ME3171|Machine Element Design Practice|2
+S5|ME3073|Mechanical Engineering Application Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|ME3304|Heat Transfer|3
+S6|ME3070|Mechanical Engineering Advanced Laboratory|2
+S6|ME3270|Production Engineering Project|2|P
+S6|ME3370|Computational Fluid Dynamics Laboratory|2
+S6|ME3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|ME4095|Capstone Project I|4|P
+S7|ME4555|Special Topics by Industry Experts|1
+S7|ME4901|Seminar and Technical Writing|1|P
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|ME4908|Comprehensive Viva Voce|2|P
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+URL|https://www.nitrkl.ac.in/CE/Curriculum/?id=3
+BATCH|Current curriculum on NITR website (year not stated)
+B|CE|Civil Engineering
+S1|CE1100|Engineering Mechanics|3
+S1|MA1003|Mathematics I|3
+S1|PH1003|Waves and Optics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1002|Chemistry of Materials for Energy Applications|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|EE1000|Basic Electrical Engineering|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|CE2001|Civil Engineering Materials and Construction|3
+S3|CE2005|Surveying|3
+S3|MA2005|Numerical Methods|3
+S3|CS2011|Introduction to AI and ML|2
+S3|CE2703|Surveying Field Work|2
+S3|CE2705|Structural Engineering Laboratory|2
+S3|EE2700|Basic Electrical Engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|CE2102|Mechanics of Soil|3
+S4|CE2302|Transportation Engineering|3
+S4|CE2402|Fluid Mechanics|3
+S4|CE2706|Geotechnical Engineering Laboratory|2
+S4|CE2710|Building Drawing Practice|2
+S4|CE2708|Highway Engineering Laboratory|1
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|CE3205|Structural Analysis|3
+S5|CE3501|Environmental Engineering|3
+S5|CE3717|Mechanics of Solids Laboratory|2
+S5|CE3715|Environmental Engineering Design Practice|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|CE3208|Reinforced Concrete Design|3
+S6|CE3706|Environmental Engineering Laboratory|2
+S6|CE3708|Fluid Mechanics and Hydraulic Machines Laboratory|2
+S6|CE3710|RC Structures Design Practice|2
+S6|CE3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|CE4095|Capstone Project I|4|P
+S7|CE4555|Special Topics by Industry Experts|1
+S7|CE4901|Seminar and Technical Writing|1|P
+S7|-|Stream Elective V||E
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|CE4908|Comprehensive Viva Voce|2|P
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+URL|https://www.nitrkl.ac.in/CH/Curriculum/?id=6
+BATCH|Current curriculum on NITR website (year not stated)
+B|CHE|Chemical Engineering
+S1|CE1100|Engineering Mechanics|3
+S1|MA1003|Mathematics I|3
+S1|PH1005|Statistical and Quantum Physics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1004|Analytical Chemistry and Biomolecules|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|EE1000|Basic Electrical Engineering|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|CH2113|Fluid Dynamics|3
+S3|CH2411|Chemical Engineering Thermodynamics|3
+S3|MA2005|Numerical Methods|3
+S3|CS2011|Introduction to AI and ML|2
+S3|CH2171|Fluid Dynamics Laboratory|2
+S3|CH2273|Processing and Handling of Materials Laboratory|2
+S3|EC2700|Basic Electronics Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|CH2110|Mass Transfer Operations|3
+S4|CH2114|Heat Transfer Operations|3
+S4|CH2210|Chemical Reaction Engineering|3
+S4|CH2174|Heat Transfer Operations Laboratory|2
+S4|CH2178|Mass Transfer Operations Laboratory|2
+S4|CH2472|Fuels and Combustion Laboratory|1
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|CH3115|Process Equipment Design|3
+S5|CH3313|Process Dynamics and Control|3
+S5|CH3275|Chemical Reaction Engineering Laboratory|2
+S5|CH3271|Chemical Process Technology Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|CH3314|Modeling, Simulation and Optimization of Chemical Processes|3
+S6|CH3372|Process Dynamics and Control Laboratory|2
+S6|CH3374|Computer Aided Design Laboratory|2
+S6|CH3470|Environmental Engineering Laboratory|2
+S6|CH3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|CH4095|Capstone Project I|4|P
+S7|CH4555|Special Topics by Industry Experts|1
+S7|CH4901|Seminar and Technical Writing|1|P
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|CH4908|Comprehensive Viva Voce|2|P
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E

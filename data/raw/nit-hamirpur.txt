@@ -1,0 +1,52 @@
+COLLEGE|NIT Hamirpur
+URL|https://nith.ac.in/uploads/topics/nep-ece-syllabus17217323301299.pdf
+BATCH|NEP curriculum (2024 document, second year onwards; batch year not stated); semesters 1-2 not listed in document
+B|ECE|B.Tech. Electronics and Communication Engineering
+S3|EC-211|Digital Electronics and Logic Design|3
+S3|EC-212|Analog Electronics|3
+S3|EC-213|Communication Theory|3
+S3|EC-214|VLSI Technology|3
+S3|EC-215|Network Analysis and Synthesis|2
+S3|MA-203|Engineering Mathematics-III|3
+S3|EC-216|Digital Electronics and Logic Design Lab|1
+S3|EC-217|Analog Electronics Lab|1
+S3|EC-218|Electronics Workshop|1|L
+S4|EC-221|Linear Integrated Circuits|3
+S4|EC-222|Analog Communication Systems|3
+S4|EC-223|Microprocessors and Microcontrollers|3
+S4|EC-224|Electromagnetic Field Theory|4
+S4|-|Discipline Elective-I|3
+S4|EC-225|Linear Integrated Circuits Lab|1
+S4|EC-226|Analog Communication Lab|1
+S4|EC-227|Microprocessors and Microcontrollers Lab|1
+S4|SA-201|LA/CA (Institute Elective)|1|E
+S5|-|Open Elective|3
+S5|EC-311|Microwave Devices and Systems|3
+S5|EC-312|Digital Communication and Systems|3
+S5|EC-313|Control Systems|3
+S5|EC-314|VLSI Design|3
+S5|-|Discipline Elective-II|3
+S5|EC-315|Digital Communication Lab|1
+S5|EC-316|VLSI Design Lab|1
+S6|EC-321|Digital Signal Processing|3
+S6|EC-322|Antenna and Wave Propagation|3
+S6|EC-323|Electronic Measurements and Instrumentation|2
+S6|-|Discipline Elective-III|3
+S6|-|Discipline Elective-IV|3
+S6|-|Stream Core-I|2
+S6|HS-321|Engineering Economics and Accountancy|2
+S6|EC-324|Digital Signal Processing Lab|1
+S6|EC-325|Antenna and Microwave Systems Lab|1
+S7|EC-411|Computer Architecture and Organization|3
+S7|EC-412|Wireless Communication|3
+S7|EC-413|Optical Fiber Communication|3
+S7|-|Discipline Elective-V|3
+S7|-|Stream Core-II|2
+S7|-|Stream Core-III|2
+S7|EC-414|Optical Fiber Communication Lab|1
+S7|EC-415|Communication Systems and Network Simulation Lab|1
+S7|EC-416|Industrial Training Evaluation|2|P
+S8|-|Stream Elective-I|3
+S8|-|Stream Elective-II|3
+S8|EC-498|General Proficiency|2
+S8|EC-499|UG Project|12|P

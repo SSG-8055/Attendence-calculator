@@ -1,0 +1,83 @@
+COLLEGE|VJTI Mumbai
+URL|https://vjti.ac.in/wp-content/uploads/2024/05/New-FY-BTech-CE-IT-Syllabus-Semester-I-II_Jan_16_2024.pdf
+BATCH|NEP R5 scheme: FY A.Y. 2023-24, SY 2024-25, TY 2025 (semesters 7-8 not found)
+B|CSE|Computer Engineering
+S1|R5CH1011T|Chemistry I|3|T
+S1|R5CH1011L|Chemistry I Laboratory|1|L
+S1|R5MA1003T|Mathematics - I|3|T
+S1|R5CO1026T|FRB 1: Probability & Statistics|2|T
+S1|R5SE1001T|Engineering Mechanics|2|T
+S1|R5SE1001L|Engineering Mechanics Laboratory|1|L
+S1|R5CO1001T|Programming For Problem Solving|2|T
+S1|R5CO1001L|Programming For Problem Solving Laboratory|1|L
+S1|R5CO1027T|FRB 2: Digital Logic Design|2|T
+S1|R5CO1028L|Department Specific Workshop|1.5|L
+S1|R5CO1029T|Indian Knowledge System|2|T
+S1|R5CO1030L|Co-Curricular Course|1.5|
+S2|R5PH1011T|Physics II|3|T
+S2|R5PH1011L|Physics II Laboratory|1|L
+S2|R5MA1014T|Mathematics - II|3|T
+S2|R5ME1001T|Engineering Graphics|2|T
+S2|R5ME1001L|Engineering Graphics Laboratory|1|L
+S2|R5CO1021T|Computer Organisation|3|T
+S2|R5CO1022T|Data Structures|3|T
+S2|R5CO1023L|Data Structures Laboratory|1|L
+S2|R5CO1024L|Web Development Engineering Workshop (Design Thinking And Idea Lab)|1.5|L
+S2|R5HS1001L|Ability Enhancement Course (Communication Skill)|2|L
+URL|https://vjti.ac.in/wp-content/uploads/2025/05/Formatted-1.5-01July-UG-Programme-Computer-Engg-sem_-III_IV_Draft_of_Syllabus_Final-copy-updated-15-5-25.pdf
+S3|R5MA2007T|Mathematics For Computer Engineers|3|T
+S3|R5CO2001T|Discrete Structure|4|T
+S3|R5CO2002T|Design & Analysis Of Algorithm|3|T
+S3|R5CO2003T|Operating System|3|T
+S3|-|Multi-Disciplinary Minor - I|2|E
+S3|R5CO2005L|Program Development Laboratory|1|L
+S3|R5CO2002L|Algorithm Laboratory|1|L
+S3|R5CO2003L|Operating System Lab|1|L
+S3|-|Modern Indian Languages|2|T
+S3|R5CO2004L|Open Source Technology Laboratory|1|L
+S3|R5HS2401O|Universal Human Values|2|T
+S4|R5CO2006T|Theory Of Computation|4|T
+S4|R5CO2007T|Artificial Intelligence|3|T
+S4|R5CO2008T|Database Management System|3|T
+S4|R5CO2009T|Software Engineering|3|T
+S4|-|Multi-Disciplinary Minor - II|2|E
+S4|R5CO2007L|Artificial Intelligence Lab|1|L
+S4|R5CO2008L|Database Management System Laboratory|1|L
+S4|R5CO2009L|Software Engineering Laboratory|1|L
+S4|R5CO2010L|Linux Administration Lab|1|L
+S4|R5CH2402O|Environmental Science|2|T
+S4|R5CO2601P|Community Engineering Project (Field Project)|2|P
+URL|https://vjti.ac.in/wp-content/uploads/2025/08/Final-Computer-Engineering_sem-V-VI.pdf
+S5|R5CO3001T|Compiler Construction|3|T
+S5|R5CO3002T|Machine Learning|3|T
+S5|R5CO3003T|Computer Network|3|T
+S5|R5CO3004T|Parallel Computing|3|T
+S5|R5CO3005T|Human Computer Interaction|2|T
+S5|-|Multi-Disciplinary Minor - III|3|E
+S5|-|Program Elective - I|3|E
+S5|-|Program Elective - I Laboratory|1|E
+S5|R5CO3001L|Parallel Programming Laboratory|1|L
+S5|R5CO3002L|Machine Learning Lab|1|L
+S5|R5CO3003L|Computer Network Laboratory|1|L
+S6|R5CO3006T|Cloud Computing|3|T
+S6|R5CO3007T|Cyber Security|3|T
+S6|R5CO3008T|Research Methodology|2|T
+S6|-|Open Elective - I|4|E
+S6|-|Financial Management|2|T
+S6|-|Multi-Disciplinary Minor - IV|3|E
+S6|-|Program Elective - II|3|E
+S6|R5CO3004L|DevOps|1|L
+S6|R5CO3005L|Cloud Computing Laboratory|1|L
+S6|R5CO3006L|Cyber Security Laboratory|1|L
+S6|-|Program Elective - II Laboratory|1|E
+POOL|R5CO3101T|Optimization Techniques
+POOL|R5CO3102T|Image Processing
+POOL|R5CO3103T|NoSQL Database
+POOL|R5CO3104T|Advanced Databases
+POOL|R5CO3105T|Geospatial Technologies
+POOL|R5CO3106T|Computer Graphics
+POOL|R5CO3107T|Wireless Networks
+POOL|R5CO3108T|Software Defined Network
+POOL|R5CO3109T|Management Information System
+POOL|R5CO3110T|Object Oriented Analysis And Design
+POOL|R5CO3111T|Blockchain Technology

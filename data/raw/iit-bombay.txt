@@ -1,0 +1,311 @@
+COLLEGE|IIT Bombay
+URL|https://www.cse.iitb.ac.in/infoczar/lib/exe/fetch.php?media=public%3Adugc%3Acurriculum_2023batch_cse_-_semester-wise_curriculum.pdf
+BATCH|2023 batch curriculum
+B|CSE|B.Tech. Computer Science and Engineering
+S1|CS 101|Computer Programming|6
+S1|CS 105|Discrete Structures|6
+S1|GC 101|Gender Sensitization Course|0
+S1|HSS/IDC/ENT|Introduction to HASMED|8
+S1|MA 105|Calculus|8
+S1|PH 117|Physics Lab|3
+S2|BB 101|Biology|6
+S2|CH 117|Chemistry Lab|3
+S2|CS 108|Software Systems Lab|6
+S2|MA 110|Linear Algebra and Differential Equations|8
+S2|MS 101|Makerspace|8
+S3|CS 228|Logic for Computer Science|6
+S3|CS 213|Data Structures and Algorithms|6
+S3|CS 293|Data Structures and Algorithms Lab|3
+S3|CS 230|Digital Logic Design and Computer Architecture|6
+S3|CS 231|Digital Logic and Computer Architecture Lab|3
+S3|CS 215|Data Analysis and Interpretation|6
+S3|EC 101|Economics|6
+S4|CS 219|Operating Systems|6
+S4|CS 236|Operating Systems Lab|3
+S4|CS 217|Artificial Intelligence and Machine Learning|6
+S4|CS 240|Artificial Intelligence and Machine Learning Lab|3
+S4|CS 218|Design and Analysis of Algorithms|6
+S4|DE 250|Design Thinking|6
+S4|HS 250 / ES 250|Environmental Studies (HS 250 / ES 250)|6
+S5|CS 348|Computer Networks|6
+S5|CS 378|Computer Networks Lab|3
+S5|CS 339|Abstractions and Paradigms for Programming|6
+S5|CS 355|Programming Paradigms Laboratory|3
+S5|CS 310|Automata Theory|6
+S5|-|HASMED Elective|6|E
+S5|-|Honors (Optional)|6|E
+S6|CS 320|Implementation of Programming Languages|6
+S6|CS 306|Implementation of Programming Languages Laboratory|3
+S6|CS 317|Database and Information Systems|6
+S6|CS 349|Database and Information Systems Lab|3
+S6|-|Department Elective|6|E
+S6|-|HASMED Elective|6|E
+S6|-|Honors (Optional)|6|E
+S7|CS 492|BTP / Equivalent|6|P
+S7|-|Flexible Elective 1|6|E
+S7|-|Flexible Elective 2|6|E
+S7|-|STEM Elective 1|6|E
+S7|-|STEM Elective 2|6|E
+S7|-|Department Elective|6|E
+S7|-|Honors (Optional)|6|E
+S8|CS 496|BTP / Equivalent|12|P
+S8|-|Flexible Elective 3|6|E
+S8|-|Flexible Elective 4|6|E
+S8|-|Flexible Elective 5|6|E
+S8|-|Department Elective|6|E
+S8|-|Honors (Optional)|6|E
+URL|https://www.ee.iitb.ac.in/programs/btech/curriculum/2023/
+BATCH|2023 batch curriculum
+B|EE|B.Tech. Electrical Engineering
+S1|CS101|Computer Programming|6
+S1|EE103|Introduction to Electrical Engineering|6
+S1|GC101|Gender Sensitization Course|0
+S1|HSS/IDC/ENT|Introduction to HASMED|8
+S1|MA105|Calculus|8
+S1|PH117|Physics Lab|3
+S2|CH117|Chemistry Lab|3
+S2|EE114|Power Engineering - I|6
+S2|MA110|Linear Algebra and Differential Equations|8
+S2|MS101|Makerspace|8
+S2|PH110|Introduction to Classical and Quantum Physics|8
+S3|EC101|Economics|6
+S3|EE204|Analog Circuits|6
+S3|EE224|Digital Systems|6
+S3|EE214|Digital Systems Lab|3
+S3|EE325|Probability and Random Processes|6
+S3|EE229|Signal Processing - I|6
+S3|EE240|Power Engineering Lab|3
+S4|DE250|Design Thinking|6
+S4|EE230|Analog Circuits Lab|3
+S4|EE309|Microprocessors|6
+S4|EE337|Microprocessors Lab|3
+S4|EE207|Electronic Devices|6
+S4|EE302|Control Systems|6
+S4|EE238|Power Engineering - II|6
+S5|EE353|Introduction to Data Science and Machine Learning|6
+S5|EE341|Communication Systems - I|6
+S5|EE301|EM Waves|6
+S5|-|HASMED Elective 1|6|E
+S5|EE340|Communications Lab|3
+S5|EE324|Control Systems Lab|3
+S5|EE236|Electronic Devices Lab|3
+S6|-|Department Elective 1|6|E
+S6|EE344|Electronics Design Lab|6
+S6|EE350|Technical Communication|6
+S6|-|HASMED Elective 2|6|E
+S6|-|Interdisciplinary STEM Elective 1|6|E
+S7|-|Department Elective 2|6|E
+S7|-|Flexible Elective 1|6|E
+S7|-|Interdisciplinary STEM Elective 2|6|E
+S7|-|Department Elective 3|6|E
+S7|-|BTP-I|6|P
+S7|HS250 & ES250|Environmental Studies (HS250 & ES250)|0
+S8|-|Flexible Elective 2|6|E
+S8|-|Flexible Elective 3|6|E
+S8|-|Flexible Elective 4|6|E
+S8|-|Flexible Elective 5|6|E
+S8|-|BTP-II or Department Elective 4 & 5|12|P
+URL|https://www.me.iitb.ac.in/sites/default/files/UG-Curriculum-Mechanical-2023Batch-Aug-2025.pdf
+BATCH|2023 batch curriculum (Aug 2025 version)
+B|ME|B.Tech. Mechanical Engineering
+S1|ME 103|Introduction to STEM (DIC-1, Mechanical Department Introductory Course-I)|6
+S1|MA 105|Calculus|8
+S1|CH 117|Chemistry Lab|3
+S1|BB 101|Biology|6
+S1|MS 101|Makerspace|8
+S1|GC 101|Gender Sensitization Course|0
+S2|ME 104|Engineering Mechanics (DIC-2)|6
+S2|MA 110|Linear Algebra and Differential Equations|8
+S2|PH 117|Physics Lab|3
+S2|CS 101|Computer Programming|6
+S2|HSS/IDC/ENT|Introduction to HASMED (HSS+IDC)|8
+S3|ME 209|Thermodynamics|6
+S3|EC 101|Economics|6
+S3|ME 223|Solid Mechanics and Strength of Materials|6
+S3|ME 221|Structural Materials|6
+S3|HS 250/ES 250|Environmental Studies|6
+S3|ME 218|Solid Mechanics Lab|3
+S4|DE 250|Design Thinking|6
+S4|ME 228|Applied Data Science and Machine Learning|6
+S4|ME 219|Fluid Mechanics|6
+S4|ME 230|Mechanical Processing of Materials|6
+S4|ME 444|Analysis and Design of Mechanical Systems|6
+S4|ME 213|Manufacturing Practice Lab|3
+S4|PH 111|Introduction to Classical Physics|4
+S5|ME 319|Control Systems|6
+S5|ME 346|Heat Transfer|6
+S5|ME 306|Applied Thermodynamics|6
+S5|ME 323|Thermal and Chemical Processing of Materials|6
+S5|-|HASMED Elective 1|6|E
+S5|ME 374|Manufacturing Process Lab|3
+S5|ME 224|Fluid Mechanics Lab|3
+S6|ME 312|Operations Modeling and Analysis|6
+S6|-|Departmental Elective 1|6|E
+S6|-|HASMED Elective 2|6|E
+S6|-|Flexible Elective 1|6|E
+S6|ME 372|Heat Transfer & Metrology Lab|3
+S6|ME 318|Machine Design Lab|3
+S6|ME 310|Microprocessor and Automatic Controls Lab|3
+S6|ME 441|Applied Thermodynamics Lab|3
+S7|-|Departmental Elective 2|6|E
+S7|-|Departmental Elective 3|6|E
+S7|-|STEM Elective 1|6|E
+S7|-|STEM Elective 2|6|E
+S7|-|Flexible Elective 2|6|E
+S7|-|Honors Elective (Optional)|6|E
+S8|-|Departmental Elective 4|6|E
+S8|-|Departmental Elective 5|6|E
+S8|-|Flexible Elective 3|6|E
+S8|-|Flexible Elective 4|6|E
+S8|-|Flexible Elective 5|6|E
+URL|http://www.che.iitb.ac.in/old/sites/default/files/basicpagefiles/UG%20Curriculum_2023%20_merged-1.pdf
+BATCH|2023 batch onwards curriculum
+B|CHE|B.Tech. Chemical Engineering
+S1|CH 111|Chemistry|8
+S1|CS 101|Computer Programming|6
+S1|GC 101|Gender Sensitization Course|0
+S1|HSS/IDC/ENT|Introduction to HASMED|8
+S1|MA 105|Calculus|8
+S1|PH 117|Physics Lab|3
+S2|CH 117|Chemistry Lab|3
+S2|CL 102|Material and Energy Balances|6
+S2|MA 110|Linear Algebra and Differential Equations|8
+S2|MS 101|Makerspace|8
+S2|PH 110|Introduction to Classical and Quantum Physics|8
+S3|CL 205|AI and Data Science|6
+S3|CL 207|Chemical Engineering Thermodynamics|6
+S3|CL 254|Process Fluid Mechanics|6
+S3|EC 101|Economics|6
+S3|BB 101|Biology|6
+S3|ES 250/HS 250|Environmental Studies: Science and Engineering|6
+S4|DE 250|Design Thinking|6
+S4|CL 208|Chemical Reaction Engineering|6
+S4|CL 210|Separation Processes|6
+S4|CL 242|Fundamentals of Heat and Mass Transfer|6
+S4|CL 232|Chemical Engineering Lab I|6
+S4|CL 238|Introduction to Numerical Analysis|6
+S5|CL 306|Chemical Processes|6
+S5|CL 327|Chemical Process Design I|6
+S5|CL 329|Process Control|6
+S5|CL 333|Chemical Engineering Lab II|6
+S5|-|HASMED Elective I|6|E
+S5|CL 249|Computational Methods Lab|3
+S6|CL 203|Introduction to Transport Phenomena|6
+S6|CL 331|Chemical Process Design II|6
+S6|CL 335|Chemical Engineering Lab III|6
+S6|-|HASMED Elective II|6|E
+S6|-|STEM Elective I|6|E
+S6|-|Department Elective I|6|E
+S7|-|Department Elective II|6|E
+S7|-|BTP I / Department Elective III|6|E
+S7|-|STEM Elective II|6|E
+S7|-|Flexible Elective I|6|E
+S7|-|Flexible Elective II|6|E
+S8|-|BTP II / Department Elective IV|6|E
+S8|-|Department Elective V|6|E
+S8|-|Flexible Elective III|6|E
+S8|-|Flexible Elective IV|6|E
+S8|-|Flexible Elective V|6|E
+URL|https://www.aero.iitb.ac.in/pdf/docs/Curriculum_AE_UGDD_2023Batch_20260619.pdf
+BATCH|2023 batch curriculum
+B|AE|B.Tech. Aerospace Engineering
+S1|AE 103|A Historical Perspective of Aerospace Engineering|6
+S1|CS 101|Computer Programming and Utilization|6
+S1|MA 105|Calculus|8
+S1|HSS/IDC/ENT|Introduction to HASMED|8
+S1|PH 117|Physics Lab|3
+S1|GC 101|Gender Sensitization|0
+S2|AE 152|Introduction to Aerospace Engineering|6
+S2|BB 101|Biology|6
+S2|MA 110|Linear Algebra and Differential Equations|8
+S2|MS 101|Makerspace|8
+S2|CH 117|Chemistry Lab|3
+S3|AE 223|Thermodynamics and Propulsion|6
+S3|AE 227|Solid Mechanics|6
+S3|AE 308|Control Theory|6
+S3|AE 229|Introduction to Aerodynamics and Propulsion Laboratory|3
+S3|AE 231|Introduction to Aerospace Structures and Control Laboratory|3
+S3|EC 101|Economics|6
+S3|ES 250/HS 250|Environmental Studies|3
+S4|AE 238|Aerospace Structural Mechanics|6
+S4|AE 244|Low Speed Aerodynamics|6
+S4|AE 248|AI and Data Science|6
+S4|AE 233|Control System Laboratory|3
+S4|AE 246|Aircraft Structures Laboratory|3
+S4|DE 250|Design Thinking|6
+S4|PH 111|Introduction to Classical Physics|4
+S5|AE 339|High Speed Aerodynamics|6
+S5|AE 341|Flight Mechanics of Aircrafts & Spacecrafts|6
+S5|AE 344|Aero Propulsion|6
+S5|AE 343|Aerodynamics Laboratory|3
+S5|AE 345|Aircraft Propulsion Laboratory|3
+S5|-|HASMED Elective I|6|E
+S5|-|Flexible Elective I|6|E
+S6|AE 332|Aircraft Design|6
+S6|-|Department Elective I|6|E
+S6|-|Department Elective II|6|E
+S6|-|HASMED Elective II|6|E
+S6|-|STEM Elective I|6|E
+S7|-|Department Elective III|6|E
+S7|-|Department Elective IV|6|E
+S7|-|STEM Elective II|6|E
+S7|-|Flexible Elective II|6|E
+S7|-|Flexible Elective III|6|E
+S8|-|Department Elective V|6|E
+S8|-|Department Elective VI|6|E
+S8|-|Flexible Elective IV|6|E
+S8|-|Flexible Elective V|6|E
+S8|-|Flexible Elective VI|6|E
+URL|https://www.ese.iitb.ac.in/sites/default/files/DESE_BTech_Curriculum_2023.pdf
+BATCH|2023 batch curriculum
+B|ENERGY|B.Tech. Energy Engineering (Dept. of Energy Science and Engineering)
+S1|CH 111|Chemistry|8
+S1|CH 117|Chemistry Lab|3
+S1|EN 110|Energy Engineering Fundamentals|6
+S1|GC 101|Gender Sensitization Course|0
+S1|MA 105|Calculus|8
+S1|MS 101|Makerspace|8
+S2|CS 101|Computer Programming|6
+S2|HSS/IDC/ENT|Introduction to HASMED|8
+S2|MA 110|Linear Algebra and Differential Equations|8
+S2|PH 110|Introduction to Classical and Quantum Physics|8
+S2|PH 117|Physics Lab|3
+S3|EN 215|AI and Data Science for Energy|6
+S3|EC 101|Economics|6
+S3|EN 203|Thermodynamics and Energy Conversion|6
+S3|EN 213|Electrical Networks and Machines|6
+S3|EN 204|Material Science for Energy Applications|6
+S3|ES 250 & HS 250|Environmental Studies (ES 250 & HS 250)|6
+S4|DE 250|Design Thinking|6
+S4|EN 220|Reactions for Energy|6
+S4|EN 313|Power Electronics|6
+S4|EN 222|Fluid Mechanics and Heat Transfer|6
+S4|EN 224|Electrical Networks and Machines Lab|3
+S4|EN 226|Energy Conversion Lab|3
+S4|-|Flexible Elective 1|6|E
+S5|-|HASMED Elective 1|6|E
+S5|EN 323|Renewable Energy Generation and Storage|6
+S5|EN 325|Dynamics and Control|6
+S5|EN 401|Energy Systems Modelling and Analysis|6
+S5|EN 327|Power Electronics and Instrumentation Lab|3
+S5|EN 309|Thermal and Fluid Engineering Lab|3
+S5|-|Honors 1 (Optional)|6|E
+S6|-|HASMED Elective 2|6|E
+S6|-|STEM Elective 1|6|E
+S6|EN 410|Energy Management|6
+S6|EN 304|Electrical Energy Systems|6
+S6|EN 316|Renewable Energy Lab|3
+S6|EN 318|Energy Systems Design Lab|3
+S6|-|Department Elective 1|6|E
+S6|-|Honors 2 (Optional)|6|E
+S7|-|Flexible Elective 2|6|E
+S7|-|Flexible Elective 3|6|E
+S7|-|Department Elective 2|6|E
+S7|-|Department Elective 3|6|E
+S7|-|BTP 1 / Department Elective 4|6|E
+S7|-|Honors 3 (Optional)|6|E
+S8|-|Flexible Elective 4|6|E
+S8|-|Flexible Elective 5|6|E
+S8|-|STEM Elective 2|6|E
+S8|-|BTP 2 / Department Electives 5 and 6|12|E
+S8|-|Honors 4 (Optional)|6|E

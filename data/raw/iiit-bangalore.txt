@@ -1,0 +1,97 @@
+COLLEGE|IIIT Bangalore
+URL|https://www.iiitb.ac.in/includefiles/userfiles/files/CSE%20Curriculum%20Documnet%202024-2028.pdf
+BATCH|2024-2028 batch curriculum
+B|CSE|B.Tech. Computer Science and Engineering
+S1|-|Mathematics 1 (Linear Algebra)|4
+S1|-|Programming 1A (C)|2
+S1|-|Programming 1B (Python)|2
+S1|-|Digital Design|4
+S1|-|Physical Education 1|0
+S1|-|English|2
+S1|-|Economics 1|2
+S1|-|Mathematics 2 (Probability & Statistics)|4
+S2|-|Mathematics 3 (Calculus and Differential Equations)|4
+S2|-|Computer Architecture|4
+S2|-|Data Structures and Algorithms|4
+S2|-|Data Structures and Algorithms Lab|2
+S2|-|Computer Networks|4
+S2|-|Economics 2|2
+S2|-|Physical Education 2|0
+S3|-|Programming 2A (C++)|2
+S3|-|Programming 2B (Java)|2
+S3|-|Physics (Theory)|3
+S3|-|Physics (Lab)|1|L
+S3|-|Mathematics 4 (Optimization)|4
+S3|-|Signals and Systems|4
+S3|-|Discrete Mathematics|4
+S4|-|Technical Communication|2
+S4|-|Operating Systems (Theory)|3
+S4|-|Operating Systems (Lab)|1|L
+S4|-|Design and Analysis of Algorithms|4
+S4|-|Database Systems (Theory)|3
+S4|-|Database Systems (Lab)|1|L
+S4|-|Social Sciences Core|4
+S4|-|Elective 1|4|E
+S5|-|Automata Theory and Computability|4
+S5|-|Software Engineering (Theory)|3
+S5|-|Software Engineering (Lab)|1|L
+S5|-|Elective 2|4|E
+S5|-|Elective 3|4|E
+S5|-|Elective 4|4|E
+S6|-|Elective 5|4|E
+S6|-|Elective 6|4|E
+S6|-|Elective 7|4|E
+S6|-|Elective 8|4|E
+S6|-|Elective 9|4|E
+S7|-|Elective 10|4|E
+S7|-|Elective 11|4|E
+S7|-|Elective 12|4|E
+S7|-|Elective 13|4|E
+S7|-|Elective 14|4|E
+S8|-|B.Tech. Project / Thesis / Internship|12|P
+URL|https://www.iiitb.ac.in/includefiles/userfiles/files/BTechECECurriculumDocument.pdf
+BATCH|B.Tech ECE curriculum document (batch not stated)
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|-|Mathematics 1|4
+S1|-|Programming IA (C)|2
+S1|-|Programming IB (Python)|2
+S1|-|Digital Design|4
+S1|-|Physical Education 1|0
+S1|-|English|2
+S1|-|Economics|4
+S2|-|Mathematics 2|4
+S2|-|Computer Architecture - Processor Design|2
+S2|-|Data Structures and Algorithms|4
+S2|-|Data Structures and Algorithms Lab|2
+S2|-|Computer Networks|4
+S2|-|Technical Communication|2
+S2|-|Physical Education 2|0
+S3|-|Mathematics 3|4
+S3|-|OOP IA (C++)|2
+S3|-|Microcontroller Programming|2
+S3|-|Physics for ECE (Theory)|4
+S3|-|Signals and Systems|4
+S3|-|Electronic Circuits and Network Analysis|2
+S3|-|Electronic Circuits Lab|2
+S3|-|Computer Architecture - Memory Design|2
+S4|-|Operating Systems (Theory & Lab)|2
+S4|-|Advanced Operating Systems (Theory & Lab)|2
+S4|-|Analog Circuits Theory & Lab|4
+S4|-|Signal Processing|4
+S4|-|Principles of Communication Systems (Theory & Lab)|4
+S4|-|Social Pathways to Information Technology|4
+S5|-|Control Theory|2
+S5|-|Advanced Communication Technologies (Theory & Lab)|4
+S5|-|Elective 1|4|E
+S5|-|Elective 2|4|E
+S5|-|Elective 3|4|E
+S6|-|Elective 4|4|E
+S6|-|Elective 5|4|E
+S6|-|Elective 6|4|E
+S6|-|Elective 7|4|E
+S6|-|Elective 8|4|E
+S7|-|Elective 9|4|E
+S7|-|Elective 10|4|E
+S7|-|Elective 11|4|E
+S7|-|Elective 12|4|E
+S8|-|B.Tech. Project / Thesis / Internship|16|P

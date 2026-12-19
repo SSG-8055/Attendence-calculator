@@ -1,0 +1,845 @@
+COLLEGE|NIT Tiruchirappalli
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech-EC-2023.pdf
+BATCH|2023 curriculum
+B|ECE|Electronics and Communication Engineering
+S1|ENIR11|Energy and Environmental Engineering|2
+S1|MAIR12|Linear Algebra and Calculus|3
+S1|PHIR11|Physics|3
+S1|PHIR12|Physics Lab|2
+S1|CSIR11|Introduction to Computer Programming (Theory & Lab)|3
+S1|MEIR11|Basics of Mechanical Engineering|2
+S1|PRIR11|Engineering Practice|2
+S1|CEIR11|Basics of Civil Engineering|2
+S2|HSIR11|English for Communication (Theory and Lab)|4
+S2|MAIR22|Complex Analysis and Differential Equations|3
+S2|CHIR11|Chemistry|3
+S2|CHIR12|Chemistry Lab|2
+S2|ECIR15|Introduction to Electronics and Communication Engineering|2
+S2|MEIR12|Engineering Graphics|3
+S2|ECPC13|Semiconductor Physics and Devices|4
+S3|MAIR33|Real Analysis and Probability Theory|4
+S3|ECPC10|Signals and Systems|4
+S3|ECPC11|Network Analysis and Synthesis|4
+S3|ECPC12|Electrodynamics and Electromagnetic Waves|4
+S3|ECPC14|Digital Circuits and Systems|3
+S3|ECLR10|Devices and Networks Laboratory|2
+S3|ECLR11|Digital Electronics Laboratory|2
+S3|-|Elective I (PE/OE)|3
+S4|HSIR13|Industrial Economics and Foreign Trade|3
+S4|ECPC15|Digital Signal Processing|4
+S4|ECPC16|Transmission Lines and Waveguides|3
+S4|ECPC17|Electronic Circuits|3
+S4|ECLR12|Electronic Circuits Laboratory|2
+S4|ECLR13|Microprocessor and Microcontroller Laboratory|2
+S4|-|Elective II (PE/OE)|3
+S4|-|Elective III (PE/OE)|3
+S5|ECPC18|Analog Communication|3
+S5|ECPC19|Digital Communication|3
+S5|ECPC20|Antennas and Propagation|3
+S5|ECPC21|Analog Integrated Circuits|3
+S5|ECLR14|Analog VLSI & Embedded System Design Laboratory|2
+S5|ECLR15|Digital Signal Processing Laboratory|2
+S5|-|Elective IV (PE/OE)|3
+S5|-|Elective V (PE/OE)|3
+S6|ECIR19|Industrial Lecture|1
+S6|ECPC22|Wireless Communication|3
+S6|ECPC23|VLSI Systems|3
+S6|ECPC24|RF and Microwave Engineering|3
+S6|ECLR16|Communication Engineering Laboratory|2
+S6|ECLR17|Microwave & Fiber Optic Laboratory|2
+S6|HSIR14|Professional Ethics|3
+S6|-|Elective VI (PE/OE)|3
+S6|-|Elective VII (PE/OE)|3
+S7|ECIR16|Summer Internship|2|P
+S7|-|Elective VIII (PE/OE)|3
+S7|-|Elective IX (PE/OE)|3
+S7|-|Elective X (PE/OE)|3
+S7|-|Elective XI (PE/OE)|3
+S8|ECIR18|Comprehensive Viva Voce|1|P
+S8|ECIR17|Project Work / Equivalent No. of Electives|6|P
+S8|-|Elective XII (PE/OE)|3
+S8|-|Elective XIII (PE/OE)|3
+S8|-|Elective XIV (PE/OE)|3
+POOL|ECPE10|Networks and Protocols
+POOL|ECPE11|Wireless Local Area Networks (WLAN)
+POOL|ECPE12|Microprocessors and Micro Controllers
+POOL|ECPE13|Computer Architecture and Organization
+POOL|ECPE14|Embedded Systems
+POOL|ECPE15|Operating Systems
+POOL|ECPE16|ARM System Architecture
+POOL|ECPE17|Statistical Theory of Communication
+POOL|ECPE18|Digital Signal Processors and Applications
+POOL|ECPE19|High Speed System Design
+POOL|ECPE20|Digital Speech Processing
+POOL|ECPE21|Digital Image Processing
+POOL|ECPE22|Pattern Recognition
+POOL|ECPE23|Display Systems
+POOL|ECPE24|Internet of Things
+POOL|ECPE26|Cognitive Radio
+POOL|ECPE27|Multimedia Communication Technology
+POOL|ECPE28|Communication Switching Systems
+POOL|ECPE29|Broadband Access Technologies
+POOL|ECPE31|Fiber Optic Communication
+POOL|ECPE32|Digital Signal Processing for Wireless Communication
+POOL|ECPE33|Microwave Integrated Circuit Design
+POOL|ECPE34|RF MEMS Circuit Design
+POOL|ECPE35|Satellite Communication
+POOL|ECPE36|Principles of Radar
+POOL|ECPE37|Low Power VLSI Circuits
+POOL|ECPE38|Adhoc Wireless Networks
+POOL|ECPE39|Wireless Sensor Networks
+POOL|ECPE40|Nano Electronics
+POOL|ECPE41|Electronic Design Automation Tools
+POOL|ECPE42|Electromagnetic Interference and Compatibility
+POOL|ECPE43|Computer Vision
+POOL|ECPE44|Natural Language Processing
+POOL|ECPE45|Optimization Methods in Machine Learning
+POOL|ECPE46|Hardware for Deep Learning
+POOL|ECPE47|Image and Video Processing
+POOL|ECPE48|Automated Test Engineering for Electronics
+POOL|ECPE49|Foundations of Artificial Intelligence
+POOL|ECPE50|Photonics and Integrated Circuits
+POOL|ECPE51|Microwave Circuits
+POOL|ECPE52|Introduction to Machine Learning
+POOL|ECPE53|Deep Learning
+POOL|ECPE54|Control Systems
+POOL|ECPE55|Advanced Topics in 5G/B5G Wireless Communication
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech-EE-2023-v2.pdf
+BATCH|2023 curriculum
+B|EE|Electrical and Electronics Engineering
+S1|ENIR11|Energy and Environmental Engineering|2
+S1|MAIR12|Linear Algebra and Calculus|3
+S1|PHIR11|Physics|3
+S1|PHIR12|Physics Lab|2
+S1|CSIR12|Introduction to Computer Programming|3
+S1|MEIR11|Basics of Mechanical Engineering|2
+S1|PRIR11|Engineering Practice|2
+S1|CEIR11|Basics of Civil Engineering|2
+S2|HSIR11|English for Communication (Theory and Lab)|4
+S2|MAIR22|Complex Analysis and Differential Equations|3
+S2|CHIR11|Chemistry|3
+S2|CHIR12|Chemistry Lab|2
+S2|EEIR15|Introduction to Electrical and Electronics Engineering|2
+S2|MEIR12|Engineering Graphics|3
+S2|EEPC10|Circuit Theory|4
+S3|MAIR32|Fourier Transforms and Numerical Techniques|4
+S3|EEPC11|Networks and Linear Systems|4
+S3|EEPC12|DC Machines and Transformers|4
+S3|EEPC13|Electron Devices|3
+S3|EEPC14|Digital Electronics|3
+S3|EELR10|Circuits and Digital Laboratory|2
+S3|EELR11|DC Machines and Transformers Laboratory|2
+S3|-|Elective I|3
+S4|HSIR13|Industrial Economics and Foreign Trade|3
+S4|EEPC15|AC Machines|4
+S4|EEPC16|Analog Electronic Circuits|4
+S4|EEPC17|Transmission and Distribution of Electrical Energy|4
+S4|EELR12|Electronics Circuits Laboratory|2
+S4|EELR13|Synchronous and Induction Machines Laboratory|2
+S4|-|Elective II|3
+S4|-|Elective III|3
+S5|EEPC18|Power System Analysis|4
+S5|EEPC19|Power Electronics|4
+S5|EEPC20|Control Systems|4
+S5|EEPC21|Linear Integrated Circuits|3
+S5|EELR14|Integrated Circuits Laboratory|2
+S5|EELR15|Power Electronics Laboratory|2
+S5|-|Elective IV|3
+S5|-|Elective V|3
+S6|EEIR19|Industrial Lecture|1
+S6|EEPC22|Microprocessors and Microcontrollers|3
+S6|EEPC23|Measurements and Instrumentation|3
+S6|EEPC24|Power System Protection and Switchgear|4
+S6|EELR16|Microcontroller Laboratory|2
+S6|EELR17|Power Systems Laboratory|2
+S6|HSIR14|Professional Ethics|3
+S6|-|Elective VI|3
+S6|-|Elective VII|3
+S7|EEIR16|Summer Internship|2|P
+S7|-|Elective VIII|3
+S7|-|Elective IX|3
+S7|-|Elective X|3
+S7|-|Elective XI|3
+S8|EEIR18|Comprehensive Viva Voce Examination|1|P
+S8|EEIR17|Project Work|6|P
+S8|-|Elective XII|3
+S8|-|Elective XIII|3
+S8|-|Elective XIV|3
+POOL|EEPE10|Power Generation Systems
+POOL|EEPE11|Electrical Safety
+POOL|EEPE12|Thermodynamics and Mechanics of Fluids
+POOL|EEPE13|Fuzzy Systems and Genetic Algorithms
+POOL|EEPE14|Industrial Automation
+POOL|EEPE15|High Voltage Engineering
+POOL|EEPE16|Computer Organization and Architecture
+POOL|EEPE17|Digital System Design and HDLS
+POOL|EEPE18|Digital Signal Processing
+POOL|EEPE19|Artificial Neural Networks
+POOL|EEPE20|Design of Electrical Apparatus
+POOL|EEPE21|Utilization of Electrical Energy
+POOL|EEPE22|Computer Networks
+POOL|EEPE23|Modern Control Systems
+POOL|EEPE24|Fundamentals of FACTS
+POOL|EEPE25|Special Electrical Machines
+POOL|EEPE26|Wind and Solar Electrical Systems
+POOL|EEPE27|Solid State Drives
+POOL|EEPE28|Embedded System Design
+POOL|EEPE29|Power System Economics and Control Techniques
+POOL|EEPE30|Digital Control Systems
+POOL|EEPE31|Operations Research
+POOL|EEPE32|Electric Vehicle Technology
+POOL|EEPE33|Design Thinking
+POOL|EEPE34|Machine Learning and Deep Learning
+POOL|EEPE35|Nano Electronics
+POOL|EEPE36|Communication Systems
+POOL|EEPE37|Data Structures and Algorithms
+POOL|EEPE38|Electric Power Quality
+POOL|EEPE39|VLSI Design
+POOL|EEPE40|Power System Restructuring
+POOL|EEPE41|Economic Evaluation of Power Projects
+POOL|EEPE42|Introduction to Switched Mode Power Supplies
+POOL|EEPE43|Optimal and Robust Control
+POOL|EEPE44|Robotics
+POOL|EEPE45|Battery Management Systems
+POOL|EEPE46|Power System Reliability
+POOL|EEOE10|Electrical Safety
+POOL|EEOE11|Fuzzy Systems and Genetic Algorithms
+POOL|EEOE12|Artificial Neural Networks
+POOL|EEOE13|Modern Control Systems
+POOL|EEOE14|Digital Control Systems
+POOL|EEOE15|Electric Vehicle Technology
+POOL|EEOE16|Basics of Electrical Circuits
+POOL|EEOE17|Electrical Machines
+POOL|EEOE18|Control Systems Engineering
+POOL|EEOE19|Analog and Digital Electronics
+POOL|EEOE20|Power Electronic Systems
+POOL|EEOE21|Power Systems Engineering
+POOL|EEOE22|Electric Power Utilization
+POOL|EEOE23|Renewable Power Generation Systems
+POOL|EEOE24|Design Thinking
+POOL|EEOE25|Optimal and Robust Control
+POOL|EEOE26|Robotics
+POOL|EEOE27|Battery Management Systems
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech.%20Chemical%20Engg%20Curriculam%20and%20Syllabus_(2023%20-2024%20).pdf
+BATCH|2023-2024 curriculum
+B|CHE|Chemical Engineering
+S1|HSIR11|English for Communication (Theory & Lab)|4
+S1|MAIR11|Matrices and Calculus|3
+S1|CHIR11|Chemistry|3
+S1|CLIR15|Introduction to Chemical Engineering|2
+S1|EEIR11|Basics of Electrical and Electronics Engineering|2
+S1|MEIR12|Engineering Graphics|3
+S1|CHIR12|Chemistry Laboratory|2
+S2|MAIR21|Complex Analysis and Differential Equations|3
+S2|PHIR11|Physics|3
+S2|CSIR11|Introduction to Computer Programming|3
+S2|CEIR11|Basics of Civil Engineering|2
+S2|ENIR11|Energy and Environmental Engineering|2
+S2|PRIR11|Engineering Practice|2
+S2|CLPC11|Process Calculation|4
+S2|PHIR12|Physics Laboratory|2
+S3|HSIR13|Industrial Economics and Foreign Trade|3
+S3|CLPC12|Heat Transfer|3
+S3|CLPC13|Momentum Transfer|3
+S3|CLPC14|Chemical Engineering Thermodynamics|4
+S3|CLPC15|Chemical Technology|3
+S3|-|Programme Elective 1|3
+S3|CLLR11|Momentum Transfer Lab|2
+S3|CLLR12|Heat Transfer Lab|2
+S4|MAIR41|Mathematics III|4
+S4|CLPC16|Particulate Science and Technology|3
+S4|CLPC17|Chemical Reaction Engineering|4
+S4|CLPC18|Mass Transfer I|3
+S4|-|Programme Elective 2|3
+S4|-|Programme Elective 3 / Open Elective 1|3
+S4|CLLR13|Particulate Science and Technology Lab|2
+S4|CLLR14|Chemical Reaction Engineering Lab|2
+S5|CLPC19|Transport Phenomena|3
+S5|CLPC20|Mass Transfer II|3
+S5|CLPC21|Chemical Process Equipment Design|4
+S5|CLPC22|Safety in Chemical Process Industries|3
+S5|HSIR14|Professional Ethics|3
+S5|-|Programme Elective 4 / Open Elective 2|3
+S5|CLLR15|Mass Transfer Lab|2
+S5|CLLR16|Technical Analysis and Thermodynamics Lab|2
+S6|CLPC23|Process Modelling and Simulation|3
+S6|CLPC24|Process Dynamics and Control|3
+S6|CLPC25|Project Engineering and Economics|3
+S6|-|Programme Elective 5|3
+S6|-|Programme Elective 6|3
+S6|-|Programme Elective 7 / Open Elective 3|3
+S6|CLIR16|Industrial Lecture|1
+S6|CLLR17|Process Dynamics and Control Lab|2
+S6|CLLR18|Process Modelling and Simulation Lab|2
+S7|-|Programme Elective 8 / Open Elective 4|3
+S7|-|Programme Elective 9 / Open Elective 5|3
+S7|-|Programme Elective 10 / Open Elective 6|3
+S7|-|Programme Elective 11|3
+S7|CLIR17|Summer Internship / Industrial Training / Academic Attachment|2|P
+S8|-|Programme Elective 12|3
+S8|-|Programme Elective 13|3
+S8|-|Programme Elective 14|3
+S8|CLIR18|Comprehensive Viva Voce|1|P
+S8|CLIR19|Project Work / 2 Electives|6|P
+POOL|CLPE11|Chemistry-iii
+POOL|CLPE12|Petroleum Refining and Petrochemicals
+POOL|CLPE13|Computer Applications in Chemical Engineering
+POOL|CLPE14|Polymer Science and Technology
+POOL|CLPE15|Material Science and Technology
+POOL|CLPE16|Water Treatment Technology
+POOL|CLPE17|Industrial Wastewater Treatment
+POOL|CLPE18|Solid Waste Management
+POOL|CLPE19|Air Pollution and Control Engineering
+POOL|CLPE20|Modern Separation Processes
+POOL|CLPE21|Electrochemical Reaction Engineering
+POOL|CLPE22|Fuel Cells and Batteries
+POOL|CLPE23|Heterogeneous Chemical Reaction Engineering
+POOL|CLPE24|Biochemical Engineering
+POOL|CLPE25|Biorefinery Engineering
+POOL|CLPE26|Industrial Process Biotechnology
+POOL|CLPE27|Process Intensification
+POOL|CLPE28|Food Processing Technology
+POOL|CLPE29|Pharmaceutical Technology
+POOL|CLPE30|Fluidization Engineering
+POOL|CLOE11|Environmental Engineering
+POOL|CLOE12|Energy Engineering
+POOL|CLOE13|Process Instrumentation
+POOL|CLOE14|Introduction to Data Analysis
+POOL|CLOE15|Process Optimization
+POOL|CLOE16|Design and Analysis of Experiments
+POOL|CLOE17|Soft Computing Techniques
+POOL|CLOE18|Nonlinear Controller Techniques
+POOL|CLOE19|Nano Technology
+POOL|CLOE20|Bioenergy
+POOL|CLOE21|Solar Energy
+POOL|CLOE22|Interfacial Engineering
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech._MME_2023-24_Curriculum%20and%20Syllabus.pdf
+BATCH|2023-24 curriculum
+B|MME|Metallurgical and Materials Engineering
+S1|HSIR11|English for Communication (Theory & Lab)|4
+S1|MAIR11|Matrices and Calculus|3
+S1|CHIR11|Chemistry|3
+S1|CHIR12|Chemistry Lab|2
+S1|MTIR15|Introduction to Metallurgical and Materials Engineering|2
+S1|EEIR11|Basics of Electrical and Electronics Engineering|2
+S1|MEIR12|Engineering Graphics|3
+S2|MAIR21|Complex Analysis and Differential Equations|3
+S2|PHIR11|Physics|3
+S2|PHIR12|Physics Lab|2
+S2|CSIR11|Introduction to Computer Programming|3
+S2|CEIR11|Basics of Civil Engineering|2
+S2|ENIR12|Energy and Environmental Engineering|2
+S2|PRIR11|Engineering Practice|2
+S2|MTPC11|Metallurgical Thermodynamics and Kinetics|4
+S3|MTPC12|Physical Metallurgy|4
+S3|MTPC13|Engineering Mechanics and Strength of Materials|3
+S3|MTPC14|Transport Phenomena|3
+S3|MTPC15|Mechanical Behaviour and Testing of Materials|3
+S3|MTPC16|Polymers, Composites and Ceramics|3
+S3|MTLR11|Process Metallurgy Laboratory|2
+S3|MTLR12|Polymers, Composites and Ceramics Laboratory|2
+S3|-|Programme Elective I|3
+S4|MAIR44|Partial Differential Equations and Numerical Methods|4
+S4|MTPC17|Iron Making and Steel Making|4
+S4|MTPC18|Phase Transformation and Heat Treatment|3
+S4|MTPC19|Material Characterization|3
+S4|MTLR13|Metallography and Heat Treatment Laboratory|2
+S4|MTLR14|Materials Testing and Inspection Laboratory|2
+S4|-|Elective II|3
+S4|-|Elective III|3
+S5|HSIR13|Industrial Economics and Foreign Trade|3
+S5|MTPC20|Metal Casting Technology|3
+S5|MTPC21|Materials Joining Technology|3
+S5|MTPC22|Metal Forming Technology|4
+S5|MTLR34|Foundry and Welding Laboratory|2
+S5|MTLR35|Metal Forming and Particulate Processing Laboratory|2
+S5|HSIR14|Professional Ethics|3
+S5|-|Elective IV|3
+S6|MTIR17|Industrial Lecture|1
+S6|MTPC23|Non-Ferrous Physical Metallurgy|3
+S6|MTPC24|Electrical, Electronic and Magnetic Materials|3
+S6|MTPC25|Corrosion and Surface Engineering|3
+S6|MTLR36|Non-Ferrous Metallography and Characterization Laboratory|2
+S6|MTLR37|Corrosion and Surface Engineering Laboratory|2
+S6|-|Elective V|3
+S6|-|Elective VI|3
+S6|-|Elective VII|3
+S7|MTIR16|Summer Internship|2|P
+S7|-|Elective VIII|3
+S7|-|Elective IX|3
+S7|-|Elective X|3
+S7|-|Elective XI|3
+S8|MTIR18|Comprehensive Viva Voce|1|P
+S8|MTIR19|Project Work|6|P
+S8|-|Elective XII|3
+S8|-|Elective XIII|3
+S8|-|Elective XIV|3
+POOL|MTPE11|Mineral Processing and Metallurgical Analysis
+POOL|MTPE12|Non-Ferrous Extractive Metallurgy
+POOL|MTPE13|Manufacturing Processes
+POOL|MTPE14|Non-Destructive Testing
+POOL|MTPE15|Welding Metallurgy
+POOL|MTPE16|Materials for Extreme Environments
+POOL|MTPE17|Thermodynamics of Solidification
+POOL|MTPE18|Design Aspects of Welding and Casting
+POOL|MTPE19|Alloy Development
+POOL|MTPE20|Ceramic Materials
+POOL|MTPE21|Ceramic Processing
+POOL|MTPE22|High Temperature Materials
+POOL|MTPE23|Emerging Materials
+POOL|MTPE24|Automotive Materials
+POOL|MTPE25|Metallurgical Failure Analysis
+POOL|MTPE26|Biomaterials
+POOL|MTPE27|Stainless Steels and Advanced Ferrous Alloys
+POOL|MTPE28|Special Steels and Cast Irons
+POOL|MTPE29|Economics of Metal Production Processes
+POOL|MTPE30|Special Casting Techniques
+POOL|MTPE31|Particulate Technology
+POOL|MTPE32|Special Topics in Metal Forming
+POOL|MTPE33|Additive Manufacturing
+POOL|MTPE34|Computational Materials Science
+POOL|MTPE35|Materials for New and Renewable Energy
+POOL|MTPE36|Fatigue, Creep and Fracture Mechanics
+POOL|MTPE37|Metallurgical Waste Management
+POOL|MTPE38|Instrumentation and Control Engineering
+POOL|MTPE39|Sustainable Materials
+POOL|MTPE40|Integrated Computational Materials Engineering
+POOL|MTPE41|Green Manufacturing
+POOL|MTOE11|Nanomaterials and Applications
+POOL|MTOE12|Mathematical Techniques in Materials Research
+POOL|MTOE13|Design and Selection of Materials
+POOL|MTOE14|New Product Development
+POOL|MTOE15|Introduction to Quality Management
+POOL|MTOE16|Surface Engineering
+POOL|MTOE17|Process Modelling and Applications
+POOL|MTOE18|Intellectual Property Rights
+POOL|MTOE19|Business and Entrepreneurship for Engineers
+POOL|MTOE20|History of Metals and Alloys
+POOL|MTOE21|Artificial Intelligence in Materials Engineering
+POOL|MTOE22|Materials in Indian Medicines
+POOL|MTOE23|Semiconductors Manufacturing
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech-CE-2019_v3.pdf
+BATCH|2019 curriculum (linked for 2023 batch on NITT curriculum page)
+B|CE|Civil Engineering
+S1|HSIR11|English for Communication (Theory & Lab)|4
+S1|MAIR11|Matrices and Calculus|3
+S1|CHIR11|Chemistry|3
+S1|CHIR12|Chemistry Lab|2
+S1|CEIR15|Introduction to Civil Engineering|2
+S1|EEIR11|Basics of Electrical and Electronics Engineering|2
+S1|MEIR11|Basics of Mechanical Engineering|2
+S1|MEIR12|Engineering Graphics|3
+S2|MAIR21|Complex Analysis and Differential Equations|3
+S2|PHIR11|Physics|3
+S2|PHIR12|Physics Lab|2
+S2|CSIR11|Introduction to Computer Programming (Theory & Lab)|3
+S2|ENIR11|Energy and Environmental Engineering|2
+S2|PRIR11|Engineering Practice|2
+S2|CEPC10|Engineering Mechanics|4
+S3|HSIR13|Industrial Economics and Foreign Trade|3
+S3|CEPC11|Mechanics of Solids|4
+S3|CEPC12|Hydraulics and Fluid Machinery|3
+S3|CEPC13|Concrete Technology|3
+S3|CEPC14|Surveying|3
+S3|CELR11|Strength of Materials and Concrete Laboratory|2
+S3|CELR12|Survey Laboratory|2
+S3|-|Programme Elective I|3
+S4|MAIR4*|Probability and Numerical Techniques|4
+S4|CEPC15|Analysis of Indeterminate Structures|4
+S4|CEPC16|Geotechnical Engineering I|3
+S4|CEPC17|Environmental Engineering I|3
+S4|CELR13|Fluid Mechanics Laboratory|2
+S4|CELR14|Building Planning and Drawing|2|L
+S4|-|Programme Elective II|3
+S4|-|Programme Elective III|3
+S5|CEPC18|Environmental Engineering II|3
+S5|CEPC19|Geotechnical Engineering II|3
+S5|CEPC20|Highway and Pavement Engineering|3
+S5|CEPC21|Basic Reinforced Concrete Design|3
+S5|CELR15|Geotechnical Engineering Laboratory|2
+S5|CELR16|Environmental Engineering Laboratory|2
+S5|HSIR14|Professional Ethics|3
+S5|-|Programme Elective IV|3
+S6|CEIR17|Industrial Lecture|1
+S6|CEPC22|Hydrology and Irrigation Engineering|4
+S6|CEPC23|Railway, Airport and Harbour Engineering|3
+S6|CEPC24|Basic Steel Structural Elements|3
+S6|CELR17|Transportation Engineering Laboratory|2
+S6|CELR18|Computational Laboratory|2
+S6|-|Programme Elective V|3
+S6|-|Programme Elective VI|3
+S6|-|Programme Elective VII|3
+S7|CEIR16|Internship / Industrial Training / Academic Attachment|2|P
+S7|-|Programme Elective VIII|3
+S7|-|Programme Elective IX|3
+S7|-|Programme Elective X|3
+S7|-|Programme Elective XI|3
+S8|CEIR18|Comprehensive Viva|1|P
+S8|CEIR19|Project Work|6|P
+S8|-|Programme Elective XII|3
+S8|-|Programme Elective XIII|3
+S8|-|Programme Elective XIV|3
+POOL|CEPE10|Construction Techniques and Equipments
+POOL|CEPE11|Elementary Structural Dynamics
+POOL|CEPE12|Maintenance and Rehabilitation of Structures
+POOL|CEPE13|Construction Management
+POOL|CEPE14|Advanced Structural Analysis
+POOL|CEPE15|Prestressed Concrete Structures
+POOL|CEPE16|Advanced Reinforced Concrete Design
+POOL|CEPE17|Advanced Steel Structural Elements
+POOL|CEPE18|Structural System Analysis
+POOL|CEPE19|Traffic Engineering and Safety
+POOL|CEPE20|Pavement Analysis and Design
+POOL|CEPE21|Transportation Planning
+POOL|CEPE22|Air Pollution Management
+POOL|CEPE23|Industrial Wastewater Treatment
+POOL|CEPE24|Environmental Management and Impact Assessment
+POOL|CEPE25|Solid Waste Management Techniques
+POOL|CEPE26|Models for Air and Water Quality
+POOL|CEPE27|Advanced Foundation Engineering
+POOL|CEPE28|Geotechnical Earthquake Engineering
+POOL|CEPE29|Reinforced Earth and Geotextiles
+POOL|CEPE30|Earth and Earth Retaining Structures
+POOL|CEPE31|Marine Foundation Engineering
+POOL|CEPE32|Geodetic Surveying
+POOL|CEPE33|Advanced Surveying Techniques
+POOL|CEPE34|Groundwater Hydrology
+POOL|CEPE35|Applied Hydraulics Engineering
+POOL|CEPE36|Design of Hydraulic Structures
+POOL|CEPE37|Simulation Modelling for Water Resources Engineering
+POOL|CEPE38|Design of Offshore and Coastal Structures
+POOL|CEPE39|Coastal Engineering
+POOL|CEPE40|Disaster Modelling and Management
+POOL|CEPE41|Prefabricated Structures
+POOL|CEPE42|Heritage Structures
+POOL|CEPE43|Earthquake Resistant Structures
+POOL|CEPE44|Steel Concrete Composite Structures
+POOL|CEPE45|Steel Structural Systems
+POOL|CEPE46|Basic Bridge Engineering
+POOL|CEOE10|Remote Sensing and GIS
+POOL|CEOE11|Ocean Energy
+POOL|CEOE12|Earthquake Engineering
+POOL|CEOE13|Urban and Regional Planning
+POOL|CEOE14|Experimental Stress Analysis
+POOL|CEOE15|Health Monitoring of Structures
+POOL|CEOE16|Forensic Engineering
+POOL|CEOE17|Sustainable Infrastructure
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech-ME-2019.pdf
+BATCH|2019 curriculum (linked for 2023 batch on NITT curriculum page)
+B|ME|Mechanical Engineering
+S1|MAIR11|Matrices and Calculus|3
+S1|HSIR11|English for Communication (Theory & Lab)|4
+S1|CHIR11|Chemistry|3
+S1|CHIR12|Chemistry Lab|2
+S1|EEIR11|Basics of Electrical and Electronics Engineering|2
+S1|MEIR12|Engineering Graphics|3
+S1|MEIR15|Introduction to Mechanical Engineering|2
+S2|MAIR21|Complex Analysis and Differential Equations|3
+S2|PHIR11|Physics|3
+S2|PHIR12|Physics Lab|2
+S2|CSIR11|Introduction to Computer Programming|3
+S2|CEIR11|Basics of Civil Engineering|2
+S2|ENIR11|Energy and Environmental Engineering|2
+S2|PRIR11|Engineering Practice|2
+S2|MEPC10|Engineering Mechanics|3
+S3|HSIR13|Industrial Economics and Foreign Trade|3
+S3|MEPC11|Engineering Thermodynamics|3
+S3|MEPC12|Strength of Materials|3
+S3|MEPC13|Applied Electrical and Electronics Engineering|4
+S3|MEPC14|Fluid Mechanics and Machines|4
+S3|MELR11|Strength of Materials and Fluid Mechanics & Machines Laboratory|2
+S3|MELR12|Computer Aided Machine Drawing|2|L
+S3|-|Elective I|3
+S4|MAIR43|Fourier Transforms and Numerical Techniques|4
+S4|MEPC15|Mechanics of Machines I|3
+S4|MEPC16|Manufacturing Technology|3
+S4|MEPC17|Thermal Engineering|4
+S4|MELR13|Thermal Engineering Laboratory|2
+S4|MELR14|Manufacturing Technology Laboratory|2
+S4|-|Elective II|3
+S4|-|Elective III|3
+S5|HSIR14|Professional Ethics|3
+S5|MEPC18|Engineering Materials|4
+S5|MEPC19|Heat and Mass Transfer|3
+S5|MEPC20|Mechanics of Machines II|3
+S5|MEPC21|Metrology and Measurements|3
+S5|MELR15|Heat Transfer and Refrigeration & Air-Conditioning Laboratory|2
+S5|MELR16|Metrology and Measurements Laboratory|2
+S5|-|Elective IV|3
+S6|MEIR19|Industrial Lecture|1
+S6|MEPC22|Automobile Engineering|3
+S6|MEPC23|Energy Conversion Systems|3
+S6|MEPC24|Design of Machine Elements|4
+S6|MELR17|Dynamics Laboratory|2
+S6|MELR18|Automobile Engineering Laboratory|2
+S6|-|Elective V|3
+S6|-|Elective VI|3
+S6|-|Elective VII|3
+S7|MEIR16|Summer Internship|2|P
+S7|-|Elective VIII|3
+S7|-|Elective IX|3
+S7|-|Elective X|3
+S7|-|Elective XI|3
+S8|MEIR18|Comprehensive Viva Voce|1|P
+S8|-|Elective XII|3
+S8|-|Elective XIII|3
+S8|-|Elective XIV|3
+S8|MEIR17|Project Work|6|P
+POOL|MEPE10|Compressible Flow and Jet Propulsion
+POOL|MEPE11|Computational Fluid Dynamics
+POOL|MEPE12|Advanced IC Engines
+POOL|MEPE13|Combustion Engineering
+POOL|MEPE14|Biofuels
+POOL|MEPE15|Refrigeration and Air Conditioning
+POOL|MEPE16|Fundamentals of HVAC Systems
+POOL|MEPE17|Cryogenic Engineering
+POOL|MEPE18|Nano Technology
+POOL|MEPE19|Vehicle Dynamics
+POOL|MEPE21|Dynamics of Machinery
+POOL|MEPE22|MEMS Devices – Design and Fabrication
+POOL|MEPE24|Oil Hydraulics and Pneumatics
+POOL|MEPE25|Industrial Robotics
+POOL|MEPE26|Mechatronics
+POOL|MEPE27|Industrial Tribology
+POOL|MEPE29|Renewable Energy Sources
+POOL|MEPE30|Continuum Mechanics
+POOL|MEPE31|Mathematical Methods for Mechanical Engineers
+POOL|MEPE32|Two Phase Flow and Heat Transfer
+POOL|MEPE33|Theory of Sprays
+POOL|MEPE34|Additive Manufacturing
+POOL|MEPE35|Computer Aided Design and Drafting
+POOL|MEPE36|Power Plant Engineering
+POOL|MEPE37|Radiative Heat Transfer
+POOL|MEPE38|Quality Control
+POOL|MEPE39|Industrial Safety Engineering
+POOL|MEPE40|Operations Research
+POOL|MEPE41|Mechanical Vibrations
+POOL|MEPE42|Introduction to Fracture Mechanics
+POOL|MEPE43|Theory of Elasticity
+POOL|MEPE44|Industrial Noise and Vibration Control
+POOL|MEOE11|Finite Element Method
+POOL|MEOE12|Composite Materials
+POOL|MEOE15|Optimization in Engineering Design
+POOL|MEOE17|Energy Conservation and Management
+POOL|MEOE18|Energy Storage Technology
+POOL|MEOE20|Low Temperature Technology
+POOL|MEOE21|Waste to Energy Conversion Techniques
+POOL|MEOE22|Non-Destructive Testing
+POOL|MEOE23|Pollution and Control
+POOL|MEOE24|Welding Technology
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech-ICE-2020.pdf
+BATCH|2020 curriculum (linked for 2023 batch on NITT curriculum page)
+B|IN|Instrumentation and Control Engineering
+S1|ENIR11|Energy and Environmental Engineering|2
+S1|MAIR12|Linear Algebra and Calculus|3
+S1|PHIR11|Physics|3
+S1|PHIR12|Physics Lab|2
+S1|CSIR12|Introduction to Computer Programming (Theory & Lab)|3
+S1|MEIR11|Basics of Mechanical Engineering|2
+S1|PRIR11|Engineering Practice|2
+S1|CEIR11|Basics of Civil Engineering|2
+S2|HSIR11|English for Communication (Theory and Lab)|4
+S2|MAIR22|Complex Analysis and Differential Equations|3
+S2|CHIR11|Chemistry|3
+S2|CHIR12|Chemistry Lab|2
+S2|ICIR11|Introduction to Instrumentation and Control Systems Engineering|2
+S2|MEIR12|Engineering Graphics|3
+S2|ICPC11|Thermodynamics and Fluid Mechanics|4
+S3|MAIR34|Probability and Distribution Theory|4
+S3|ICPC12|Circuit Theory|4
+S3|ICPC13|Sensors and Transducers|3
+S3|ICPC14|Digital Electronics|3
+S3|ICPC15|Signals and Systems|3
+S3|ICLR10|Thermodynamics and Fluid Mechanics Laboratory|2
+S3|ICLR11|Circuits and Digital Laboratory|2
+S3|-|Elective I|3
+S4|HSIR13|Industrial Economics and Foreign Trade|3
+S4|ICPC16|Control Systems I|4
+S4|ICPC17|Analog Signal Processing|3
+S4|ICPC18|Microprocessors and Microcontrollers|3
+S4|ICLR12|Sensors and Transducers Laboratory|2
+S4|ICLR13|Analog Signal Processing Laboratory|2
+S4|-|Elective II|3
+S5|ICPC19|Control Systems II|4
+S5|ICPC20|Industrial Instrumentation|3
+S5|ICPC21|Electrical and Electronic Measurements|3
+S5|ICPC22|Process Control|3
+S5|ICLR14|Control Engineering Laboratory|2
+S5|ICLR15|Microprocessors and Microcontrollers Laboratory|2
+S5|-|Elective IV|3
+S5|-|Elective V|3
+S6|ICIR19|Industrial Lecture|1
+S6|ICPC23|Biomedical Instrumentation|3
+S6|ICPC24|Analytical Instrumentation|3
+S6|ICPC25|Logic and Distributed Control Systems|3
+S6|ICLR16|Instrumentation Laboratory|2
+S6|ICLR17|Industrial Automation and Process Control Laboratory|2
+S6|HSIR14|Professional Ethics|3
+S6|-|Elective VI|3
+S6|-|Elective VII|3
+S7|ICIR16|Summer Internship|2|P
+S7|-|Elective VIII|3
+S7|-|Elective IX|3
+S7|-|Elective X|3
+S7|-|Elective XI|3
+S8|ICIR18|Comprehensive Viva Voce|1|P
+S8|ICIR17|Project Work / Equivalent No. of Electives|6|P
+S8|-|Elective XII|3
+S8|-|Elective XIII|3
+S8|-|Elective XIV|3
+POOL|ICPE10|Instrumentation Practices in Industries
+POOL|ICPE11|Optical Instrumentation
+POOL|ICPE12|Measurement Data Analysis
+POOL|ICPE13|Micro Electro Mechanical Systems
+POOL|ICPE14|Automotive Instrumentation and Control
+POOL|ICPE15|Instrumentation and Control for Power Plant
+POOL|ICPE16|Instrumentation and Control for Petrochemical Industries
+POOL|ICPE17|Instrumentation and Control for Paper Industries
+POOL|ICPE18|Instrumentation for Agricultural and Food Processing Industries
+POOL|ICPE19|Piping and Instrumentation Diagrams
+POOL|ICPE20|Assistive Devices
+POOL|ICPE21|Medical Diagnostic and Therapeutic Instrumentation
+POOL|ICPE22|Product Design and Development (Theory and Practice)
+POOL|ICPE23|Digital Control Systems
+POOL|ICPE24|Building Automation
+POOL|ICPE25|Nonlinear Control
+POOL|ICPE26|System Identification
+POOL|ICPE27|Fault Detection and Diagnosis
+POOL|ICPE28|Computational Techniques in Control Engineering
+POOL|ICPE29|Process Modeling and Optimization
+POOL|ICPE30|Control System Components
+POOL|ICPE31|Network Control Systems
+POOL|ICPE32|Robotics
+POOL|ICPE33|Power Electronics
+POOL|ICPE34|Digital Signal Processing
+POOL|ICPE35|Industrial Electric Drives
+POOL|ICPE36|Real-Time Embedded Systems
+POOL|ICPE37|Smart and Wireless Instrumentation
+POOL|ICPE38|Principles of Communication Systems
+POOL|ICPE39|Multi Sensor Data Fusion
+POOL|ICPE40|Digital Image Processing
+POOL|ICPE41|Biomedical Signal Processing
+POOL|ICPE42|Medical Imaging Systems
+POOL|ICPE43|Energy Harvesting Techniques
+POOL|ICPE44|Smart Materials and Systems
+POOL|ICPE45|Hydraulics and Pneumatics
+POOL|ICPE46|Engineering Mechanics
+POOL|ICPE47|Internet of Things System Design
+POOL|ICPE48|Software Design Tools for Sensing and Control
+POOL|ICPE49|Neural Networks and Fuzzy Logic
+POOL|ICPE50|Industrial Data Communication
+POOL|ICPE51|Numerical Methods
+POOL|ICPE52|Electron Devices and Circuits
+POOL|ICPE53|Data Structures and Algorithms
+POOL|ICPE54|Nuclear Instrumentation
+POOL|ICPE55|Condition Monitoring
+POOL|ICPE56|Safety Instrumented System
+POOL|ICPE57|Cyber Security for Industrial Automation
+POOL|ICOE10|Bio Medical Instrumentation
+POOL|ICOE13|Measurement and Control
+POOL|ICOE14|Industrial Measurements
+POOL|ICOE15|Virtual Instrument Design
+POOL|ICOE18|Control Systems
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech-PR-2020.pdf
+BATCH|2019-20 curriculum (linked for 2023 batch on NITT curriculum page)
+B|PIE|Production Engineering
+S1|HSIR11|English for Communication (Theory & Lab)|4
+S1|MAIR11|Matrices and Calculus|3
+S1|CHIR11|Chemistry|3
+S1|CHIR12|Chemistry Lab|2
+S1|PRIR15|Introduction to Production Engineering|2
+S1|EEIR11|Basics of Electrical and Electronics Engineering|2
+S1|MEIR12|Engineering Graphics|3
+S2|MAIR21|Complex Analysis and Differential Equations|3
+S2|PHIR11|Physics|3
+S2|PHIR12|Physics Lab|2
+S2|CSIR11|Introduction to Computer Programming|3
+S2|CEIR11|Basics of Civil Engineering|2
+S2|ENIR11|Energy and Environmental Engineering|2
+S2|PRIR11|Engineering Practice|2
+S2|PRPC10|Applied Mechanics|4
+S3|HSIRYY|Industrial Economics and Foreign Trade|3
+S3|PRPC11|Casting and Welding Technology|4
+S3|PRPC12|Metallurgy and Materials Engineering|3
+S3|PRPC13|Fluids and Thermal Engineering|4
+S3|PRPC14|Forming and Machining Technology|4
+S3|PRLR10|Manufacturing Processes Lab|2
+S3|PRLR11|Weldability and Formability Lab|2
+S3|-|Elective I|3
+S4|MAIRYY|Probability and Statistics|4
+S4|PRPC15|Kinematics and Dynamics of Machines|4
+S4|PRPC16|Metrology, Quality and Safety|3
+S4|PRPC17|Computer Numerical Control (CNC) Systems|3
+S4|PRLR12|Metrology and Computer Numerical Control Machines Lab|2
+S4|PRLR13|Machine Drawing (CAD) and Cost Estimation|2|L
+S4|-|Elective II|3
+S4|-|Elective III|3
+S5|PRPC18|Industrial Automation and Mechatronics|3
+S5|PRPC19|Design of Machine Elements|4
+S5|PRPC20|Manufacturing System Simulation|3
+S5|PRPC21|Manufacturing Tooling and Automated Inspection|4
+S5|PRLR14|Manufacturing System Simulation Lab|2
+S5|PRLR15|Mechatronics and Industrial Automation Lab|2
+S5|HSIRYY|Professional Ethics|3
+S5|-|Elective IV|3
+S6|XXIR17|Industrial Lecture|1
+S6|PRPC22|Operations Research|4
+S6|PRPC23|Analysis of Production Systems|3
+S6|PRPC24|Computer Aided Design and Rapid Prototyping|3
+S6|PRLR16|Advanced Manufacturing Lab|2
+S6|PRLR17|Industrial Engineering Lab|2
+S6|-|Elective V|3
+S6|-|Elective VI|3
+S6|-|Elective VII|3
+S7|XXIR16|Summer Internship|2|P
+S7|-|Elective VIII|3
+S7|-|Elective IX|3
+S7|-|Elective X|3
+S7|-|Elective XI|3
+S8|XXIR18|Comprehensive Viva Voce|1|P
+S8|XXIR19|Project Work|6|P
+S8|-|Elective XII|3
+S8|-|Elective XIII|3
+S8|-|Elective XIV|3
+POOL|PRPE10|Rapid Product Development
+POOL|PRPE11|Product Development Strategies
+POOL|PRPE12|Design for Manufacture and Assembly
+POOL|PRPE13|Finite Element Methods for Engineers
+POOL|PRPE14|Concepts of Engineering Design
+POOL|PRPE15|Engineering Optimization
+POOL|PRPE16|Computational Fluid Dynamics
+POOL|PRPE17|Experimental Stress Analysis
+POOL|PRPE18|Supply Chain Management
+POOL|PRPE19|Plant Engineering
+POOL|PRPE20|Design and Analysis of Experiments
+POOL|PRPE21|Lean Manufacturing
+POOL|PRPE22|Material Handling and Storage
+POOL|PRPE23|Sustainable Manufacturing
+POOL|PRPE24|Industry 4.0
+POOL|PRPE25|Integrated Materials Management
+POOL|PRPE26|Agile Manufacturing
+POOL|PRPE27|Industrial Robotics
+POOL|PRPE28|Unconventional Machining Processes
+POOL|PRPE29|Precision Engineering
+POOL|PRPE30|Manufacturing of Composite Materials
+POOL|PRPE31|Machine Tool Technology
+POOL|PRPE32|Non Destructive Testing
+POOL|PRPE33|Surface Engineering
+POOL|PRPE34|Processing of Polymeric Composites
+POOL|PRPE35|Introduction to Friction Composites
+POOL|PRPE36|Work Design and Facilities Planning
+POOL|PRPE37|Reliability and Maintenance Engineering
+POOL|PRPE38|Vibration and Noise Engineering
+POOL|PRPE39|Data Analytics
+POOL|PRPE40|Numerical Methods for Engineers
+POOL|PRPE41|Product and Service Life Cycle Management
+POOL|PROE10|Operations Management
+POOL|PROE11|Project Management
+POOL|PROE12|Value Engineering
+POOL|PROE13|Artificial Intelligence and Expert Systems
+POOL|PROE14|Processing and Manufacturing of Semiconductors
+POOL|PROE16|Laser Materials Processing
+POOL|PROE17|Digital Manufacturing for Industry 4.0
+POOL|PROE18|Micro and Nano Manufacturing Processes
+POOL|PROE20|Green Material Joining and Forming
+POOL|PROE21|Automobile Component Manufacturing Processes

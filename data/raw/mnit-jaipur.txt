@@ -1,0 +1,565 @@
+COLLEGE|MNIT Jaipur
+URL|https://mnit.ac.in/dept_cse/downloads/Syllabus/UG/2022_CSE_UG.pdf
+BATCH|2022 scheme (Scheme & Syllabi July 2023); first-year institute-common courses not semester-assigned in source, so semesters 1-2 omitted
+B|CSE|B.Tech. Computer Science and Engineering
+S3|22CPT201|Data Communications|3
+S3|22CPT202|Design and Analysis of Algorithms|3
+S3|22CPT203|Digital Circuits and Microprocessors|3
+S3|22CPT204|Foundation of Learning|3
+S3|22CPT205|Object Oriented Analysis and Design|3
+S3|22CPT206|Technical Writing|1
+S3|22HST201|Social Sciences and Professional Ethics|4
+S3|22CPP207|Design and Analysis of Algorithms Lab|2
+S3|22CPP208|Digital Circuits and Microprocessors Lab|1
+S3|22CPP209|Object Oriented Analysis and Design Lab|1
+S3|22CPP210|Technical Writing Lab|1
+S4|22CPT211|Computer Networks|3
+S4|22CPT212|Computer Organization and Architecture|4
+S4|22CPT215|Theory of Computation|4
+S4|22CPT213|Database Information Systems|3
+S4|22CPT214|Machine Learning|3
+S4|22BMT201|Basics of Management|3
+S4|22CPP216|Computer Networks Lab|2
+S4|22CPP217|Database Information Systems Lab|2
+S4|22CPP218|Machine Learning Lab|1
+S5|22CPT301|Compiler Design|3
+S5|22CPT302|Cryptography|3
+S5|22CPT303|Operating System|3
+S5|22CPT304|Software Engineering|3
+S5|22CPT305|Emerging Technologies for CS|3
+S5|-|Program Elective-1|3
+S5|22CPP306|Compiler Design Lab|1
+S5|22CPP307|Cryptography Lab|1
+S5|22CPP308|Operating System Lab|1
+S6|22CPT309|Artificial Intelligence|3
+S6|22CPT310|Computer and Network Security|3
+S6|22CPT311|Digital Image Processing|3
+S6|22CPT312|Parallel and Distributed Computing|3
+S6|22EET313|Smart Grid|3
+S6|-|Program Elective-2|3
+S6|22CPP313|Computer and Network Security Lab|1
+S6|22CPP314|Digital Image Processing Lab|1
+S6|22CPP315|Parallel and Distributed Computing Lab|1
+S7|22CPS401|Training Seminar|2
+S7|22CPD402|Minor Project|3
+S7|-|Program Elective-3|3
+S7|-|Program Elective-4|3
+S7|-|Program Elective-5|3
+S7|-|Program Elective-4 Lab|1|E
+S7|-|Program Elective-5 Lab|1|E
+S7|-|Open Elective-1|3
+S8|22CPD403|Major Project|8
+S8|-|Program Elective-6|3
+S8|-|Program Elective-7|3
+S8|-|Program Elective-6 Lab|1|E
+S8|-|Program Elective-7 Lab|1|E
+S8|-|Open Elective-2|3
+URL|https://mnit.ac.in/dept_ece/downloads/Syllabus/UG/UGScheme2023.pdf
+BATCH|2022 scheme (UG Scheme 2023, codes prefixed 22)
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|-|Technical Communication (Basic/Advanced)|2
+S1|-|Mathematics I|4
+S1|-|Physics|3
+S1|-|Computer Science and Programming|2
+S1|-|Basics of Electronics Engineering|2
+S1|-|Basics of Electrical Engineering|2
+S1|-|Language Lab (Basic/Advanced)|1
+S1|-|Electrical Engineering Lab|1
+S1|-|Electronics Engineering Lab|1
+S1|-|Programming Lab|1
+S1|-|Physics Lab|1
+S1|22ECT101|Electronic Measurement and Instrumentation|3
+S1|22ECT102|Circuits and Networks|3
+S2|-|Basic Economics|2
+S2|-|Mathematics II|4
+S2|-|Chemistry|3
+S2|-|Engineering Drawing and Sketching|2
+S2|-|Environmental Science and Ecology|2
+S2|-|Introduction to Mechanical Systems|2
+S2|-|Product Realization Through Manufacturing|1|L
+S2|-|Chemistry Lab|1
+S2|22ECT103|Electronic Devices and Circuits|3
+S2|22ECT104|Signals and Systems|3
+S2|22ECP105|Electronic Devices and Circuits Lab|1
+S2|22ECP106|Signals and Systems Lab|1
+S3|22ECT201|Analog Communication|3
+S3|22ECT202|Data Structures & Algorithms|3
+S3|22ECT203|Digital Logic Design|3
+S3|22ECT204|Electro-Magnetic Field Theory|3
+S3|22ECT205|Linear Integrated Circuits|3
+S3|22ECT206|Operating System Concepts|3
+S3|22ECP207|Analog Communication Lab|1
+S3|22ECP208|Data Structures & Algorithms Lab|2
+S3|22ECP209|Digital Logic Design Lab|1
+S3|22ECP210|Linear Integrated Circuits Lab|1
+S3|22ECP211|Operating System Concepts Lab|1
+S4|22ECT212|Analog CMOS IC|3
+S4|22ECT213|Computer Architecture|3
+S4|22ECT214|Digital Communication Systems|3
+S4|22ECT215|Digital Signal Processing|3
+S4|22ECT216|Microwave Engineering|3
+S4|22ECT217|Technical Documentation|1
+S4|-|Control Systems Engineering|3|T
+S4|22ECP218|Analog CMOS IC Lab|1
+S4|22ECP219|Digital Communication Systems Lab|1
+S4|22ECP220|Digital Signal Processing Lab|1
+S4|22ECP221|Microwave Engineering Lab|1
+S4|22ECS222|Technical Report Writing & Presentation|1|P
+S5|22ECT301|Antenna & Wave Propagation|3
+S5|22ECT302|Digital CMOS IC|3
+S5|22ECT303|Embedded Systems|3
+S5|22ECT304|Microprocessors|3
+S5|22ECT305|VLSI Testing & Testability|3
+S5|22ECP306|Antenna & Wave Propagation Lab|1
+S5|22ECP307|Digital CMOS IC Lab|1
+S5|22ECP308|Embedded Systems Lab|1
+S5|22ECP309|Microprocessors Lab|1
+S5|22ECP310|Project Lab I|3|L
+S5|22ECT801|Universal Human Values & Professional Ethics|2
+S6|22BMT302|Management Principles for Engineers|3
+S6|22ECT311|Neural Networks & Fuzzy Logic|3
+S6|22ECT312|Optical Communication Systems|3
+S6|22ECT313|Satellite & Radar Engineering|3
+S6|22ECT314|Wireless & 5G Communication|3
+S6|-|Computer & Network Security|3|T
+S6|22ECP315|Neural Networks and Fuzzy Logic Lab|1
+S6|22ECP316|Optical Communication Systems Lab|1
+S6|22ECP317|Wireless & 5G Communication Lab|1
+S6|22ECP318|Project Lab II|2|L
+S7|-|Programme Elective 1|3
+S7|-|Programme Elective 2|3
+S7|-|Programme Elective 3|3
+S7|-|Open Elective 1 / MOOCs|3
+S7|22ECD402|Minor Project|3
+S7|22ECI401|Training Seminar|2
+S8|-|Programme Elective 4|3
+S8|-|Programme Elective 5|3
+S8|-|Programme Elective 6|3
+S8|22ECD403|Major Project|6
+S8|-|Open Elective 2 / MOOCs|3
+POOL|-|Graph Theory
+POOL|-|Artificial Intelligence & Expert Systems
+POOL|-|Advanced Error Control Codes
+POOL|-|Image Processing
+POOL|-|CAD Algorithms for VLSI Physical Design
+POOL|-|CAD Algorithms for Synthesis of VLSI Systems
+POOL|-|System Level Design & Modelling
+POOL|-|Probability Theory & Statistics
+POOL|-|Advanced Microprocessors & Micro-Controllers
+POOL|-|Computer Networks
+POOL|-|Advanced Microwave Engineering
+POOL|-|Design of Microstrip Antenna
+POOL|-|Advanced Antenna Systems
+POOL|-|Microwave Integrated Circuits
+POOL|-|Power Electronics
+POOL|-|Semiconductor Opto-Electronics
+POOL|-|Memory Design & Testing
+POOL|-|Electronic Manufacturing Technology
+POOL|-|Formal Verification of Digital Hardware & Embedded Software
+POOL|-|Parallel Computing Architecture
+POOL|-|Bio-Medical Engineering
+POOL|-|Current-Mode Analog Signal Processing
+POOL|-|Optical Codes and Applications
+POOL|-|Adaptive Signal Processing
+POOL|-|VLSI Signal Processing Architectures
+POOL|-|FPGA Physical Design
+POOL|-|VLSI Technology
+POOL|-|Information Theory & Coding
+POOL|-|System Design Using FPGAs
+POOL|-|Instrumentation & Control
+POOL|-|Wireless and Mobile Adhoc Networking
+POOL|-|Cryptography
+POOL|-|Design of MIC and MMICs
+POOL|-|Advanced Mobile Systems
+POOL|-|Smart and Phased Array Antenna Design
+POOL|-|Advanced Topics in Communication
+POOL|-|Photonic Integrated Devices and Systems
+POOL|-|EMI/EMC
+POOL|-|Wireless Sensor Networks
+POOL|-|Computational Electromagnetics
+POOL|-|Advanced Photonic Devices and Components
+POOL|-|Telecommunication Technology and Management
+POOL|-|Advanced Networking Analysis
+POOL|-|Advanced Digital Signal & Image Processing
+POOL|-|Microelectronic Devices and Circuits
+POOL|-|Advanced Computer Architecture
+POOL|-|Micro and Nano Electro Mechanical Systems
+POOL|-|Synchronous & Asynchronous Sequential Circuits
+POOL|-|Estimation and Detection
+POOL|-|RF Integrated Circuits
+POOL|-|Pattern Recognition and Machine Learning
+POOL|-|Quantum Computing
+POOL|-|Photonic Switching
+POOL|-|Fundamentals of Photonics
+POOL|-|Foundations of Machine Learning
+POOL|-|Foundations of Data Science
+POOL|-|Advanced Semiconductor Devices & Circuits
+POOL|-|Quantum Mechanics for Electronics Engineering
+POOL|-|Embedded SoC & Cyber Physical Systems
+POOL|-|Medical Engineering & Systems
+POOL|-|Mixed Signal IC Design
+URL|https://mnit.ac.in/dept_ee/downloads/Syllabus/UG/EED_NewSchemeUG.pdf
+BATCH|2022 scheme (Scheme & Syllabi May 2023); first-year institute-common courses not semester-assigned in source, so semesters 1-2 omitted
+B|EE|B.Tech. Electrical Engineering
+S3|22EET201|Advanced Programming for Design|3
+S3|22EET202|Analysis & Design of Digital Logic Circuits|4
+S3|22EET203|Electrical Machines-I|4
+S3|22EET204|Integrated Electronics|4
+S3|22EET205|Network, Systems and Signals|4
+S3|22MAT242|Advanced Engineering Mathematics|4
+S3|22EEP206|Electrical Machines Lab-I|1
+S3|22EEP207|Electrical Software and Simulation Lab|1
+S3|22EEP209|Integrated Electronics Circuit Lab|1
+S4|22EET251|Control System Engineering|4
+S4|22EET252|Electrical Machines-II|4
+S4|22EET253|Microprocessor and Microcontroller|4
+S4|22EET254|Power Electronics-I|4
+S4|22EET255|Transmission and Distribution Systems|4
+S4|22EEP256|Control System Lab|1
+S4|22EEP257|Digital Electronics and Microprocessor Lab|1
+S4|22EEP258|Electrical Machine Lab-II|1
+S4|22EES259|Seminar|1
+S5|22BMT921|Basics of Management|3
+S5|22ECT341|Principles of Communication Engineering|4
+S5|22EET301|Modern Control Engineering|4
+S5|22EET302|Power Electronics-II|4
+S5|22EET303|Power System Switchgear and Protection|4
+S5|22EEP304|Power Electronics Lab|1
+S5|22EEP305|Power System Lab|1
+S6|22EET351|Advanced Power Transmission|4
+S6|22EET352|Digital Signal Processing and Applications|4
+S6|22EET353|Electric Drives & Control|4
+S6|22EET354|Industrial Machine Learning|4
+S6|22EET355|Operation and Control of Power Systems|4
+S6|22EEP356|Electrical Drives Lab|1
+S6|22EEP357|Power System & Electrical Design Lab|1
+S7|22EEW401|Minor Project|3
+S7|22EEO401|Training Seminar|2
+S7|-|Program Elective|4
+S7|-|Program Elective|4
+S7|-|Open Elective 1|3
+S8|22EEW451|Major Project (Option A)|8
+S8|-|Program Elective (Option B, in lieu of Major Project)|4
+S8|-|Program Elective (Option B, in lieu of Major Project)|4
+S8|-|Program Elective|4
+S8|-|Program Elective|4
+S8|-|Open Elective 2|3
+POOL|22EET922|Advanced Electric Drives & Control
+POOL|22EET923|Basics of Image Processing
+POOL|22EET924|Computer Aided Power System Analysis
+POOL|22EET925|Computer Architecture and Organization
+POOL|22EET926|Electrical Machine Design
+POOL|22EET927|High Voltage Engineering
+POOL|22EET928|Optimal Control Systems
+POOL|22EET929|Power System Restructuring, Deregulation and Economics
+POOL|22EET930|Robotics
+POOL|22EET931|Utilization of Electrical Power
+POOL|22EET932|Applications of Power Electronics in Power Systems
+POOL|22EET933|Biomedical Signal Processing
+POOL|22EET934|Electric Vehicle Technology
+POOL|22EET935|High Power Converters
+POOL|22EET937|Intelligent Systems & Control
+POOL|22EET938|Modelling and Analysis of Distribution Systems
+POOL|22EET939|Power System Reliability
+POOL|22EET940|Power System Stability
+POOL|22EET941|Smart Grid Systems
+POOL|-|Microcontroller Based System Design
+URL|https://mnit.ac.in/dept_mech/downloads/Syllabus/UG/UG_Scheme_Mech.pdf
+BATCH|UG Scheme 2022; first-year institute-common courses not semester-assigned in source, so semesters 1-2 omitted
+B|ME|B.Tech. Mechanical Engineering
+S3|22MET201|Fluid Mechanics|4
+S3|22MET202|Kinematics of Machines|3
+S3|22MET203|Materials Science and Engineering|3
+S3|22MET204|Mechanical Measurements and Metrology|3
+S3|22MET205|Solid Mechanics|4
+S3|22BMT921|Basics of Management|3
+S3|22MEP206|Computer-Aided Machine Drawing|2|L
+S3|22MEP207|Fluid Mechanics Lab|1
+S3|22MEP208|Materials Science and Engineering Lab|1
+S3|22MEP209|Mechanical Measurements and Metrology Lab|1
+S4|22MET251|Dynamics of Machines|4
+S4|22MET252|Heat Transfer|4
+S4|22MET253|I C Engines|3
+S4|22MET254|Operations Planning and Control|3
+S4|22MET255|Science of Machining|4
+S4|22MEP256|Heat Transfer Lab|1
+S4|22MEP257|I C Engines Lab|1
+S4|22MEP258|Kinematics and Dynamics of Machines Lab|1
+S4|22MEP259|Science of Machining Lab|1
+S4|-|Program Elective-1|3
+S5|22MET301|CAD & CAM|3
+S5|22MET302|Design of Machine Elements|4
+S5|22MET303|Fluid and Turbo Machines|4
+S5|22MET304|Industrial Engineering|2
+S5|22MET305|Operations Research|3
+S5|22EET341|Control System Engineering|4
+S5|22MEP306|CAD & CAM Lab|1
+S5|22MEP307|Industrial Engineering Lab|1
+S5|-|Introduction to Standardization (Audit)|0
+S6|22MET351|Advanced Machining & Additive Manufacturing|3
+S6|22MET352|Design of Mechanical Systems|4
+S6|22MET353|Refrigeration and Air Conditioning|3
+S6|22MEP354|Advanced Machining & Additive Manufacturing Lab|1
+S6|22MEP355|Computer Aided Engineering Lab|1
+S6|22MEP356|Refrigeration & Air-Conditioning Lab|1
+S6|-|Program Elective-2|3
+S6|-|Program Elective-3|3
+S6|-|Program Elective-4|3
+S7|22MEO401|Training Seminar|2
+S7|-|Program Elective-5|3
+S7|-|Program Elective-6|3
+S7|-|Program Elective-7|3
+S7|-|Open Elective-1|3
+S7|22MEW402|Minor Project|3
+S8|22MEW980|Major Project|9
+S8|-|Program Elective-8|3
+S8|-|Program Elective-9|3
+S8|-|Open Elective-2|3
+POOL|22MET921|Applied Machine Learning
+POOL|22MET922|Mechatronics in Manufacturing
+POOL|22MET923|Work Study and Ergonomics
+POOL|22MET925|Automobile Engineering
+POOL|22MET928|Design of Heat Exchangers
+POOL|22MET929|Design of Mechanisms
+POOL|22MET930|Design Thinking for Innovations
+POOL|22MET935|Product Design and Development
+POOL|22MET936|Robotics Engineering
+POOL|22MET940|Finite Element Methods
+POOL|22MET941|Friction, Wear and Lubrication
+POOL|22MET944|Mechanical Vibrations and Control
+POOL|22MET945|Metal Forming
+POOL|22MET946|Power Plant Engineering
+POOL|22MET949|Project Management
+POOL|22MET950|Quality System Engineering
+POOL|22MET952|Supply Chain Management
+POOL|22MET954|Air Conditioning System Design
+POOL|22MET957|Entrepreneurship & Business Incubation
+POOL|22MET959|Industry 4.0
+POOL|22MET960|Intellectual Property Rights & Technology Transfer
+POOL|22MET961|Lean Six Sigma
+POOL|22MET962|Material Selection in Mechanical Design
+POOL|22MET963|Mechanics of Composites
+POOL|22MET965|Occupational Health and Safety
+POOL|22MET967|Tool Engineering
+POOL|22MET968|Welding Engineering & Technology
+POOL|22MET969|Advanced Engineering Materials
+POOL|22MET970|Computational Fluid Dynamics
+POOL|22MET971|Data Analytics
+POOL|22MET972|Flexible Manufacturing System
+POOL|22MET973|Fracture Mechanics
+POOL|22MET974|Machinery Fault Diagnosis
+POOL|22MET975|Microfluidics
+POOL|22MET976|Reliability and Maintainability Engineering
+POOL|22MET977|Smart Manufacturing
+POOL|22MET978|Sustainable Manufacturing & Life Cycle Engineering
+URL|https://mnit.ac.in/dept_civil/downloads/Syllabus/UG/UG_SchemeNEP2020.pdf
+BATCH|2023 & 2024 batch scheme (NEP 2020)
+B|CE|B.Tech. Civil Engineering
+S1|22CET112|Engineering Drawing and Sketching|1
+S1|22CEP113|Engineering Drawing and Sketching Lab|1
+S1|22HST101|Basic Economics|2
+S1|22HST106|English Communication Skills|2
+S1|22HSP107|Communication Skills Lab|1
+S1|22MET101|Introduction to Mechanical Systems|2
+S1|22MEP102|Product Realization Through Manufacturing|1|L
+S1|22PHT101|Classical Physics|3
+S1|22PHP103|Classical Physics Lab|1
+S1|22MAT101|Mathematics I|4
+S1|22CET103|Surveying|3
+S1|22CEP104|Surveying Lab|1
+S1|22BMT921|Basics of Management|3
+S2|22CET102|Environmental Science|2
+S2|22CST101|Programming with Python|2
+S2|22CSP102|Programming with Python Lab|1
+S2|22CYT101|Engineering Chemistry|3
+S2|22CYP102|Engineering Chemistry Lab|1
+S2|22EET107|Basic Electrical Engineering|2
+S2|22EEP102|Electrical Engineering Lab|1
+S2|22ECT108|Basics of Electronics Engineering|2
+S2|22ECP101|Electronics Engineering Lab|1
+S2|22MAT151|Mathematics II|4
+S2|22CET152|Mechanics of Solids|4
+S2|22CET151|Engineering Geology|3
+S2|22CEP153|Geology Lab|1
+S3|22CET201|Advanced Surveying|2
+S3|22CET202|Building Technology|2
+S3|22CET203|Construction Materials|3
+S3|22CET204|Fluid Mechanics|4
+S3|22CET205|Introduction to Satellite Based Positioning|2
+S3|22CET206|Structural Analysis|4
+S3|22MAT243|Numerical Methods & Optimization|3
+S3|22CEP207|Advanced Surveying and GNSS Lab|1
+S3|22CEP208|Building Drawing-I|1|L
+S3|22CEP209|Construction Materials Lab|1
+S3|22CEP210|Fluid Mechanics Lab|1
+S3|22CEP211|Structural Analysis Lab|1
+S4|22CET251|Design of RCC Structures|3
+S4|22CET252|Environmental Engineering-I|3
+S4|22CET253|Geotechnical Engineering-I|4
+S4|22CET254|Hydraulic Engineering|4
+S4|22CET255|Transportation Engineering-I|3
+S4|22ART291|Building Planning & Services|2
+S4|22CEP256|Highway Materials Lab|1
+S4|22CEP257|Hydraulics Lab|1
+S4|22CEP258|Public Health Engineering Lab|1
+S4|22CEP259|RCC Design, Drawing & Detailing|1|L
+S4|22ARP292|Building Drawing-II|1|L
+S4|22CEP260|Soil Mechanics Lab|1
+S5|22CET301|Design of RCC Systems|4
+S5|22CET302|Design of Steel Structures|4
+S5|22CET303|Environmental Engineering-II|3
+S5|22CET304|Geotechnical Engineering-II|4
+S5|22CET305|Hydrology|4
+S5|22CEP306|Environmental Engineering Lab|1
+S5|22CEP307|Geotechnical Engineering Lab|1
+S5|22CEP308|Structural Design & Drawing|1|L
+S6|22CET351|Construction Project Management|3
+S6|22CET352|Estimation and Costing|4
+S6|22CET353|Transportation Engineering-II|3
+S6|22CET354|Water Resources Engineering|3
+S6|22CEP355|Civil Engineering Practical Applications|1|L
+S6|22CEP356|Construction Management Lab|1
+S6|22CEP357|Environmental System Design|1|L
+S6|22CEP358|Water Resources Engineering Lab|1
+S7|22CE0401|Training Seminar|2
+S7|22CEW401|Minor Project|3
+S7|-|Program Elective I|3
+S7|-|Program Elective II|3
+S7|-|Program Elective III|3
+S7|-|Open Elective I|3
+S8|22CEW451|Major Project|9
+S8|-|Program Elective IV|3
+S8|-|Program Elective V|3
+S8|-|Open Elective II|3
+URL|https://mnit.ac.in/dept_mme/downloads/Syllabus/UG/UG_CS_MME_NEPR.pdf
+BATCH|2022 (NEP) scheme; semesters 1-2 (common courses not listed) and 7-8 (incomplete in source) omitted
+B|MME|B.Tech. Metallurgical and Materials Engineering
+S3|22MTT203|Introduction to Extractive Metallurgy|4
+S3|22MTT201|Electrometallurgy & Corrosion|4
+S3|22MTT204|Mechanical Behaviour and Testing of Metals|4
+S3|22MTT205|Metallurgical Thermodynamics and Kinetics|4
+S3|22MTT202|Foundry Technology|4
+S3|22MTP209|Testing of Materials Lab|1
+S3|22MTP206|Foundry Technology Lab|1
+S3|22MTP208|Mineral Processing Lab|1
+S3|22MTP207|Fuel, Furnaces and Refractories Lab|1
+S4|22MTT253|Mechanical Working of Metals|4
+S4|22MTT252|Iron Making|4
+S4|22MTT255|Phase Transformations|4
+S4|22MTT254|NDT and Evaluation|3
+S4|22MTT251|Basics of Transport Phenomena|4
+S4|22MTP258|Metallography & Structural Characterization Lab|1
+S4|22MTP256|Electrometallurgy and Corrosion Lab|1
+S4|22MTP259|Non Destructive Testing & Metallurgical Analysis Lab|1
+S4|22MTP257|Metal Working Lab|1
+S5|22MTT302|Materials Characterization|3
+S5|22MTT305|Production of Sponge Iron and Ferroalloys|3
+S5|22MTT301|Introduction to Nanomaterials and Technology|3
+S5|22MTT303|Powder Metallurgy|3
+S5|22MTT304|Principles of Heat Treatment|4
+S5|22MTP308|Material Characterization Lab|1
+S5|22MTP306|Extractive Metallurgy and Thermodynamics Lab|1
+S5|22MTP309|Powder Metallurgy Lab|1
+S5|22MTP307|Heat Treatment and Thermodynamics Lab|1
+S6|22MTT311|Joining of Materials|4
+S6|22MTT314|Steel Making|4
+S6|22MTT313|Non-Ferrous Extractive Metallurgy|4
+S6|22MTT310|Composite Materials|4
+S6|22MTP312|Joining of Materials Lab|1
+URL|https://mnit.ac.in/dept_aide/downloads/Syllabus/UG/AIDE_SchemeSyll.pdf
+BATCH|AY 2023-24 tentative scheme (course codes partly unassigned, e.g. 22AIT2xx); semesters 1-2 list only "Institute Core Subjects" so omitted
+B|AIDS|B.Tech. Artificial Intelligence and Data Engineering
+S3|22AIT2xx|Digital Systems and Computer Architecture|4
+S3|22AIT2xx|Algorithm Design|3
+S3|22AIT2xx|Operating System Concepts|3
+S3|22AIT2xx|Foundations of Data Science|3
+S3|22AIT2xx|Automata Theory|4
+S3|22HST2xx|Social Sciences and Professional Ethics|4
+S3|22AIP2xx|Data Science Lab|1
+S3|22AIP2xx|Algorithm Design Lab|2
+S3|22AIP2xx|Operating System Concepts Lab|1
+S4|22AIT2xx|Artificial Neural Networks|3
+S4|22AIT2xx|Introduction to Artificial Intelligence|3
+S4|22AIT2xx|Introduction to Compiler Design|3
+S4|22AIT3xx|Data Communication and Networks|3
+S4|22AIT2xx|Database Management Systems|3
+S4|22MMTxx|Basics of Management|3
+S4|22AIP3xx|DCN Lab|2
+S4|22AIP2xx|Introduction to Artificial Intelligence Lab|2
+S4|22AIP2xx|Database Management Systems Lab|1
+S4|22AIP2xx|Open-Ended Minor Project|2
+S5|22AIT3xx|Image Processing|3
+S5|22AIT2xx|Principles of Machine Learning|3
+S5|22AIT3xx|Big Data Analytics|3
+S5|22AIT2xx|Information Retrieval|3
+S5|22AIT3xx|Data Mining and Warehousing|3
+S5|-|Program Elective-1|3
+S5|22AIP3xx|Image Processing Lab|1
+S5|22AIP2xx|Principles of Machine Learning Lab|2
+S5|22AIP3xx|Big Data Analytics Lab|1
+S6|22AIT3xx|Deep Learning|3
+S6|22AIT3xx|Natural Language Processing|3
+S6|22AIT3xx|High Performance Computing|3
+S6|22AIT3xx|Information Security|3
+S6|-|Program Elective-2|3
+S6|22ECxxx|Wireless and 5G Communication|3
+S6|22AIP3xx|Deep Learning Lab|2
+S6|22AIP3xx|Natural Language Processing Lab|1
+S6|22AIP3xx|High Performance Computing Lab|1
+S7|22AIS401|Training Seminar|2
+S7|22AID402|Minor Project|3
+S7|-|Program Elective-3|3
+S7|-|Program Elective-4|3
+S7|-|Program Elective-5|3
+S7|-|Program Elective-5 Lab|1|E
+S7|-|Open Elective-1|3
+S8|22AID403|Major Project|8
+S8|-|Program Elective-6|3
+S8|-|Program Elective-7|3
+S8|-|Program Elective-7 Lab|1|E
+S8|-|Open Elective-2|3
+URL|https://www.mnit.ac.in/dept_chemical/academics
+BATCH|B.Tech. Chemical Engineering Scheme & Syllabi 2023 (new scheme, per-semester PDFs); semesters 1-2 not included
+B|CHE|B.Tech. Chemical Engineering
+S3|22CHT201|Chemical Engineering Thermodynamics-II|4
+S3|22CHT202|Computer Aided Numerical Methods|4
+S3|22CHT203|Conventional & Alternate Energy Resources|3
+S3|22CHT204|Fluid Mechanics|4
+S3|22CHT205|Mechanical Operations|4
+S3|22MST241|Fundamentals of Materials Science and Engineering|3
+S3|22CHP206|Fluid Mechanics Lab|1
+S3|22CHP207|Mechanical Operations Lab|1
+S4|22CHT251|Chemical Reaction Engineering-I|4
+S4|22CHT252|Chemical Technology|4
+S4|22CHT253|Heat Transfer Operations|4
+S4|22CHT254|Industrial Pollution Abatement|4
+S4|22CHT255|Mass Transfer-I|4
+S4|22CHP256|Chemical Reaction Engineering Lab|1
+S4|22CHT257|Heat Transfer Operations Lab|1
+S4|22CHP258|Industrial Pollution Abatement Lab|1
+S4|22RET291|Energy Storage|3
+S5|22CHT301|AI & ML in Chemical Engineering|4
+S5|22CHT302|Chemical Reaction Engineering-II|4
+S5|22CHT303|Mass Transfer-II|4
+S5|22CHT304|Process Dynamics and Control|4
+S5|22CHT305|Process Safety and Hazards Management|4
+S5|22CHP306|Mass Transfer Lab|1
+S5|22CHP307|Process Instrumentation and Control Lab|1
+S6|22CHT351|Petroleum Refining and Petrochemicals|3
+S6|22CHT352|Plant Design & Process Economics|4
+S6|22CHT353|Process Equipment Design|4
+S6|22CHT354|Transport Phenomena|4
+S6|22CHP355|Petroleum Lab|1
+S6|22CHP356|Process Equipment Design Lab|1
+S6|22BMT922|Management Principles for Engineers|3
+S7|22CHW401|Minor Project|3
+S7|22CHO401|Training Seminar|2
+S7|-|Program Elective-I|3
+S7|-|Program Elective-II|4
+S7|-|Program Elective-III|3
+S7|-|Open Elective-I|3
+S8|22CHW453|Major Project (or two Program Electives in lieu)|12|P
+S8|-|Program Elective-IV|3
+S8|-|Program Elective-V|3
+S8|-|Program Elective-VI|3
+S8|-|Open Elective-II|3

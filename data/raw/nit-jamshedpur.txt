@@ -1,0 +1,50 @@
+COLLEGE|NIT Jamshedpur
+URL|https://nitjsr.ac.in/backend/uploads/curriculum/CSE%20Curriculum%20and%20Syllabus.pdf
+BATCH|CSE curriculum and syllabus (batch year not stated); semesters 1-2 not in document
+B|CSE|B.Tech. Computer Science and Engineering
+S3|HS1301|Introduction to Soft Skills|3
+S3|MA1301|Engineering Mathematics - III|3
+S3|CS1301|Digital System Design|4
+S3|CS1302|Design and Analysis of Algorithms|4
+S3|CS1303|Discrete Structures|4
+S3|CS1304|Design and Analysis of Algorithms Lab|2
+S3|CS1305|Computing Lab|2
+S3|CS1306|Digital System Design Lab|2
+S4|CS1401|Database Management System|4
+S4|CS1402|Theory of Computation|4
+S4|CS1403|Microprocessors and Microcontroller|4
+S4|CS1404|Operating System|4
+S4|CS1405|Computer Organization and Architecture|4
+S4|CS1406|Database Management System Lab|2
+S4|CS1407|Microprocessors and Microcontroller Lab|2
+S4|CS1408|Operating System Lab|2
+S5|CS1501|Computer Graphics|4
+S5|CS1502|Computer Networks|4
+S5|CS1503|Soft Computing|4
+S5|CS1504|Software Engineering|3
+S5|CS1505|Professional Elective - I|3
+S5|CS1506|Computer Graphics Lab|2
+S5|CS1507|Soft Computing Lab|2
+S5|CS1508|Software Engineering Lab|2
+S5|CS1509|Term Paper (Project)|2|P
+S6|CS1601|Object Oriented System Design|4
+S6|CS1602|High Performance Computing|4
+S6|CS1603|Compiler Design|4
+S6|CS1604|Professional Elective - II|3
+S6|CS1605|Open Elective - I|4
+S6|CS1606|Compiler Design Lab|2
+S6|CS1607|Minor Project|2|P
+S6|CS1608|Industrial Training|2|P
+S7|HS1701|Organizational Behaviour and Industrial Psychology|3
+S7|HS1702|Industrial Economics|3
+S7|CS1701|Artificial Intelligence|4
+S7|CS1702|Professional Elective - III|3
+S7|CS1703|Open Elective - II|4
+S7|CS1704|Comprehensive Viva and Seminar|2|P
+S7|CS1705|Open Elective - II Lab|2|L
+S7|CS1706|Major Project - I|4|P
+S8|CS1801|Management Information System|3
+S8|CS1802|Professional Elective - IV|4
+S8|CS1803|Open Elective - III|4
+S8|CS1804|Open Elective - III Lab|2|L
+S8|CS1805|Major Project - II|11|P

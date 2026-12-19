@@ -1,0 +1,47 @@
+COLLEGE|Manipal Institute of Technology
+URL|https://compliance.manipal.edu/wp-content/uploads/2023/naac/Criteria-1/1-1-2/Syllabus-post-revision/1_1_2-Syllabus-post-revision-B_Tech-CSE-2022.pdf
+BATCH|2022 curriculum (semesters 3-8; common first year not in source)
+B|CSE|Computer Science and Engineering
+S3|MAT 2126|Engineering Mathematics - III|3
+S3|CSE 2121|Computer Organization & Architecture|4
+S3|CSE 2122|Data Structures|4
+S3|CSE 2123|Digital System Design|4
+S3|CSE 2124|Object Oriented Programming|4
+S3|CSE 2141|Data Structures Lab|1
+S3|CSE 2142|Digital System Design Lab|1
+S3|CSE 2143|Object Oriented Programming Lab|1
+S4|MAT 2226|Engineering Mathematics - IV|3
+S4|CSE 2221|Formal Languages and Automata Theory|3
+S4|CSE 2222|Design and Analysis of Algorithms|4
+S4|CSE 2223|Embedded Systems|4
+S4|CSE 2224|Database Systems|4
+S4|CSE 2241|Database Systems Lab|1
+S4|CSE 2242|Algorithms Lab|1
+S4|CSE 2243|Embedded Systems Lab|1
+S5|HUM 3021|Essentials of Management|3
+S5|CSE 3121|Principles of Cryptography|3
+S5|CSE 3122|Software Engineering|3
+S5|CSE 3123|Operating Systems|3
+S5|CSE 3124|Computer Networks|3
+S5|-|Open Elective - 1|3
+S5|CSE 3141|Software Engineering Lab|1
+S5|CSE 3142|Operating Systems Lab|1
+S5|CSE 3143|Computer Networks Lab|1
+S6|HUM 3022|Engineering Economics and Financial Management|3
+S6|CSE 3221|Parallel Computer Architecture and Programming|3
+S6|CSE 3222|Compiler Design|3
+S6|-|Program Elective I (Minor Specialization)|3
+S6|-|Program Elective II (Minor Specialization)|3
+S6|-|Open Elective - 2|3
+S6|CSE 3241|Parallel Programming Lab|1
+S6|CSE 3242|Compiler Design Lab|1
+S6|CSE 3243|Web Programming Lab|1
+S7|-|Program Elective III (Minor Specialization)|3
+S7|-|Program Elective IV (Minor Specialization)|3
+S7|-|Program Elective V|3
+S7|-|Program Elective VI|3
+S7|-|Program Elective VII|3
+S7|-|Open Elective - 3|3
+S7|CSE 4191|Mini Project (Minor Specialization)|8
+S8|CSE 4291|Industrial Training|1
+S8|CSE 4292|Project Work / Practice School|12

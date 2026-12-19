@@ -1,0 +1,535 @@
+COLLEGE|IIT Madras
+URL|https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf
+BATCH|2024 batch curriculum
+B|CSE|Computer Science & Engineering
+S1|MA1101|Functions of Several Variables|10
+S1|PH1010|Physics I|10
+S1|CY1001|Chemistry 1|10
+S1|CS1111|Problem Solving using Computers|12
+S1|GN1101|Life Skills I|4
+S1|WS1301|Workshop-I|3
+S2|MA2101|Linear Algebra via Matrices|9
+S2|CS1200|Discrete Mathematics for Computer Science|10
+S2|ME1480|Engineering Drawing|7
+S2|EE1100|Basic Electrical Engineering|10
+S2|CY1002|Chemistry Lab I|3
+S2|PH1030|Physics Laboratory I|4
+S2|GN1102|Life Skills 2|2
+S2|WS1302|Workshop-2|3
+S3|CS2300|Foundations of Computer Systems Design|9
+S3|CS2310|Foundations of Computer Systems Design Lab|4
+S3|CS2700|Programming and Data Structures|10
+S3|CS2710|Programming and Data Structures Lab|6
+S3|-|Introduction to Graph Theory|9
+S3|-|Humanities Elective 1|9
+S3|-|Entrepreneurship|9
+S4|CS2200|Languages, Machines, and Computations|10
+S4|CS2600|Computer Organization and Architecture|10
+S4|CS2610|Computer Organization and Architecture Lab|6
+S4|CS2800|Design and Analysis of Algorithms|10
+S4|CS2810|Object-Oriented Algorithms Implementation and Analysis Lab|6
+S4|MA2103|Probability, Stochastic Process and Statistics|9
+S4|-|Science Elective 1|9
+S5|CS3100|Paradigms of Programming|9
+S5|CS3300|Compiler Design|15
+S5|CS3500|Operating Systems|15
+S5|-|Professional Elective 1|12
+S6|-|Professional Elective 2|12
+S6|-|Professional Elective 3|12
+S6|-|Free Elective 1|9
+S6|-|Free Elective 2|9
+S6|-|Free Elective 3|9
+S7|-|Humanities Elective 2|9
+S7|ID1200|Ecology and Environment|2
+S7|-|Professional Elective 4|12
+S7|-|Free Elective 4|9
+S7|-|Free Elective 5|9
+S8|HS3050|Professional Ethics|0
+S8|-|Humanities Elective 3|9
+S8|-|Professional Elective 5|12
+S8|-|Free Elective 6|9
+S8|-|Free Elective 7|9
+B|AIDS|Data Science & Artificial Intelligence
+S1|DA1001|Applied Linear Algebra|10
+S1|DA1000|Calculus for Engineers|9
+S1|DA1300|Programming and Data Structures|9
+S1|DA1301|Programming Lab|6
+S1|GN1101|Life Skills I|4
+S1|ID1200|Ecology and Environment|2
+S1|DA1200|Basics of Engineering Principles|9
+S2|DA1100|Introduction to Computational Chemistry|9
+S2|DA1004|Probability & Statistics for Engineers|10
+S2|DA1002|Optimization for Engineers|9
+S2|DA1302|Computational Methods for DS|10
+S2|DA1003|Optimization Lab|6
+S2|GN1102|Life Skills 2|2
+S3|-|Machine Learning I|9
+S3|-|Introduction to Computational Physics|9
+S3|-|Introduction to Computational Biology|9
+S3|-|Data Curation and Visualization|9
+S3|-|Machine Learning Lab|6
+S3|-|Entrepreneurship|9
+S4|-|Algorithms for Data Science|9
+S4|-|Introduction to Computer Systems|9
+S4|-|Artificial Intelligence|9
+S4|-|Physics Elective|9
+S4|-|Free Elective 1|9
+S4|-|AI Lab|6
+S5|-|Databases|9
+S5|-|Machine Learning II|9
+S5|-|Core Basket-I|9
+S5|-|Deep Learning|9
+S5|-|Professional Elective 1|9
+S5|-|MLOps Lab|6
+S5|-|DL Lab|6
+S6|-|Free Elective 1|9
+S6|-|Free Elective 2|9
+S6|-|Free Elective 3|9
+S6|-|Free Elective 4|9
+S6|-|Humanities Elective 1|9
+S7|-|Humanities Elective 2|9
+S7|-|Responsible AI|9
+S7|-|Core Basket II|9
+S7|-|Online & Reinforcement Learning|9
+S7|-|Project I|9
+S7|-|Professional Elective 2|9
+S8|HS3050|Professional Ethics|2
+S8|-|Humanities Elective 3|9
+S8|-|Project II / Elective|18
+S8|-|Free Elective 5|9
+B|EE|Electrical Engineering
+S1|MA1101|Calculus|10
+S1|PH1010|Physics I|10
+S1|EE1102/EE1103|Introduction to Programming / Numerical Methods|11
+S1|ME1100|Thermodynamics|10
+S1|PH1030|Physics Lab|4
+S1|WS1301|Workshop I|3
+S1|GN1101|Life Skills|4
+S2|MA2101|Linear Algebra via Matrices|9
+S2|PH1020|Physics II (Electromagnetism)|10
+S2|EE2002|Digital Systems|10
+S2|EE2702|Digital Systems Lab|5
+S2|EE1101|Signals & Systems|10
+S2|WS1302|Workshop II|3
+S2|GN1102|Life Skills|2
+S3|EE2021|Materials Science for Electrical Engineers|10
+S3|EE2015|Electric Circuits & Networks|10
+S3|EE2016|Microprocessor Theory + Lab|11
+S3|EE2703|Applied Programming Lab|5
+S3|MA/EE3110|Maths Elective / Probability Foundations for Electrical Engineers|9
+S3|EE2025|Engineering Electromagnetics|10
+S3|ID1200|Ecology and Environment|2
+S4|EE2007|Analog Systems|10
+S4|EE2707|Analog Systems Lab|5
+S4|EE2004|Digital Signal Processing|10
+S4|EE2006|Electrical Machines|10
+S4|EE2706|Electrical Machines Lab|5
+S4|EE3001|Solid State Devices|10
+S4|-|Management Elective|9
+S5|EE3004|Control Engineering|10
+S5|EE3006|Principles of Measurement & Lab|8
+S5|-|EE Stream Elective 1|10
+S5|-|EE Stream Elective 2|10
+S5|CY|Chemistry Core|10
+S5|-|Humanities Elective 1|9
+S5|HS3050|Professional Ethics|2
+S6|-|EE Stream Elective 3|10
+S6|-|EE Stream Elective 4|10
+S6|-|EE Department Elective 1|9
+S6|-|EE Department Elective 2|9
+S6|-|Humanities Elective 2|9
+S7|-|Humanities Elective 3|9
+S7|-|EE Department Elective 3|9
+S7|-|Free Elective 1|9
+S7|-|Free Elective 2|9
+S8|-|Free Elective 3|9
+S8|-|Free Elective 4|9
+S8|-|Free Elective 5|9
+S8|-|Free Elective 6|9
+B|ME|Mechanical Engineering
+S1|ME1480|Engineering Drawing|7
+S1|-|Computing|9
+S1|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
+S1|ME1100|Thermodynamics|10
+S1|CY1002|Chemistry Lab I|3
+S1|GN1101|Life Skills I|4
+S1|WS1301|Workshop I|3
+S2|MA1101|Calculus|10
+S2|PH1010|Physics I|10
+S2|PH1030|Physics Laboratory I|4
+S2|AM1100|Engineering Mechanics|10
+S2|-|Humanities Elective 1|9
+S2|ID1200|Ecology and Environment|2
+S2|GN1102|Life Skills II|2
+S2|HS3050|Professional Ethics|2
+S2|WS1302|Workshop II|3
+S3|AM2200|Strength of Materials|10
+S3|AM2530|Foundations of Fluid Mechanics|10
+S3|AM2540|Applied Mechanics / Fluid Mechanics Lab|3
+S3|EE1100|Basic Electrical Engineering|10
+S3|MA2102|Differential Equations|9
+S3|ME2201|Kinematics and Dynamics of Machinery|10
+S3|-|Entrepreneurship|9|T
+S4|-|Mathematics Elective|9
+S4|ME2102|Foundations of Thermal Engineering 1|7
+S4|ME2200|Materials and Design|10
+S4|ME2302|Manufacturing Technology I|11
+S4|ME2400|Measurements and Instrumentation|11
+S4|ME2482|Mechanical Engineering Lab|3
+S4|BT1010|Life Sciences|9
+S5|ME3101|Heat Transfer|10
+S5|ME3105|Foundations of Thermal Engineering 2|7
+S5|ME3203|Introduction to Machine Design|8
+S5|ME3305|Manufacturing Technology II|11
+S5|ME3483|Mechanical Engineering Lab|3
+S5|ME3283|Computer Aided Machine Drawing|6|L
+S5|-|Free Elective 1|9
+S5|-|Honors Elective 1|9
+S6|-|Humanities Elective 2|9
+S6|-|Professional Elective 1|9
+S6|-|Free Elective 2|9
+S6|-|Free Elective 3|9
+S6|-|Professional Elective 2|9
+S6|-|Honors Elective 2|9
+S7|-|Professional Elective 3 / Unallocated Elective 4|9
+S7|-|Professional Elective 4 / Unallocated Elective 5|9
+S7|-|Professional Elective 5 / Unallocated Elective 6|9
+S7|-|Humanities Elective 3|9
+S7|-|Honors Elective 3|9
+S8|-|Unallocated Elective 4 / Professional Elective 3|9
+S8|-|Unallocated Elective 5 / Professional Elective 4|9
+S8|-|Unallocated Elective 6 / Professional Elective 5|9
+S8|-|Professional Elective 6|9
+B|CE|Civil Engineering
+S1|CE1010|Introduction to Civil Engineering|8
+S1|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
+S1|CY1002|Chemistry Lab I|3
+S1|CV1050|Vector Calculus and Numerical Methods|12
+S1|CV1030|Building Drawing and Visualization|6|L
+S1|WS1301|Workshop I|3
+S1|GN1101|Life Skills 1|4
+S1|ID1200|Ecology and Environment|2
+S2|MA1101|Functions of Several Variables|10
+S2|PH1010|Physics I|10
+S2|PH1030|Physics Laboratory I|4
+S2|CV1020|Solid and Fluid Mechanics|12
+S2|-|Humanities Elective 1|9
+S2|WS1302|Workshop II|3
+S2|GN1102|Life Skills 2|2
+S3|CV2050|Environmental Engineering|12
+S3|CV2070|Hydraulics and Water Resources Engineering|12
+S3|CV2010|Structural Mechanics and Analysis|12
+S3|CV2090|Probability & Statistics for CE|12
+S3|MA2103|Probability, Stochastic Processes & Statistics|9
+S3|CV2030|Measurement and Sensing|12
+S4|CV2020|Construction Engineering|12
+S4|CV2040|Geotechnical Engineering|12
+S4|CV2060|Transportation Engineering|12
+S4|CV2080|Structural Engineering|12
+S4|-|Entrepreneurship|9|T
+S5|CV3010|Scientific Computing in Civil Engineering|12
+S5|-|Design of CE Systems|12|T
+S5|-|CE Laboratory & Practice|6|L
+S5|-|Science Elective (MA, PH, CY, BT)|9
+S5|-|Professional Elective 1|9
+S5|-|Free Elective 1|9
+S6|-|Humanities Elective 2|9
+S6|-|Professional Elective 2|9
+S6|-|Professional Elective 3|9
+S6|-|Free Elective 2|9
+S6|-|Free Elective 3|9
+S7|-|Humanities Elective 3|9
+S7|-|Professional Elective 4|9
+S7|-|Professional Elective 5|9
+S7|-|Free Elective 4|9
+S7|-|Free Elective 5|9
+S8|HS3050|Professional Ethics|2
+S8|-|Professional Elective 6|9
+S8|-|Professional Elective 7|12
+S8|-|Free Elective 6|9
+B|CHE|Chemical Engineering
+S1|MA1101|Calculus|10
+S1|CH1100|Fundamentals of Thermodynamics|10
+S1|AM1100|Engineering Mechanics|10
+S1|BT1010|Life Sciences|9
+S1|PH1030|Physics Laboratory I|4
+S1|WS1301|Workshop I|3
+S1|GN1101|Life Skills 1|4
+S2|-|Mathematics (Elective Basket)|9
+S2|PH1010|Physics I|10
+S2|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
+S2|CH1020|Principles & Calculations in Chemical Engineering|10
+S2|ID1200|Ecology and Environment|2
+S2|CY1002|Chemistry Lab I|3
+S2|WS1302|Workshop II|3
+S2|GN1102|Life Skills 2|2
+S3|CH2061|Computational Techniques|10
+S3|EE1100|Basic Electrical Engineering|10
+S3|CH2010|Chemical Engineering Thermodynamics|10
+S3|CH2012|Continuum Mechanics & Transport Phenomena|10
+S3|CH2013|Computational Programming & Process Simulation Lab|5
+S3|-|Management Elective|9
+S4|CH2014|Fundamentals of Heat & Mass Transfer|10
+S4|CH2015|Fluid and Particle Mechanics|10
+S4|CH2016|Properties Measurement Lab|5
+S4|CY2010|Kinetics and Catalysis|10
+S4|-|Professional Elective 1|9
+S4|-|Humanities / Management Elective|9
+S4|-|Free Elective 1|9
+S5|CH3010|Chemical Reaction Engineering|10
+S5|CH3030|Applications of Mass Transfer|10
+S5|CH3510|Transport Processes Lab|5
+S5|CH3052|Material Science for Chemical Engineers|9
+S5|-|Professional Elective 2|9
+S5|-|Professional Elective 3|9
+S6|CH3521|Unit Operations Lab|5
+S6|-|Humanities / Management Elective|9
+S6|-|Free Elective 2|9
+S6|-|Free Elective 3|9
+S6|-|Free Elective 4|9
+S6|-|Free Elective 5|9
+S7|CH3050|Process Dynamics and Control|10
+S7|CH4010|Process and Product Design|10
+S7|CH4030|Chemical Reaction Engineering and Process Control Lab|5
+S7|-|Humanities / Management Elective|9
+S7|-|Free Elective 6|9
+S8|CH4250|Process Engineering|6
+S8|HS3050|Professional Ethics|2
+S8|-|Professional Elective 4|9
+S8|-|Professional Elective 5|9
+S8|-|Professional Elective 6|9
+B|AE|Aerospace Engineering
+S1|MA1101|Functions of Several Variables|10
+S1|PH1010|Physics I|10
+S1|AM1100|Engineering Mechanics|10
+S1|CS1100|Introduction to Programming|12
+S1|WS1301|Workshop I|3
+S1|GN1101|Life Skills 1|4
+S2|MA2102|Differential Equations|9
+S2|PH1020|Physics II|10
+S2|PH1030|Physics Laboratory I|4
+S2|AS1300|Thermodynamics for Aerospace Engineering|9
+S2|AS1020|Fluid Mechanics|9
+S2|AS2101|Introduction to Aerospace Engineering|5
+S2|WS1302|Workshop II|3
+S2|GN1102|Life Skills 2|2
+S3|MA2104|Complex Analysis|9
+S3|EE1100|Basic Electrical Engineering|10
+S3|EE1101|Signals and Systems|10
+S3|AS2050|Aerodynamics|9
+S3|AS2030|Gas Dynamics|9
+S3|AS2010|Basic Strength of Materials|9
+S3|AS2510|Low Speed Lab|5
+S3|AS2100|Basic Aerospace Engineering Lab|5
+S4|MA2101|Linear Algebra via Matrices|9
+S4|AS2040|Flight Dynamics I|9
+S4|AS2070|Aerospace Structural Mechanics|9
+S4|AS2080|Vibrations|9
+S4|AS3270|Propulsion I|9
+S4|AS3510|Aero Lab I|4
+S4|ME1480|Engineering Drawing|7|L
+S4|HS3050|Professional Ethics|2
+S5|CY|Chemistry|10
+S5|AS3050|Flight Dynamics II|9
+S5|AS3271|Propulsion II|9
+S5|AS3020|Aerospace Structures|9
+S5|AS3520|Aero Lab II|4
+S5|AS2520|Propulsion Lab|2
+S5|-|Entrepreneurship|9|T
+S5|ID1200|Ecology and Environment|2
+S6|-|Humanities Elective 1|9
+S6|-|Design Elective|12
+S6|-|Department Elective 1|9
+S7|-|Humanities Elective 2|9
+S7|-|Department Elective 2|9
+S7|-|Department Elective 3|9
+S8|-|Humanities Elective 3|9
+S8|-|Department Elective 4|9
+B|MME|Metallurgical and Materials Engineering
+S1|MM1004|Introduction to Mathematical Computing|6
+S1|MA1101|Calculus|10
+S1|MM1002|Structure of Materials|9
+S1|PH1030|Physics Lab I|4
+S1|GN1101|Life Skills I|4
+S1|ID1200|Ecology and Environment|2
+S1|WS1301|Workshop I|3
+S2|AM1100|Engineering Mechanics|10
+S2|PH1010|Physics I|10
+S2|ME1480|Engineering Drawing|7|L
+S2|MM1003|Thermodynamics of Materials|10
+S2|MA2101/MA2102|Linear Algebra via Matrices / Differential Equations|9
+S2|CY1002|Chemistry Lab I|3
+S2|GN1102|Life Skills II|2
+S2|WS1302|Workshop II|3
+S3|MM2010|Principles of Physical Metallurgy|9
+S3|-|Physical and Mechanical Metallurgy Lab|6|L
+S3|MM2020|Deformation and Failure of Materials|9
+S3|MM2041|Transport Phenomena in Materials|10
+S3|-|Humanities Elective I|9
+S3|-|Elective under S category|9
+S3|-|Entrepreneurship|9|T
+S4|MM2080|Principles of Extractive Metallurgy|9
+S4|MM3010|Physics of Materials|9
+S4|MM3030|Materials Characterization|9
+S4|MM3100|Materials Characterisation Lab|5
+S4|-|Humanities Elective II|9
+S4|-|Elective under S category|9
+S5|MM3330|Non-Metallic Materials|9
+S5|MM3090|Environmental Degradation of Materials|9
+S5|MT4110|Computational Methods in Materials Engineering|9
+S5|MM3110|Computational Materials Engineering Lab|5
+S5|-|Professional Elective 1|9
+S5|-|Electronics and Functional Materials|9|T
+S6|-|Humanities Elective III|9
+S6|-|Materials Processing Elective 1|9
+S6|-|Materials Processing Elective 2|9
+S6|-|Professional Elective 2|9
+S7|-|Materials Selection and Design|9|T
+S7|-|Material Processing and NDE Lab|5|L
+S7|MM4110|B.Tech Project Phase I|9
+S8|HS3050|Professional Ethics|2
+S8|MM4120|B.Tech Project Phase II|18
+B|EP|Engineering Physics
+S1|PH1050|Foundation of Computational Physics|9
+S1|MA1101|Calculus|10
+S1|PH1010|Physics I|10
+S1|PH1030|Physics Lab|4
+S1|PH1080|Thermodynamics & Kinetic Theory|10
+S1|GN1101|Life Skills I|4
+S1|ID1200|Ecology and Environment|2
+S1|WS1301|Workshop I|3
+S2|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
+S2|CY1002|Chemistry Lab|3
+S2|EE1101|Signals & Systems|10
+S2|EE2002|Digital Systems|10
+S2|EE2702|Digital Systems Lab|5
+S2|PH1020|Physics II|10
+S2|GN1102|Life Skills II|2
+S2|WS1302|Workshop II|3
+S3|EE2015|Electric Circuits & Networks|10
+S3|EP2090|EP Lab 1|4|L
+S3|EP2102|Classical Dynamics|9
+S3|EP2110|Introduction to Mathematical Physics|10
+S3|-|Humanities Elective 1|9
+S3|-|Math Elective|9
+S3|-|Management Elective|9
+S4|EE2004|Digital Signal Processing|10
+S4|EE2007|Analog Systems|10
+S4|EE2707|Analog Systems Lab|5
+S4|EP2210|Quantum Mechanics|9
+S4|EP3190|EP Lab 2|4|L
+S4|BT1010|Life Sciences|9
+S4|EE3001|Solid State Devices|10
+S5|EP3110|Electromagnetics and Applications|9
+S5|EP3120|Statistical Physics|9
+S5|EP3290|EP Lab 3|8|L
+S5|EP3220|Solid State Physics|9
+S5|-|Professional Elective 1|9
+S5|-|Humanities Elective 2|9
+S5|HS3050|Professional Ethics|2
+S6|-|Free Elective 1|9
+S6|-|Free Elective 2|9
+S6|-|Professional Elective 2|9
+S6|-|Professional Elective 3|9
+S7|-|Professional Elective 4|9
+S7|EP4140|B.Tech Project or Professional Elective 5|9|P
+S7|-|Humanities Elective 3|9
+S7|-|Free Elective 3|9
+S7|-|Free Elective 4|9
+S8|EP4150|B.Tech Project or Professional Electives|18|P
+S8|-|Free Elective 5|9
+S8|-|Free Elective 6|9
+B|BT|Biological Engineering
+S1|BT1000|Introduction to Biological Sciences & Engineering|9
+S1|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
+S1|MA1101|Functions of Several Variables|10
+S1|PH1010|Physics I|10
+S1|PH1030|Physics Laboratory I|4
+S1|WS1301|Workshop I|3
+S1|GN1101|Life Skills 1|4
+S1|ID1200|Ecology and Environment|2
+S2|-|Mathematics Elective|9
+S2|-|Physics Elective|9
+S2|CY1051|Chemistry II: Introduction to Spectroscopic Methods|9
+S2|BT1020|Material and Energy Balances|9
+S2|CY1002|Chemistry Lab I|3
+S2|ME1480|Engineering Drawing|7|L
+S2|WS1302|Workshop II|3
+S2|GN1102|Life Skills 2|2
+S3|-|Mathematics Elective|9
+S3|-|Humanities Elective 1|9
+S3|AM1101|Engineering Mechanics|10
+S3|BT2011|Microbiology and Biochemistry|9
+S3|BT2020|Numerical Methods for Biology|9
+S3|-|Entrepreneurship|9|T
+S4|-|Humanities Elective 2|9
+S4|BT2041|Principles of Bioprocess Engineering|9
+S4|BT3011|Molecular Biology and Genetic Engineering|9
+S4|BT2080|Programming for Biology|11
+S4|EE1101|Signals and Systems|10
+S4|BT3111|Basic Biology Laboratory|8
+S5|BT5031|Thermodynamics in Biochemical Engineering|10
+S5|BT5061|Cellular Engineering|9
+S5|BT5051|Transport Phenomena in Biological Systems|10
+S5|BT3040|Bioinformatics|11
+S5|BT3041|Analysis and Interpretation of Biological Data|9
+S5|BT3121|Bioprocess Engineering Laboratory|8
+S6|-|Professional Elective 1|9
+S6|-|Professional Elective 2|9
+S7|-|Humanities Elective 3|9
+S7|BT5011|Biomaterials Engineering|9
+S7|BT4111|Cell, Tissue, and Biomaterials Engineering Lab|8
+S7|-|Professional Elective 3|9
+S7|-|Professional Elective 4|9
+S8|HS3050|Professional Ethics|2
+B|NAOE|Naval Architecture and Ocean Engineering
+S1|MA1101|Calculus|10
+S1|PH1010|Physics I|10
+S1|PH1030|Physics Lab|4
+S1|ME1100|Thermodynamics|10
+S1|OE1101|Introduction to Naval Architecture & Ocean Engineering|6
+S1|GN1101|Life Skills I|4
+S1|WS1301|Workshop I|3
+S2|CS1100|Introduction to Programming|12
+S2|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
+S2|CY1002|Chemistry Lab|3
+S2|-|Humanities Elective 1|9
+S2|OE1012|Ship Hydrostatics and Stability|10
+S2|GN1102|Life Skills II|2
+S2|ID1200|Ecology and Environment|2
+S2|WS1302|Workshop II|3
+S3|MA2101|Linear Algebra via Matrices|9
+S3|OE2015|Basic Electrical Circuits and Instruments|10
+S3|-|Management Elective|9
+S3|OE1011|Structural Mechanics|9
+S3|OE2013|Ship Drawing and Calculations|10
+S3|OE2044|Ship Hydrodynamics|10
+S4|MA2102|Differential Equations|9
+S4|OE2024|Analysis of Structures|10
+S4|OE3035|Motion of Ships & Floating Systems|10
+S4|OE2034|Ship Resistance and Propulsion|11
+S4|OE2054|Ocean Wave Hydrodynamics|10
+S5|BT1010|Life Sciences|9
+S5|OE3015|Ship Structural Analysis|10
+S5|OE3016|Ship Design|10
+S5|OE3017|Dynamics of Marine Structures|9
+S5|OE2014|Marine Engineering|10
+S5|OE3190|Design of Ocean Structures|9
+S6|-|Free Elective I|9
+S6|-|Free Elective II|9
+S6|-|Free Elective III|9
+S6|-|Free Elective IV|9
+S7|OE3046|Ship Structural Design|10
+S7|OE3036|Maneuvering & Control of Marine Vehicles|10
+S7|-|Free Elective V|9
+S7|-|Professional Elective I|9
+S7|-|Professional Elective II / Project|9
+S7|-|Honours Elective 1|9
+S7|-|Honours Elective 2|9
+S8|HS3050|Professional Ethics|2
+S8|-|Humanities Elective II|9
+S8|-|Professional Elective III / Project|9
+S8|-|Professional Elective IV / Project|9
+S8|-|Free Elective VI|9
+S8|-|Free Elective VII|9
+S8|-|Honours Elective 3|9

@@ -1,0 +1,278 @@
+COLLEGE|BIT Mesra
+BATCH|NEP-2020 curriculum, effective from 2024-2025
+URL|https://bitmesra.ac.in/Courses/patadmincse/DeptFiles/NEP6af42bd1eefc47efb943778fcce2791c_nep.pdf
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MA24101|Mathematics - I|4
+S1|CH24101|Chemistry|4
+S1|EC24101|Basic Electronics|3
+S1|ME24101|Basics Of Mechanical Engineering|3
+S1|CE24101|Environmental Sciences|2
+S1|CH24102|Chemistry Lab|1
+S1|EC24102|Basic Electronics Lab|1
+S1|ME24102|Engineering Graphics|2|L
+S1|PE24102|Workshop Practice|1
+S2|MA24103|Mathematics - II|4
+S2|PH24101|Physics|4
+S2|BE24101|Biological Sciences For Engineers|2
+S2|CS24101|Programming For Problem Solving|4
+S2|EE24101|Basics Of Electrical Engineering|3
+S2|PH24102|Physics Lab|1
+S2|CS24102|Programming For Problem Solving Lab|1
+S2|EE24102|Electrical Engineering Lab|1
+S2|HS24131|Communication Skill - I|1.5
+S3|MA24205|Discrete Mathematics|3
+S3|EC24203|Digital System Design|3
+S3|CS24201|Data Structures|4
+S3|CS24203|Object Oriented Programming And Design Pattern|3
+S3|CS24205|Computer Organization And Architecture|3
+S3|MT24131|UHV-II: Understanding Harmony|3
+S3|EC24204|Digital System Design Lab|1
+S3|CS24202|Data Structures Lab|1.5
+S3|CS24204|OOPDP Lab|1.5
+S4|CS24211|Database Management System|4
+S4|CS24215|Operating System|4
+S4|CS24213|Design And Analysis Of Algorithm|3
+S4|CS24219|Formal Language And Automata Theory|3
+S4|-|Open Elective - I / MOOC - I|3|E
+S4|MA24201|Numerical Methods|2
+S4|HS24211|Indian Knowledge System|2
+S4|CS24216|Shell & Kernel|1.5|L
+S4|CS24212|DBMS Lab|1.5
+S4|MA24202|Numerical Methods Lab|1
+S5|CS24301|Compiler Design|3
+S5|CS24303|Data Mining Concepts And Techniques|3
+S5|-|Program Elective - I|3|E
+S5|-|Program Elective - II|3|E
+S5|-|Open Elective - II / MOOC - II|3|E
+S5|CS24302|Compiler Design Lab|1.5
+S5|CS24306|Basic IT Workshop|1.5
+S5|CS24304|Data Mining Concepts And Techniques Lab|1.5
+S5|-|Program Elective - II Lab|1.5|L
+S5|CS24300|Project - I|2|P
+S6|CS24311|Data Communication And Computer Networks|3
+S6|CS24313|Artificial Intelligence And Machine Learning|3
+S6|-|Program Elective - III|3|E
+S6|CS24315|Digital Image Processing|3
+S6|-|Open Elective - III / MOOC - III|3|E
+S6|MT24304|Constitution Of India|2
+S6|CS24312|Data Communication And Computer Networks Lab|1.5
+S6|CS24314|Artificial Intelligence And Machine Learning Lab|1.5
+S6|CS24318|Embedded Systems|1.5
+S6|CS24316|Digital Image Processing Lab|1.5
+S6|CS24350|Project - II|2|P
+S6|HS24133|Communication Skill - II|1.5
+S7|-|Open Elective - IV / MOOC - IV|3|E
+S7|-|Program Elective - IV|4|E
+S7|-|Program Elective - V|4|E
+S7|MC24400|Summer Training|4|P
+S7|-|Program Elective Lab - IV|1.5|L
+S7|-|Program Elective Lab - V|1.5|L
+S7|CS24400|Project - III|3|P
+S8|CS24450/CS24490|Project - IV / Industry Internship|6|P
+S8|CS24498|Comprehensive Viva|1|P
+URL|https://bitmesra.ac.in/Courses/patadminece/DeptFiles/NEP746915a08ecc45cd906a8bcbef72b18f_NEP2eb16257922a4bc6a74460de7c6abc49_REVISED%20ECE%20for%20NEP2020%20from%20MO2024%2029%20Oct%2024.pdf
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MA24101|Mathematics - I|4
+S1|CH24101|Chemistry|4
+S1|EC24101|Basic Electronics|3
+S1|ME24101|Basics Of Mechanical Engineering|3
+S1|CE24101|Environmental Sciences|2
+S1|CH24102|Chemistry Lab|1
+S1|EC24102|Basic Electronics Lab|1
+S1|ME24102|Engineering Graphics|2|L
+S1|PE24102|Workshop Practice|1
+S2|MA24103|Mathematics - II|4
+S2|PH24101|Physics|4
+S2|BE24101|Biological Sciences For Engineers|2
+S2|CS24101|Programming For Problem Solving|4
+S2|EE24101|Basics Of Electrical Engineering|3
+S2|PH24102|Physics Lab|1
+S2|CS24102|Programming For Problem Solving Lab|1
+S2|EE24102|Electrical Engineering Lab|1
+S2|HS24131|Communication Skill - I|1.5
+S3|EC24201|Electronic Devices|4
+S3|EC24203|Digital System Design|3
+S3|EC24205|Network Theory|4
+S3|EC24207|Signals And Systems|3
+S3|EC24209|Probability And Random Processes|3
+S3|MT24131|UHV-II: Understanding Harmony|3
+S3|EC24202|Electronic Devices Lab|1
+S3|EC24204|Digital System Design Lab|1
+S4|EC24251|Analog Circuits|4
+S4|EC24253|Analog Communication|4
+S4|EC24255|Computer Architecture|3
+S4|EC24257|VLSI Design|4
+S4|-|Open Elective - I|3|E
+S4|HS24211|Indian Knowledge System|2
+S4|EC24252|Analog Circuits Lab|1
+S4|EC24258|VLSI Design Lab|1
+S5|EC24301|Electromagnetic Fields And Waves|4
+S5|EC24303|Digital Communication|3
+S5|EC24305|Microprocessors|3
+S5|EC24307|Data Communication And Computer Networking|4
+S5|-|Program Elective - I|3|E
+S5|-|Open Elective - II|3|E
+S5|EC24304|Communication System Lab|1
+S5|EC24306|Microprocessors Lab|1
+S5|EC24300|Project - I|2|P
+S6|EC24351|Digital Signal Processing|4
+S6|EC24353|Control Systems|4
+S6|EC24355|Embedded Systems|3
+S6|-|Program Elective - II|3|E
+S6|-|Open Elective - III|3|E
+S6|MT24204|Constitution Of India|2
+S6|EC24352|Digital Signal Processing Lab|1
+S6|EC24356|Embedded Systems Lab|1
+S6|-|Program Elective - II Lab|1|L
+S6|EC24350|Project - II|2|P
+S6|HS24133|Communication Skill - II|1.5
+S7|EC24401|Microwave Theory And Techniques|4
+S7|-|Program Elective - III|3|E
+S7|-|Program Elective - IV|3|E
+S7|-|Program Elective - V|3|E
+S7|-|Open Elective - IV|3|E
+S7|EC24402|Microwave Lab|1
+S7|MC24400|Summer Training|4|P
+S7|EC24400|Project - III|3|P
+S8|EC24450/EC24490|Project - IV / Industry Internship|6|P
+S8|EC24498|Comprehensive Viva|2|P
+URL|https://bitmesra.ac.in/UploadedDocuments/patadmincivil/files/BTech%20Civil%20Engineering%20Course%20Structure%202024.pdf
+B|CE|B.Tech. Civil Engineering
+S1|MA24101|Mathematics - I|4
+S1|PH24101|Physics|4
+S1|BE24101|Biological Sciences For Engineers|2
+S1|CS24101|Programming For Problem Solving|4
+S1|EE24101|Basics Of Electrical Engineering|3
+S1|PH24102|Physics Laboratory|1
+S1|CS24102|Programming For Problem Solving Laboratory|1
+S1|EE24102|Electrical Engineering Laboratory|1
+S1|HU24132|Communication Skill - I|1.5
+S2|MA24103|Mathematics - II|4
+S2|CH24101|Chemistry|4
+S2|EC24101|Basics Of Electronics And Communication Engineering|3
+S2|ME24101|Basics Of Mechanical Engineering|3
+S2|CE24101|Environmental Science|2
+S2|CH24102|Chemistry Laboratory|1
+S2|EC24102|Electronics And Communication Laboratory|1
+S2|ME24102|Engineering Graphics|2|L
+S2|PE24102|Workshop Practice|1
+S3|MA24201|Numerical Methods|2
+S3|CE24201|Solid Mechanics|4
+S3|CE24202|Structural Analysis - I|3
+S3|CE24203|Fluid Mechanics|4
+S3|CE24204|Building Materials And Construction|3
+S3|MT24131|UHV-II: Understanding Harmony|3
+S3|MA24202|Numerical Methods Laboratory|1
+S3|CE24205|Civil Engineering Drawing|2|L
+S3|CE24206|Fluid Mechanics Laboratory|1
+S4|CE24207|Structural Analysis - II|3
+S4|CE24208|Surveying|3
+S4|CE24209|Construction Engineering And Management|3
+S4|CE24210|Earthquake Engineering And Disaster|2
+S4|-|Elective - I|3|E
+S4|-|Open Elective - I / MOOC - I|3|E
+S4|HU24211|Indian Knowledge System|0
+S4|CE24211|Structural Engineering Laboratory - I|1
+S4|CE24212|Surveying Field Work|2|L
+S4|CE24213|Specifications Estimation And Costing|2
+S4|CE24214|Solid Mechanics Laboratory|1
+S5|CE24301|Structural Design - I|4
+S5|CE24302|Water Resources Engineering|3
+S5|CE24303|Geotechnical Engineering|3
+S5|CE24304|Environmental Engineering|3
+S5|CE24305|Transportation Engineering|3
+S5|-|Open Elective - II / MOOC - II|3|E
+S5|CE24306|Water Resources Engineering Laboratory|1
+S5|CE24307|Environmental Engineering Laboratory|1
+S5|HU24133|Communication Skill - II|1.5
+S5|CE24300|Project - I|2|P
+S6|CE24308|Structural Design - II|4
+S6|-|Elective - II|3|E
+S6|-|Elective - III|3|E
+S6|-|Elective - IV|3|E
+S6|-|Open Elective - III / MOOC - III|3|E
+S6|CE24309|Structural Engineering Laboratory - II|1
+S6|CE24310|Computer Aided Analysis And Design|2
+S6|CE24311|Geotechnical Engineering Laboratory|1
+S6|CE24312|Transportation Engineering Laboratory|1
+S6|CE24350|Project - II|2|P
+S7|-|Elective - V|3|E
+S7|-|Elective - VI|3|E
+S7|-|Elective - VII|3|E
+S7|-|Open Elective - IV / MOOC - IV|3|E
+S7|MT24204|Constitution Of India|0
+S7|CE24402|Remote Sensing And GIS Laboratory|1
+S7|CE24403|Advanced Instrumentation Laboratory|1
+S7|MC24300|Summer Training|4|P
+S7|CE24400|Project - III|3|P
+S8|CE24450/CE24490|Project - IV / Industry Internship|6|P
+S8|CE24498|Comprehensive Viva|1|P
+URL|https://bitmesra.ac.in/UploadedDocuments/admineee/files/EEE_full_course_structure_and_syllabus_Aug_Sept_15_09_2025.pdf
+B|EE|B.Tech. Electrical and Electronics Engineering
+S1|MA24101|Mathematics - I|4
+S1|CH24101|Chemistry|4
+S1|EC24101|Basic Electronics|3
+S1|ME24101|Basics Of Mechanical Engineering|3
+S1|CE24101|Environmental Sciences|2
+S1|CH24102|Chemistry Lab|1
+S1|EC24102|Basic Electronics Lab|1
+S1|ME24102|Engineering Graphics|2|L
+S1|PE24102|Workshop Practice|1
+S2|MA24103|Mathematics - II|4
+S2|PH24101|Physics|4
+S2|BE24101|Biological Sciences For Engineers|2
+S2|CS24101|Programming For Problem Solving|4
+S2|EE24101|Basics Of Electrical Engineering|3
+S2|PH24102|Physics Lab|1
+S2|CS24102|Programming For Problem Solving Lab|1
+S2|EE24102|Electrical Engineering Lab|1
+S2|HS24131|Communication Skill - I|1.5
+S3|EE24201|Electrical Measurement And Instrumentation|3
+S3|EE24203|Analog And Digital Circuits|3
+S3|EE24205|Engineering Electromagnetics|4
+S3|EE24207|Introduction To System Theory|3
+S3|EE24209|Circuit Theory|4
+S3|MT24131|UHV-II: Understanding Harmony|3
+S3|EE24202|Electrical Measurement And Instrumentation Lab|1
+S3|EE24204|Analog And Digital Circuits Laboratory|1
+S4|EE24251|DC Machines And Transformer|4
+S4|EE24253|Digital Signal Processing|4
+S4|EE24255|Microprocessor And Embedded System|3
+S4|EE24257|Electrical Energy Generation And Control|3
+S4|-|Open Elective - I / MOOC - I|3|E
+S4|MA24201|Numerical Methods|2
+S4|HS24211|Indian Knowledge System|2
+S4|EE24252|Electrical Machine Lab - I|1.5
+S4|EE24254|Digital Signal Processing Laboratory|1
+S4|EE24256|Microprocessor And Embedded System Lab|1
+S4|MA24202|Numerical Methods Laboratory|1
+S5|EE24301|AC Rotating Machines|3
+S5|EE24303|Control Theory|4
+S5|EE24305|Power Electronics|4
+S5|EE24307|Electric Power Transmission And Distribution|3
+S5|-|Program Elective - I|3|E
+S5|-|Open Elective - II / MOOC - II|3|E
+S5|EE24302|Electrical Machine Lab|1
+S5|EE24304|Control System Laboratory|1
+S5|EE24300|Project - I|2|P
+S6|EE24351|Power System Analysis|3
+S6|EE24353|Electric Drives|3
+S6|-|Program Elective - II|3|E
+S6|-|Program Elective - III|3|E
+S6|-|Open Elective - III / MOOC - III|3|E
+S6|MT24204|Constitution Of India|0
+S6|EE24306|Power Electronics Laboratory|1.5
+S6|EE24356|Electrical Workshop|1|L
+S6|-|Program Elective - III Lab|1.5|L
+S6|EE24350|Project - II|2|P
+S6|HS24133|Communication Skill - II|1.5
+S7|EE24401|Switchgear And Protection|4
+S7|-|Program Elective - IV|3|E
+S7|-|Program Elective - V|3|E
+S7|-|Open Elective - IV / MOOC - IV|3|E
+S7|EE24402|Power System Laboratory|1
+S7|-|Program Elective - V Lab|1.5|L
+S7|MC24400|Summer Training (Minimum Four Weeks / 160 Hrs)|4|P
+S7|EE24400|Project - III|3|P
+S8|EE24450/EE24490|Project - IV / Industry Internship|6|P
+S8|EE24498|Comprehensive Viva|1|P

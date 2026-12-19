@@ -1,0 +1,111 @@
+COLLEGE|NIT Silchar
+URL|https://www.nits.ac.in/storage/StudentCorner/studentcorner_68c293b09a772.pdf
+BATCH|Course structure w.e.f. AY 2025-26; document covers semesters 1-2 only; EAA slot is a basket choice
+B|CSE|B.Tech. Computer Science & Engineering
+S1|MA-11001|Mathematics - I|3
+S1|PH-11001|Physics|3
+S1|CS-11001|Programming and Data Structures|3
+S1|HS-11001|English for Technical Communication|3
+S1|CS11002|Data Science|3
+S1|CE-12001|Computer Aided Drawing & Graphics|2|L
+S1|PH-12001|Physics Laboratory|1
+S1|-|Extra Academic Activity (EAA Basket)|1
+S2|MA 11003|Mathematics - II|3
+S2|CY-11002|Chemistry|3
+S2|ME-11001|Engineering Mechanics|3
+S2|CS11003|Discrete Structure|3
+S2|EE-11001|Electrical & Electronics Science|3
+S2|EE12001|Electrical & Electronics Science Lab|1
+S2|ME-12002|Workshop Practice|1|L
+S2|CY12002|Chemistry Laboratory|1
+S2|-|Extra Academic Activity (EAA Basket)|1
+B|ECE|B.Tech. Electronics & Communication Engineering
+S1|MA-11001|Mathematics - I|3
+S1|CY-11001|Chemistry|3
+S1|ME-11001|Engineering Mechanics|3
+S1|EC11002|Semiconductor Devices and Applications|3
+S1|EC-11001|Electrical and Electronic Technology|3
+S1|EC-12001|Electrical and Electronic Technology Lab|1
+S1|ME-12001|Workshop Practice|1|L
+S1|CY-12001|Chemistry Laboratory|1
+S1|-|Extra Academic Activity (EAA Basket)|1
+S2|MA-11002|Mathematics - II|3
+S2|PH-11002|Physics|3
+S2|CS-11001|Programming and Data Structures|3
+S2|HS-11001|English for Technical Communication|3
+S2|EC11003|Fundamentals of Analog and Digital Circuit|3
+S2|CE-12001|Computer Aided Drawing & Graphics|2|L
+S2|PH-12001|Physics Laboratory|1
+S2|-|Extra Academic Activity (EAA Basket)|1
+B|EE|B.Tech. Electrical Engineering
+S1|MA-11001|Mathematics - I|3
+S1|CY-11001|Chemistry|3
+S1|ME-11001|Engineering Mechanics|3
+S1|EE11002|Fundamentals of Electrical Engineering and Practices|3
+S1|EC-11001|Electrical and Electronic Technology|3
+S1|EC-12001|Electrical and Electronic Technology Lab|1
+S1|ME-12001|Workshop Practice|1|L
+S1|CY-12001|Chemistry Laboratory|1
+S1|-|Extra Academic Activity (EAA Basket)|1
+S2|MA-11002|Mathematics - II|3
+S2|PH-11002|Physics|3
+S2|CS-11001|Programming and Data Structures|3
+S2|HS-11001|English for Technical Communication|3
+S2|EE11003|Electrical Measurement and Measuring Instruments|3
+S2|CE-12001|Computer Aided Drawing & Graphics|2|L
+S2|PH-12001|Physics Laboratory|1
+S2|-|Extra Academic Activity (EAA Basket)|1
+B|ME|B.Tech. Mechanical Engineering
+S1|MA-11001|Mathematics - I|3
+S1|PH-11001|Physics|3
+S1|CS-11001|Programming and Data Structures|3
+S1|HS-11001|English for Technical Communication|3
+S1|ME11002|Fundamentals of Mechanical Engineering|3
+S1|CE-12001|Computer Aided Drawing & Graphics|2|L
+S1|PH-12001|Physics Laboratory|1
+S1|-|Extra Academic Activity (EAA Basket)|1
+S2|MA 11003|Mathematics - II|3
+S2|CY-11002|Chemistry|3
+S2|ME-11001|Engineering Mechanics|3
+S2|ME11003|Engineering Thermodynamics|3
+S2|EE-11001|Electrical & Electronics Science|3
+S2|EE12001|Electrical & Electronics Science Lab|1
+S2|ME-12002|Workshop Practice|1|L
+S2|CY12002|Chemistry Laboratory|1
+S2|-|Extra Academic Activity (EAA Basket)|1
+B|CE|B.Tech. Civil Engineering
+S1|MA-11001|Mathematics - I|3
+S1|PH-11001|Physics|3
+S1|CS-11001|Programming and Data Structures|3
+S1|HS-11001|English for Technical Communication|3
+S1|CE11002|Building Materials and Construction|3
+S1|CE-12001|Computer Aided Drawing & Graphics|2|L
+S1|PH-12001|Physics Laboratory|1
+S1|-|Extra Academic Activity (EAA Basket)|1
+S2|MA 11003|Mathematics - II|3
+S2|CY-11002|Chemistry|3
+S2|ME-11001|Engineering Mechanics|3
+S2|CE11003|Engineering Survey|3
+S2|EE-11001|Electrical & Electronics Science|3
+S2|EE12001|Electrical & Electronics Science Lab|1
+S2|ME-12002|Workshop Practice|1|L
+S2|CY12002|Chemistry Laboratory|1
+S2|-|Extra Academic Activity (EAA Basket)|1
+B|EIE|B.Tech. Electronics & Instrumentation Engineering
+S1|MA-11001|Mathematics - I|3
+S1|CY-11001|Chemistry|3
+S1|ME-11001|Engineering Mechanics|3
+S1|EI11001|Measurement I|3
+S1|EC-11001|Electrical and Electronic Technology|3
+S1|EC-12001|Electrical and Electronic Technology Lab|1
+S1|ME-12001|Workshop Practice|1|L
+S1|CY-12001|Chemistry Laboratory|1
+S1|-|Extra Academic Activity (EAA Basket)|1
+S2|MA-11002|Mathematics - II|3
+S2|PH-11002|Physics|3
+S2|CS-11001|Programming and Data Structures|3
+S2|HS-11001|English for Technical Communication|3
+S2|EI11002|Measurement II|3
+S2|CE-12001|Computer Aided Drawing & Graphics|2|L
+S2|PH-12001|Physics Laboratory|1
+S2|-|Extra Academic Activity (EAA Basket)|1

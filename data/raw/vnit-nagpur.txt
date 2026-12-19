@@ -1,0 +1,218 @@
+COLLEGE|VNIT Nagpur
+URL|https://vnit.ac.in/engineering/mech/wp-content/uploads/2026/08/B.-Tech.-Mechanical-Engg.-Course-Book_updated-14-aug-2026.pdf
+BATCH|Admitted 2025-26 onwards (course book updated Aug 2026)
+B|ME|B.Tech. Mechanical Engineering
+S1|CHLA101|Chemical Science for Materials and Energy Systems|3
+S1|MALA103|Calculus and Differential Equations|4
+S1|HULA101|English and Corporate Communication|3
+S1|MELA102|Engineering Drawing|3
+S1|AMLA101|Engineering Mechanics|3
+S1|CHPA102|Chemistry Laboratory|1
+S1|MEPA102|Engineering Drawing Practical|1
+S1|AMPA101|Engineering Mechanics Laboratory|1
+S1|MEPA103|Workshop|2
+S2|PHL1XX|Physics for Mechanical Engineering|3
+S2|MAL211|Complex Variables, Integral Transforms and Partial Differential Equations|4
+S2|CSL101|Computer Programming|4
+S2|EEL1XX|Electrical Engineering|3
+S2|ICLXXX|Environmental Studies|2
+S2|-|Institute Elective 1|3
+S2|PHP1XX|Physics Lab for Mechanical Engineering|1
+S2|EEP1XX|Electrical Engineering Laboratory|1
+S3|MELA201|Manufacturing Process-I|3
+S3|MELA202|Engineering Thermodynamics|4
+S3|MELA203|Theory of Machine-I|4
+S3|MELA204|Computational Methods in Mechanical Engineering|4
+S3|MELA205|Solid Mechanics|3
+S3|MEPA201|Manufacturing Process-I Lab|1
+S3|MEPA205|Solid Mechanics|1|L
+S3|MEPA206|Computer Aided Drafting and Modelling|2|L
+S4|MEL202|Fluid Mechanics|3
+S4|MEL301|Theory of Machine-II|3
+S4|MEL303|Energy Conversion-I|3
+S4|MEL304|Machine Design-I|3
+S4|MEL313|Machine Drawing|2
+S4|MEP202|Fluid Mechanics Lab|1
+S4|MEP301|Theory of Machine-II|1|L
+S4|MEP313|Machine Drawing|1|L
+S4|-|Institute Elective 2|3
+S5|MEL302|Heat Transfer|4
+S5|MEL305|Manufacturing Process II|3
+S5|MEL307|Fluid Machines|3
+S5|MEL308|Energy Conversion-II|3
+S5|MEP302|Thermal Lab|1
+S5|MEP305|Manufacturing Process II|1|L
+S5|MEP307|Fluid Machines|1|L
+S5|-|Departmental Elective|4
+S5|-|Departmental Elective|3
+S6|MEL309|Machine Design-II|3
+S6|MEL311|Metrology and Quality Assurance|3
+S6|MEL312|Mechanical Measurements|3
+S6|MEP314|Mechanical Measurement and Metrology|1|L
+S6|-|Departmental Elective|3
+S6|-|Departmental Elective|3
+S6|-|Departmental Elective|4
+S7|MED401|Project Phase-I|3
+S7|-|Departmental Elective|3
+S7|-|Departmental Elective|3
+S7|-|Departmental Elective|3
+S7|-|Departmental Elective|3
+S8|MED402|Project Phase-II|3
+S8|-|Departmental Elective|3
+S8|-|Departmental Elective|3
+S8|-|Departmental Elective|3
+S8|-|Open Elective|3
+POOL|MEL317|Mobile Robotics
+POOL|MEL402|Surface Engineering
+POOL|MEL403|Operation Research
+POOL|MEL406|Dynamics of Mechanical System
+POOL|MEL407|Bio Mechanics
+POOL|MEL408|Supply Chain Management
+POOL|MEL410|Computer Aided Design
+POOL|MEL412|Air Conditioning
+POOL|MEL414|Tribology
+POOL|MEL417|Power Plant Engineering
+POOL|MEL420|Finite Element Method
+POOL|MEL425|Reliability and Maintenance Engineering
+POOL|MEL428|Machine Tool Design
+POOL|MEL431|Advanced Mechanism
+POOL|MEL433|Design for Manufacturing and Assembly
+POOL|MEL435|Computational Fluid Dynamics
+POOL|MEL436|Mechatronics
+POOL|MEL437|Composite Materials
+POOL|MEL439|Product Design and Development
+POOL|MEL440|Machine Vision & Its Application
+POOL|MEL452|Advanced Machining Processes
+POOL|MEL458|Aerial Robotics
+POOL|MEL4XX|Vehicle Dynamics
+POOL|MEL310|Manufacturing Processes Automation
+POOL|MEL318|Two Phase Flow and Heat Transfer
+POOL|MEL401|Control Systems
+POOL|MEL405|Optimization
+POOL|MEL409|Advanced Mechanics of Solids
+POOL|MEL413|Fracture Mechanics
+POOL|MEL415|Mechanical Vibration
+POOL|MEL416|Industrial Robotics
+POOL|MEL418|Advanced Stress Analysis
+POOL|MEL422|Automobile Engineering
+POOL|MEL424|Industrial Engineering & Management
+POOL|MEL426|Refrigeration & Cryogenics
+POOL|MEL429|Renewable Energy Sources
+POOL|MEL430|Advanced IC Engines
+POOL|MEL432|Computer Graphics and Solid Modelling
+POOL|MEL438|Advanced Refrigeration and Air Conditioning
+POOL|MEL443|Air Pollution Control
+POOL|MEL444|Solar Energy Utilization
+POOL|MEL448|Artificial Intelligence in Manufacturing
+POOL|MEL449|Advanced Turbo Machinery
+POOL|MEP452|Machine System Design
+POOL|MEL456|Design of Fixtures in Manufacturing
+POOL|MEL4XX|Smart Manufacturing and Quality 4.0
+POOL|MEL4XX|Noise Vibration and Harshness
+URL|https://vnit.ac.in/basic_science/maths/wp-content/uploads/2026/05/Course-book-B.-Tech.-Mathematics-Computing.pdf
+BATCH|Scheme effective 2026-27
+B|MNC|B.Tech. Mathematics and Computing
+S1|PHL102|Physics|3
+S1|PHP102|Physics Laboratory|1
+S1|CSL101|Computer Programming|4
+S1|EEL103|Electrical Engineering|4
+S1|EEP103|Electrical Engineering Laboratory|1
+S1|MAL1XX|Calculus|4
+S1|ICL1XX|Environmental Studies|2
+S1|SAA101|Health Information and Sports Part I|0
+S2|ECLA101|Basics of Electronic Engineering|4
+S2|MAL1XX|Digital Circuit and Computer Architecture|4
+S2|MAL1XX|Introduction to Linear Algebra|4
+S2|MAL1XX|Data Structures and Applications|3
+S2|MAL1XX|Discrete Structures and Graph Theory|4
+S2|HUL1XX|English and Corporate Communications|3
+S2|MAP1XX|Data Structures Laboratory|1
+S2|SAA102|Health Information and Sports Part II|0
+S2|-|Life Skill Management|0
+S3|MAL2XX|Matrix Computation|4
+S3|MAL2XX|Elements of Real Analysis|4
+S3|MAL2XX|Abstract Algebra|4
+S3|MAL2XX|Design and Analysis of Algorithms|4
+S3|MAL2XX|Object Oriented Programming|3
+S3|MAP2XX|Object Oriented Programming Laboratory|1
+S3|-|Institute Elective||E
+S4|MAL2XX|Ordinary Differential Equations|4
+S4|MAL2XX|Introduction to Complex Analysis|3
+S4|MAL2XX|Applied Numerical Analysis and Scientific Computing|3
+S4|MAL2XX|Theory of Computation|3
+S4|MAL2XX|Probability Theory|3
+S4|-|Elective 1|4
+S4|-|Elective 2||E
+S4|MAP2XX|Applied Numerical Analysis and Scientific Computing Laboratory|1
+S5|MAL3XX|Introduction to Partial Differential Equations|4
+S5|CSL315|Database Management Systems|4
+S5|MAL3XX|Optimization|3
+S5|MAL3XX|Applied Statistics|3
+S5|MAP3XX|Statistics Lab (R Programming)|1
+S5|-|Elective 3||E
+S5|-|Elective 4||E
+S5|-|Elective 5||E
+S6|MAL3XX|Artificial Intelligence|4
+S6|MAL3XX|Machine Learning|3
+S6|MAL3XX|Topics in Functional Analysis|3
+S6|MAP3XX|Machine Learning Laboratory|1
+S6|-|Elective 6||E
+S6|-|Elective 7||E
+S6|-|Elective 8||E
+S7|-|Elective 9||E
+S7|-|Elective 10||E
+S7|-|Elective 11||E
+S7|MAD4XX|Project Phase-I|3
+S8|MAD4XX|Project Phase-II|3
+S8|-|Elective 12||E
+S8|-|Elective 13||E
+S8|-|Elective 14||E
+POOL|HUL2XX|Economics for Engineers
+POOL|CSL304|Neuro Fuzzy Techniques
+POOL|CSL317|Computer Networks
+POOL|CSL309|Operating Systems
+POOL|MAL3XX|Topics in Measure Theory and Integration
+POOL|MAL3XX|Numerical Methods for Partial Differential Equations
+POOL|MAL3XX|First Course in Topology
+POOL|MAL3XX|Integral Equations and Calculus of Variation
+POOL|MAL3XX|Number Theory
+POOL|MAL3XX|Fourier Transforms and Applications
+POOL|ECL211|Signal & Systems Analysis
+POOL|EEL305|Control Systems I
+POOL|CSL224|Introduction to Web Programming
+POOL|MAL3XX|Data Science & Visualization in R/Python/SQL
+POOL|MAL3XX|Fundamentals of Fluid Dynamics
+POOL|MAL3XX|Introduction to Finite Element Method
+POOL|MAL3XX|Statistical Inference and Multivariate Analysis
+POOL|MAL3XX|Cryptography
+POOL|MAL3XX|Computational Finance
+POOL|MAL3XX|Numerical Methods for Conservation Laws
+POOL|CSL316|Language Processor
+POOL|CSL444|Image Processing and Understanding
+POOL|CSL447|Introduction to Parallel Computing
+POOL|MAL4XX|Data Mining
+POOL|CSL409|Topics in Distributed System
+POOL|CSL429|Introduction to Internet of Things
+POOL|MAL4XX|Network Security
+POOL|MAL4XX|Cluster Computing
+POOL|MAL4XX|Coding Theory
+POOL|MAL4XX|Advanced Operations Research
+POOL|MAL4XX|Topics in Operator Theory
+POOL|MAL4XX|Introduction to Wavelet Analysis
+POOL|MAL4XX|Computational Fluid Dynamics
+POOL|MAL4XX|Approximation Theory
+POOL|MAL4XX|Non-Linear Analysis
+POOL|MAL4XX|Queuing Theory and Applications
+POOL|MAL4XX|Stochastic Calculus for Finance
+POOL|MAL4XX|Time Series Analysis
+POOL|MAL4XX|Fuzzy Logic and Its Applications
+POOL|MAL4XX|Biometrics
+POOL|MAL4XX|High Performance Computation
+POOL|MAL4XX|Topics in Bio-Informatics
+POOL|MAL4XX|Advanced Data Mining
+POOL|MAL4XX|Quantum Computing
+POOL|CSL502|Deep Learning
+POOL|MAL4XX|Modules and Fields
+POOL|MAL4XX|Introduction to Game Theory
+POOL|MAL4XX|Basic Algebraic Geometry
+POOL|MAL4XX|Modern Theory of Partial Differential Equations

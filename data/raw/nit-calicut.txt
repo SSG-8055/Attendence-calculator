@@ -1,0 +1,730 @@
+COLLEGE|NIT Calicut
+URL|https://minerva.nitc.ac.in/sites/default/files/B.TechCSECurriculumFinal2023-ForWeb-30-05-2024.pdf
+BATCH|2023 curriculum (2023 admission onwards)
+B|CSE|Computer Science and Engineering
+S1|MA1002E|Mathematics I|3
+S1|MS1001E|Professional Communication|3
+S1|CS1001E|Computer Programming|3
+S1|CS1002E|Introduction to Computing Science|3
+S1|CS1003E|Discrete Structures I|3
+S1|CS1091E|Programming Laboratory|2
+S2|MA1012E|Mathematics II|3
+S2|PH1001E|Physics of Materials|3
+S2|BT1001E|Biology for Engineers|3
+S2|CS1011E|Program Design|3
+S2|CS1012E|Logic Design|3
+S2|CS1013E|Discrete Structures II|3
+S2|CS1092E|Program Design Laboratory|3
+S3|MA2002E|Mathematics III|3
+S3|CS2001E|Data Structures and Algorithms|4
+S3|CS2002E|Computer Organization|4
+S3|-|Entrepreneurship/Innovation Elective|3|E
+S3|CS2091E|Data Structures and Algorithms Laboratory|3
+S3|CS2092E|Hardware Laboratory|3
+S4|MA2012E|Mathematics IV|3
+S4|CS2011E|Database Management Systems|4
+S4|CS2012E|Operating Systems|4
+S4|CS2013E|Theory of Computation|3
+S4|CS2019E|Professional Ethics|1
+S4|-|Digital/Automation Technologies Elective 1|3|E
+S5|CS3001E|Computer Networks|4
+S5|CS3002E|Compiler Design|4
+S5|CS3003E|Design and Analysis of Algorithms|4
+S5|-|Humanities Elective 1|3|E
+S5|-|Digital/Automation Technologies Elective 2|3|E
+S6|CS3011E|Software Engineering|4
+S6|CS3012E|Artificial Intelligence|4
+S6|-|Humanities Elective 2|3|E
+S6|-|Open Elective 1|3|E
+S6|-|Open Elective 2|3|E
+S6|CS3099E|Project|3|P
+S7|-|Humanities Elective 3|3|E
+S7|-|Open Elective 3|3|E
+S7|-|Open Elective 4|3|E
+S7|-|Open Elective 5|3|E
+S7|-|Open Elective 6|3|E
+S7|CS4097E|Summer Internship|2|P
+S7|CS4098E|Project / Programme Elective 1|3|P
+S8|CS4099E|Project / Programme Elective 2 / Programme Elective 3|6|P
+S8|-|Open Elective 7|3|E
+S8|-|Open Elective 8|3|E
+POOL|CS4021E|Logic for Computer Science
+POOL|CS4022E|Program Analysis
+POOL|CS4023E|Formal Semantics
+POOL|CS4024E|Computational Complexity
+POOL|CS4025E|Formal Verification
+POOL|CS4026E|Vehicular Networks: Theory to Practice
+POOL|CS4027E|Computational Geometry
+POOL|CS4029E|Principles of Programming Languages
+POOL|CS4030E|Foundations of Programming
+POOL|CS4031E|Network Security
+POOL|CS4032E|Computer Security
+POOL|CS4033E|Quantum Computation
+POOL|CS4034E|Advanced Computer Networks
+POOL|CS4035E|Probabilistic Methods in Combinatorics
+POOL|CS4036E|Algorithms in Optimization
+POOL|CS4037E|Algorithmic Graph Theory
+POOL|CS4038E|Computational Algebra
+POOL|CS4039E|Computer Architecture
+POOL|CS4040E|Mathematical Foundations of Machine Learning
+POOL|CS4041E|Introduction to Machine Learning
+POOL|CS4042E|Randomized Algorithms
+POOL|CS4043E|Introduction to Parameterized Algorithms
+POOL|CS4044E|Introduction to Parameterized Complexity Theory
+POOL|CS4045E|Image Processing
+POOL|CS4046E|Deep Learning for Computer Vision
+POOL|CS4047E|Advanced Computer Architecture and Security
+POOL|CS4048E|Cloud Computing
+POOL|CS4049E|Distributed Computing
+POOL|CS4050E|Natural Language Processing
+POOL|CS4051E|Introduction to Bioinformatics
+POOL|CS4052E|Number Theory and Cryptography
+POOL|CS4053E|Data Mining
+POOL|CS4054E|Embedded Systems
+POOL|CS4055E|Object Oriented Systems
+POOL|CS4056E|Approximation Algorithms
+POOL|CS4057E|Data Privacy
+POOL|CS4058E|Coding Theory
+POOL|CS4059E|Term Paper
+POOL|CS4080E|Operating Systems Laboratory
+POOL|CS4081E|Compiler Laboratory
+POOL|CS4082E|Digital Design Laboratory
+POOL|CS4083E|Database System Design Laboratory
+POOL|CS4084E|Networks Laboratory
+POOL|CS4085E|Software Engineering Laboratory
+POOL|CS4086E|Systems Programming Laboratory
+POOL|CS4087E|Computer Security Laboratory
+POOL|CS4088E|Object Oriented Systems Laboratory
+POOL|CS4089E|Machine Learning Laboratory
+POOL|CS4090E|Image Processing Laboratory
+POOL|CS4091E|Processor Design Lab
+POOL|CS4101E|Deep Learning: Algorithms and Architecture
+POOL|CS4102E|AI for Healthcare
+POOL|CS4201E|Cyber-Physical Systems: Modelling and Simulation
+POOL|CS4202E|Foundations of IoT and M2M Communications
+URL|https://nitc.ac.in/imgserver/uploads/attachments/2023-onwards-eced-btech-syllabus-date-2024-01-20_88358b52-e6dd-49ce-8979-688b6bf8f7e1_0.pdf
+BATCH|2023 curriculum (2023 admission onwards)
+B|ECE|Electronics and Communication Engineering
+S1|MA1001E|Mathematics I|3
+S1|BT1001E|Biology for Engineers|3
+S1|EC1001E|Professional Ethics|1
+S1|EC1002E|Introduction to Programming|3
+S1|EC1003E|Introduction to Electronics|3
+S1|EC1004E|Digital Circuits & Systems|3
+S1|EC1091E|Practical Electronics|2|L
+S2|MA1011E|Mathematics II|3
+S2|PH1003E|Electricity and Magnetism|3
+S2|MS1001E|Professional Communication|3
+S2|EC1011E|Electric Circuits & Networks|3
+S2|EC1012E|Semiconductor Devices|4
+S2|EC1092E|Digital Systems Lab|2
+S3|MA2004E|Mathematics III|3
+S3|EC2001E|Signals & Systems|3
+S3|EC2002E|Analog Circuits|3
+S3|EC2003E|Computer Architecture & Processors|3
+S3|EC2004E|Engineering Electromagnetics|3
+S3|EC2091E|Analog Circuits Lab|2
+S3|-|DA Elective 1|3|E
+S4|MA2014E|Mathematics IV|3
+S4|EC2011E|Foundations of Machine Learning|3
+S4|EC2012E|Communication Engineering I|3
+S4|EC2013E|VLSI Design|3
+S4|EC2092E|Microcontroller Lab|2
+S4|-|Entrepreneurship / Innovation Elective|3|E
+S4|-|DA Elective 2|3|E
+S5|EC3001E|Control Systems|3
+S5|EC3002E|Digital Signal Processing|4
+S5|EC3003E|Communication Engineering II|3
+S5|EC3091E|Communication Engineering Lab|2
+S5|-|HM Elective 1|3|E
+S5|-|Open Elective 1|3|E
+S5|-|Open Elective 2|3|E
+S6|EC3011E|Wireless Communication|3
+S6|EC3012E|Computer Networks|3
+S6|EC3092E|Project|3|P
+S6|EC3093E|Technical Seminar|2|P
+S6|-|Open Elective 3|3|E
+S6|-|Open Elective 4|3|E
+S6|-|HM Elective 2|3|E
+S7|EC4001E|Summer Internship|2|P
+S7|-|Program Elective 1|3|E
+S7|EC4091E|Project / Internship / Program Elective 2|3|P
+S7|-|HM Elective 3|3|E
+S7|-|Open Elective 5|3|E
+S7|-|Open Elective 6|3|E
+S7|-|Open Elective 7|3|E
+S8|EC4092E|Project / Internship / Program Elective 3 & Program Elective 4|6|P
+S8|-|Open Elective 8|3|E
+POOL|EC2021E|Object Oriented Programming
+POOL|EC2022E|Data Structures
+POOL|EC2023E|Foundations of Data Science
+POOL|EC2024E|Hardware Modelling Using HDL
+POOL|EC2025E|Introduction to C Programming
+POOL|IE2001E|Innovation and Entrepreneurship
+POOL|EC3021E|Analog MOS Integrated Circuits
+POOL|EC3022E|Architecture of Advanced Processors
+POOL|EC3023E|Computer Organization
+POOL|EC3024E|Design for Electromagnetic Compatibility
+POOL|EC3025E|Electronic Instrumentation
+POOL|EC3026E|Embedded Systems
+POOL|EC3027E|High Speed Digital Circuits
+POOL|EC3028E|Internet of Things
+POOL|EC3029E|Micro-Nano Fabrication
+POOL|EC3030E|VLSI Testing
+POOL|EC3031E|Nanoelectronics
+POOL|EC3032E|RF Integrated Circuits
+POOL|EC3033E|Semiconductor Device Modelling
+POOL|EC3034E|Sensors: Design and Fabrication
+POOL|EC3035E|Design with OP-AMPS and Analog ICs
+POOL|EC3036E|Compound Semiconductor Devices
+POOL|EC3037E|Power Semiconductor Devices
+POOL|EC3038E|Flexible Electronics
+POOL|EC3039E|RF Computational Lab
+POOL|EC3040E|Compact Modeling for IC Design
+POOL|EC3041E|THz Electronics
+POOL|EC3042E|Semiconductor Memory Technologies
+POOL|EC3043E|Spintronic Devices
+POOL|EC3044E|IC Hardware Security
+POOL|EC3045E|Fundamentals of Photovoltaic Devices
+POOL|EC3046E|Data Conversion Systems
+POOL|EC3047E|VLSI Architectures for DSP
+POOL|EC3050E|Array Signal Processing
+POOL|EC3051E|Artificial Intelligence
+POOL|EC3052E|Introduction to Autonomous Intelligent Systems
+POOL|EC3053E|Bases and Frames for Signal Processing
+POOL|EC3054E|Compressed Sampling: Principles and Algorithms
+POOL|EC3055E|Computer Vision: Algorithms and Applications
+POOL|EC3056E|Natural Language Processing
+POOL|EC3057E|Deep Learning for Computer Vision
+POOL|EC3058E|Digital Image Processing
+POOL|EC3059E|Reinforcement Learning
+POOL|EC3060E|Mathematics for Machine Learning
+POOL|EC3061E|Multi-Rate Systems
+POOL|EC3062E|Neural Networks and Deep Learning
+POOL|EC3063E|Big Data Analytics
+POOL|EC3064E|Optimization Techniques
+POOL|EC3065E|Pattern Classification
+POOL|EC3066E|Signal Compression
+POOL|EC3067E|Wavelet Theory
+POOL|EC3068E|Speech Processing
+POOL|EC3069E|Biomedical Signal Processing
+POOL|EC3070E|Inverse Problems in Imaging
+POOL|EC3071E|Predictive AI and Generative AI
+POOL|EC3072E|AI for Text, Image and Video Processing
+POOL|EC3073E|AI for National Urban Growth and Smart Cities
+POOL|EC3075E|Antenna Theory
+POOL|EC3076E|Cryptography: Theory and Practice
+POOL|EC3077E|5G-6G Technologies and Standards
+POOL|EC3078E|Opto-Electronic Communication Systems
+POOL|EC3079E|CAD of High Frequency Circuits
+POOL|EC3080E|Signal Estimation and Detection
+POOL|EC3081E|Wireless Technologies and Systems
+POOL|EC3082E|Coding Schemes for Modern Communication Systems
+POOL|EC3083E|Network Information Theory and Coding
+POOL|EC3084E|Wireless Networks
+POOL|EC3085E|Topics in Multi-User Communications
+POOL|EC3086E|Telecom Network Management
+POOL|EC3087E|Radar Engineering
+POOL|EC3088E|Multicarrier and MIMO Techniques
+URL|https://depcent.nitc.ac.in/electrical/pdf/ug/B.Tech_EEE_Syllabus_2023_Scheme.pdf
+BATCH|2023 curriculum (2023 admission onwards)
+B|EE|Electrical and Electronics Engineering
+S1|MA1001E|Mathematics I|3
+S1|CE1011E|Engineering Graphics|3
+S1|EE1001E|Introduction to Electrical Engineering|3
+S1|EE1002E|Electrical Measurements|3
+S1|EE1003E|Electronic Circuits I|3
+S1|EE1004E|Professional Ethics|1
+S1|EE1091E|Basic Electrical Engineering Lab|1
+S2|MA1011E|Mathematics II|3
+S2|PH1003E|Electricity and Magnetism|3
+S2|MS1001E|Professional Communication|3
+S2|EE1011E|Circuits and Networks|3
+S2|ME1401E|Engineering Mechanics|3
+S2|EE1012E|Digital Circuits and Systems|3
+S2|EE1092E|Electrical Measurements Lab|1
+S3|MA2001E|Mathematics III|3
+S3|-|Digital / Automation Technologies Elective I|3|E
+S3|-|Entrepreneurship / Innovation Elective|3|E
+S3|EE2001E|Signals and Systems|3
+S3|EE2002E|Microprocessors and Microcontrollers|3
+S3|EE2003E|Electrical Machines I|3
+S3|EE2004E|Electronic Circuits II|3
+S3|EE2091E|Electronics Lab I|1
+S4|MA2011E|Mathematics IV|3
+S4|ME2011E|Mechanical Engineering|3
+S4|EE2011E|Power Systems I|3
+S4|EE2012E|Power Electronics|3
+S4|EE2013E|Electrical Machines II|3
+S4|EE2014E|Control Systems I|3
+S4|EE2092E|Electrical Machines Lab I|1
+S4|EE2093E|Electronics Lab II|1
+S5|EE3001E|Digital Signal Processing|3
+S5|EE3002E|Power Systems II|3
+S5|EE3003E|Control Systems II|3
+S5|EE3004E|Analog Integrated Circuits|3
+S5|-|Humanities Elective I|3|E
+S5|-|Digital / Automation Technologies Elective II|3|E
+S5|EE3091E|Power Electronics Lab|1
+S5|EE3092E|Electrical Machines Lab II|1
+S6|EE3011E|Introduction to Communication Systems|3
+S6|EE3012E|Instrumentation Systems|3
+S6|-|Open Elective I|3|E
+S6|-|Open Elective II|3|E
+S6|-|Humanities Elective II|3|E
+S6|EE3093E|Electrical Engineering Drawing|2|L
+S6|EE3094E|Project|3|P
+S6|EE3095E|Power Systems Lab|1
+S6|EE3096E|Control Systems Lab|1
+S7|-|Humanities Elective III|3|E
+S7|-|Program Elective I|3|E
+S7|-|Open Elective III|3|E
+S7|-|Open Elective IV|3|E
+S7|-|Open Elective V|3|E
+S7|EE4091E|Summer Internship|2|P
+S7|EE4092E|Project|3|P
+S8|EE4093E|Project (or EE4094E Internship)|6|P
+S8|-|Programme Elective II|3|E
+S8|-|Programme Elective III|3|E
+S8|-|Open Elective VI|3|E
+POOL|EE2021E|Python Programming and Applications
+POOL|EE2022E|Introduction to C Programming
+POOL|EE3021E|Digital Control Systems
+POOL|EE3022E|Electrical Machine Design
+POOL|EE3023E|Dynamic Analysis of Electrical Machines
+POOL|EE3024E|Electrical System Design for Buildings
+POOL|EE3025E|Digital CMOS Integrated Circuits
+POOL|EE3026E|Electrical Engineering Materials
+POOL|EE3027E|Dynamic System Simulation
+POOL|EE3028E|Network Analysis
+POOL|EE3029E|Optimization Techniques and Algorithms
+POOL|EE3030E|Artificial Neural Networks and Fuzzy Logic Systems
+POOL|EE3031E|Special Machines and Linear Machines
+POOL|EE3032E|Electric Power Utilization
+POOL|EE3033E|Biomedical Engineering
+POOL|EE3034E|Illumination Engineering
+POOL|EE3035E|Linear System Theory
+POOL|EE3036E|Data Structures and Algorithms
+POOL|EE3037E|LT and HT Distribution Systems
+POOL|EE3038E|Digital System Design
+POOL|EE3039E|Advanced Processor Architecture and System Organisation
+POOL|EE3040E|Electric Vehicle System Engineering
+POOL|EE3041E|Heuristic Methods for Optimization
+POOL|EE3042E|Computer Control of Industrial Processes
+POOL|EE3043E|Bio-Signal Processing
+POOL|EE3044E|System Identification and Parameter Estimation
+POOL|EE3045E|High Voltage Engineering
+POOL|EE3046E|Embedded Systems
+POOL|EE3047E|Introduction to Data Science
+POOL|EE3048E|Machine Learning and Deep Learning – Fundamentals and Applications
+POOL|EE3049E|Introduction to Data Analytics
+POOL|EE3050E|Grid Integration of Renewable Energy
+POOL|EE3051E|Industrial Automation
+POOL|EE3052E|Fundamentals of Artificial Intelligence
+POOL|EE3053E|Soft Computing
+POOL|EE4021E|Advanced DC – AC Power Conversion
+POOL|EE4022E|Switched-Mode Power Supplies
+POOL|EE4023E|Power Semiconductor Devices
+POOL|EE4024E|Power Electronic Drives
+POOL|EE4025E|Optimal and Adaptive Control
+POOL|EE4026E|Power System Stability and Control
+POOL|EE4027E|Flexible AC Transmission
+POOL|EE4028E|Switchgear and Protection
+POOL|EE4029E|Electricity Markets
+POOL|EE4030E|Power System Operation and Control
+POOL|EE4031E|Non-Linear System Analysis
+POOL|EE4032E|Analog MOS Circuits
+POOL|EE4033E|Power Quality
+POOL|EE4034E|Static VAR Compensation and Harmonic Filtering
+POOL|EE4035E|Smart Grid Engineering
+POOL|EE4036E|Advanced Digital Signal Processing
+POOL|EE4037E|Control and Guidance Engineering
+POOL|EE4038E|Economic Evaluation of Power Projects
+POOL|EE4039E|Hydrogen Economy
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__b23d31e1-823a-495d-bdc8-fa8e6361c3e4_.pdf
+BATCH|2023 curriculum (2023 admission onwards); optional Minor Course slots omitted
+B|ME|Mechanical Engineering
+S1|MA1003E|Mathematics I|3
+S1|PH1002E|Mechanics and Waves|3
+S1|ME1201E|Thermodynamics|3
+S1|MS1001E|Professional Communication|3
+S1|ME1401E|Engineering Mechanics|3
+S1|ME1001E|Computer Programming and Numerical Methods|3
+S1|ME1391E|Mechanical Workshop|1
+S2|MA1013E|Mathematics II|3
+S2|ME1311E|Materials Science|3
+S2|ME1411E|Solid Mechanics|3
+S2|ME1211E|Fluid Mechanics and Machinery|4
+S2|ME1011E|Engineering Graphics|3
+S2|EE1013E|Electrical Engineering|3
+S2|EE1093E|Electrical Engineering Lab|1
+S3|MA2003E|Mathematics III|3
+S3|ME2001E|Professional Ethics|1
+S3|ME2201E|Principles of Heat Transfer|3
+S3|ME2401E|Mechanics of Machines|3
+S3|-|DA Elective - 1|3
+S3|-|Open Elective - 1|3
+S3|ME2291E|Fluid Mechanics and Fluid Machinery Lab|2
+S3|ME2091E|Machine Drawing|2|L
+S4|MA2013E|Mathematics IV|3
+S4|ME2111E|Essentials of Management|3
+S4|ME2311E|Manufacturing Science|3
+S4|ME2211E|Thermal Engineering|3
+S4|-|Entrepreneurship / Innovation Elective|3
+S4|-|Open Elective - 2|3
+S4|CE2095E|Strength of Materials Lab|1
+S4|ME2292E|Thermal Engineering Lab|2
+S5|ME3101E|Operations Research|3
+S5|ME3301E|Metrology and Instrumentation|3
+S5|ME3302E|Additive and Subtractive Manufacturing Technologies|2
+S5|-|HM Elective - 1|3
+S5|-|DA Elective - 2|3
+S5|-|Open Elective - 3|3
+S5|ME3391E|Production Engineering Lab|2
+S5|ME3392E|CAD / CAM Lab|1
+S6|ME3411E|Machine Design|3
+S6|-|HM Elective - 2|3
+S6|-|Programme Elective - 1|3
+S6|-|Open Elective - 4|3
+S6|-|Open Elective - 5|3
+S6|ME3393E|Metrology and Instrumentation Lab|2
+S6|ME3099E|Project - Part I|3|P
+S7|-|HM Elective - 3|3
+S7|-|Programme Elective - 2|3
+S7|-|Open Elective - 6|3
+S7|-|Open Elective - 7|3
+S7|-|Open Elective - 8|3
+S7|ME4097E|Summer Internship|2|P
+S7|ME4098E|Project - Part II|3|P
+S8|-|Project - Part III / Programme Elective - 3, Programme Elective - 4|6|P
+S8|ME4096E|Activity Credits|4
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__218c05e7-b6d6-437c-a7fd-c52f448de4ad_.pdf
+BATCH|2023 curriculum (2023 admission onwards); optional Minor Course slots omitted
+B|CHE|Chemical Engineering
+S1|MA1001E|Mathematics I|3
+S1|CY1005E|Chemistry I|3
+S1|PH1001E|Physics of Materials|3
+S1|CH1001E|Professional Ethics|1
+S1|CH1002E|Material and Energy Balance|3
+S1|CH1003E|Elements of Biotechnology|3
+S1|CH1091E|Chemical Analysis Lab|2
+S2|MA1011E|Mathematics II|3
+S2|MS1001E|Professional Communication|3
+S2|CY1006E|Chemistry II|3
+S2|CH1004E|Introduction to Computing|3
+S2|CH1005E|Process Fluid Mechanics|3
+S2|CH1006E|Mechanical Operations|3
+S3|MA2005E|Mathematics III|3
+S3|CH2001E|Process Heat Transfer|3
+S3|CH2002E|Materials Science|3
+S3|CH2003E|Chemical Engineering Thermodynamics|3
+S3|-|HM Elective - 1|3
+S3|-|Open Elective - 1|3
+S3|CH2091E|Fluid and Particle Mechanics Lab|2
+S4|MA2015E|Mathematics IV|3
+S4|CH2004E|Chemical Reaction Engineering|3
+S4|CH2005E|Mass Transfer Operations|4
+S4|-|Programme Elective - 1|3
+S4|-|Digital Automation Elective - 1|3
+S4|-|Entrepreneurship / Innovation Elective|3
+S4|CH2092E|Heat and Mass Transfer Lab|2
+S5|CH3001E|Process Instrumentation and Control|4
+S5|CH3002E|Chemical Technology|3
+S5|-|Open Elective - 2|3
+S5|-|Programme Elective - 2|3
+S5|-|HM Elective - 2|3
+S5|CH3091E|Reaction Engineering and Process Control Lab|2
+S5|-|Lab Elective (Simulation, Energy, Instrumentation)|3|E
+S6|CH3003E|Chemical Process Equipment Design|4
+S6|CH3004E|Transport Phenomena|3
+S6|-|Programme Elective - 3|3
+S6|-|Open Elective - 3|3
+S6|-|Digital Automation Elective - 2|3
+S6|-|HM Elective - 3|3
+S6|CH3095E|Project Part I|3|P
+S7|-|Open Elective - 4|3
+S7|-|Open Elective - 5|3
+S7|-|Open Elective - 6|3
+S7|-|Open Elective - 7|3
+S7|-|Open Elective - 8|3
+S7|CH4091E|Summer Internship|2|P
+S7|-|Project Part II / Internship / Programme Elective|3|P
+S8|-|Project Part III / Internship / Programme Electives|6|P
+S8|CH4096E|Activity Credits (Minimum of 80 Points)|4
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__4781b85c-7615-435a-a046-dd257d3bce3e_.pdf
+BATCH|2023 curriculum (2023 admission onwards); optional Minor Course slots omitted
+B|PIE|Production Engineering
+S1|MA1003E|Mathematics I|3
+S1|PH1002E|Mechanics and Waves|3
+S1|EE1013E|Electrical Engineering|3
+S1|MS1001E|Professional Communication|3
+S1|ME1401E|Engineering Mechanics|3
+S1|ME1001E|Computer Programming and Numerical Methods|3
+S1|EE1093E|Electrical Engineering Lab|1
+S2|MA1013E|Mathematics II|3
+S2|ME1011E|Engineering Graphics|3
+S2|ME1311E|Materials Science|3
+S2|ME1411E|Solid Mechanics|3
+S2|ME1212E|Introduction to Fluid Mechanics and Machinery|3
+S2|ME1213E|Thermodynamics & Heat Transfer|3
+S2|ME1391E|Mechanical Workshop|1
+S3|MA2003E|Mathematics III|3
+S3|ME2001E|Professional Ethics|1
+S3|ME2101E|Fundamentals of Management|3
+S3|ME2301E|Manufacturing Technology|3
+S3|-|DA Elective - 1|3
+S3|-|Open Elective - 1|3
+S3|ME2391E|Production Technology Lab|2
+S3|ME2091E|Machine Drawing|2|L
+S4|MA2013E|Mathematics IV|3
+S4|ME2313E|Metrology & Computer Aided Inspection|3
+S4|ME2411E|Design of Machine Elements|3
+S4|ME2112E|Production Management|3
+S4|-|Entrepreneurship / Innovation Elective|3
+S4|-|Open Elective - 2|3
+S4|CE2095E|Strength of Materials Lab|1
+S4|ME2293E|Fluid Mechanics Lab|1
+S5|ME3303E|Subtractive and Additive Manufacturing Processes|3
+S5|ME3102E|Industrial Engineering|3
+S5|ME3103E|Quantitative Techniques for Management|3
+S5|-|HM Elective - 1|3
+S5|-|DA Elective - 2|3
+S5|-|Open Elective - 3|3
+S5|ME3394E|Machining Science Laboratory|1
+S5|ME3395E|Metrology & Computer Aided Inspection Lab|2
+S6|ME3311E|Computer Integrated Manufacturing|3
+S6|-|HM Elective - 2|3
+S6|-|Programme Elective - 1|3
+S6|-|Open Elective - 4|3
+S6|-|Open Elective - 5|3
+S6|ME3191E|Management Science Laboratory|2
+S6|ME3396E|Computer Integrated Manufacturing Laboratory|1
+S6|ME3099E|Project - Part I|3|P
+S7|-|HM Elective - 3|3
+S7|-|Programme Elective - 2|3
+S7|-|Open Elective - 6|3
+S7|-|Open Elective - 7|3
+S7|-|Open Elective - 8|3
+S7|ME4097E|Summer Internship|2|P
+S7|ME4098E|Project - Part II|3|P
+S8|-|Project Part III / Programme Elective - 3, Programme Elective - 4|6|P
+S8|ME4096E|Activity Credits|4
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__419932f8-4960-4370-b852-838d4fd278db_.pdf
+BATCH|2023 curriculum (2023 admission onwards); optional Minor Course slots omitted
+B|EP|Engineering Physics
+S1|MA1002E|Mathematics I|3
+S1|CY1004E|Chemical Structure and Bonding|3
+S1|ME1011E|Engineering Graphics|3
+S1|PH1101E|Mechanics|3
+S1|PH1102E|Thermodynamics|3
+S1|PH1191E|General Physics Lab|2
+S1|ME1391E|Mechanical Workshop|1
+S2|MA1012E|Mathematics II|3
+S2|MS1001E|Professional Communication|3
+S2|PH1111E|Classical Mechanics|3
+S2|PH1112E|Analog Electronics|3
+S2|PH1113E|Electromagnetics|3
+S2|PH1192E|Electronics Lab - I|2
+S2|PH1193E|Electromagnetics Simulation Lab|2
+S3|MA2002E|Mathematics III|3
+S3|PH2101E|Professional Ethics|1
+S3|-|DA Elective - I|3
+S3|-|Open Elective - I|3
+S3|PH2102E|Quantum Physics - I|3
+S3|PH2103E|Digital Electronics|3
+S3|PH2191E|Microwave Lab|3
+S3|PH2192E|Electronics Lab - II|2
+S4|MA2012E|Mathematics IV|3
+S4|-|Entrepreneurship Innovation Elective|3
+S4|-|Open Elective - II|3
+S4|PH2111E|Applied Optics|3
+S4|PH2112E|Quantum Physics - II|3
+S4|PH2113E|Statistical Mechanics|3
+S4|PH2193E|Optics Lab|2
+S5|-|Humanities Elective - I|3
+S5|-|Open Elective - III|3
+S5|-|DA Elective - II|3
+S5|PH3101E|Atomic and Molecular Physics|3
+S5|PH3102E|Computational Physics|4
+S5|PH3103E|Condensed Matter Physics|3
+S5|PH3191E|Solid State Physics Lab|2
+S6|-|Humanities Elective - II|3
+S6|-|Open Elective - IV|3
+S6|-|Open Elective - V|3
+S6|-|Program Elective - I|3
+S6|PH3111E|Lasers and Applications|3
+S6|PH3112E|Nuclear Science and Engineering|3
+S6|PH3192E|Project|3|P
+S7|-|Humanities Elective - III|3
+S7|-|Open Elective - VI|3
+S7|-|Open Elective - VII|3
+S7|-|Open Elective - VIII|3
+S7|-|Program Elective - II|3
+S7|PH4191E|Project / Internship / Programme Elective III|3|P
+S7|PH4192E|Summer Internship|2|P
+S8|PH4193E|Project / Internship / Programme Electives - IV & V|6|P
+S8|PH4199E|Activity Credits (Minimum of 80 Points)|4
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__6510a4c3-ecea-470a-812c-b0e6f1b52dd3_.pdf
+BATCH|2023 curriculum; optional Minor Course slots omitted; Building Technology / Engineering Geology split across S1/S2 by group
+B|CE|Civil Engineering
+S1|MA1003E|Mathematics I|3
+S1|CY1001E|Chemistry for Civil Engineers|3
+S1|MS1001E|Professional Communication|3
+S1|CE1001E|Engineering Mechanics|3
+S1|-|DA Elective 1|3
+S1|CE1002E/CE1003E|Building Technology / Engineering Geology|3
+S2|MA1013E|Mathematics II|3
+S2|CE1011E|Engineering Graphics|3
+S2|CE1012E|Mechanics of Solids|3
+S2|CE1013E|Mechanics of Fluids|3
+S2|CE1014E|Surveying|3
+S2|CE1003E/CE1002E|Engineering Geology / Building Technology|3
+S2|CE1091E|Surveying Lab|1
+S3|MA2003E|Mathematics III|3
+S3|CE2001E|Structural Analysis I|3
+S3|CE2002E|Open Channel Hydraulics and Hydraulic Machines|3
+S3|CE2003E|Highway Engineering|3
+S3|CE2004E|Geotechnical Engineering|3
+S3|CE2005E|Functional Design of Buildings|3
+S3|CE2091E|Materials Testing Lab I|1
+S3|CE2092E|Building Design and Drawing|2|L
+S4|MA2013E|Mathematics IV|3
+S4|CE2011E|Structural Analysis II|3
+S4|CE2012E|Foundation Engineering|3
+S4|CE2013E|Environmental Engineering I|3
+S4|-|Entrepreneurship / Innovation Elective|3
+S4|-|Open Elective - 1|3
+S4|CE2093E|Material Testing Lab II|1
+S4|CE2094E|Geotechnical Engineering Lab|1
+S5|CE3001E|Design of Reinforced Concrete Structures|3
+S5|CE3002E|Environmental Engineering II|3
+S5|CE3003E|Engineering Hydrology|3
+S5|CE3004E|Professional Ethics|1
+S5|-|DA Elective 2|3
+S5|-|HM Elective 1|3
+S5|-|Open Elective - 2|3
+S5|CE3091E|Environmental Engineering Lab|1
+S6|CE3011E|Design of Steel Structures|3
+S6|CE3012E|Irrigation Engineering and Hydraulic Structures|3
+S6|CE3013E|Airport and Railway Engineering|3
+S6|-|HM Elective 2|3
+S6|-|Open Elective - 3|3
+S6|-|Open Elective - 4|3
+S6|CE3092E|Computer Applications Laboratory|1
+S6|CE3097E|Project: Part I|3|P
+S7|-|HM Elective 3 (Indian / Foreign Language)|3
+S7|-|Open Elective - 5|3
+S7|-|Open Elective - 6|3
+S7|-|Open Elective - 7|3
+S7|-|Open Elective - 8|3
+S7|CE4091E|Internship|2|P
+S7|CE4098E|Project: Part II / Programme Elective 1|3|P
+S8|CE4099E|Project: Part III / Programme Elective 2 & Programme Elective 3|6|P
+S8|-|Activity Credits|4
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__414277de-634c-445a-b2a7-5d6f546541dc_.pdf
+BATCH|2023 curriculum (2023 admission onwards); optional Minor Course slots omitted
+B|BT|Biotechnology
+S1|MA1001E|Mathematics I|3
+S1|BT1005E|Biology for Engineers|3
+S1|BT1002E|Unit Operations|3
+S1|BT1003E|Microbiology|3
+S1|BT1004E|Biochemistry|3
+S1|BT1091E|Microbiology Laboratory|2
+S1|BT1092E|Biochemistry Laboratory|2
+S2|MA1011E|Mathematics II|3
+S2|CY1003E|General Chemistry|3
+S2|MS1001E|Professional Communication|3
+S2|BT1011E|Cell Biology & Genetics|4
+S2|BT1012E|Process Calculations|3
+S2|BT1013E|Environmental Bioengineering|3
+S3|MA2006E|Mathematics III|3
+S3|BT2001E|Professional Ethics|1
+S3|-|Digital Automation Elective - 1|3
+S3|BT2002E|Bioprocess Engineering|3
+S3|BT2003E|Molecular Biology & Genetic Engineering|3
+S3|-|Open Elective - 1|3
+S3|BT2091E|Bioprocess Laboratory|2
+S3|BT2092E|Molecular Biology Laboratory|2
+S4|MA2016E|Mathematics IV|3
+S4|-|Entrepreneurship / Innovation Elective|3
+S4|BT2011E|Bioinformatics|3
+S4|BT2012E|Downstream Process Engineering|3
+S4|BT2013E|Biopharmaceutical Technology|3
+S4|BT2093E|Bioinformatics Laboratory|2
+S4|BT2094E|Downstream Process Laboratory|2
+S4|-|Open Elective - 2|3
+S5|-|Humanities Elective - 1|3
+S5|BT3001E|Analytical Techniques and Instrumentation|3
+S5|-|Digital Automation Elective - 2|3
+S5|BT3002E|Immunotechnology|3
+S5|BT3003E|Biosafety and Bioethics|3
+S5|BT3091E|Immunology Laboratory|2
+S5|-|Open Elective - 3|3
+S6|-|Humanities Elective - 2|3
+S6|BT3011E|Plant Biotechnology|3
+S6|BT3092E|Plant Biotechnology Laboratory|2
+S6|-|Programme Elective - 1|3
+S6|-|Open Elective - 4|3
+S6|-|Open Elective - 5|3
+S6|BT3093E|Project - Part I|3|P
+S7|-|Humanities Elective - 3|3
+S7|-|Programme Elective - 2|3
+S7|-|Open Elective - 6|3
+S7|-|Open Elective - 7|3
+S7|-|Open Elective - 8|3
+S7|BT4091E|Internship|2|P
+S7|BT4092E|Project - Part II|3|P
+S8|BT4093E|Project - Part III|6|P
+S8|-|Programme Elective - 3|3
+S8|-|Programme Elective - 4|3
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__2560f49e-6fb9-4d92-a3a2-968ac55dc3e7_.pdf
+BATCH|2023 curriculum (2023 admission onwards)
+B|MME|Materials Science and Engineering
+S1|MA1003E|Mathematics I|3
+S1|PH1001E|Physics of Materials|3
+S1|MS1001E|Professional Communication|3
+S1|MT1001E|Introduction to Materials Science and Engineering|3
+S1|EC1003E|Introduction to Electronics|3
+S1|MT1002E|Engineering Graphics|3
+S2|MA1013E|Mathematics II|3
+S2|CY1002E|Chemistry of Materials|3
+S2|MT1003E|Engineering Mechanics|3
+S2|MT1004E|Thermodynamics|3
+S2|MT1005E|Material Properties|4
+S2|ME1392E|Mechanical Workshop|2
+S2|MT1006E|Professional Ethics|1
+S3|MA2001E|Mathematics III|3
+S3|-|DA Elective - 1|3
+S3|-|HM Elective - 1|3
+S3|-|Open Elective - 1|3
+S3|MT2001E|Metallurgical Engineering|4
+S3|MT2002E|Transport Phenomena|3
+S3|MT2091E|Materials Testing Lab|2
+S4|MA2011E|Mathematics IV|3
+S4|-|Entrepreneurship / Innovation Elective|3
+S4|MT2003E|Polymer Science and Technology|4
+S4|MT2004E|Ceramics and Glasses|4
+S4|MT2005E|Materials Characterisation|4
+S4|-|Open Elective - 2|3
+S5|-|HM Elective - 2|3
+S5|MT3001E|Composite Materials|4
+S5|MT3002E|Corrosion Science and Engineering|3
+S5|MT3003E|Mechanical Behaviour of Materials|3
+S5|-|Programme Elective - 1|3
+S5|-|Open Elective - 3|3
+S5|MT3091E|Functional Materials Laboratory|3
+S6|-|DA Elective - 2|3
+S6|MT3004E|Computational Methods in Materials Science|4
+S6|-|HM Elective - 3|3
+S6|-|Programme Elective - 2|3
+S6|-|Open Elective - 4|3
+S6|MT3092E|Project Part I|3|P
+S7|-|Programme Elective - 3|3
+S7|-|Open Elective - 5|3
+S7|-|Open Elective - 6|3
+S7|-|Open Elective - 7|3
+S7|-|Open Elective - 8|3
+S7|MT4091E|Summer Internship|2|P
+S7|MT4092E|Project Part II / Internship|3|P
+S8|MT4093E|Project Part III / Internship / Programme Elective 4 & Programme Elective 5|6|P
+S8|-|Activity Credits (Minimum of 80 Points)|4

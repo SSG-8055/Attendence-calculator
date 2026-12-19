@@ -1,0 +1,159 @@
+COLLEGE|IIEST Shibpur
+URL|https://www.iiests.ac.in/ckfinder/userfiles/files/UG%20Course%20Structure%20_Final_21102020.pdf
+BATCH|New UG curriculum 2020 (Senate approved 21.10.2020)
+B|CSE|B.Tech. Computer Science and Technology|https://www.iiests.ac.in/ckfinder/userfiles/files/Syllabus_BTech_CST_345678_Sem_Final_July_2020(1).pdf
+S1|MA1101|Mathematics - I|4
+S1|PH1101|Physics|4
+S1|EE1101|Basic Electrical Engineering|4
+S1|CE1101|Ecology & Environment|3
+S1|HU1102|Sociology & Professional Ethics|3
+S1|PH1171|Physics Lab|2
+S1|EE1171|Basic Electrical Engineering Laboratory|2
+S1|WS1171|Workshop|2
+S2|MA1201|Mathematics - II|4
+S2|CH1201|Chemistry|3
+S2|CS1201|Introduction To Computing|3
+S2|AM1201|Mechanics|4
+S2|HU1201|Professional Communication In English|3
+S2|CH1271|Chemistry Lab|2
+S2|CS1271|Computer Lab|2
+S2|AM1271|Drawing|3|L
+S3|-|Mathematics - III|3
+S3|CS2101|Discrete Structures|4
+S3|CS2102|Digital Logic|3
+S3|CS2103|Data Structures|3
+S3|CS2104|Signals And Systems|3
+S3|CS2171|Digital Logic Laboratory|2
+S3|CS2172|Data Structures Laboratory|2
+S3|CS2173|Signals And Systems Laboratory|2
+S3|CS2191|Seminar / Minor Project|2|P
+S4|CS2201|Design And Analysis Of Algorithm|3
+S4|CS2202|Computer Architecture And Organization - I|3
+S4|CS2203|Programming Paradigms|3
+S4|CS2204|Theory Of Computation|4
+S4|CS2205|Introduction To Data Science|3
+S4|CS2271|Algorithm Laboratory|2
+S4|CS2272|Computer Architecture And Organization Laboratory|2
+S4|CS2273|Programming Paradigms Laboratory|2
+S4|CS2291|Minor Project (Continued)|2|P
+S5|CS3101|Microprocessor Based Systems||
+S5|CS3102|Database Management Systems||
+S5|CS3103|Computer Architecture And Organization - II||
+S5|CS3104|Graph Algorithms||
+S5|-|Departmental Elective - I||E
+S5|CS3171|Microprocessor Based Systems Laboratory||
+S5|CS3172|Database Management Systems Laboratory||
+S5|-|Departmental Elective - I Laboratory||E
+S6|CS3201|Operating Systems||
+S6|CS3202|Data Communication And Computer Network||
+S6|CS3203|Software Engineering||
+S6|CS3204|Information Security And Cryptography||
+S6|-|Departmental Elective - II||E
+S6|CS3271|Operating Systems Laboratory||
+S6|CS3272|Computer Network Laboratory||
+S6|CS3273|Software Engineering Laboratory||
+S7|CS4101|Compiler Design||
+S7|CS4102|Machine Learning||
+S7|-|Departmental Elective - III||E
+S7|-|Open Elective - I||E
+S7|CS4171|Compiler Design Laboratory||
+S7|CS4172|Machine Learning Laboratory||
+S7|-|B.Tech Project - 1|4|P
+S7|-|Internship From 6th Semester (Evaluation)|2|P
+S8|CS4201|Artificial Intelligence||
+S8|-|Departmental Elective - IV||E
+S8|-|Open Elective - II||E
+S8|CS4271|Artificial Intelligence Laboratory||
+S8|-|B.Tech Project - 2|8|P
+S8|-|Seminar|2|P
+S8|-|Comprehensive Viva|2|P
+POOL|CS3121|Computer Graphics
+POOL|CS3122|Web Technology
+POOL|CS3123|Soft Computing
+POOL|CS3221|Nature-Inspired Algorithms
+POOL|CS3222|Bioinformatics
+POOL|CS3223|Computing-In-Memory Architecture
+POOL|CS3224|Graph Theory
+POOL|CS4121|Embedded Systems
+POOL|CS4122|Digital Image Processing
+POOL|CS4123|Mobile And Pervasive Computing
+POOL|CS4124|Natural Language Processing
+POOL|CS4125|Internet Of Things
+POOL|CS4221|Big Data Analytics
+POOL|CS4222|Computer Control And Industrial Processes
+POOL|CS4223|Computational Complexity
+POOL|CS4224|Algorithmic Game Theory
+POOL|CS4225|Reconfigurable Computing
+POOL|CS4226|Quantum Computing
+POOL|CS4261|Data Mining
+POOL|CS4262|Soft Computing
+B|ECE|B.Tech. Electronics and Telecommunication Engineering (semesters 1-4 only; later semesters not listed course-wise in the source)
+S1|MA1101|Mathematics - I|4
+S1|PH1101|Physics|4
+S1|EE1101|Basic Electrical Engineering|4
+S1|CE1101|Ecology & Environment|3
+S1|HU1102|Sociology & Professional Ethics|3
+S1|PH1171|Physics Lab|2
+S1|EE1171|Basic Electrical Engineering Laboratory|2
+S1|WS1171|Workshop|2
+S2|MA1201|Mathematics - II|4
+S2|CH1201|Chemistry|3
+S2|CS1201|Introduction To Computing|3
+S2|AM1201|Mechanics|4
+S2|HU1201|Professional Communication In English|3
+S2|CH1271|Chemistry Lab|2
+S2|CS1271|Computer Lab|2
+S2|AM1271|Drawing|3|L
+S3|MA2101|Mathematics - III|3
+S3|ET2101|Network Theory|4
+S3|ET2102|Basic Electronics|3
+S3|ET2103|Electronic Devices|4
+S3|ET2104|Signals And Systems|4
+S3|ET2171|Network Theory Lab|2
+S3|ET2172|Basic Electronics Lab|2
+S3|ET2173|Electronic Devices Lab|2
+S3|ET2174|Modelling And Simulation Lab|2
+S4|ET2201|Analog Electronics|4
+S4|ET2202|Digital Electronics|4
+S4|ET2203|Microelectronics Technology|3
+S4|ET2204|Electronic Instrumentation And Control|4
+S4|ET2205|Electromagnetic Theory And Radio Wave Propagation|3
+S4|ET2271|Analog Electronics Lab|2
+S4|ET2272|Digital Electronics Lab|2
+S4|ET2273|Microelectronics Technology Lab|2
+S4|ET2274|Electronic Instrumentation And Control Lab|2
+B|EE|B.Tech. Electrical Engineering (semesters 1-4 only; later semesters not listed course-wise in the source)
+S1|MA1101|Mathematics - I|4
+S1|PH1101|Physics|4
+S1|EE1101|Basic Electrical Engineering|4
+S1|CE1101|Ecology & Environment|3
+S1|HU1102|Sociology & Professional Ethics|3
+S1|PH1171|Physics Lab|2
+S1|EE1171|Basic Electrical Engineering Laboratory|2
+S1|WS1171|Workshop|2
+S2|MA1201|Mathematics - II|4
+S2|CH1201|Chemistry|3
+S2|CS1201|Introduction To Computing|3
+S2|AM1201|Mechanics|4
+S2|HU1201|Professional Communication In English|3
+S2|CH1271|Chemistry Lab|2
+S2|CS1271|Computer Lab|2
+S2|AM1271|Drawing|3|L
+S3|-|Mathematics - III|3
+S3|EE2101|Electrical And Electronic Measurements|3
+S3|EE2102|Electrical Machines - I|4
+S3|EE2103|Classical Electrodynamics|4
+S3|EE2104|Signals And Systems|4
+S3|EE2171|Measurement Laboratory|2
+S3|EE2172|Electrical Machines Laboratory - I|2
+S3|EE2173|Numerical Simulation And Application Tools Laboratory|2
+S3|EE2191|Mini Project - I|2|P
+S4|EE2201|Electrical Machines - II|4
+S4|EE2202|Network Theory|4
+S4|EE2203|Analog Electronics|3
+S4|EE2204|Control Systems - I|4
+S4|EE2205|Digital Electronics|3
+S4|EE2271|Electrical Machines Laboratory - II|2
+S4|EE2272|Digital Electronics And Analog Electronics Laboratory|2
+S4|EE2273|Laboratory On Network Theory|2
+S4|EE2291|Mini Project - II|2|P

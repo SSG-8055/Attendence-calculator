@@ -1,0 +1,300 @@
+{
+"gfti-bit-mesra": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering",
+"CE": "B.Tech. Civil Engineering",
+"EE": "B.Tech. Electrical and Electronics Engineering"
+},
+"bits-bits-pilani-k-k-birla-goa-campus": {
+"CHE": "B.E. Chemical Engineering",
+"EE": "B.E. Electrical & Electronics",
+"ME": "B.E. Mechanical",
+"CSE": "B.E. Computer Science",
+"IN": "B.E. Electronics & Instrumentation",
+"ECE": "B.E. Electronics & Communication",
+"MNC": "B.E. Mathematics and Computing"
+},
+"bits-bits-pilani-hyderabad-campus": {
+"CHE": "B.E. Chemical Engineering",
+"CE": "B.E. Civil Engineering",
+"EE": "B.E. Electrical & Electronics",
+"ME": "B.E. Mechanical",
+"CSE": "B.E. Computer Science",
+"IN": "B.E. Electronics & Instrumentation",
+"ECE": "B.E. Electronics & Communication",
+"MNC": "B.E. Mathematics and Computing"
+},
+"bits-bits-pilani-pilani-campus": {
+"CHE": "B.E. Chemical Engineering",
+"CE": "B.E. Civil Engineering",
+"EE": "B.E. Electrical & Electronics",
+"ME": "B.E. Mechanical",
+"CSE": "B.E. Computer Science",
+"IN": "B.E. Electronics & Instrumentation",
+"ECE": "B.E. Electronics & Communication",
+"MANU": "B.E. Manufacturing Engineering",
+"MNC": "B.E. Mathematics and Computing"
+},
+"top-state-private-college-of-engineering-guindy-anna-university": {
+"CSE": "B.E. Computer Science and Engineering",
+"ECE": "B.E. Electronics and Communication Engineering",
+"EE": "B.E. Electrical and Electronics Engineering",
+"CE": "B.E. Civil Engineering",
+"ME": "B.E. Mechanical Engineering"
+},
+"top-state-private-coep-technological-university-pune": {
+"CSE": "Computer Science and Engineering"
+},
+"nit-dr-b-r-ambedkar-nit-jalandhar": {
+"ME": "B.Tech. Mechanical Engineering"
+},
+"top-state-private-delhi-technological-university-dtu": {
+"ECE": "Electronics & Communication Engineering",
+"EE": "Electrical Engineering",
+"MNC": "Mathematics and Computing",
+"IT": "Information Technology",
+"SE": "Software Engineering"
+},
+"gfti-iiest-shibpur": {
+"CSE": "B.Tech. Computer Science and Technology",
+"ECE": "B.Tech. Electronics and Telecommunication Engineering (semesters 1-4 only; later semesters not listed course-wise in the source)",
+"EE": "B.Tech. Electrical Engineering (semesters 1-4 only; later semesters not listed course-wise in the source)"
+},
+"iiit-iiit-bangalore": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering"
+},
+"iiit-iiit-delhi": {
+"CSE": "B.Tech. Computer Science and Engineering"
+},
+"iiit-iiit-hyderabad": {
+"CSE": "B.Tech in Computer Science and Engineering",
+"ECE": "B.Tech in Electronics and Communication Engineering"
+},
+"iiit-iiitdm-kancheepuram": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering",
+"ME": "B.Tech. Mechanical Engineering"
+},
+"iit-iit-bhu-varanasi": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"ECE": "B.Tech. Electronics Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CE": "B.Tech. Civil Engineering"
+},
+"iit-iit-bombay": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CHE": "B.Tech. Chemical Engineering",
+"AE": "B.Tech. Aerospace Engineering",
+"ENERGY": "B.Tech. Energy Engineering (Dept. of Energy Science and Engineering)"
+},
+"iit-iit-delhi": {
+"CSE": "B.Tech. Computer Science and Engineering (CS1)",
+"EE": "B.Tech. Electrical Engineering (EE1)",
+"EE_PA": "B.Tech. Electrical Engineering (Power and Automation) (EE3)",
+"CE": "B.Tech. Civil Engineering (CE1)",
+"CHE": "B.Tech. Chemical Engineering (CH1)",
+"MME": "B.Tech. Materials Engineering (MS1)",
+"BT": "B.Tech. Biochemical Engineering and Biotechnology (BB1)",
+"ECM": "B.Tech. Engineering and Computational Mechanics (AM1)"
+},
+"iit-iit-guwahati": {
+"CSE": "Computer Science and Engineering",
+"EE": "Electronics and Electrical Engineering",
+"ME": "Mechanical Engineering",
+"CE": "Civil Engineering",
+"CHE": "Chemical Engineering",
+"BT": "Biosciences and Bioengineering",
+"CST": "Chemical Science and Technology",
+"EP": "Engineering Physics",
+"MNC": "Mathematics and Computing"
+},
+"iit-iit-hyderabad": {
+"EE": "B.Tech. Electrical Engineering",
+"MNC": "B.Tech. Mathematics and Computing"
+},
+"iit-iit-indore": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"CHE": "B.Tech. Chemical Engineering",
+"MNC": "B.Tech. Mathematics and Computing",
+"EP": "B.Tech. Engineering Physics",
+"SSE": "B.Tech. Space Science and Engineering"
+},
+"iit-iit-kharagpur": {
+"CSE": "B.Tech. (Hons.) Computer Science and Engineering",
+"EE": "B.Tech. (Hons.) Electrical Engineering",
+"ECE": "B.Tech. (Hons.) Electronics and Electrical Communication Engineering",
+"ME": "B.Tech. (Hons.) Mechanical Engineering",
+"CE": "B.Tech. (Hons.) Civil Engineering",
+"CHE": "B.Tech. (Hons.) Chemical Engineering"
+},
+"iit-iit-madras": {
+"CSE": "Computer Science & Engineering",
+"AIDS": "Data Science & Artificial Intelligence",
+"EE": "Electrical Engineering",
+"ME": "Mechanical Engineering",
+"CE": "Civil Engineering",
+"CHE": "Chemical Engineering",
+"AE": "Aerospace Engineering",
+"MME": "Metallurgical and Materials Engineering",
+"EP": "Engineering Physics",
+"BT": "Biological Engineering",
+"NAOE": "Naval Architecture and Ocean Engineering"
+},
+"iit-iit-roorkee": {
+"CSE": "B.Tech. Computer Science & Engineering",
+"ECE": "B.Tech. Electronics & Communication Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CE": "B.Tech. Civil Engineering",
+"CHE": "B.Tech. Chemical Engineering",
+"MME": "B.Tech. Metallurgical & Materials Engineering",
+"PIE": "B.Tech. Production & Industrial Engineering",
+"EP": "B.Tech. Engineering Physics",
+"AIDS": "B.Tech. Data Science and Artificial Intelligence"
+},
+"top-state-private-manipal-institute-of-technology": {
+"CSE": "Computer Science and Engineering"
+},
+"nit-manit-bhopal": {
+"MME": "B.Tech. Materials and Metallurgical Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering",
+"CSE": "B.Tech. Computer Science and Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CHE": "B.Tech. Chemical Engineering"
+},
+"nit-mnit-jaipur": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CE": "B.Tech. Civil Engineering",
+"MME": "B.Tech. Metallurgical and Materials Engineering",
+"AIDS": "B.Tech. Artificial Intelligence and Data Engineering",
+"CHE": "B.Tech. Chemical Engineering"
+},
+"nit-nit-calicut": {
+"CSE": "Computer Science and Engineering",
+"ECE": "Electronics and Communication Engineering",
+"EE": "Electrical and Electronics Engineering",
+"ME": "Mechanical Engineering",
+"CHE": "Chemical Engineering",
+"PIE": "Production Engineering",
+"EP": "Engineering Physics",
+"CE": "Civil Engineering",
+"BT": "Biotechnology",
+"MME": "Materials Science and Engineering"
+},
+"nit-nit-delhi": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering"
+},
+"nit-nit-durgapur": {
+"BT": "B.Tech. Biotechnology",
+"EE": "B.Tech. Electrical Engineering",
+"CE": "B.Tech. Civil Engineering"
+},
+"nit-nit-hamirpur": {
+"ECE": "B.Tech. Electronics and Communication Engineering"
+},
+"nit-nit-jamshedpur": {
+"CSE": "B.Tech. Computer Science and Engineering"
+},
+"nit-nit-karnataka-surathkal": {
+"CE": "Civil Engineering",
+"IT": "Information Technology",
+"AIDS": "Artificial Intelligence",
+"CSE": "Computer Science and Engineering",
+"ECE": "Electronics and Communication Engineering",
+"EE": "Electrical and Electronics Engineering",
+"ME": "Mechanical Engineering",
+"CHE": "Chemical Engineering",
+"MME": "Metallurgical and Materials Engineering",
+"MIN": "Mining Engineering"
+},
+"nit-nit-kurukshetra": {
+"MNC": "B.Tech. Mathematics and Computing",
+"CE": "B.Tech. Civil Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CSE": "B.Tech. Computer Engineering"
+},
+"nit-nit-patna": {
+"CSE": "B.Tech. Computer Science and Engineering"
+},
+"nit-nit-rourkela": {
+"ECE": "Electronics and Communication Engineering",
+"CSE": "Computer Science and Engineering",
+"EE": "Electrical Engineering",
+"ME": "Mechanical Engineering",
+"CE": "Civil Engineering",
+"CHE": "Chemical Engineering"
+},
+"nit-nit-silchar": {
+"CSE": "B.Tech. Computer Science & Engineering",
+"ECE": "B.Tech. Electronics & Communication Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CE": "B.Tech. Civil Engineering",
+"EIE": "B.Tech. Electronics & Instrumentation Engineering"
+},
+"nit-nit-tiruchirappalli": {
+"ECE": "Electronics and Communication Engineering",
+"EE": "Electrical and Electronics Engineering",
+"CHE": "Chemical Engineering",
+"MME": "Metallurgical and Materials Engineering",
+"CE": "Civil Engineering",
+"ME": "Mechanical Engineering",
+"IN": "Instrumentation and Control Engineering",
+"PIE": "Production Engineering",
+"CSE": "Computer Science and Engineering"
+},
+"nit-nit-warangal": {
+"CSE": "Computer Science and Engineering",
+"ECE": "Electronics and Communication Engineering",
+"EE": "Electrical and Electronics Engineering",
+"ME": "Mechanical Engineering",
+"MME": "Metallurgical and Materials Engineering",
+"BT": "Biotechnology"
+},
+"gfti-punjab-engineering-college-pec-chandigarh": {
+"ECE": "Electronics and Communication Engineering",
+"EE": "Electrical Engineering (semesters 1-2 not listed in the source)",
+"ME": "Mechanical Engineering",
+"AIDS": "Computer Science & Engineering (Artificial Intelligence)",
+"AE": "Aerospace Engineering (semester 2 omitted: course list could not be read unambiguously)",
+"MME": "Metallurgical and Materials Engineering"
+},
+"nit-svnit-surat": {
+"CSE": "B.Tech. Computer Science and Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering",
+"CHE": "B.Tech. Chemical Engineering",
+"CE": "B.Tech. Civil Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ME": "B.Tech. Mechanical Engineering"
+},
+"top-state-private-thapar-institute-of-engineering-technology": {
+"CSE": "Computer Science and Engineering",
+"CE": "Civil Engineering",
+"CHE": "Chemical Engineering",
+"EE": "Electrical Engineering",
+"COE": "Computer Engineering",
+"ENC": "Electronics and Computer Engineering",
+"IN": "Electronics (Instrumentation and Control) Engineering",
+"ME": "Mechanical Engineering",
+"ECE": "Electronics and Communication Engineering"
+},
+"top-state-private-vjti-mumbai": {
+"CSE": "Computer Engineering"
+},
+"nit-vnit-nagpur": {
+"ME": "B.Tech. Mechanical Engineering",
+"MNC": "B.Tech. Mathematics and Computing"
+}
+}

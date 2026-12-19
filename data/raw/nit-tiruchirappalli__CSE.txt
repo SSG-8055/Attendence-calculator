@@ -1,0 +1,105 @@
+COLLEGE|NIT Tiruchirappalli
+BATCH|2023 curriculum
+URL|https://www.nitt.edu/home/academics/curriculum/B.Tech-CSE-2023.pdf
+B|CSE|Computer Science and Engineering
+S1|ENIR11|Energy and Environmental Engineering|2|T
+S1|MAIR12|Linear Algebra and Calculus|3|T
+S1|PHIR11|Physics|3|T
+S1|PHIR12|Physics Lab|2|L
+S1|CSIR11|Introduction to Computer Programming|3|T
+S1|MEIR11|Basics of Mechanical Engineering|2|T
+S1|CEIR11|Basics of Civil Engineering|2|T
+S1|PRIR11|Engineering Practice|2|L
+S2|MAIR22|Complex Analysis and Differential Equations|3|T
+S2|CHIR11|Chemistry|3|T
+S2|CHIR12|Chemistry Lab|2|L
+S2|HSIR11|English for Communication|2|T
+S2|HSIR12|English for Communication Lab|2|L
+S2|CSPC11|Discrete Structures|4|T
+S2|CSIR21|Essentials of Computer Science|2|T
+S2|MEIR12|Engineering Graphics|3|T
+S3|MAIR31|Probability and Operations Research|4|T
+S3|CSPC31|Principles of Programming Languages|4|T
+S3|CSPC32|Data Structures|3|T
+S3|CSPC33|Digital Systems Design|3|T
+S3|CSPC34|Computer Organization|3|T
+S3|CSLR31|Data Structures Laboratory|2|L
+S3|CSLR32|Digital Laboratory|2|L
+S3|-|Elective I|3|E
+S4|HSIR13|Industrial Economics and Foreign Trade|3|T
+S4|CSPC41|Formal Languages and Automata Theory|4|T
+S4|CSPC42|Design and Analysis of Algorithms|3|T
+S4|CSPC43|Operating Systems|3|T
+S4|CSLR41|Algorithms Laboratory|2|L
+S4|CSLR42|Operating Systems Laboratory|2|L
+S4|-|Elective II|3|E
+S4|-|Elective III|3|E
+S5|CSPC51|Computer Architecture|4|T
+S5|CSPC52|Database Management Systems|3|T
+S5|CSPC53|Computer Networks|3|T
+S5|CSPC54|Introduction to Artificial Intelligence and Machine Learning|4|T
+S5|CSLR51|Database Management Systems Laboratory|2|L
+S5|CSLR52|Networks Laboratory|2|L
+S5|-|Elective IV|3|E
+S5|-|Elective V (PE/OE)|3|E
+S6|CSIR61|Industrial Lecture|1|T
+S6|CSPC61|Embedded Systems Architectures|3|T
+S6|CSPC62|Compiler Design|4|T
+S6|CSPC63|Principles of Cryptography|3|T
+S6|CSLR61|Embedded Systems Laboratory|2|L
+S6|CSLR62|App Development Laboratory|2|L
+S6|HSIR14|Professional Ethics|3|T
+S6|-|Elective VI|3|E
+S6|-|Elective VII (PE/OE)|3|E
+S7|CSIR71|Summer Internship|2|P
+S7|-|Elective VIII|3|E
+S7|-|Elective IX|3|E
+S7|-|Elective X (PE/OE)|3|E
+S7|-|Elective XI (PE/OE)|3|E
+S8|CSIR81|Comprehensive Viva-Voce|1|P
+S8|CSIR82|Project Work|6|P
+S8|-|Elective XII|3|E
+S8|-|Elective XIII|3|E
+S8|-|Elective XIV (PE/OE)|3|E
+POOL|CSPE31|Linear Algebra and Applications
+POOL|CSPE32|Combinatorics and Graph Theory
+POOL|CSPE41|Software Engineering
+POOL|CSPE42|Design Thinking
+POOL|CSPE43|Advanced Data Structures and Algorithms
+POOL|CSPE44|Computer Graphics
+POOL|CSPE45|Multimedia Systems
+POOL|CSPE46|Computing Algorithms based on Indian Knowledge Systems
+POOL|CSPE51|Augmented and Virtual Reality
+POOL|CSPE52|Digital Signal Processing
+POOL|CSPE53|Game Theory
+POOL|CSPE54|Real Time Systems
+POOL|CSPE55|Software Testing and Automation
+POOL|CSPE56|Cloud Computing
+POOL|CSPE57|Agile Software Development
+POOL|CSPE58|Data Interpretation and Analysis
+POOL|CSPE61|Web Technology and its Applications
+POOL|CSPE62|Advanced Database Management Systems
+POOL|CSPE63|Artificial Intelligence and its Applications
+POOL|CSPE64|Data Analytics
+POOL|CSPE65|Machine Learning Techniques and Practices
+POOL|CSPE66|Mobile Computing
+POOL|CSPE67|Internetworking Protocols
+POOL|CSPE68|Design and Analysis of Parallel Algorithms
+POOL|CSPE69|Brain Computer Interface and its Applications
+POOL|CSPE71|Advanced Cryptography
+POOL|CSPE72|Deep Learning Techniques
+POOL|CSPE73|Natural Language Processing
+POOL|CSPE74|Image Processing and Applications
+POOL|CSPE75|Network Security
+POOL|CSPE76|Wireless Network Systems
+POOL|CSPE77|Parallel Architectures and Programming
+POOL|CSPE78|Information Security
+POOL|CSPE79|Human Computer Interaction
+POOL|CSPE70|Undergraduate Research 1
+POOL|CSPE81|Data Science
+POOL|CSPE82|GPU Computing
+POOL|CSPE83|Internet of Things: Principles and Practices
+POOL|CSPE84|Social Network Analysis
+POOL|CSPE85|Speech Processing Techniques
+POOL|CSPE86|Deep Learning Paradigms for Computer Vision
+POOL|CSPE80|Undergraduate Research 2

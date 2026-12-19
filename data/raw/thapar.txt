@@ -1,0 +1,752 @@
+COLLEGE|Thapar Institute of Engineering & Technology
+URL|https://csed.thapar.edu/upload/files/BECSE2023Scheme.pdf
+BATCH|B.E. (CSE) 2023 course scheme
+B|CSE|Computer Science and Engineering
+S1|UCB009|Chemistry|4
+S1|UES103|Programming for Problem Solving|4
+S1|UES013|Electrical & Electronics Engineering|4.5
+S1|UEN008|Energy and Environment|2
+S1|UMA010|Mathematics - I|3.5
+S2|UPH013|Physics|4.5
+S2|UES101|Engineering Drawing|4
+S2|UHU003|Professional Communication|3
+S2|UES102|Manufacturing Processes|3
+S2|UMA004|Mathematics - II|3.5
+S3|UCS303|Operating System|4
+S3|UTA018|Object Oriented Programming|4
+S3|UCS301|Data Structures|4
+S3|UCS405|Discrete Mathematical Structures|3.5
+S3|UTA016|Engineering Design Project I|3|P
+S3|UMA021|Numerical Linear Algebra|4
+S3|UHU050|Evolutionary Psychology|1
+S3|UCS320|Introduction to Sustainable Green Computing|1
+S4|UCS415|Design and Analysis of Algorithms|4
+S4|UCS310|Database Management Systems|4
+S4|UCS420|Cognitive Computing|3
+S4|UCS411|Artificial Intelligence|4
+S4|UMA401|Probability and Statistics|4
+S4|UTA024|Engineering Design Project II|3|P
+S4|UTD003|Aptitude Skills Building|2
+S5|UML501|Machine Learning|4
+S5|UCS520|Computer Networks|4
+S5|UES022|Quantum Materials|3
+S5|UCS503|Software Engineering|4
+S5|UCS510|Computer Architecture and Organization|3
+S5|-|Elective - I|3
+S5|-|Generic Elective|2
+S6|UCS701|Theory of Computation|3.5
+S6|UMA035|Optimization Techniques|4
+S6|UCS619|Quantum Computing|4
+S6|UTA025|Innovation and Entrepreneurship|3
+S6|-|Elective - II|3
+S6|-|Elective - III|3
+S6|UCS797|Capstone Project (Starts)||P
+S7|UCS802|Compiler Construction|4
+S7|UHU005|Humanities for Engineers|3
+S7|-|Elective - IV|3
+S7|UCS797|Capstone Project|8|P
+S8|UCS898|Option A: Project Semester|15|P
+S8|UCS813|Option B: Social Network Analysis|3
+S8|UCS806|Option B: Ethical Hacking|4
+S8|UCS899|Option B: Project|8|P
+S8|UCS900|Option C: Start-Up Semester|15|P
+POOL|UCS531|Cloud Computing
+POOL|UCS532|Computer Vision
+POOL|UCS534|Computer & Network Security
+POOL|UMC512|Mathematical Modeling and Simulation
+POOL|UCS548|Foundation of Data Science
+POOL|UCS539|Finance, Accounting and Valuation
+POOL|UCS537|Source Code Management
+POOL|UCS542|UI & UX Specialist
+POOL|UCS551|Conversational AI: Accelerated Data Science
+POOL|UCS547|Edge AI and Robotics: Accelerated Data Science
+POOL|UCS550|Network Defence
+POOL|UEC646|Network and Communication for Connected Vehicles
+POOL|UCS635|GPU Computing
+POOL|UCS636|3D Modelling and Animation
+POOL|UCS638|Secure Coding
+POOL|UMC622|Matrix Computation
+POOL|UCS654|Predictive Analytics Using Statistics
+POOL|UCS675|Financial Markets and Portfolio Theory
+POOL|UCS659|Build and Release Management
+POOL|UCS661|Database Engineer
+POOL|UCS664|Conversational AI: Natural Language Processing
+POOL|UCS668|Edge AI and Robotics: Data Centre Vision
+POOL|UCS673|Ethical Hacking - I
+POOL|UCS678|Intelligent Transportation Systems
+POOL|UCS645|Parallel & Distributed Computing
+POOL|UCS646|Game Design & Development
+POOL|UCS648|Cyber Forensics
+POOL|UMC632|Financial Mathematics
+POOL|UCS761|Deep Learning
+POOL|UCS658|Derivatives Pricing, Trading and Strategies
+POOL|UCS660|Continuous Integration and Continuous Deployment
+POOL|UCS662|Test Automation
+POOL|UCS749|Conversational AI: Speech Processing & Synthesis
+POOL|UCS671|Edge AI and Robotics: Embedded Vision
+POOL|UCS674|Ethical Hacking - II
+POOL|UCS679|Data Analytics in Automobile Engineering
+POOL|UCS751|Simulation & Modelling
+POOL|UCS752|Augmented and Virtual Reality
+POOL|UCS754|Blockchain Technology and Applications
+POOL|UMC742|Computational Number Theory
+POOL|UCS772|Data Science: Computer Vision & NLP
+POOL|UMC743|Quantitative and Statistical Methods for Finance
+POOL|UCS758|System Provisioning and Configuration Management
+POOL|UCS745|Cloud & DevOps
+POOL|UCS748|Generative AI
+POOL|UCS760|Edge AI and Robotics: Reinforcement Learning & Conversational AI
+POOL|UCS750|Computer Hacking and Forensic Investigation
+POOL|UCS762|Cybersecurity for Mobility Systems
+URL|https://ced.thapar.edu/upload/files/BE%20CIVIL%202023%20SCHEME%20AND%20SYALLBUS.pdf
+BATCH|B.E. Civil 2023 scheme and syllabus
+B|CE|Civil Engineering
+S1|UPH013|Applied Physics|4.5
+S1|UES101|Engineering Drawing|4.0
+S1|UHU003|Professional Communication|3.0
+S1|UES102|Manufacturing Processes|3.0
+S1|UMA022|Calculus for Engineers|3.5
+S2|UCB009|Applied Chemistry|4.0
+S2|UES103|Programming for Problem Solving|4.0
+S2|UES013|Electrical and Electronics Engineering|4.5
+S2|UEN008|Energy and Environment|2.0
+S2|UMA023|Differential Equations and Linear Algebra|3.5
+S3|UCE311|Fluid Mechanics|4.0
+S3|UCE306|Architecture Drawing and Building Construction|3.0
+S3|UCE308|Building Materials|3.0
+S3|UCE312|Solid Mechanics|4.0
+S3|UMA035|Optimization Techniques|4.0
+S3|UES012|Engineering Materials|4.5
+S3|UTD003|Aptitude Skills Building|2.0
+S4|UCE303|Structural Analysis|4.5
+S4|UCE405|Surveying|4.5
+S4|UCE406|Design of Concrete Structures|4.0
+S4|UMA012|Numerical and Statistical Computations|4.0
+S4|UTA027|Artificial Intelligence|3.0
+S4|UHU050|Evolutionary Psychology|1.0
+S5|UCE501|Soil Mechanics|4.5
+S5|UCE401|Hydrology and Ground Water|3.5
+S5|UCE511|Transportation Engineering-I|3.5
+S5|UCE512|Design of Steel Structures|3.5
+S5|UCE513|Construction Management|4.0
+S5|UTA025|Innovation and Entrepreneurship|3.0
+S5|UCE592|Survey Project|3.0|P
+S5|UCE693|Group Design Project (Start)||P
+S6|UCE614|Hydraulic Engineering|4.0
+S6|UCE605|Transportation Engineering-II|3.5
+S6|UCE615|Water and Wastewater Engineering|4.0
+S6|UCE613|Foundation Engineering|4.0
+S6|-|Professional Elective I|3.5
+S6|UCE693|Group Design Project|3.0|P
+S6|UCE892|Capstone Project (Start)||P
+S7|UCE799|Project Semester|15.0|P
+S7|UCE702|Advanced Construction Technology (Alternative to Project Semester)|3.5
+S7|UCE725|Advanced Construction Materials and Techniques (Alternative to Project Semester)|3.5
+S7|UCE800|Project (Alternative to Project Semester)|2.0|P
+S7|UCE796|Practical Training (6 Weeks) (Alternative to Project Semester)|4.0|P
+S7|UCE798|Startup Semester|15.0|P
+S8|UCE809|Seismic Resistant Design of Structures|3.5
+S8|UHU005|Humanities for Engineers|3.0
+S8|-|Professional Elective II|3.5
+S8|-|Professional Elective III|3.5
+S8|-|Generic Elective|2.0
+S8|UCE892|Capstone Project|8.0|P
+POOL|UCE831|Bridge Engineering
+POOL|UCC611|Building Information Modeling in Construction
+POOL|UCE617|Traffic Engineering and Geometric Design
+POOL|UCE618|Sustainable Construction Practices
+POOL|UCE803|Irrigation Engineering
+POOL|UCE852|IoT and Smart Cities
+POOL|UCE838|Prestressed Concrete
+POOL|UCE821|Hydraulic Structures
+POOL|UCE822|Urban Transportation Planning
+POOL|UCE823|Climate Change and Impact on Water Resources
+POOL|UCE824|Geotechnics for Underground Structures
+POOL|UCE825|Life Cycle Assessment
+POOL|UCE807|Design of Structures
+POOL|UCE855|Design of Reinforced Earth Structures
+POOL|UCE856|Advanced Surveying
+POOL|UCE857|Integrated Watershed Management
+POOL|UCE858|Pavement Analysis and Design
+URL|https://www.thapar.edu/upload/files/SchB.EChemicalEng2023.pdf
+BATCH|B.E. Chemical Engineering 2023 scheme
+B|CHE|Chemical Engineering
+S1|UPH013|Physics|4.5
+S1|UES101|Engineering Drawing|4.0
+S1|UHU003|Professional Communication|3.0
+S1|UES102|Manufacturing Processes|3.0
+S1|UMA010|Mathematics - I|3.5
+S2|UCB009|Chemistry|4.0
+S2|UES103|Programming for Problem Solving|4.0
+S2|UES013|Electrical & Electronics Engineering|4.5
+S2|UEN008|Energy and Environment|2.0
+S2|UMA004|Mathematics - II|3.5
+S3|UCH404|Chemical Process Industries|3.0
+S3|UCH305|Chemical Engineering Thermodynamics-I|3.5
+S3|UCH301|Material and Energy Balances|3.5
+S3|UCH302|Process Fluid Mechanics|4.5
+S3|UES012|Engineering Materials|4.5
+S3|UCH503|Industrial Pollution Abatement|4.5
+S3|UTD002|Employability Development Skills|2.0
+S3|UES020|Thermo-Fluids|3.0
+S4|UCH410|Numerical Methods in Chemical Engineering|4.0
+S4|UCH408|Chemical Engineering Thermodynamics-II|3.5
+S4|UCH402|Heat Transfer|4.5
+S4|UCH502|Mass Transfer-I|3.5
+S4|UCH409|Process Engineering Simulation Softwares|3.0
+S4|UTA027|Artificial Intelligence|4.0
+S4|UTA016|Engineering Design Project – I|3.0|P
+S4|UHU050|Evolutionary Psychology|1.0
+S5|UCH501|Chemical Reaction Engineering-I|4.5
+S5|UCH401|Fluid and Particle Mechanics|4.5
+S5|UCH506|Process Instrumentation and Control|4.5
+S5|UCH405|Energy Resources|4.5
+S5|UTA025|Innovation & Entrepreneurship|2.0
+S5|-|Generic Elective|2.0
+S6|UCH601|Chemical Reaction Engineering-II|3.5
+S6|UCH602|Mass Transfer-II|4.5
+S6|UCH603|Transport Phenomena|3.5
+S6|UCH605|Process Utility and Industrial Safety|3.5
+S6|UCH802|Process Modeling and Simulation|4.0
+S6|UCH612|Process Equipment Design Project|3.0|P
+S6|UCH893|Capstone Project (Starts)||P
+S7|UCH796|Project Semester|15|P
+S7|UCH797|Project|8.0|P
+S7|-|Professional Elective I|3.5
+S7|-|Professional Elective II|3.5
+S7|UCH798|Start-Up Semester|15.0|P
+S8|UCH804|Chemical Process Optimization and Statistical Analysis|3.5
+S8|UHU005|Humanities for Engineers|3.0
+S8|UCH801|Process Engineering and Plant Design|3.5
+S8|UCH893|Capstone Project|8.0|P
+S8|-|Professional Elective III|3.0
+S8|-|Professional Elective IV|3.0
+POOL|UCH833|Fluidization Engineering
+POOL|UCH725|Advanced Separation Processes
+POOL|UCH851|Corrosion Engineering
+POOL|UCH702|Nanomaterials for Chemical Engineers
+POOL|UCH701|Catalytic Processes
+POOL|UCH716|Food Enginering and Science
+POOL|UCH834|Process Integration
+POOL|UCH726|Biochemical Engineering
+POOL|UCH852|Bioenergy Engineering
+POOL|UCH853|Fuel Cell Technology
+POOL|UCH854|Polymer Science and Technology
+POOL|UCH855|Polymer Blends and Composites
+POOL|UCH856|Petroleum Drilling and Production Engineering
+POOL|UCH850|Petroleum and Petrochemicals
+POOL|UCH805|Clean Technology in Process Industries
+POOL|UCH806|Process Intensification
+POOL|UCH861|Materials and Devices for Energy Conversion
+POOL|UCH862|Energy Management
+POOL|UCH863|Polymer Processing
+POOL|UCH864|Structural Materials
+POOL|UCH865|Petroleum Reservoir Engineering and Field Development
+POOL|UCH866|Enhanced Oil Recovery Techniques
+POOL|UCH811|Fluid Machinery
+POOL|UCH849|Scale-Up and Pilot- Plant Methods in Chemical Engineering
+POOL|UHU016|Introductory Course in French
+POOL|UHU017|Introduction to Cognitive Science
+POOL|UHU018|Introduction to Corporate Finance
+POOL|UCS002|Introduction to Cyber Security
+POOL|UPH064|Nanoscience and Nanomaterials
+POOL|UEN006|Technologies for Sustainable Development
+POOL|UMA069|Graph Theory and Applications
+POOL|UMA070|Advanced Numerical Methods
+POOL|UBT510|Biology for Engineers
+URL|https://www.thapar.edu/upload/files/BEElec2023SchemeJuly2024.pdf
+BATCH|B.E. Electrical Engineering 2023 scheme (July 2024 version)
+B|EE|Electrical Engineering
+S1|UPH013|Physics|4.5
+S1|UES101|Engineering Drawing|4.0
+S1|UHU003|Professional Communication|3.0
+S1|UMA010|Mathematics-I|3.5
+S1|UES102|Manufacturing Processes|3.0
+S2|UCB009|Chemistry|4.0
+S2|UES103|Programming for Problem Solving|4.0
+S2|UES013|Electrical & Electronics Engineering|4.5
+S2|UEN008|Energy and Environment|2.0
+S2|UMA004|Mathematics-II|3.5
+S3|UMA028|Mathematics for Data Science|4.0
+S3|UEE304|Transmission and Distribution of Electric Power|2.5
+S3|UES301|Analog Circuits|3.0
+S3|UEE301|Direct Current Machines and Transformers|4.5
+S3|UES302|Introduction to Measurement Systems|3.0
+S3|UTA030|Engineering Design Project (Buggy)|3.0|P
+S3|UTD003|Aptitude Skills Building|2.0
+S4|UEE401|Alternating Current Machines|4.5
+S4|UTA018|Object Oriented Programming|4.0
+S4|ULC303|Computer Architecture and Organization|3.0
+S4|UEE409|Network Theory|4.5
+S4|UEI501|Control Systems|4.5
+S4|UMA035|Optimization Techniques|4.0
+S4|UHU050|Evolutionary Psychology|1.0
+S5|UEE509|Power System Analysis|4.5
+S5|UEE511|Embedded System Design and IoT|4.0
+S5|UEE504|Power Electronics|4.5
+S5|UPH401|Electrical and Electronic Engineering Materials|3.0
+S5|UTA025|Innovation and Entrepreneurship|3.0
+S5|UEE410|Data Structures and Algorithms|4.0
+S5|-|Professional Elective I|3.0
+S6|UEE613|Industrial Drives and Automation|4.0
+S6|UEE513|Electrical System Design|2.0
+S6|UEE610|Power System Protection|4.0
+S6|ULC601|Machine Learning Techniques|4.0
+S6|UEE502|High Voltage Engineering|3.0
+S6|UHU005|Humanities for Engineers|3.0
+S6|-|Professional Elective II|3.0
+S6|UEE795|Capstone Project (Start)||P
+S7|ULC701|Electric Vehicle and Real Time Systems|4.0
+S7|UMA601|Mathematics of Signal Processing|3.5
+S7|UEE795|Capstone Project|8.0|P
+S7|-|Generic Elective|2.0
+S7|-|Professional Elective III|3.0
+S8|UEE894|Project|15.0|P
+S8|UTA027|Artificial Intelligence|4.0
+S8|UEI625|Analog and Digital Communication|3.5
+S8|UEE895|Design Project|7.5|P
+S8|UEE896|Start-Up Semester|15.0|P
+POOL|UEE514|Introduction to Database Management Systems
+POOL|UEE515|Data Communication and Computer Networks
+POOL|UEE527|Restructured Power Systems
+POOL|UEE406|Power System Practices
+POOL|UEE528|Power Quality Monitoring and Conditioning
+POOL|UEE516|Electromagnetic Fields and Waves
+POOL|UEE615|Data Mining and Visualization
+POOL|UEE638|PLC and SCADA
+POOL|UEE636|Smart Grid Systems
+POOL|UEE721|Nonlinear and Digital Control Systems
+POOL|UEE637|High Voltage Transmission Systems
+POOL|UEE614|Introduction to Operating Systems
+POOL|UEE741|Stochastic Modeling of Electrical Systems
+POOL|UEE742|Digital Controllers for Power Applications
+POOL|UEE743|Cloud Computing Based Electrical Systems
+POOL|UEE744|Industrial Electronics
+POOL|UEE601|Flexible Ac Transmission Systems
+POOL|UHU016|Introductory Course in French
+POOL|UHU017|Introduction to Cognitive Science
+POOL|UHU018|Introduction to Corporate Finance
+POOL|UCS002|Introduction to Cyber Security
+POOL|UPH064|Nanoscience and Nanomaterials
+POOL|UEN006|Technologies for Sustainable Development
+POOL|UMA069|Graph Theory and Applications
+POOL|UMA070|Advanced Numerical Methods
+POOL|UBT510|Biology for Engineers
+POOL|UTD004|Campus 2 Corporate
+URL|https://csed.thapar.edu/upload/files/BECOE23.pdf
+BATCH|B.E. (COE) 2023 scheme
+B|COE|Computer Engineering
+S1|UCB009|Chemistry|4
+S1|UES103|Programming for Problem Solving|4
+S1|UES013|Electrical & Electronics Engineering|4.5
+S1|UEN008|Energy and Environment|2
+S1|UMA010|Mathematics – I|3.5
+S2|UPH013|Physics|4.5
+S2|UES101|Engineering Drawing|4
+S2|UHU003|Professional Communication|3
+S2|UES102|Manufacturing Processes|3
+S2|UMA004|Mathematics - II|3.5
+S3|UCS303|Operating System|4
+S3|UTA018|Object Oriented Programming|4
+S3|UCS301|Data Structures|4
+S3|UCS405|Discrete Mathematical Structures|3.5
+S3|UTA016|Engineering Design Project I|3|P
+S3|UMA021|Numerical Linear Algebra|4
+S3|UHU050|Evolutionary Psychology|1
+S3|UCS320|Introduction to Sustainable Green Computing|1
+S4|UCS415|Design and Analysis of Algorithms|4
+S4|UCS310|Database Management Systems|4
+S4|UES021|Engineering Materials|3
+S4|UCS411|Artificial Intelligence|4
+S4|UMA401|Probability and Statistics|4
+S4|UTA024|Engineering Design Project II|3|P
+S4|UTD003|Aptitude Skills Building|2
+S5|UML501|Machine Learning|4.0
+S5|UCS414|Computer Networks|4.0
+S5|UCS615|Image Processing|4.0
+S5|UCS503|Software Engineering|4.0
+S5|UCS510|Computer Architecture and Organization|3.0
+S5|-|Professional Elective I|3.0
+S5|-|Generic Elective|2.0
+S6|UCS701|Theory of Computation|3.5
+S6|UMA035|Optimization Techniques|4.0
+S6|UCS617|Microprocessor-Based Systems Design|4.0
+S6|UTA025|Innovation and Entrepreneurship|3.0
+S6|-|Professional Elective II|3.0
+S6|-|Professional Elective III|3.0
+S6|UCS797|Capstone Project – Starts||P
+S7|UCS802|Compiler Construction|4.0
+S7|UHU005|Humanities for Engineers|3.0
+S7|-|Professional Elective IV|3.0
+S7|UCS797|Capstone Project|8.0|P
+S8|UCS898|Project Semester|15.0|P
+S8|UCS813|Social Network Analysis|3.0
+S8|UCS806|Ethical Hacking|4.0
+S8|UCS899|Project|8.0|P
+S8|UCS900|Start-Up Semester|15.0|P
+POOL|UCS531|Cloud Computing
+POOL|UCS532|Computer Vision
+POOL|UCS534|Computer & Network Security
+POOL|UMC512|Mathematic Modeling and Simulation
+POOL|UCS548|Foundation of Data Science
+POOL|UCS539|Finance, Accounting and Valuation
+POOL|UCS537|Source Code Management
+POOL|UCS542|UI & UX Specialist
+POOL|UCS551|Conversational AI: Accelerated Data Science
+POOL|UCS547|Edge AI and Robotics: Accelerated Data Science
+POOL|UCS550|Network Defence
+POOL|UEC646|Network and Communication for Connected Vehicles
+POOL|UCS635|GPU Computing
+POOL|UCS636|3D Modelling and Animation
+POOL|UCS638|Secure Coding
+POOL|UMC622|Matrix Computation
+POOL|UCS654|Predictive Analytics Using Statistics
+POOL|UCS675|Financial Markets and Portfolio Theory
+POOL|UCS659|Build and Release Management
+POOL|UCS661|Database Engineer
+POOL|UCS664|Conversational AI: Natural Language Processing
+POOL|UCS668|Edge AI and Robotics: Data Centre Vision
+POOL|UCS673|Ethical Hacking-1
+POOL|UCS678|Intelligent Transoportation Systems
+POOL|UCS645|Parallel & Distributed Computing
+POOL|UCS646|Game Design & Development
+POOL|UCS648|Cyber Forensics
+POOL|UMC632|Financial Mathematics
+POOL|UCS761|Deep Learning
+POOL|UCS658|Derivatives Pricing, Trading and Strategies
+POOL|UCS660|Continuous Integration and Continuous Deployment
+POOL|UCS662|Test Automation
+POOL|UCS749|Conversational AI: Speech Processing and Synthesis
+POOL|UCS671|Edge AI and Robotics: Embedded Vision
+POOL|UCS674|Ethical Hacking-II
+POOL|UCS679|Data Analytics in Automobile Engineering
+POOL|UCS751|Simulation & Modelling
+POOL|UCS752|Augmented and Virtual Reality
+POOL|UCS754|Blockchain Technology and Applications
+POOL|UMC742|Computational Number Theory
+POOL|UCS772|Data Science: Computer Vision & NLP
+POOL|UMC743|Quantitative and Statistical Methods for Finance
+POOL|UCS758|System Provisioning and Configuration Management
+POOL|UCS745|Cloud & DEVOPS
+POOL|UCS748|Generative AI
+POOL|UCS760|Edge AI and Robotics: Reinforcement Learning & Conversational AI
+POOL|UCS750|Computer Hacking and Forensic Investigation
+POOL|-|Cybersecurity for Mobility Systems
+URL|https://drive.google.com/file/d/1NuP84A6GyxOSaTheR7YlvwQxryUjW6M6/view
+BATCH|B.E. ENC 2023-2027 scheme (linked from eced.thapar.edu/programmes)
+B|ENC|Electronics and Computer Engineering
+S1|UPH013|Physics|4.5
+S1|UES101|Engineering Drawing|4.0
+S1|UHU003|Professional Communication|3.0
+S1|UES102|Manufacturing Processes|3.0
+S1|UMA010|Mathematics - I|3.5
+S2|UCB009|Chemistry|4.0
+S2|UES103|Programming for Problem Solving|4.0
+S2|UES013|Electrical & Electronics Engineering|4.5
+S2|UEN008|Energy and Environment|2.0
+S2|UMA004|Mathematics - II|3.5
+S3|UMA035|Optimization Techniques|4.0
+S3|UNC303|Computer and Communication Networks|3.0
+S3|UES012|Engineering Materials|4.5
+S3|UNC302|Object Oriented Programming Practices|3.0
+S3|UNC304|Discrete Mathematics|2.0
+S3|UEC301|Analog Electronic Circuits|4.5
+S3|UTA016|Engineering Design Project – I|3.0|P
+S3|UTD003|Aptitude Skills Building|2.0
+S4|UNC401|Data Structures and Algorithms|4.0
+S4|UMA033|Numerical and Statistical Methods|4.0
+S4|UEC612|Digital System Design|4.5
+S4|UEC404|Signals and Systems|4.5
+S4|UEC513|Embedded Systems|4.0
+S4|UTA024|Engineering Design Project-II|3.0|P
+S4|UHU050|Evolutionary Psychology|1.0
+S5|UNC501|Operating Systems|4.0
+S5|UEC716|Database Management Systems|4.0
+S5|UEC502|Digital Signal Processing|4.5
+S5|UEC310|Information and Communication Theory|3.5
+S5|UNC503|Artificial Intelligence & Machine Learning|4.0
+S5|UTA025|Innovation & Entrepreneurship|3.0
+S5|-|Elective-I|3.0
+S6|UEC519|Analog and Digital Communication|4.5
+S6|UEC610|Computer Architecture|3
+S6|UEC750|MOS Circuit Design|4.5
+S6|UHU005|Humanities for Engineers|3.0
+S6|UEC797|Capstone Project (Starts)||P
+S6|-|Elective-II|3.0
+S6|-|Elective-III|3.0
+S7|UEC640|IoT Based Systems|3.0
+S7|UEC642|Deep Learning and Applications|4.0
+S7|UEC797|Capstone Project|8.0|P
+S7|-|Generic Elective|2.0
+S7|-|Elective-IV|3.0
+S8|UEC898|Project Semester|15.0|P
+S8|UNC801|Data Science for Engineers (Alternative to Project Semester)|3.0
+S8|UEC806|5G Wireless Communication (Alternative to Project Semester)|3.0
+S8|UEC897|Project (Alternative to Project Semester)|9.0|P
+S8|UEC899|Start-up Semester||P
+POOL|UEC518|Network Security
+POOL|UEC536|Linear Integrated Circuits and Applications
+POOL|UEC714|Fiber Optic Communication
+POOL|UEC537|Digital Image Processing
+POOL|UEC538|Algorithm Analysis and Design
+POOL|UNC514|Data Science Fundamentals
+POOL|UEC859|Integrated System Design
+POOL|UEC521|Design Using System Verilog
+POOL|UEC619|Electromagnetic Field Theory and Transmission Lines
+POOL|UEC631|Wireless and Mobile Networks
+POOL|UEC633|Cryptography
+POOL|UNC512|Augmented and Virtual Reality
+URL|https://www.thapar.edu/upload/files/BEEICscheme2023.pdf
+BATCH|B.E. EIC 2023 scheme
+B|IN|Electronics (Instrumentation and Control) Engineering
+S1|UPH013|Physics|4.5
+S1|UES101|Engineering Drawing|4.0
+S1|UHU003|Professional Communication|3.0
+S1|UES102|Manufacturing Processes|3.0
+S1|UMA010|Mathematics-I|3.5
+S2|UCB009|Chemistry|4.0
+S2|UES103|Programming for Problem Solving|4.0
+S2|UES013|Electrical & Electronics Engineering|4.5
+S2|UEN008|Energy and Environment|2.0
+S2|UMA004|Mathematics-II|3.5
+S3|UES034|Measurement Science and Techniques|4.5
+S3|UMA302|Mathematics for Signals|3.5
+S3|UEI408|Analog Devices & Circuits|4.5
+S3|UTA030|Engineering Design Project (Buggy)|3.0|P
+S3|UEI301|Digital Electronics|4.5
+S3|UTD002|Employability Development Skills|2.0
+S3|UEI306|Network Analysis|2.5
+S4|UEE410|Data Structure and Algorithms|4.0
+S4|UMA028|Mathematics for Data Science|4.0
+S4|UEI403|Electrical and Electronic Measurements|4.5
+S4|UEI501|Control Systems|4.5
+S4|UTA018|Object-Oriented Programming|4.0
+S4|UMA035|Optimization Techniques|4.0
+S4|UHU050|Evolutionary Psychology|1.0
+S5|UEI610|Fundamentals of Microprocessors and Microcontrollers|4.0
+S5|UEI510|Bio-Medical Instrumentation|3.0
+S5|UEI722|Industrial Instrumentation|3.5
+S5|UEI518|Artificial Intelligence and Applications|4.5
+S5|UEI607|Digital Signal Processing and Applications|4.5
+S5|UTA025|Innovation & Entrepreneurship|2.0
+S5|UEI519|Instrument Design Project|2.0|P
+S6|UEI844|Virtual Instrumentation|3.5
+S6|UEI701|Data Acquisition and System Design|4.0
+S6|UEI604|Process Dynamics and Control|4.5
+S6|-|Elective-I|3.0
+S6|-|Elective-II|3.0
+S6|UEI793|Capstone Project (Start)||P
+S6|UHU005|Humanities for Engineers|3.0
+S7|UEI801|Advanced Process Control|4.5
+S7|-|Elective-III|4.0
+S7|-|Elective-IV|3.0
+S7|-|Generic Elective|2.0
+S7|UEI793|Capstone Project|8.0|P
+S8|UEI896|Project Semester|15|P
+S8|UEI897|Design Project|8.0|P
+S8|UEI852|Linear Integrated Circuits|4.0
+S8|UEI805|Environmental Instrumentation|3.0
+S8|UEI898|Start-up Semester|15.0|P
+POOL|UEI612|Robotics
+POOL|UEI613|Biometrics
+POOL|UEI514|IoT Based Systems
+POOL|UEI515|Analog and Digital Communication
+POOL|UEI516|Analytical Instrumentation
+POOL|UEI615|Data Base Management System
+POOL|UEI616|Cloud Computing
+POOL|UEI617|Network Programming
+POOL|UEI731|Advanced Control Systems
+POOL|UEI626|Prosthetics and Rehabilitation
+POOL|UEI627|Data Analytics
+POOL|UEI628|Optical Instrumentation
+POOL|UEI629|Computer Networks
+POOL|UEI630|Secure Coding
+POOL|UEI631|Source Code Management
+POOL|UEI735|Power Electronics for Automation
+POOL|UEI736|Biomedical Devices and Signal Analysis
+POOL|UEI733|Embedded System Design
+POOL|UEI734|Digital Image Processing
+POOL|UEI726|Network Synthesis
+POOL|UEI711|Operating Systems
+POOL|UEI712|Software Engineering
+POOL|UEI713|Computer Graphics
+POOL|UEI744|Robust and Real Time Control Systems
+POOL|UEI745|Deep Learning in Health Care Applications
+POOL|UEI742|Smart Sensor Networks
+POOL|UEI743|Biosensors and MEMS
+POOL|UEI727|Deep Learning and Computer Vision
+POOL|UEI728|Computer & Network Security
+POOL|UEI729|Blockchain Technology and Applications
+POOL|UHU016|Introductory Course in French
+POOL|UCS002|Introduction to Cyber Security
+POOL|UHU017|Introduction to Cognitive Science
+POOL|UHU018|Introduction to Corporate Finance
+POOL|UEN006|Technologies for Sustainable Development
+POOL|UPH064|Nano Science and Nano-Materials
+POOL|UMA069|Graph Theory and Applications
+POOL|UMA070|Advanced Numerical Methods
+POOL|UBT510|Biology for Engineers
+URL|https://drive.google.com/file/d/1sPlNXwcRU4GFvn3FyD435ipQ6FKgqIj3/view
+BATCH|B.E. Mechanical 2023 scheme (linked from med.thapar.edu/programmes)
+B|ME|Mechanical Engineering
+S1|UPH013|Physics|4.5
+S1|UES101|Engineering Drawing|4.0
+S1|UHU003|Professional Communication|3.0
+S1|UES102|Manufacturing Processes|3.0
+S1|UMA010|Mathematics - I|3.5
+S2|UCB009|Chemistry|4.0
+S2|UES103|Programming for Problem Solving|4.0
+S2|UES013|Electrical & Electronics Engineering|4.5
+S2|UEN008|Energy and Environment|2.0
+S2|UMA004|Mathematics - II|3.5
+S3|UES009|Mechanics|2.5
+S3|UMA034|Optimization Methods|4.0
+S3|UME309|Engineering Fluid Mechanics|3.0
+S3|UME410|Mechatronic Systems|4.0
+S3|UME310|Manufacturing Technology|3.0
+S3|UME311|Thermodynamics|3.5
+S3|UME517|Materials Engineering and Metallurgy|2.5
+S3|UTD003|Aptitude Skills Building|2.0
+S4|UTA027|Artificial Intelligence|4.0
+S4|UTA016|Engineering Design Project – I|3.0|P
+S4|UMA011|Numerical Analysis|4.0
+S4|UME414|Solids and Structures|4.0
+S4|UME308|Mechanics of Machines|4.0
+S4|UME405|Computer Aided Design & Analysis|5.0
+S4|-|Elective-I|3.0
+S4|UHU050|Evolutionary Psychology|1.0
+S5|UME408|Machine Design-I|4.0
+S5|UTA024|Engineering Design Project – II|3.0|P
+S5|UTA025|Innovation & Entrepreneurship|3.0
+S5|-|Generic Elective|2.0
+S5|UME404|Mechanics of Deformable Bodies|3.5
+S5|UME718|Applied Thermodynamics|4.0
+S5|UME720|Heat Transfer|4.0
+S5|UME511|Automobile Engineering|3.5
+S6|UHU005|Humanities for Engineers|3.0
+S6|UME606|Machine Design –II|4.0
+S6|UME719|Refrigeration and Air Conditioning|4.0
+S6|UME515|Industrial Engineering|2.5
+S6|UME723|Fluid Machines|4.0
+S6|UME513|Dynamics & Vibrations|4.0
+S6|UME793|Capstone Project (Starts)||P
+S6|-|Elective-II|3.0
+S7|-|Elective III|3.0
+S7|-|Elective IV|3.0
+S7|-|Elective V|3.0
+S7|UME793|Capstone Project (Ends)|8.0|P
+S8|UME699|Project Semester|15.0|P
+S8|UME700|Group Project (Alternate Semester)|8.0|P
+S8|UME628|Mechanics of Composite Materials (Alternate Semester)|3.5
+S8|UME754|Machining Science (Alternate Semester)|3.5
+S8|UME690|Start-up Semester|15.0|P
+POOL|UME418|Power Plant and Process Utility Systems
+POOL|UME419|Renewable Energy Systems
+POOL|-|Vehicle Dynamics
+POOL|-|Additive Manufacturing
+POOL|-|Introduction to Robotics
+POOL|-|Industrial Automation
+POOL|-|Operations Management
+POOL|-|Optimization in Engineering Design
+POOL|-|Automotive Mechatronic Systems
+POOL|-|Robot Dynamics and Control
+POOL|UME628|Mechanics of Composite Materials
+POOL|UME629|Machine Learning for Mechanical Engineers
+POOL|UME630|Total Quality Management
+POOL|UME626|Process Engineering Standards
+POOL|UME631|Solar Energy Engineering
+POOL|UME740|Fracture Mechanics
+POOL|UME746|System Modelling and Simulation
+POOL|UME745|Machine Tool Design
+POOL|UME741|Metal Forming
+POOL|UME742|Welding for Industry & Engineers
+POOL|UME744|Hydrogen Fuel Cell Technology
+POOL|-|Electric and Hybrid Vehicles
+POOL|-|Industry 4.0 Compliant Product Design and Manufacturing
+POOL|-|Noise Vibration and Harshness
+POOL|UME747|Processing of Polymers and Composites
+POOL|-|Finite Element Methods
+POOL|UME730|Computer Aided Manufacturing
+POOL|UME748|Advanced IC Engines
+POOL|UME749|Gas Turbine Theory and Design
+POOL|URA742|IoT and Machine Learning in Robotics
+POOL|UME754|Machining Science
+POOL|UME755|Lean Manufacturing
+POOL|UME743|Computational Fluid Dynamics
+POOL|UME750|Tribology
+POOL|UME753|Advanced Mechanical Vibrations
+POOL|UME756|Non-Traditional Machining Processes
+POOL|URA411|Industrial Smart Sensor
+POOL|URA621|Industrial Robotics
+POOL|URA751|Cyber Physical System
+POOL|UHU016|Introductory Course in French
+POOL|UHU017|Introduction to Cognitive Science
+POOL|UHU018|Introduction to Corporate Finance
+URL|https://drive.google.com/file/d/10Is_nc1tLm_MXPsQCFRimSEAizIKxVnj/view
+BATCH|B.E. ECE 2023 scheme (linked from eced.thapar.edu/programmes)
+B|ECE|Electronics and Communication Engineering
+S1|UPH013|Physics|4.5
+S1|UES101|Engineering Drawing|4.0
+S1|UHU003|Professional Communication|3.0
+S1|UES102|Manufacturing Processes|3.0
+S1|UMA010|Mathematics - I|3.5
+S2|UCB009|Chemistry|4.0
+S2|UES103|Programming for Problem Solving|4.0
+S2|UES013|Electrical & Electronics Engineering|4.5
+S2|UEN008|Energy and Environment|2.0
+S2|UMA004|Mathematics - II|3.5
+S3|UES012|Engineering Materials|4.5
+S3|UMA035|Optimization Techniques|4.0
+S3|UEC311|Circuit Analysis and Synthesis|2.5
+S3|UEC612|Digital System Design|4.5
+S3|UEC513|Embedded Systems|4.0
+S3|UTD003|Aptitude Skills Building|2.0
+S3|UTA016|Engineering Design Project – I|3.0|P
+S4|UNC402|Data Structures|4.0
+S4|UMA033|Numerical and Statistical Methods|4.0
+S4|UEC307|Electromagnetic Field Theory and Transmission Lines|3.5
+S4|UEC404|Signals and Systems|4.5
+S4|UEC310|Information and Communication Theory|3.5
+S4|UEC301|Analog Electronic Circuits|4.5
+S4|UTA024|Engineering Design Project-II|3.0|P
+S4|UHU050|Evolutionary Psychology|1.0
+S5|UEC519|Analog and Digital Communication|4.5
+S5|UEC502|Digital Signal Processing|4.5
+S5|UEC512|Linear Integrated Circuits and Applications|4.0
+S5|UEC610|Computer Architecture|3.0
+S5|UEC750|MOS Circuit Design|4.5
+S5|UTA025|Innovation & Entrepreneurship|3.0
+S5|-|Elective-I|3.0
+S6|UEC867|Modern Control Theory|2.5
+S6|UEC640|IoT Based Systems|3.0
+S6|UNC504|Artificial Intelligence|4.0
+S6|UHU005|Humanities for Engineers|3.0
+S6|-|Elective-II|3.0
+S6|-|Elective-III|3.0
+S6|UEC797|Capstone Project (Starts)||P
+S7|UEC719|5G Wireless Communication|4
+S7|UEC720|Antenna and Wave Propagation|3
+S7|-|Elective-IV|3.0
+S7|-|Generic Elective|2.0
+S7|UEC797|Capstone Project|8.0|P
+S8|UEC898|Project Semester|15|P
+S8|UNC801|Data Science for Engineers (Alternative to Project Semester)|3
+S8|UEC714|Fiber Optic Communication (Alternative to Project Semester)|3
+S8|UEC897|Project (Alternative to Project Semester)|9|P
+S8|UEC899|Start-up Semester|15|P
+POOL|UEC520|Machine Learning
+POOL|UNC515|Operating Systems
+POOL|UEC521|Design Using System Verilog
+POOL|UEC522|Data Communication
+POOL|UEC754|Image Processing and Computer Vision
+POOL|UEC832|Radar and Remote Sensing
+POOL|UEC638|VLSI Testing and Verification
+POOL|UEC707|Network Virtualization and Software Defined Networking
+POOL|UEC643|Audio and Video Processing
+POOL|UNC602|Database Management Systems
+POOL|UEC644|Analog IC Design
+POOL|UEC645|Microwave Engineering
+POOL|UEC751|DSP Processors
+POOL|UEC630|Deep Learning and Applications
+POOL|UEC752|IC Fabrication Technology
+POOL|UEC812|Wireless Sensor Networks

@@ -1,0 +1,141 @@
+COLLEGE|IIT Hyderabad
+URL|https://ee.iith.ac.in/Academics/btechee.html
+BATCH|Students admitted from 2024-25 onwards
+B|EE|B.Tech. Electrical Engineering
+S1|BT1010|Introduction to Life Sciences|1
+S1|ID1063|Introduction to Programming|3
+S1|EE1010|Mathematics for Electrical Engineers|3
+S1|EE1030|Matrix Theory|3
+S1|EE1101|Circuits and Network Analysis|3
+S1|-|English Communication|2
+S2|EE1060|Differential Equations and Transform Techniques|3
+S2|EE1204|Engineering Electromagnetics|2
+S2|EE1201|Digital Systems|3
+S2|EE1200|Electrical Circuits Lab|2
+S2|EE1080|Probability|3
+S2|EE1003|Scientific Programming for Electrical Engineers|2
+S2|EE1501|Digital Systems Lab|1
+S3|ID2230|Data Structures & Applications|3
+S3|EE2000|Signal Processing|3
+S3|EE2103|Semiconductor Device Fundamentals|3
+S3|EE2200|Electrical Machines|3
+S3|EE2080|Random Processes|1
+S3|-|Lab Basket|2|L
+S3|-|Science Basket|2|E
+S4|EE2400|Analog Electronics|3
+S4|EE2600|Power System Analysis|3
+S4|EE2802|Machine Learning|3
+S4|EE2101|Control Systems|3
+S4|-|Science Basket|2|E
+S4|-|Lab Basket|2|L
+S4|EM3020|Introduction to Entrepreneurship|1
+S5|EE3301|Intro to VLSI Design|2
+S5|EE3500|Machines Lab|2
+S5|EE3501|Power Electronics|3
+S5|EE3700|Communication Systems|3
+S5|EE3004|Current Trends in EE|1
+S5|-|Science Basket|2|E
+S5|-|Free Elective|1
+S5|-|LA/CA Elective|2
+S6|-|Department Electives|12
+S6|-|Lab Basket|2|L
+S6|EE3014|Current Trends in EE|1
+S6|-|LA/CA Elective|2
+S7|-|Department Electives|6
+S7|-|LA/CA Electives|2
+S7|-|Free Electives|6
+S8|-|Department Electives|9
+S8|-|Ethics and Values|1
+S8|-|Free Electives|6
+POOL|CY1010|Environmental Chemistry
+POOL|MA1230|Series of Functions
+POOL|MA2130|Complex Variables
+POOL|MA2120|Transform Techniques
+POOL|MA1130|Vector Calculus
+POOL|MA3060|Numerical Analysis
+POOL|MA2150|Introduction to Metric Spaces
+POOL|EP2200|Thermodynamics
+POOL|EP2108|Special Relativity
+POOL|EP2228|Fluid Dynamics
+POOL|EP2100|Classical Mechanics
+POOL|CC1010|Introduction to Climate Change
+POOL|MA1240|Combinatorics
+POOL|MA2140|Introduction to Statistics
+POOL|MA2510|Linear Programming
+POOL|EP3100|Quantum Mechanics 1
+POOL|EE3210|Quantum Mechanics 2
+POOL|EP3200|Solid State Physics
+POOL|EP3120|Statistical Mechanics
+POOL|CY1031|Chemistry Lab
+POOL|EP1031|Physics Lab
+POOL|EE2401|Analog Lab
+POOL|EE3401|Microprocessor Lab
+POOL|EE3701|Comm Lab
+POOL|EE2801|DSP Lab
+POOL|EE3802|FPGA Lab
+POOL|EE3011|Electromagnetics and Applications Lab
+POOL|EE2501|Semiconductor Devices Lab
+POOL|EE2301|Electronic Devices and Circuits Lab
+POOL|EE2504|Electronic System Design Project Lab
+URL|https://math.iith.ac.in/pdfs/MnC%202024%20Curriculum%20-%20final%20version%20July%2002,%202024.pdf
+BATCH|B.Tech Mathematics and Computing Curriculum (2024)
+B|MNC|B.Tech. Mathematics and Computing
+S1|MA1110|Calculus I|1
+S1|MA1220|Calculus II|1
+S1|CY1010|Environmental Chemistry|2
+S1|EP1108|Modern Physics|2
+S1|MA1130|Vector Calculus|1
+S1|LA1760|Communication Skills|2
+S1|MA1000|Math Foundation|3
+S1|ID1063|Introduction to Programming|3
+S1|BT1010|Introduction to Life Sciences|1
+S2|MA1140|Elementary Linear Algebra|1
+S2|MA1150|Differential Equations|1
+S2|EP1031|Physics Lab - 1|2
+S2|MA1230|Series of Functions|1
+S2|MA1250|Introduction to Number Theory|3
+S2|AI1100|Artificial Intelligence|1
+S2|EM3020|Introduction to Entrepreneurship|1
+S2|EE1102|Basic Electrical Engineering|3
+S2|-|LA/CA Elective|2
+S2|-|Departmental Elective|3
+S3|EE1206|Linear Systems and Signal Processing|3
+S3|ID2230|Data Structures & Applications|3
+S3|MA2120|Transform Techniques|1
+S3|MA2150|Introduction to Metric Spaces|1
+S3|MA2233|Data Structures & Applications Lab|3
+S3|MA2550|Linear Algebra|3
+S3|MA2540|Probability Theory|3
+S3|-|LA/CA Elective|1
+S4|MA2101/AI2101|Convex Optimization|3
+S4|MA2130|Complex Variables|1
+S4|CS2030|Theory of Computation|3
+S4|CS2443|Algorithms|3
+S4|MA2030|Ordinary Differential Equations|3
+S4|MA2570|Applied Statistics|3
+S4|MA2070|Introduction to Group Theory|1
+S4|CS3320|Compilers-I|1
+S5|MA4050|Combinatorics and Graph Theory|3
+S5|CS3510|Operating Systems I|1
+S5|CS3550|DBMS 1|1
+S5|MA3010|Real Analysis|3
+S5|MA3070|Algebra I - Groups and Rings|3
+S5|MA3060|Numerical Analysis|3
+S5|-|Free Elective|3
+S6|-|MA Electives|3
+S6|-|MA Computational Electives|3
+S6|-|Basic Science (MA Elective)|3
+S6|-|Free Electives|3
+S6|-|LA/CA Electives|2
+S6|MA3615|Credited Research Project - I (Optional)|3|P
+S6|MA3405|Industry Project (Optional, Replaces Dept. Electives)|6|P
+S7|MA4420|Functional Analysis|3
+S7|-|MA Electives|6
+S7|-|MA Computational Electives|3
+S7|-|Free Electives|3
+S7|LA1770|Personality Development|1
+S7|MA4715|Credited Research Project - II (Optional)|3|P
+S8|-|MA Electives|6
+S8|-|MA Computational Electives|3
+S8|-|Free Electives|3
+S8|MA4715|Credited Research Project - III (Optional)|3|P

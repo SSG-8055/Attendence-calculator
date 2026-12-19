@@ -1,0 +1,619 @@
+COLLEGE|MANIT Bhopal
+URL|https://www.manit.ac.in/sites/default/files/documents/B.Tech_Scheme_27.05.25.pdf
+BATCH|Scheme document dated 27.05.2025 (batch year not stated); semesters 3-8 only
+B|MME|B.Tech. Materials and Metallurgical Engineering
+S3|MC MT 2101|Mathematics-3|4
+S3|HS 2101|Fundamentals of Entrepreneurship|3
+S3|MM 2101|Fundamentals of Metal Extraction|3
+S3|MM 2102|Thermodynamics of Materials|3
+S3|MM 2103|Physics of Materials|3
+S3|MM 2104|Physical Metallurgy|3
+S3|MM 2105|Metal Extraction Lab|1
+S3|MM 2106|Metallography Lab|1
+S3|MM 2107|Physical Property Measurement Lab|1
+S3|MM 2108|Professional Practices|2|P
+S4|MC MT 2201|Mathematics-4|3
+S4|ME 2201|Fundamentals of Design|3
+S4|MM 2201|Iron & Steel Making|4
+S4|MM 2202|Mechanical Behavior of Materials|3
+S4|MM 2203|Casting and Solidification|3
+S4|MM 2204|Transport Phenomena|3
+S4|MM 2205|Materials Testing Lab|1
+S4|MM 2206|Foundry Lab|1
+S4|MM 2207|Project Based Lab-1|1|L
+S5|ME 3101|Engineering Management|3
+S5|MM 3101|Phase Transformation and Heat Treatment|4
+S5|MM 3102|Materials Characterization|3
+S5|MM 3103|Welding and Joining Technology|3
+S5|MM 3104|Corrosion Science and Engineering|3
+S5|-|Programme Elective-1 (A)|3
+S5|MM 3105|Metal Joining and Heat Treatment Lab|1
+S5|MM 3106|Materials Characterization Lab|1
+S5|MM 3107|Corrosion Lab|1
+S5|MM 3108|Internship / Industrial Training|1
+S6|CS 3201|Data Structures and Algorithm|4
+S6|MM 3201|Metal Forming|4
+S6|MM 3202|Ceramic Science and Technology|3
+S6|MM 3203|Non-Ferrous Metal Extraction|3
+S6|-|Programme Elective-2 (A)|3
+S6|MM 3204|Metal Forming Lab|1
+S6|MM 3205|Ceramics and Powder Metallurgy Lab|1
+S6|MM 3206|Process Metallurgy Lab|1
+S6|MM 3207|Project-1|2
+S7|HS 4101|Engineering Economics and IPR|3
+S7|MM 4101|Fracture and Failure Analysis|3
+S7|-|Programme Elective-3 (A)|3
+S7|-|Programme Elective-4 (A)|3
+S7|-|Open Elective-1 (C)|3
+S7|MM 4102|Failure Analysis Lab|1
+S7|MM 4103|Project Based Lab|2|L
+S7|MM 4104|Industrial / Field Training|1
+S8|-|Programme Elective-5 (A)|3
+S8|-|Programme Elective-6 (A)|3
+S8|MM 4201/MM 4202|Project-2 / Internship|8
+S8|MM 4203|General Proficiency|1|P
+POOL|MM 3151|Polymer Engineering
+POOL|MM 3152|Selection and Design of Materials
+POOL|MM 3153|Advanced Steel Making
+POOL|MM 3154|Functional Materials
+POOL|MM 3155|Nanomaterials
+POOL|MM 3156|Energy Storage Materials
+POOL|MM 3251|Destructive and Non-Destructive Testing
+POOL|MM 3252|Composite Materials
+POOL|MM 3253|Computational Material Science
+POOL|MM 3254|Additive Manufacturing
+POOL|MM 3255|Optical, Electronic and Magnetic Materials
+POOL|MM 3256|Advanced Materials and Processes
+POOL|MM 4151|Physical Metallurgy of Alloy Steels
+POOL|MM 4152|High Temperature Materials
+POOL|MM 4153|Powder Processing of Materials
+POOL|MM 4154|Hydrogen Energy: Production, Storage and Applications
+POOL|MM 4155|Surface Engineering
+POOL|MM 4156|Light Weight Metallic Materials
+POOL|MM 4157|Non-Equilibrium Processing of Materials
+POOL|MM 4251|Defects in Crystalline Materials
+POOL|MM 4252|Biomaterials
+POOL|MM 4253|Nuclear Materials
+POOL|MM 4254|Extraction of Rare Earth Metals and Alloys
+POOL|MM 4255|Utilization of Industrial Wastes
+POOL|MM 4256|Polymer-Derived Ceramics
+POOL|MM 4257|Semiconductor Devices
+POOL|MM 4258|Computational Welding Mechanics
+URL|https://www.manit.ac.in/sites/default/files/documents/new%20scheme%20(2).pdf
+BATCH|2024 scheme (course codes prefixed 24); semesters 1-2 are the common 2024 first-year scheme (paired courses: one of each pair per semester depending on section), taken from the CSE 2024 scheme document
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MTH 24101|Mathematics I|4
+S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
+S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
+S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
+S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
+S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
+S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
+S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
+S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
+S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
+S2|MTH 24102|Mathematics II|4
+S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
+S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
+S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
+S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
+S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
+S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
+S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
+S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
+S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S3|MTH24231|Applied Numerical Methods|4
+S3|ME24252|Fundamentals of Design Methods|3
+S3|ECE24211|Electronic Circuits and Devices|3
+S3|ECE24212|Digital Circuit Design|3
+S3|ECE24213|Network Analysis and Synthesis|3
+S3|ECE24214|Signals & Systems|3
+S3|ECE24215|Network Lab|1
+S3|ECE24216|Digital Circuit Design Lab|1
+S3|ECE24217|Electronics Circuit Lab|1
+S3|ECE24218|Professional Practices|2|P
+S4|HUM24251|Fundamentals of Entrepreneurship|3
+S4|ECE24221|Digital Signal Processing|3
+S4|ECE24222|Linear Integrated Circuits|3
+S4|ECE24223|Microprocessors and Microcontrollers|3
+S4|ECE24224|EM Fields and Transmission Lines|3
+S4|ECE24225|Electronic Instrumentation and Measurement|3
+S4|ECE24226|Linear Integrated Circuits Lab|1
+S4|ECE24227|Microprocessors and Microcontrollers Lab|1
+S4|ECE24228|Digital Signal Processing Lab|1
+S4|ECE24229|Project Based Lab-1|1|L
+S5|CS24352|Data Structures and Algorithm|4
+S5|ECE24311|Information Theory and Coding|4
+S5|ECE24312|Control Systems|3
+S5|ECE24313|Communication Systems|3
+S5|ECE24314|VLSI Design|3
+S5|-|Departmental Elective-1 (A)|3
+S5|ECE24315|Communication Systems Lab|1
+S5|ECE24316|Control and Instrumentation Lab|1
+S5|ECE24317|VLSI Design Lab|1
+S5|ECE24318|Internship / Industrial Training|1
+S6|ME24351|Engineering Management|3
+S6|ECE24321|Digital Image Processing|4
+S6|ECE24322|Optical Communication|3
+S6|ECE24323|Microwave Engineering|3
+S6|-|Departmental Elective-2 (A)|3
+S6|ECE24324|Digital Image Processing Lab|1
+S6|ECE24325|Optical Communication Lab|1
+S6|ECE24326|Microwave Engineering Lab|1
+S6|ECE24327|Project-1|1
+S7|HUM24451|Engineering Economics and IPR|3
+S7|ECE24411|RF and Antenna Design|3
+S7|-|Departmental Elective-3 (A)|3
+S7|-|Departmental Elective-4 (A)|3
+S7|-|Open Elective-1 (C)|3
+S7|ECE24412|RF & Antenna Lab|1
+S7|ECE24413|Project Based Lab-2|2|L
+S7|ECE24414|Industrial/Field Training|1
+S8|-|Departmental Elective-5 (A) (NPTEL/SWAYAM)|3
+S8|-|Departmental Elective-6 (A) (NPTEL/SWAYAM)|3
+S8|ECE24421/ECE24422|Internship / Project|8
+S8|ECE24423|General Proficiency|1|P
+POOL|-|VLSI Technology
+POOL|ECE24332|Digital System Design
+POOL|ECE24333|Design of Analog IC
+POOL|ECE24334|Telecom Switching System
+POOL|ECE24335|Satellite Communication
+POOL|ECE24336|Optimization Techniques
+POOL|ECE24337|Computer Networks
+POOL|ECE24338|Computer Engineering
+POOL|-|Physical Design Automation
+POOL|-|RADAR & Navigation Systems
+POOL|ECE24441|CMOS RF Circuit Design
+POOL|ECE24451|Video Signal Processing
+POOL|ECE24442|Low Power VLSI Design
+POOL|ECE24452|Advance Instrumentation
+POOL|ECE24443|Computer Aided Design of Digital Systems
+POOL|ECE24453|Multirate Signal Processing
+POOL|ECE24444|Nano Technology
+POOL|ECE24454|Micro Electro Mechanical Systems
+POOL|ECE24445|Embedded Systems
+POOL|ECE24455|Statistical Signal Processing
+POOL|ECE24446|Broadband Optical Communication
+POOL|ECE24456|Biomedical Signal Processing
+POOL|ECE24447|Wireless Communication
+POOL|ECE24457|IoT and Applications
+POOL|ECE24448|Computer Vision and Pattern Recognition
+POOL|ECE24458|Internet Technology
+POOL|ECE24449|Mobile Communication
+POOL|ECE24459|Biomedical Instrumentation
+POOL|ECE24460|Neural Networks
+POOL|ECE24461|Fuzzy Logic
+POOL|ECE24462|Probability Theory and Random Process
+POOL|ECE24463|Artificial Intelligence and Machine Learning
+POOL|ECE24464|RF Design and Planning
+URL|https://www.manit.ac.in/sites/default/files/documents/B.Tech%20CSE%20Scheme%202024.pdf
+BATCH|2024 admitted batch onwards; semesters 1-2 common first-year scheme (paired courses: one of each pair per semester depending on section)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MTH 24101|Mathematics I|4
+S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
+S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
+S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
+S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
+S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
+S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
+S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
+S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
+S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
+S2|MTH 24102|Mathematics II|4
+S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
+S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
+S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
+S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
+S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
+S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
+S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
+S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
+S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S3|CSE 24231|Discrete Mathematics|4
+S3|ME 24252|Fundamentals of Design Methods|3
+S3|CSE 24211|Data Structures|3
+S3|CSE 24212|Database Management Systems|3
+S3|CSE 24213|Principles of Programming Languages|3
+S3|CSE 24214|Digital Circuit Design|3
+S3|CSE 24215|Data Structures Lab|1
+S3|CSE 24216|Database Management Systems Lab|1
+S3|CSE 24217|Principles of Programming Languages Lab|1
+S3|CSE 24218|Professional Practices|2|P
+S4|HUM 24251|Fundamentals of Entrepreneurship|3
+S4|CSE 24221|Software Engineering|3
+S4|CSE 24222|Computer System Organization|3
+S4|CSE 24223|Theory of Computation|3
+S4|CSE 24224|Data Communication|3
+S4|CSE 24225|Algorithm Design & Analysis|3
+S4|CSE 24226|Algorithm Design & Analysis Lab|1
+S4|CSE 24227|Digital Circuit Design & Computer System Organization Lab|1
+S4|CSE 24228|Project Phase 1|2
+S5|CSE 24310|Artificial Intelligence|3
+S5|CSE 24311|Data Warehousing & Mining|3
+S5|CSE 24312|Operating Systems|3
+S5|CSE 24313|Statistical Models for Data Interpretation and Analysis|3
+S5|CSE 24314|Computer Networks|3
+S5|-|Departmental Elective-1 (A)|3
+S5|CSE 24315|Artificial Intelligence and Data Warehousing & Mining Lab|1
+S5|CSE 24316|Operating Systems Lab|1
+S5|CSE 24317|Computer Networks Lab|1
+S5|CSE 24318|Internship / Industrial Training|1
+S5|CSE 24319|Project Phase 2|2
+S6|ME 24351|Engineering Management|3
+S6|CSE 24321|Network & System Securities|3
+S6|CSE 24322|Compiler Design|3
+S6|CSE 24323|Machine Learning|3
+S6|-|Departmental Elective-2 (A)|3
+S6|CSE 24324|Machine Learning Lab|1
+S6|CSE 24325|Compiler Design Lab|1
+S6|CSE 24326|Network & System Securities Lab|1
+S6|CSE 24327|Project Phase 3|2
+S7|HUM 24451|Engineering Economics and IPR|3
+S7|CSE 24411|Computer Vision & Image Processing|3
+S7|-|Programme Elective-3 (A)|3
+S7|-|Programme Elective-4 (A)|3
+S7|-|Open Elective-1 (C)|3
+S7|CSE 24412|Computer Vision & Image Processing Lab|1
+S7|CSE 24413|Project Phase 4|2
+S7|CSE 24414|Industrial / Field Training|1
+S8|-|Programme Elective-5 (A) (NPTEL/SWAYAM)|3
+S8|-|Programme Elective-6 (A) (NPTEL/SWAYAM)|3
+S8|CSE 24421|Internship / Project Phase 5|8
+S8|CSE 24422|General Proficiency|1|P
+POOL|CSE 24351|Advanced Computer Architecture
+POOL|CSE 24352|Computer Graphics
+POOL|CSE 24353|UNIX Internals & Shell Programming
+POOL|CSE 24354|Randomized Algorithms
+POOL|CSE 24355|Object-Oriented Design & Modelling
+POOL|CSE 24356|Cybercrime and Information Warfare
+POOL|CSE 24357|Advanced Data Structures
+POOL|CSE 24358|Data Science
+POOL|CSE 24359|Cryptography
+POOL|CSE 24451|Parallel Algorithms
+POOL|CSE 24452|Ethical Hacking
+POOL|CSE 24453|Big Data Technologies
+POOL|CSE 24454|Internet of Things
+POOL|CSE 24455|Web Search and IR
+POOL|CSE 24456|TCP/IP and Web Technology
+POOL|CSE 24457|Computer Vision
+POOL|CSE 24458|Mobile Computing
+POOL|CSE 24459|Information Theory & Coding
+POOL|CSE 24460|Distributed System
+POOL|CSE 24461|High Performance Computing
+POOL|CSE 24462|Embedded Systems
+POOL|CSE 24463|Natural Language Processing
+POOL|CSE 24464|Quantum Computing
+POOL|CSE 24465|Optimization Techniques
+POOL|CSE 24466|Software Testing
+POOL|CSE 24467|Wireless Networks
+POOL|CSE 24468|Biometrics
+URL|https://www.manit.ac.in/sites/default/files/documents/EE%20UG%20SCHEME%202024.pdf
+BATCH|2024 admitted batch onwards; semesters 1-2 common 2024 first-year scheme (from CSE 2024 scheme document; paired courses depend on section)
+B|EE|B.Tech. Electrical Engineering
+S1|MTH 24101|Mathematics I|4
+S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
+S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
+S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
+S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
+S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
+S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
+S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
+S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
+S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
+S2|MTH 24102|Mathematics II|4
+S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
+S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
+S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
+S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
+S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
+S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
+S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
+S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
+S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S3|MTH24231|Applied Numerical Methods|4
+S3|ME24252|Fundamentals of Design Methods|3
+S3|EE24211|EM Fields and Materials|3
+S3|EE24212|EMEC-I|3
+S3|EE24213|Network Analysis|3
+S3|EE24214|Measurement and Instrumentation|3
+S3|EE24215|EMEC-I Lab|1
+S3|EE24216|Network Lab|1
+S3|EE24217|Measurement and Instrumentation Lab|1
+S3|EE24218|Professional Practices|2|P
+S4|HUM24251|Fundamentals of Entrepreneurship|3
+S4|EE24221|Power System|4
+S4|EE24222|EMEC-II|3
+S4|EE24223|Electronic Devices & Circuits|3
+S4|EE24224|Generation of Electrical Power|3
+S4|EE24225|Signals and Systems|3
+S4|EE24226|EMEC-II Lab|1
+S4|EE24227|Electronic Devices & Circuits Lab|1
+S4|EE24228|Project Based Lab-1|1|L
+S5|CS24352|Data Structures and Algorithm|4
+S5|EE24311|Power System Protection|4
+S5|EE24312|Power Electronics|3
+S5|EE24313|Linear Control System|3
+S5|EE24314|Utilization of Electrical Energy|3
+S5|-|Department Elective-1|3
+S5|EE24315|Power System Protection Lab|1
+S5|EE24316|Power Electronics Lab|1
+S5|EE24317|Linear Control System Lab|1
+S5|EE24318|Internship / Industrial Training|1
+S5|EE24319|Skill Based Learning|1|P
+S6|ME24351|Engineering Management|3
+S6|EE24321|Electrical Drives|4
+S6|EE24322|Microprocessor and Microcontrollers|3
+S6|EE24323|Modern Control System|3
+S6|-|Department Elective-2|3
+S6|EE24324|Electrical Drives Lab|1
+S6|EE24325|Microprocessor and Microcontroller Lab|1
+S6|EE24326|Modern Control System Lab|1
+S6|EE24327|Project Based Learning (Minor Project)|1
+S7|HUM24451|Engineering Economics and IPR|3
+S7|EE24411|EMEC-III|3
+S7|-|Department Elective-3|3
+S7|-|Department Elective-4|3
+S7|-|Open Elective|3
+S7|EE24412|EMEC-III Lab|1
+S7|EE24413|Project Based Lab-2 (Major Project)|2|P
+S7|EE24414|Industrial / Field Training|1
+S7|EE24415|Skill Based Learning|1|P
+S8|-|Department Elective-5 (NPTEL/SWAYAM)|3
+S8|-|Department Elective-6 (NPTEL/SWAYAM)|3
+S8|EE24421|Internship / Major Project|8
+S8|EE24422|General Proficiency|1|P
+POOL|EE24351|EHV AC & DC
+POOL|EE24352|Machine Design
+POOL|EE24353|Digital Electronics
+POOL|EE24354|AI Techniques
+POOL|EE24355|Power Quality
+POOL|EE24356|Integrated Energy System
+POOL|EE24357|Reactive Power Control
+POOL|EE24358|Power System Reliability
+POOL|EE24359|IoT in Energy and Industry
+POOL|EE24360|System Engineering
+POOL|EE24361|Electronic Instrumentation
+POOL|EE24362|Smart Grids
+POOL|EE24451|DSP and Its Applications
+POOL|EE24452|Power System Deregulation
+POOL|EE24453|Power System Stability & Control
+POOL|EE24454|Energy Management
+POOL|EE24455|Power System Restructuring, Economics and Power Markets
+POOL|EE24456|Solar PV Technology and Applications
+POOL|EE24457|Electrical Vehicle Technology
+POOL|EE24458|Application of Power Electronics to Power System
+POOL|EE24459|Industrial Power System Design and Analysis
+POOL|EE24460|Industrial Electronics
+URL|https://www.manit.ac.in/sites/default/files/documents/BTech%20Mechanical%202024%20Syllabus.pdf
+BATCH|2024 admitted batch onwards; semesters 1-2 common 2024 first-year scheme (from CSE 2024 scheme document; paired courses depend on section)
+B|ME|B.Tech. Mechanical Engineering
+S1|MTH 24101|Mathematics I|4
+S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
+S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
+S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
+S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
+S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
+S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
+S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
+S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
+S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
+S2|MTH 24102|Mathematics II|4
+S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
+S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
+S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
+S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
+S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
+S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
+S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
+S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
+S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S3|MTH24231|Applied Numerical Methods|4
+S3|HUM24251|Fundamentals of Entrepreneurship|3
+S3|ME24211|Engineering Thermodynamics|3
+S3|ME24212|Mechanics of Materials|3
+S3|ME24213|Material Science and Engineering|3
+S3|ME24214|Mechanical Drawing and CAD|3
+S3|ME24215|Heat Engines Lab|1
+S3|ME24216|Mechanics of Materials Lab|1
+S3|ME24217|Material Characterization Lab|1
+S3|ME24218|Professional Practices|2|P
+S4|ME24252|Fundamentals of Design Methods|3
+S4|ME24221|Machine Design-1|4
+S4|ME24222|Mechanism of Machines|3
+S4|ME24223|Manufacturing Processes|3
+S4|ME24224|Industrial Engineering and Operations Research|3
+S4|ME24225|Mechanical Measurements|3
+S4|ME24226|Mechanism of Machines Lab|1
+S4|ME24227|Manufacturing Processes Lab|1
+S4|ME24228|Project Based Lab-1|1|L
+S5|ME24351|Engineering Management|3
+S5|ME24311|Machine Design-2|3
+S5|ME24312|Machining Processes|3
+S5|ME24313|Fluid Mechanics|4
+S5|EE24332|Electrical Machines|3
+S5|-|Departmental Elective-1 (A)|3
+S5|ME24314|Fluid Mechanics Lab|1
+S5|EE24333|Electrical Machinery Lab|1
+S5|ME24315|Machining Processes Lab|1
+S5|ME24316|Internship / Industrial Training|1
+S6|CS24352|Data Structures and Algorithm|4
+S6|ME24321|Heat and Mass Transfer|4
+S6|ME24322|Turbomachines|3
+S6|ME24323|Internal Combustion and Hybrid Engines|3
+S6|-|Departmental Elective-2 (A)|3
+S6|ME24324|Heat and Mass Transfer Lab|1
+S6|ME24325|Turbomachines Lab|1
+S6|ME24326|Internal Combustion and Hybrid Engines Lab|1
+S6|ME24327|Project Based Learning|1
+S7|HUM24451|Engineering Economics and IPR|3
+S7|ME24411|Refrigeration and Air Conditioning|3
+S7|-|Programme Elective-1 (A)|3
+S7|-|Programme Elective-2 (A)|3
+S7|-|Open Elective-1 (C)|3
+S7|ME24412|Refrigeration and Air Conditioning Lab|1
+S7|ME24413|Project Based Lab-2|2|L
+S7|ME24414|Industrial / Field Training|1
+S8|-|Programme Elective-3 (A) (NPTEL/SWAYAM)|3
+S8|-|Programme Elective-4 (A) (NPTEL/SWAYAM)|3
+S8|ME24421|Internship / Project|8
+S8|ME24422|General Proficiency|1|P
+POOL|ME24352|Gas Dynamics
+POOL|ME24353|Gas Turbines and Jet Propulsion
+POOL|ME24354|Automobile Engineering
+POOL|ME24355|An Introduction to Microfluidics
+POOL|ME24356|Robotics
+POOL|ME24357|Materials Handling
+POOL|ME24358|Service Operation Management
+POOL|ME24359|Statistical Quality Control
+POOL|ME24360|Mechatronics
+POOL|ME24361|Theory of Vibrations
+POOL|ME24362|Mechanics of Deformable Solids
+POOL|ME24363|Fracture Mechanics and Failure Analysis
+POOL|ME24364|Maintenance Engineering and Management
+POOL|ME24365|Product Design and Development
+POOL|ME24366|Theory of Elasticity and Plasticity
+POOL|ME24367|Material Management
+POOL|ME24368|Engineering Optimization
+POOL|ME24369|Mechanical Behaviour of Materials
+POOL|ME24370|Supply Chain Management
+POOL|ME 24451|Energy Conversion Systems
+POOL|ME 24452|Design of Heat Exchangers
+POOL|ME 24453|Solar Energy
+POOL|ME 24454|Non-Conventional Energy Sources
+POOL|ME 24455|Energy Audit Carbon Sequestration
+POOL|ME 24456|Computational Fluid Dynamics and Heat Transfer
+POOL|ME 24457|Wind Energy Technology
+POOL|ME 24458|Additive Manufacturing Technologies
+POOL|ME 24459|Advanced Production Engineering
+POOL|ME 24460|Nano Manufacturing
+POOL|ME 24461|Lean Manufacturing
+POOL|ME 24462|Composite Materials
+POOL|ME 24463|Smart Materials
+POOL|ME 24464|Sustainable Supply Chain Management
+POOL|ME 24465|Accounts and Financial Planning
+POOL|ME 24466|Organizational Behaviour
+POOL|ME 24467|Total Quality Management
+POOL|ME 24468|Marketing Management
+POOL|ME 24469|CAD/CAM
+POOL|ME 24470|Advanced Operations Research
+POOL|ME 24471|Industrial Tribology
+POOL|ME 24472|Mechanics of Composite Materials
+POOL|ME 24473|Computational Methods
+POOL|ME 24474|Analysis and Design of Mechanical Control System
+POOL|ME 24475|Advanced Machine Design
+URL|https://www.manit.ac.in/sites/default/files/documents/Main%20File_Approved_B.Tech%20Chemical%20Scheme%20&%20syllabi%202024-25%20Admitted%20Btach%20(10.1.2025)%20(1)%20(1).pdf
+BATCH|w.e.f. 2024-25 admitted batch; semesters 1-2 common 2024 first-year scheme (from CSE 2024 scheme document; paired courses depend on section)
+B|CHE|B.Tech. Chemical Engineering
+S1|MTH 24101|Mathematics I|4
+S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
+S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
+S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
+S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
+S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
+S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
+S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
+S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
+S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
+S2|MTH 24102|Mathematics II|4
+S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
+S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
+S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
+S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
+S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
+S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
+S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
+S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
+S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S3|MTH 231|Applied Numerical Methods|4
+S3|HUM 251|Fundamentals of Entrepreneurship|3
+S3|CHE24-211|Chemical Process Calculations|3
+S3|CHE24-212|Transport Phenomena|3
+S3|CHE24-213|Chemical Engineering Thermodynamics-1|3
+S3|CHE24-214|Mechanical Operations|3
+S3|CHE24-215|Application of Scilab in Chemical Engineering|1|L
+S3|CHE24-216|Fuels and Combustion Lab|1
+S3|CHE24-217|Mechanical Operations Lab|1
+S3|CHE24-218|Professional Practice|2|P
+S4|ME 252|Fundamentals of Design Methods|3
+S4|CHE24-221|Heat Transfer|4
+S4|CHE24-222|Mass Transfer-1|3
+S4|CHE24-223|Chemical Reaction Engineering-1|3
+S4|CHE24-224|Fluid Mechanics|3
+S4|CHE24-225|Chemical Engineering Thermodynamics-2|3
+S4|CHE24-226|Heat Transfer Lab|1
+S4|CHE24-227|Fluid Mechanics Lab|1
+S4|CHE24-228|Project Based Lab-1|1|L
+S5|ME 351|Engineering Management|3
+S5|CHE24-311|Chemical Process Equipment Design|4
+S5|CHE24-312|Mass Transfer-2|3
+S5|CHE24-313|Chemical Reaction Engineering-2|3
+S5|CHE24-314|Plant Design and Economics|3
+S5|-|Departmental Elective-1 (A)|3
+S5|CHE24-315|Mass Transfer Lab|1
+S5|CHE24-316|Chemical Reaction Engineering Lab|1
+S5|CHE24-317|Process Equipment Design & Drawing Lab|1
+S5|CHE24-318|Internship / Industrial Training|1
+S6|CS 352|Data Structure and Algorithm|4
+S6|CHE24-321|Process Dynamic Models and Control Technology Tools|4
+S6|CHE24-322|Process Modeling and Simulation|3
+S6|CHE24-323|Chemical Process Technology|3
+S6|-|Department Elective-2 (A)|3
+S6|CHE24-324|Chemical Process Technology Lab|1
+S6|CHE24-325|Process Modeling and Simulation Lab|1
+S6|CHE24-326|Process Control & Instrumentation Lab|1
+S6|CHE24-327|Mini Project|1
+S7|HUM 451|Engineering Economics & IPR|3
+S7|CHE24-411|Safety & Hazard Management in Chemical Industries|3
+S7|-|Department Elective-3 (A)|3
+S7|-|Department Elective-4 (A)|3
+S7|-|Open Elective-1 (C)|3
+S7|CHE24-412|Application of AI in Chemical Engineering|1|L
+S7|CHE24-413|Project-1|2
+S7|CHE24-414|Internship / Field Training|1
+S8|-|Department Elective-5 (A) (NPTEL/SWAYAM)|3
+S8|-|Department Elective-6 (A) (NPTEL/SWAYAM)|3
+S8|CHE24-421|Project-2 / Internship|8
+S8|CHE24-422|General Proficiency|1|P
+POOL|CHE24-351|Biochemical Engineering
+POOL|CHE24-352|Oil and Paint Technology
+POOL|CHE24-353|Sustainable Engineering
+POOL|CHE24-354|Paper and Pulp Technology
+POOL|CHE24-355|Petroleum Refinery Engineering
+POOL|CHE24-356|Fertilizer Technology
+POOL|CHE24-357|Novel Separation Techniques
+POOL|CHE24-358|Advanced Material Characterization
+POOL|CHE24-359|Bio Energy Technology
+POOL|CHE24-360|Solid Waste Management
+POOL|CHE24-361|Industrial Pollution Control
+POOL|CHE24-362|Process Piping Design
+POOL|CHE24-363|Packaging Technology
+POOL|CHE24-364|Transport in Porous Media
+POOL|CHE24-365|Computer Aided Process Control & Design
+POOL|CHE24-366|Fluidization Engineering
+POOL|CHE24-367|Fuels and Combustion
+POOL|CHE24-368|Economics and Management of Chemical Industries
+POOL|CHE24-369|Advanced Analytical Techniques
+POOL|CHE24-370|Material Synthesis Processes
+POOL|CHE24-451|Air Pollution and Control
+POOL|CHE24-452|Oil and Gas Well Testing and Enhanced Oil Recovery
+POOL|CHE24-453|Membrane Science and Technology
+POOL|CHE24-454|Industrial Catalysis
+POOL|CHE24-455|Introduction to Multi Phase Flow
+POOL|CHE24-456|Trends in Healthcare and Technology
+POOL|CHE24-457|Wastewater Treatment
+POOL|CHE24-458|Ceramic Technology
+POOL|CHE24-459|Advanced Process Optimization
+POOL|CHE24-460|Introduction to Nanoscience and Technology
+POOL|CHE24-461|Plant Utility
+POOL|CHE24-462|Numerical and Statistical Methods in Chemical Engineering
+POOL|CHE24-463|Cleaner Technologies in Chemical Process Industries
+POOL|CHE24-464|Computational Fluid Dynamics
+POOL|CHE24-465|Sustainability and Green Chemistry
+POOL|CHE24-466|Nanotechnology in Catalysis
+POOL|CHE24-467|Hazardous Waste Treatment and Management
+POOL|CHE24-468|Rubber Technology
+POOL|CHE24-469|Polymer Science & Technology
+POOL|CHE24-470|Textile Technology
+POOL|CHE24-471|Petrochemical Technology
+POOL|CHE24-472|Statistical Analysis and Design of Experiments in Chemical Engineering
+POOL|CHE24-473|Electrochemical Engineering

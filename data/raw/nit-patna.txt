@@ -1,0 +1,47 @@
+COLLEGE|NIT Patna
+URL|https://www.nitp.ac.in/Department/CSE/syllabus/btech
+BATCH|Current B.Tech CSE syllabus on department page (batch year not stated)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|CS010601|Programming in C|4
+S1|MC010601|Engineering Mathematics I|4
+S1|CT010601|Engineering Chemistry|4
+S1|EC010601|Digital Design|3
+S1|CS010602|Information Technology Workshop|4|L
+S1|EA010601|EAA - II Swachh Bharat Mission (SBM)|1
+S2|CS020601|Web Technology|4
+S2|HS020601|Professional Communication and Technical Writing|4
+S2|AP020601|Engineering Physics|4
+S2|CS020602|Computer Organization|4
+S2|MC020601|Engineering Mathematics II|3
+S2|EA020601|EAA - I Sports / Innovative Project / NCC / NSS|1
+S3|CS030601|Data Structures|4
+S3|CS030602|Object Oriented Programming|3
+S3|CS030603|Database Management Systems|4
+S3|CS030604|Discrete Mathematics and Graph Theory|3
+S3|CS030605|Operating Systems|4
+S3|HS030601|Social and Professional Ethics|3
+S4|CS040601|Artificial Intelligence|4
+S4|CS040602|Computer Networks|4
+S4|CS040603|Automata Theory and Compiler Design|4
+S4|CS040604|Design and Analysis of Algorithms|4
+S4|-|Department Elective - 1|3
+S5|CS050601|Software Engineering|4
+S5|CS050602|Internet of Things|4
+S5|CS050603|Machine Learning|4
+S5|CS050604|Information Security|3
+S5|-|Open Elective - I|3
+S6|CS060601|Data Mining|4
+S6|CS060602|Cloud Computing|3
+S6|-|Department Elective - II|3
+S6|-|MOOC (Slot 1)|3|E
+S6|-|MOOC (Slot 2)|3|E
+S6|CS060603|Project|6|P
+S7|CS070601|Applied Cryptography|4
+S7|CS070602|Optimization Techniques|3
+S7|-|Department Elective - III (Minor in IoT/AI)|3
+S7|-|Department Elective - IV|3
+S7|-|Department Elective - V|3
+S7|CS070603|Industrial Training|2|P
+S7|CS070604|Research Project - I|4|P
+S8|CS080601|Research Project - II|18|P
+S8|CS080602|Comprehensive Viva-Voce|2|P

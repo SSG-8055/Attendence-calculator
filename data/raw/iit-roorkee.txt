@@ -1,0 +1,791 @@
+COLLEGE|IIT Roorkee
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/CS/Sructure.pdf
+BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document)
+B|CSE|B.Tech. Computer Science & Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|CSC-101|Programming with C and C++|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|ECE-103|Digital Electronics|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-102|Environmental Science and Sustainability|3
+S2|ECE-102|Introduction to Communication System|4
+S2|CSC-102|Data Structures|4
+S3|-|HSS Elective Course-I|3|E
+S3|-|Open Elective Course-I||E
+S3|MSI-101|Fundamentals of Management|3
+S3|MAB-103|Numerical Methods|4
+S3|CSC-201|Computer Organization & Architecture|4
+S3|CSC-203|Design and Analysis of Algorithms|4
+S3|-|Talent Enhancement Course-I|2
+S4|-|Open Elective Course-II||E
+S4|DAI-101|Data Science|4
+S4|CSC-202|Theory of Computation|4
+S4|CSC-204|Operating Systems|4
+S4|CSC-206|Software Engineering|4
+S4|CEE-106|Geospatial Techniques and Programming|4
+S5|-|HSS Elective Course-II|3|E
+S5|-|Open Elective Course-III||E
+S5|CSC-351|Fundamentals of AI/ML|2
+S5|CSC-301|Database Management Systems|4
+S5|CSC-303|Computer Networks|4
+S5|CSC-305|Compiler Design|4
+S5|CSC-399|Community Outreach|2|P
+S5|-|Talent Enhancement Course-II|2
+S6|CSC-300|Engineering Analysis and Design (LBP/IOP/DTP)|4|P
+S6|CSC-391|Technical Communication|2
+S6|-|Talent Enhancement Course-III|2
+S6|-|Program Elective Course-I|4|E
+S6|-|Program Elective Course-II|4|E
+S6|-|Program Elective Course-III|4|E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|CSP-400A/CSL|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
+S7|-|Program Elective Course-IV|4|E
+S7|-|Program Elective Course-V|4|E
+S7|-|Program Elective Course-VI|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S8|CSP-400B/CSL|Project/Entrepreneurship/Project-Based Internship/PEC|6|P
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+POOL|CSL-371|Artificial Intelligence
+POOL|CSL-372|Computer Graphics
+POOL|CSL-373|Probability Theory for Computer Engineers
+POOL|CSL-381|Information Retrieval
+POOL|CSL-382|Machine Learning
+POOL|CSL-374|Software Testing
+POOL|CSL-5xx|Software-Defined Networking and Applications
+POOL|CSL-5xx|Computer Vision
+POOL|CSL-376|Parallel and Distributed Algorithms
+POOL|CSL-476|Software Project Management
+POOL|CSL-377|Bioinformatics
+POOL|CSL-380|Intrusion Detection Systems
+POOL|CSL-3xx|Quantum Computation
+POOL|CSL-510|Network Programming
+POOL|CSL-511|Advanced Database Management Systems
+POOL|CSL-512|Formal Methods and Software Verification
+POOL|CSL-513|Information and Network Security
+POOL|CSL-514|Advanced Automata Theory
+POOL|CSL-515|Data Mining and Warehousing
+POOL|CSL-4xx|Modelling and Simulation
+POOL|CSL-517|Advanced Topics in Software Engineering
+POOL|CSL-518|Logic and Automated Reasoning
+POOL|CSL-519|Social Network Analysis
+POOL|CSL-520|Cloud Computing
+POOL|CSL-521|Mobile and Pervasive Computing
+POOL|CSL-3xx|Advanced Graph Theory
+POOL|CSL-523|Computational Geometry
+POOL|CSL-524|Algorithms and Foundations of Chip Design
+POOL|CSL-526|Machine Learning
+POOL|CSL-527|Internet of Things
+POOL|CSL-3xx|Design and Verification of Graphics Processing Units
+POOL|CSL-530|Design and Analysis of Symmetric Cryptosystems
+POOL|CSL-531|Dynamic Graph Algorithms
+POOL|CSL-532|Data Stream Mining
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/EC/Structure_new.pdf
+B|ECE|B.Tech. Electronics & Communication Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|ECC-101|Introduction to Programming|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|CSE-101|Data Structures and Algorithms|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-102|Environmental Science and Sustainability|3
+S2|ECC-102|Semiconductor Devices and Applications|4
+S2|ECC-104|Digital Logic and Systems|4
+S2|ECC-106|Signals and Systems|4
+S3|MSI-101|Fundamentals of Management|3
+S3|MAB-103|Numerical Methods|4
+S3|ECC-201|Fundamentals of Communication System|4
+S3|ECC-203|Electromagnetics and Radiating Systems|4
+S3|ECC-205|Network Theory|2
+S3|-|HSS Elective Course-I|3|E
+S3|-|Open Elective Course-I||E
+S4|DAI-101|Data Science|4
+S4|PHB-102|Quantum and Statistical Mechanics|4
+S4|EEE-101|Control System Engineering|4
+S4|-|Talent Enhancement Course-I|2
+S4|ECC-202|Digital Communications|3
+S4|ECC-204|Analog Circuits|3
+S4|-|Open Elective Course-II||E
+S5|ECC-351|Fundamentals of AI/ML|2
+S5|ECC-301|Digital Signal Processing|3
+S5|ECC-303|Microwave Engineering|4
+S5|ECC-305|Digital Electronics and Linear IC Lab|2
+S5|ECC-399|Community Outreach|2|P
+S5|-|Talent Enhancement Course-II|2
+S5|-|HSS Elective Course-II|3|E
+S5|-|Open Elective Course-III||E
+S6|-|Program Elective Course-I|3|E
+S6|-|Program Elective Course-II|3|E
+S6|ECC-300|Lab Based Project/Industry Oriented Problem Solving|4|P
+S6|ECC-302|Microwave Laboratory|2
+S6|ECC-304|Communication Systems Lab|2
+S6|ECC-306|Technical Communication|2
+S6|-|Talent Enhancement Course-III|2
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|ECP-400A|BTP/Project/Internship/Entrepreneurship/PEC|4|P
+S7|-|Program Elective Course-III|4|E
+S7|-|Program Elective Course-IV|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S8|ECP-400B|BTP/Project/Internship/Entrepreneurship/PEC|6|P
+S8|-|Program Elective Course-V|4|E
+S8|-|Program Elective Course-VI|4|E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+POOL|ECL-343|Fundamentals of Microelectronics
+POOL|ECL-360|Introduction to Information and Communication Theory
+POOL|ECL-347|Introduction to Microwave Semiconductor Device Modelling Techniques
+POOL|ECL-316|Digital Image Processing
+POOL|ECL-357|Electronics Subsystems
+POOL|ECL-358|Machine Learning in Semiconductor Manufacturing
+POOL|ECL-514|Detection and Estimation Theory
+POOL|ECL-614|Adaptive Signal Processing Techniques
+POOL|ECL-618|Wireless Technologies: 5G and Beyond
+POOL|ECL-619|Introduction to Compressed Sensing
+POOL|ECL-620|Advanced Wireless Communication
+POOL|ECL-577|VLSI Technology
+POOL|ECL-584|Mixed Signal Circuits
+POOL|ECL-587|Nanoscale Devices
+POOL|ECL-591|VLSI Physical Design
+POOL|ECL-561|Compact Modelling of Semiconductor Devices
+POOL|ECL-526|Statistical Machine Learning for Variation-Aware Electronic Device and Circuit Simulation
+POOL|ECL-635|Magnetic Random Access Memory
+POOL|ECL-550|Radar Signal Processing
+POOL|ECL-631|RF Receiver Design
+POOL|ECL-515|Information and Coding Theory
+POOL|ECL-519|Wireless Communication Systems
+POOL|ECL-525|Hardware Architecture for Deep-Learning
+POOL|ECL-573|Digital VLSI Circuit Design
+POOL|ECL-579|Foundations of Semiconductor Device Physics
+POOL|ECL-581|Analog VLSI Circuit Design
+POOL|ECL-542|Microwave Integrated Circuits
+POOL|ECL-544|Advanced Radar Engineering
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/EE/Structure.pdf
+B|EE|B.Tech. Electrical Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|EEC-101|Programming with C++|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|ECE-101|Fundamentals of Electronics|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-102|Environmental Science and Sustainability|3
+S2|ECE-103|Digital Electronics|4
+S2|EEC-102|Basic Electrical Science|3
+S2|EEC-104|Signals and Systems|4
+S3|MSI-101|Fundamentals of Management|3
+S3|MAB-103|Numerical Methods|4
+S3|CSE-101|Data Structures and Algorithms|4
+S3|EEC-201|Network Theory|4
+S3|-|HSS Elective Course-I|3|E
+S3|-|Open Elective Course-I||E
+S4|DAI-101|Data Science|4
+S4|EEC-202|Electrical & Electronic Measurements|4
+S4|EEC-204|Control Systems|5
+S4|EEC-206|Electrical Machines|4
+S4|EEC-208|Power Systems-I|4
+S4|-|Open Elective Course-II||E
+S5|EEC-351|Fundamentals of AI/ML|2
+S5|EEC-301|Power Systems-II|4
+S5|EEC-303|Power Electronics|4
+S5|EEC-399|Community Outreach|2|P
+S5|EET-I|Talent Enhancement Course-I|4
+S5|-|HSS Elective Course-II|3|E
+S5|-|Open Elective Course-III||E
+S6|-|Program Elective Course-I|4|E
+S6|-|Program Elective Course-II|4|E
+S6|EEC-300|Engineering Analysis and Design|4|P
+S6|EEC-391|Technical Communication|2
+S6|EET-II|Talent Enhancement Course-II|4
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|-|Program Elective Course-III|4|E
+S7|-|Program Elective Course-IV|4|E
+S7|-|Program Elective Course-V|4|E
+S7|-|Program Elective Course-VI|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S8|EEP-400/EEL|BTP/Project/Internship/Entrepreneurship/PEC|8|P
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+POOL|EEL-351|Artificial Neural Networks
+POOL|EEL-352|Digital Image Processing
+POOL|EEL-353|Digital Design with VHDL
+POOL|EEL-354|Digital Control Systems
+POOL|EEL-355|Digital Signal Processing
+POOL|EEL-357|Advanced Microprocessors and Interfacing
+POOL|EEL-358|Data Structures
+POOL|EEL-359|Single Chip Microcontroller and Its Applications
+POOL|EEL-360|Embedded Systems
+POOL|EEL-365|Digital Signal Processors
+POOL|EEL-361|Optimization Techniques
+POOL|EEL-363|Fuzzy Logic Systems
+POOL|EEL-364|Utilization and Traction
+POOL|EEL-365|Numerical Methods for Electrical Engineering
+POOL|EEL-366|Computational Electromagnetics
+POOL|EEL-XXX|Cyber Security Aspects in Power Systems
+POOL|EEL-XXX|AI Application in Modern Power Systems
+POOL|EEL-XXX|Dynamic Estimation and Control of Modern Power System
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/ME/structure.pdf
+B|ME|B.Tech. Mechanical Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|MIC-101|Programming and Data Structure|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|MTE-103|Materials Science|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-104|Environmental Science and Sustainability|3
+S2|EEE-102|Basic Electrical Engineering|4
+S2|CEE-102|Mechanics of Solids|4
+S2|MIC-102|Engineering Thermodynamics|4
+S3|-|Open Elective Course-I||E
+S3|DAI-101|Data Science|4
+S3|MAB-103|Numerical Methods|4
+S3|MIC-201|Mechanical Engineering Drawing|4
+S3|MIC-203|Manufacturing Technology|4
+S3|MIC-205|Fluid Mechanics|4
+S4|-|Open Elective Course-II||E
+S4|-|HSS Elective Course|3|E
+S4|MSI-101|Fundamentals of Management|3
+S4|MIC-202|Theory of Machines|4
+S4|MIC-204|Energy Conversion|4
+S4|MIC-206|Theory of Production Processes|4
+S4|-|Talent Enhancement Course-I|2
+S5|-|Open Elective Course-III||E
+S5|MIC-351|Fundamentals of AI/ML|2
+S5|MIC-303|Mechanics of Materials|4
+S5|MIC-305|Heat and Mass Transfer|4
+S5|-|Talent Enhancement Course-II|2
+S5|MIC-391|Technical Communication|2
+S5|MIC-399|Community Outreach|2|P
+S6|-|HSS Elective Course-II|3|E
+S6|MIC-300|Engineering Analysis and Design (Design Thinking Based Project / Industry Oriented Problem Solving / Lab-Based Projects / Case Study)|4|P
+S6|MIC-302|Machine Design|4
+S6|-|Program Elective Course-I|4|E
+S6|-|Program Elective Course-II|4|E
+S6|-|Talent Enhancement Course-III|2
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|MIP-400A/MIL|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
+S7|-|Program Elective Course-III|4|E
+S7|-|Program Elective Course-IV|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II|4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III|4|E
+S8|MIP-400B/MIL|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
+S8|-|Program Elective Course-V|4|E
+S8|-|Program Elective Course-VI|4|E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV|4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V|4|E
+URL|https://civil.iitr.ac.in/assets/PDF/Program%20Structure_B.Tech%20Civil.pdf
+B|CE|B.Tech. Civil Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|CEC-101|Computer Programming|4
+S1|TMI-101|Tinkering & Mentoring|4
+S1|MIE-101|Engineering Mechanics|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-101|Environmental Science and Sustainability|3
+S2|CEC-102|Geospatial Engineering-I|3
+S2|CEC-104|Fluid Mechanics|3
+S2|EQE-101|Solid Mechanics|4
+S3|-|HSS Elective Course-I|3|E
+S3|-|Open Elective Course-I||E
+S3|MSI-101|Fundamentals of Management|3
+S3|CEC-201|Geospatial Engineering-II|5
+S3|CEC-203|Structural Analysis-I|3
+S3|CEC-205|Channel Hydraulics|3
+S3|ESE-101|Geology for Engineers|4
+S4|DAI-101|Data Science|4
+S4|-|Open Elective Course-II||E
+S4|CEC-202|Water Supply Engineering|3
+S4|CEC-204|Structural Analysis-II|3
+S4|CEC-206|Design of Reinforced Concrete Elements|3
+S4|HYE-101|Engineering Hydrology|4
+S4|-|Program Elective Course-I|3|E
+S5|-|HSS Elective Course-II|3|E
+S5|-|Open Elective Course-III||E
+S5|CEC-351|Fundamentals of AI/ML|2
+S5|CEC-301|Soil Mechanics|3
+S5|CEC-303|Waste Water Engineering|3
+S5|CEC-305|Design of Steel Elements|3
+S5|CEC-307|Highway and Traffic Engineering|3
+S5|CEC-399|Community Outreach|2|P
+S5|CET-I|Talent Enhancement Course-I|2
+S6|CEC-300|Design of Structural Systems|4
+S6|CEC-302|Foundation Engineering|3
+S6|CEC-304|Railway Engineering|3
+S6|-|Program Elective Course-II|3|E
+S6|CEC-391|Technical Communication|2
+S6|CET-II|Talent Enhancement Course-II|4
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|CEP-400/CEL|Project/Entrepreneurship/Project-Based Internship/PEC|6|P
+S7|-|Program Elective Course-III|4|E
+S7|-|Program Elective Course-IV|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S8|-|Program Elective Course-V|4|E
+S8|-|Program Elective Course-VI|4|E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/CH/Structure_CH.pdf
+B|CHE|B.Tech. Chemical Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|CHC-101|Computer Programming|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|MIE-101|Engineering Mechanics|4
+S2|CYB-103|Physical Chemistry-I|4
+S2|CHC-102|Chemical Process Calculations|4
+S2|CHC-104|Fluid Mechanics|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-103|Environmental Science and Sustainability|3
+S3|-|HSS Elective Course|3|E
+S3|-|Open Elective Course-I||E
+S3|MSI-101|Fundamentals of Management|3
+S3|BSB-102|Biosciences for Engineers|4
+S3|CHC-201|Heat Transfer|4
+S3|CHC-203|Chemical Engineering Thermodynamics|4
+S3|CHC-205|Chemical Engineering Lab-I|2
+S4|DAI-101|Data Science|4
+S4|-|Open Elective Course-II||E
+S4|CSE-101|Data Structure and Algorithm|4
+S4|CHC-202|Chemical Reaction Engineering|4
+S4|CHC-204|Mass Transfer|4
+S4|CHC-206|Chemical Engineering Lab-II|2
+S5|-|HSS Elective Course|3|E
+S5|-|Open Elective Course||E
+S5|CHC-351|Fundamentals of AI/ML|2
+S5|CHC-301|Computer Applications in Chemical Engineering|2
+S5|-|Talent Enhancement Course-I|3
+S5|CHC-303|Chemical Engineering Lab-III|2
+S5|CHC-305|Process Equipment Design|4
+S5|CHC-399|Community Outreach|2|P
+S6|CHC-300|Case Study / Industry Oriented Problem / Lab Based Project|4|P
+S6|CHC-302|Process Instrumentation and Control|4
+S6|CHC-304|Plant Design and Process Economics|3
+S6|CHC-391|Technical Communication|2
+S6|-|Program Elective-I|3|E
+S6|-|Program Elective-II|3|E
+S6|-|Talent Enhancement Course-II|3
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|-|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
+S7|-|Program Elective-III|4|E
+S7|-|Program Elective-IV|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S8|-|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
+S8|-|Program Elective-V|4|E
+S8|-|Program Elective-VI|4|E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+POOL|CHL-323|Transport Phenomena
+POOL|CHL-324|Industrial Pollution Abatement
+POOL|CHL-326|Fluidization Engineering
+POOL|CHL-327|Petroleum Refining
+POOL|CHL-328|Petrochemicals
+POOL|CHL-329|Fertilizer Technology
+POOL|CHL-511|Process Integration
+POOL|CHL-513|Biochemical Engineering
+POOL|CHL-515|Computational Fluid Dynamics
+POOL|CHL-517|Optimization of Chemical Processes
+POOL|CHL-510|Advanced Process Control
+POOL|CHL-512|Solid and Hazardous Waste Management
+POOL|CHL-514|Pollution Control Systems
+POOL|CHL-516|Kinetics of Polymerization
+POOL|CHL-518|Waste to Energy Conversion
+POOL|CHL-520|Oil and Gas Transport
+POOL|CHL-522|Nanotechnology in Chemical Engineering
+POOL|CHL-524|Microfluidics
+POOL|CHL-526|Supercritical Fluids: Theory and Applications
+POOL|CHL-528|Introduction to Granular Rheology
+POOL|CHL-530|Drug Delivery
+POOL|CHL-532|Colloids and Interfacial Science
+POOL|CHL-534|Novel Separation Techniques
+POOL|CHL-536|Design of Experiments and Parameter Estimation
+POOL|CHL-538|Industrial Safety and Hazard Management
+POOL|CHL-540|Multiphase Flow
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/MT/B.Tech_MT.pdf
+B|MME|B.Tech. Metallurgical & Materials Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|MTC-101|Computer Programming|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|MIE-101|Engineering Mechanics|4
+S2|HSI-102|Indian Knowledge System|2
+S2|CYB-103|Physical Chemistry-I|4
+S2|MAI-102|Mathematics-II|4
+S2|ESS-104|Environmental Science and Sustainability|3
+S2|CSE-101|Data Structures and Algorithms|4
+S2|MTC-102|Introduction to Materials Engineering|3
+S2|MTC-104|Metallurgical Thermodynamics and Kinetics|3
+S3|-|Open Elective Course-I||E
+S3|DAI-101|Data Science|4
+S3|ECE-101|Fundamentals of Electronics|4
+S3|MTC-201|Phase Transformation and Heat Treatment|4
+S3|MTC-203|Mechanical Behaviour of Materials|4
+S3|MTC-205|Iron and Steel Making|4
+S4|-|Open Elective Course-II||E
+S4|-|HSS Elective Course|3|E
+S4|MSI-101|Fundamentals of Management|3
+S4|EEE-102|Basic Electrical Engineering|4
+S4|MTC-202|Metal Processing|4
+S4|MTC-204|Characterization Techniques for Materials|4
+S4|MTC-206|Engineering Polymers and Composites|3
+S5|-|Open Elective Course-III||E
+S5|MTC-351|AI/ML in Materials Engineering|2
+S5|MTC-301|Electrical and Electronic Materials|3
+S5|MTC-303|Metal Processing Lab|2
+S5|MTC-391|Technical Communication|2
+S5|MTC-399|Community Outreach|2|P
+S5|-|Talent Enhancement Course-I|3
+S5|-|Program Elective Course-I|3|E
+S6|-|HSS Elective Course-II|3|E
+S6|MTC-300|Engineering Analysis and Design|4|P
+S6|MTC-302|Corrosion Engineering|3
+S6|MTC-304|Ceramics and Metal Powder Processing|4
+S6|-|Talent Enhancement Course-II|3
+S6|-|Program Elective Course-II|3|E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|-|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
+S7|-|Program Elective Course-III|4|E
+S7|-|Program Elective Course-IV|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S8|-|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
+S8|-|Program Elective Course-V|4|E
+S8|-|Program Elective Course-VI|4|E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+POOL|MTL-311|Fuel, Furnaces and Refractories
+POOL|MTL-312|Mineral Processing
+POOL|MTL-313|Introduction to Nanomaterials
+POOL|MTL-314|Thin Film Technology
+POOL|MTL-315|Transport Phenomena
+POOL|MTL-511|Principles of Solidification
+POOL|MTL-512|Engineering Ceramics
+POOL|MTL-513|Principles of Materials Selection
+POOL|MTL-514|High Temperature Materials
+POOL|MTL-515|Composite Materials
+POOL|MTL-516|Diffusion in Solids
+POOL|MTL-517|Defects in Crystalline Materials
+POOL|MTL-518|Nanotechnology: Materials & Devices
+POOL|MTL-519|Advanced Steel Technology
+POOL|MTL-520|Physical Metallurgy of Light Metals & Alloys
+POOL|MTL-521|Corrosion Protection Methods
+POOL|MTL-522|Microsensor, MEMS & Smart Devices
+POOL|MTL-523|Electro-Ceramics
+POOL|MTL-524|Materials for Renewable Energy
+POOL|MTL-525|Biomaterials
+POOL|MTL-526|Energy Storage Materials
+POOL|MTL-527|Failure Analysis
+POOL|MTL-528|Tribology of Engineering Materials
+POOL|MTL-529|Non-Ferrous Extraction
+POOL|MTL-530|Materials Modeling and Simulation
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/ME/IN_stucture.pdf
+BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document)
+B|PIE|B.Tech. Production & Industrial Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|MIC-101|Programming and Data Structure|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|MTE-103|Materials Science|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-104|Environmental Science and Sustainability|3
+S2|EEE-102|Basic Electrical Engineering|4
+S2|CEE-101|Mechanics of Solids|4
+S2|MIC-102|Engineering Thermodynamics|4
+S3|-|Open Elective Course-I||E
+S3|DAI-101|Data Science|4
+S3|MAB-103|Numerical Methods|4
+S3|MIC-201|Mechanical Engineering Drawing|4
+S3|MIC-203|Manufacturing Technology|4
+S3|MIC-205|Fluid Mechanics|4
+S4|-|Open Elective Course-II||E
+S4|-|HSS Elective Course-I|3|E
+S4|MSI-101|Fundamentals of Management|3
+S4|MIC-202|Theory of Machines|4
+S4|MIC-206|Theory of Production Processes|4
+S4|MIC-208|Principles of Industrial Engineering|4
+S4|-|Talent Enhancement Course-I|2
+S5|-|Open Elective Course-III||E
+S5|MIC-351|Fundamentals of AI/ML|2
+S5|MIC-305|Heat and Mass Transfer|4
+S5|MIC-307|Operations Management|4
+S5|-|Talent Enhancement Course-II|2
+S5|MIC-391|Technical Communication|2
+S5|MIC-399|Community Outreach|2
+S6|-|HSS Elective Course|3|E
+S6|MIC-300|Engineering Analysis and Design (Design Thinking Based Project) / Industry Oriented Problem Solving / Lab-based Projects / Case Study|4|P
+S6|MIC-302|Machine Design|4
+S6|-|Program Elective Course-I|4|E
+S6|-|Program Elective Course-II|4|E
+S6|-|Talent Enhancement Course-III|2
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|MIP-400A|Project/Entrepreneurship/Project-based Internship/PEC|4|P
+S7|-|Program Elective Course-III|4|E
+S7|-|Program Elective Course-IV|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S8|MIP-400B|Project/Entrepreneurship/Project-based Internship/PEC|4|P
+S8|-|Program Elective Course-V|4|E
+S8|-|Program Elective Course-VI|4|E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+POOL|MIL-320|Automobile Engineering
+POOL|MIL-321|Vibration and Noise
+POOL|MIL-322|Principles of Lubrication Technology
+POOL|MIL-323|Design of Pressure Vessels & Piping
+POOL|MIL-324|FEM Applications in Mechanical Engg.
+POOL|MIL-325|Numerical Methods in Manufacturing
+POOL|MIL-326|Value Engineering
+POOL|MIL-327|Reverse Engineering
+POOL|MIL-328|Manufacturing System Analysis
+POOL|MIL-329|Computer Integrated Manufacturing
+POOL|MIL-330|Ergonomics
+POOL|MIL-331|Total Quality Management
+POOL|MIL-332|Industrial Hazards and Safety
+POOL|MIL-333|Industrial Management
+POOL|MIL-334|Facilities Design
+POOL|MIL-335|Concurrent Engineering
+POOL|MIL-336|Financial Management
+POOL|MIL-337|Processing of Non-Metals
+POOL|MIL-338|Measurement & Instrumentation
+POOL|MIL-339|Design of Heat Exchangers
+POOL|MIL-340|Refrigeration and Air-Conditioning
+POOL|MIL-341|Thermal Systems Design
+POOL|MIL-342|Environmental Pollution and Control
+POOL|MIL-343|Power Plants
+POOL|MIL-344|Industrial Combustion
+POOL|MIL-345|Compressible Flow
+POOL|MIL-346|Waste Heat Recovery Systems
+POOL|MIL-349|Fire Dynamics
+POOL|MIL-350|Industrial Ventilation and Air Conditioning
+POOL|MIL-351|Gas Dynamics
+POOL|MIL-352|Experimental Methods in Thermal Engineering
+POOL|MIL-354|Automatic Control
+POOL|-|Learning from Engineering Failures
+POOL|-|Production Planning and Control
+POOL|-|Engineering Economy
+POOL|MIL-311|Operations Research
+POOL|MIL-310|Quality Management
+POOL|MIL-313|Work System Design
+POOL|MIL-411|Maintenance Technology for Rotating Components
+POOL|MIL-412|Vehicle Dynamics
+POOL|MIL-413|Micro Electro Mechanical Systems
+POOL|MIL-415|Piping Technology
+POOL|MIL-416|Non Linear Dynamics
+POOL|MIL-417|Energy and Variational Principles in Engineering Mechanics
+POOL|MIL-502|Robotics and Control
+POOL|MIL-516|Artificial Intelligence
+POOL|MIL-517|Automated Materials Handling Systems
+POOL|MIL-547|Product and Process Optimization
+POOL|MIL-557|Finite Element Methods
+POOL|MIL-559|Computer Aided Design
+POOL|MIL-563|Mechatronics
+POOL|MIL-572|Advanced Manufacturing Process
+POOL|MIL-573|Design for Manufacturability
+POOL|MIL-574|Maintenance Management
+POOL|MIL-575|Product Design and Development
+POOL|MIL-576|Machine Tool Design and Numerical Control
+POOL|MIL-577|Industrial Automation
+POOL|MIL-578|Computer Aided Process Planning
+POOL|MIL-579|Information Systems and Data Management
+POOL|MIL-580|Welding Science
+POOL|MIL-581|Manufacturing Resources Management
+POOL|MIL-582|Flexible Manufacturing Systems
+POOL|MIL-583|Materials Management
+POOL|MIL-585|Supply Chain Management
+POOL|MIL-586|Metal Forming
+POOL|MIL-587|Metal Casting
+POOL|MIL-588|Non-Traditional Machining Processes
+POOL|MIL-599|Surface Engineering
+POOL|MIL-601|Additive Manufacturing
+POOL|MIL-610|Laser Material Processing
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/EPH/EPH_stucture.pdf
+BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document)
+B|EP|B.Tech. Engineering Physics
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|PHC-101|Computer Programming|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|EEE-102|Basic Electrical Engineering|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-102|Environmental Science and Sustainability|3
+S2|PHC-102|Mechanics and Relativity|3
+S2|PHC-104|Analog Electronics|4
+S2|EEE-103|Measurements and Transducers|4
+S3|MSI-101|Fundamentals of Management|3
+S3|MAB-104|Mathematical Methods|4
+S3|PHC-203|Thermal & Statistical Physics|3
+S3|PHC-205|Digital Electronics|3
+S3|PHC-207|Physics Lab – II|2|L
+S3|-|HSS Elective Course-I|3|E
+S3|-|Open Elective Course-I||E
+S4|DAI-101|Data Science|4
+S4|ECE-102|Introduction to Communication System|4
+S4|PHC-202|Mathematical Physics|3
+S4|PHC-204|Quantum Mechanics - I|4
+S4|PHC-206|Applied Optics|4
+S4|-|Open Elective Course-II||E
+S5|PHC-351|Fundamentals of AI/ML|2
+S5|PHC-301|Atomic and Molecular Spectroscopy|3
+S5|PHC-303|Signals and Systems|3
+S5|PHC-391|Technical Communication|2
+S5|PHC-399|Community Outreach|2
+S5|-|Talent Enhancement Course-I|2
+S5|-|HSS Elective Course-II|3|E
+S5|-|Open Elective Course-III||E
+S5|-|Program Elective Course-I|3|E
+S6|PHC-300|Engineering Analysis and Design / Lab Based Project / Practical Problems|4|P
+S6|PHC-302|Condensed Matter Physics|3
+S6|PHC-304|Nuclear Physics & Applications|3
+S6|PHC-306|Microprocessor and Microcontroller|3
+S6|PHC-308|Quantum Electronics and Devices|3
+S6|-|Talent Enhancement Course-II|4
+S6|-|Program Elective Course-II|3|E
+S6|-|Minor Specialization Course-I||E
+S7|-|Program Elective Course-III|4|E
+S7|-|Program Elective Course-IV|4|E
+S7|-|Program Elective Course-V|4|E
+S7|-|Program Elective Course-VI|4|E
+S7|-|Minor Specialization Course-II||E
+S7|-|Minor Specialization Course-III||E
+S8|-|BTP/Project-Internship/Entrepreneurship/PEC|6|P
+S8|-|Minor Specialization Course-IV||E
+S8|-|Minor Specialization Course-V||E
+POOL|PHC-311|Classical Electrodynamics
+POOL|PHC-313|Classical Mechanics
+POOL|PHC-314|Statistical Mechanics
+POOL|PHC-316|Quantum Mechanics – II
+POOL|PHL-305|Fiber and Integrated Optics
+POOL|PHL-306|Accelerator Physics
+POOL|PHL-307|Essential Mathematics for AI
+POOL|PHL-308|Computer Architecture for AI
+POOL|PHL-309|Machine Learning
+POOL|PHL-310|Money, Banking and Financial Markets
+POOL|PHL-311|Nuclear Instrumentation
+POOL|PHL-312|Numerical Techniques, Including FEM, FDM, FDTD, FIM
+POOL|PHL-313|Solar Energy Materials and Devices
+POOL|PHL-501|Nuclear Astrophysics
+POOL|PHL-502|Physics of Nano Systems
+POOL|PHL-503|Super Fluidity and Superconductivity
+POOL|PHL-504|Fiber and Nonlinear Optics
+POOL|PHL-505|Quantum Optics
+POOL|PHL-506|Advanced Quantum Computing
+POOL|PHL-507|Advanced Topics in Mathematical Physics
+POOL|PHL-508|Introduction to Superstring Theory
+POOL|PHL-509|Advanced Electroceramics Technology
+POOL|PHL-510|Advanced Characterization Techniques
+POOL|PHL-511|Atomic and Molecular Collision Physics
+POOL|PHL-512|A Primer in Quantum Field Theory
+POOL|PHL-513|Astrophysics
+POOL|PHL-514|Solar-Terrestrial Physics
+POOL|PHL-515|General Relativity
+POOL|PHL-516|Computational Nuclear Physics
+POOL|PHL-517|Particle Physics
+POOL|PHL-518|Advanced Atomic and Molecular Physics
+POOL|PHL-520|Quantum Theory of Solids
+POOL|PHL-521|Weather Forecasting
+POOL|PHL-523|Physics and Technology of Thin Films
+POOL|PHL-524|Advanced Nuclear Reactions
+POOL|PHL-525|Semiconductor Photonics
+POOL|PHL-526|Advanced Light Sources
+POOL|PHL-527|Superconducting Radio Frequency for Particle Accelerators
+URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/MFS/Structure_BTech_DS_AI.pdf
+BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document)
+B|AIDS|B.Tech. Data Science and Artificial Intelligence
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|DAC-101|Computer Programming in C++|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|ECE-101|Fundamental of Electronics|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-102|Environmental Science and Sustainability|3
+S2|DAC-102|Computer Organization and Architecture|4
+S2|DAC-104|Programming in Python|4
+S2|ECE-103|Digital Electronics|4
+S2|DAC-151|Fundamentals of AI/ML|2
+S3|-|Open Elective Course-I||E
+S3|MAB-103|Numerical Methods|4
+S3|DAC-201|Discrete Structures|4
+S3|DAC-203|Artificial Intelligence|4
+S3|CSE-101|Data Structure and Algorithm|4
+S3|DAI-101|Data Science|4
+S4|-|HSS Elective Course-I|3|E
+S4|MSI-101|Fundamentals of Management|3
+S4|-|Open Elective Course-II||E
+S4|DAC-202|Applied Machine Learning|4
+S4|DAC-204|Programming for DS and AI|2
+S4|ECE-102|Introduction to Communication Systems|4
+S4|-|Talent Enhancement Course-I|2
+S5|-|Open Elective Course-III||E
+S5|DAC-301|Deep Learning|4
+S5|DAC-303|Computer Network|4
+S5|DAC-305|Principle of Databases|4
+S5|DAC-399|Community Outreach|2
+S5|-|Talent Enhancement Course-II|2
+S6|-|HSS Elective Course-II|3|E
+S6|DAC-300|Case Study (Industry Oriented Problem/ Lab Based Project)|4|P
+S6|DAC-391|Technical Communication|2
+S6|DAC-304|AI/ML Lab|2|L
+S6|-|Program Elective Course-I|4|E
+S6|-|Program Elective Course-II|4|E
+S6|-|Talent Enhancement Course-III|2
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S7|DAP-400A|Project (BTP-I)/Entrepreneurship/Project-based Internship/PEC|4|P
+S7|-|Program Elective Course-III|4|E
+S7|-|Program Elective Course-IV|4|E
+S7|-|Program Elective Course-V|4|E
+S7|-|Program Elective Course-VI|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S8|DAP-400B|Project (BTP-I)/Entrepreneurship/Project-based Internship/PEC|6|P
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+POOL|DAL-301|Causal Inference
+POOL|DAL-302|Information Theory and Cryptography
+POOL|DAL-303|Information Retrieval
+POOL|DAL-304|Computer Architecture for AI
+POOL|DAL-305|Intelligent Cloud Computing
+POOL|DAL-306|Intelligent and Learning Agents
+POOL|DAL-307|Intelligent Robotics
+POOL|DAL-308|Applications of AI in Healthcare
+POOL|DAL-401|E-commerce
+POOL|DAL-402|Security and Privacy
+POOL|DAL-403|AI in Neuroscience & Cognitive Behaviour
+POOL|DAL-404|AI Based Diagnostics Tools
+POOL|DAL-565|Computer Vision
+POOL|DAL-559|Stochastic Processes and Applications
+POOL|DAL-628|Evolutionary Algorithms
+POOL|DAL-558|Data Stream Mining
+POOL|DAL-564|AI and Medical Physics
+POOL|DAL-562|AI for Investment
+POOL|DAL-567|Introduction to Materials Informatics
+POOL|DAL-561|AI for Earth Observations
+POOL|DAL-519|Social Network Analysis
+POOL|DAL-568|ML and AI Applications in Earth Sciences
+POOL|DAL-571|Big Data Analytics
+POOL|DAL-576|Data Science in Bioinformatics
+POOL|DAL-579|Leveraging Data Science for Finance
+POOL|DAL-581|Advanced Applications of Pattern Recognition
+POOL|DAL-582|Recommended Systems
+POOL|DAL-583|Data-Driven Analytics for Smart Transportation Systems
+POOL|-|AI for Fluid Mechanics

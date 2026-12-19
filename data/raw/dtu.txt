@@ -1,0 +1,190 @@
+COLLEGE|Delhi Technological University (DTU)
+URL|https://dtu.ac.in/Web/Departments/Electronics/about/btechnewscheme.pdf
+BATCH|NEP 2020 B.Tech scheme (semesters 1-4 published)
+B|ECE|Electronics & Communication Engineering
+S1|AM101|Mathematics - I|4
+S1|CO101|Programming Fundamentals|4
+S1|EE105|Basic Electrical Engineering - II|4
+S1|AC101|Applied Chemistry|4
+S1|EC103|Electronics Workshop I|2
+S1|-|AEC-1/VAC-1|2
+S2|AM102|Mathematics - II|4
+S2|AP102|Physics|4
+S2|EC102|Data Structures and Algorithms|4
+S2|EC104|Network Analysis & Synthesis|4
+S2|EC106|Electronics Workshop II|2
+S2|-|AEC-2/VAC-2|2
+S3|EC201|Probability and Random Processes|4
+S3|EC203|Digital Design - I|4
+S3|EC205|Signals and Systems|4
+S3|EC207|Analog Electronics - I|4
+S3|EC209|Communication Systems|4
+S3|-|AEC/VAC|2
+S3|MS299|Community Engagement|2
+S4|EC202|Electromagnetics|4
+S4|EC204|Digital Design - II|4
+S4|EC206|Digital Communication|4
+S4|EC208|Computer Architecture|4
+S4|EC210|Analog Electronics - II|4
+S4|-|AEC/VAC|2
+URL|https://dtu.ac.in/Web/Departments/Electrical/about/1standIIYearSyllabusNEP2020.pdf
+BATCH|NEP 2020 B.Tech scheme (first year only published)
+B|EE|Electrical Engineering
+S1|AM101|Mathematics - I|4
+S1|CO101|Programming Fundamentals|4
+S1|CE101|Basic Civil Engineering|4
+S1|ME101|Computer Aided Engineering Graphics - I|4
+S1|EE103|Electrical Workshop|2
+S1|-|AEC-1/VAC-1|2
+S2|AM102|Mathematics - II|4
+S2|AP102|Physics|4
+S2|EE102|Data Structures and Algorithms|4
+S2|EE104|Circuit and Field Theory|4
+S2|EE106|PCB Fabrication and Testing|2|L
+S2|-|AEC-2/VAC-2|2
+URL|https://dtu.ac.in/Web/Departments/AppliedMathematics/Scheme/New%20Scheme%20B.Tech%20Maths%20&%20Computing%20(as%20per%20NEP).pdf
+BATCH|NEP 2020 B.Tech scheme
+B|MNC|Mathematics and Computing
+S1|AM101|Mathematics - I|4
+S1|AP101|Physics|4
+S1|EC101|Basic Electronics & Communication Engineering|4
+S1|ME105|Computer Aided Engineering Graphics - IT|4
+S1|MC103|Python Programming|2
+S1|-|AEC/VAC|2
+S2|AM102|Mathematics - II|4
+S2|CO102|Programming Fundamentals|4
+S2|MC102|Discrete Mathematics|4
+S2|MC104|Complex Analysis|4
+S2|MC106|MATLAB Programming|2
+S2|-|AEC/VAC|2
+S3|MC201|Data Structure|4
+S3|MC203|Real Analysis|4
+S3|MC205|Probability and Statistics|4
+S3|MC207|Modern Algebra|4
+S3|MC209|Database Management Systems|4
+S3|-|AEC/VAC|2
+S3|MS299|Community Engagement Course|2
+S4|MC202|Operating Systems|4
+S4|MC204|Scientific Computing|4
+S4|MC206|Analysis and Design of Algorithms|4
+S4|MC208|Linear Algebra|4
+S4|MC210|Differential Equations|4
+S4|-|AEC/VAC|2
+S5|MC301|Theory of Computation|4
+S5|MC303|Stochastic Processes|4
+S5|MC305|Computer Networks|4
+S5|-|Engineering Economics / Fundamentals of Management|3
+S5|-|Departmental Elective Course - 1|4
+S5|-|General Elective Course - 1|4
+S6|MC302|Mathematical Modelling and Simulation|4
+S6|MC304|Financial Engineering|4
+S6|-|Fundamentals of Management / Engineering Economics|3
+S6|-|Departmental Elective Course - 2|4
+S6|-|Departmental Elective Course - 3|4
+S6|-|General Elective Course - 2|4
+S7|MC401|B.Tech Project - I|4
+S7|MC403|Internship|2
+S7|-|Departmental Elective Course - 4|4
+S7|-|Departmental Elective Course - 5|4
+S7|-|General Elective Course - 3|4
+S7|-|Indian Knowledge System|0
+S8|MC402|B.Tech Project - II|8
+S8|-|Departmental Elective Course - 6|4
+S8|-|General Elective Course - 4|4
+URL|https://dtu.ac.in/Web/Departments/InformationTechnology/syllabus/btech_it.pdf
+BATCH|NEP 2020 revised B.Tech scheme
+B|IT|Information Technology
+S1|-|Mathematics - I|4
+S1|-|Physics / Programming Fundamentals|4
+S1|-|Basic Electrical Engineering|4
+S1|-|Basics of Electronics & Communication|4
+S1|-|Fundamentals of Web Design|2
+S1|-|Ability Enhancement Course - I|2
+S2|-|Mathematics - II|4
+S2|-|Programming Fundamentals / Physics|4
+S2|-|Discrete Structures|4
+S2|-|Object Oriented Programming|4
+S2|-|Open Source Programming|2
+S2|-|Ability Enhancement Course - II|2
+S3|-|Digital Systems and Microcontrollers|4
+S3|-|Data Structures|4
+S3|-|Data Science and Visualization|4
+S3|-|Data Communications|4
+S3|-|Theory of Computation|4
+S3|-|Value Addition Course - 1|2
+S4|-|Software Engineering|4
+S4|-|Algorithm Design and Analysis|4
+S4|-|Operating Systems|4
+S4|-|Database Management Systems|4
+S4|-|Machine Learning|4
+S4|-|Value Addition Course - 2|2
+S5|-|Compiler Design|4
+S5|-|Computer Networks|4
+S5|-|Computer Organization and Architecture|4
+S5|-|Engineering Economics / Fundamentals of Management|3
+S5|-|Department Elective Course - 1|4
+S5|-|Generic Elective Course - 1|4
+S6|-|Data Engineering and Analytics|4
+S6|-|Cyber Security|4
+S6|-|Fundamentals of Management / Engineering Economics|3
+S6|-|Department Elective Course - 2|4
+S6|-|Department Elective Course - 3|4
+S6|-|Generic Elective Course - 2|4
+S7|-|B.Tech Project - I|4
+S7|-|Internship|2
+S7|-|Department Elective Course - 4|4
+S7|-|Department Elective Course - 5|4
+S7|-|Generic Elective Course - 3|4
+S7|-|Indian Knowledge Systems|0
+S8|-|B.Tech Project - II|8
+S8|-|Department Elective Course - 6|4
+S8|-|Generic Elective Course - 4|4
+URL|https://dtu.ac.in/Web/Departments/SE/syllabus/2%20B.Tech.%20Software%20Engineering%20syllabus%20as%20per%20NEP%202020.pdf
+BATCH|NEP 2020 B.Tech scheme
+B|SE|Software Engineering
+S1|AM101|Mathematics - I|4
+S1|AP101|Physics|4
+S1|EC101|Basic Electronics & Communication Engineering|4
+S1|EE101|Basic Electrical Engineering - I|4
+S1|SE103|Computer Workshop - I|2
+S1|-|AEC-1/VAC-1|2
+S2|AM102|Mathematics - II|4
+S2|CO102|Programming Fundamentals|4
+S2|SE102|Fundamentals of Computers|4
+S2|SE104|Fundamentals of Software Engineering|4
+S2|SE106|Computer Workshop - II|2
+S2|-|AEC-2/VAC-2|2
+S3|SE201|Digital Systems & Design|4
+S3|SE203|Data Structures|4
+S3|SE205|Object-Oriented Programming|4
+S3|SE207|Operating System|4
+S3|SE209|Software Engineering Methodologies|4
+S3|-|AEC/VAC|2
+S3|MS299|Community Engagement Course|2
+S4|SE202|Computer System Architecture|4
+S4|SE204|Object-Oriented Software Engineering|4
+S4|SE206|Machine Learning|4
+S4|SE208|Database Management Systems|4
+S4|MSE210|Algorithm Design and Analysis|4
+S4|-|AEC/VAC|2
+S5|SE301|Software Testing|4
+S5|SE303|Software Quality and Metrics|4
+S5|SE305|Computer Networks|4
+S5|HU301|Engineering Economics / Fundamentals of Management|3
+S5|-|Departmental Elective Course - 1|4
+S5|-|General Elective Course - 1|4
+S6|SE302|Empirical Software Engineering|4
+S6|SE304|Compiler Design|4
+S6|HU302|Fundamentals of Management / Engineering Economics|3
+S6|-|Departmental Elective Course - 2|4
+S6|-|Departmental Elective Course - 3|4
+S6|-|General Elective Course - 2|4
+S7|SE401|B.Tech Project - I|4
+S7|SE403|Internship|2
+S7|-|Departmental Elective Course - 4|4
+S7|-|Departmental Elective Course - 5|4
+S7|-|General Elective Course - 3|4
+S7|-|Indian Knowledge System|0
+S8|SE402|B.Tech Project - II|8
+S8|-|Departmental Elective Course - 6|4
+S8|-|General Elective Course - 4|4

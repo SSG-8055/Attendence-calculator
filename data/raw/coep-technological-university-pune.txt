@@ -1,0 +1,65 @@
+COLLEGE|COEP Technological University, Pune
+URL|https://www.coeptech.ac.in/wp-content/uploads/2024/07/Final-28-June-NEP-FY-Structure_Syllabus.pdf
+BATCH|NEP curriculum: FY 2024-25 structure, SY effective A.Y. 2025-26, TY 2023-24 batch (semesters 7-8 not found)
+B|CSE|Computer Science and Engineering
+S1|-|Engineering Physics|3
+S1|-|Linear Algebra|3
+S1|-|Biology For Engineers|2
+S1|-|Basic Electrical & Electronics Engineering|3
+S1|-|Problem Solving Using Procedural Programming|4
+S1|-|Computer Lab|2
+S1|-|Indian Knowledge System (IKS)|2
+S1|-|Liberal Learning - 1||
+S2|-|Probability And Statistics|3
+S2|-|Quantum Physics|3
+S2|-|Digital Logic Design|4
+S2|-|Engineering Graphics And Design|3
+S2|-|Discrete Structures|2
+S2|-|Web Design|2
+S2|-|Communication Skills|2
+S2|-|Liberal Learning - 2||
+S3|CTS-24008|Microprocessors|4
+S3|CTS-24007|Principles Of Programming Languages|3
+S3|CTS-24006|Data Structures And Algorithms|4
+S3|-|Open Elective - 1|2|E
+S3|-|Indian Language|2
+S3|AS-24002|Environment Studies|1
+S3|HS-24001|Entrepreneurship|2
+S3|AS-24004|Community Engagement Activity (CEA)/Field Project|2|P
+S4|CTS-24010|Object Oriented Programming And Design|4
+S4|CTS-24009|Computer Organization|3
+S4|CTS-24011|Theory Of Computation|3
+S4|CTS-24012|Constitution Of India And Universal Human Values|1
+S4|HS-25005|Economics|2
+S4|-|Open Elective - 2|2|E
+S4|CTS-25006|Development Tools Laboratory|1
+S4|-|Multidisciplinary Minor - 1|3|E
+S4|-|Design Thinking|1
+S5|CT-25001|Software Engineering|4
+S5|CT-25002|Database Management Systems|4
+S5|CT-25003|Operating Systems|4
+S5|-|Programme Elective - 1|3|E
+S5|-|Open Elective - 3|2|E
+S5|CT-25004|Internship|1|P
+S5|CT-25005|Project Stage - 1|2|P
+S5|-|Multidisciplinary Minor - 2|4|E
+S6|CT-25006|Computer Networks|4
+S6|CT-25007|Design And Analysis Of Algorithms|4
+S6|CT-25008|Artificial Intelligence|4
+S6|-|Programme Elective - 2|4|E
+S6|CT-25009|Research Methodology|2
+S6|CT-25010|Project Stage - 2|2|P
+S6|-|Multidisciplinary Minor - 3|4|E
+S6|-|Design Thinking|1
+POOL|OE-01|Data Analytics
+POOL|OE-02|Fundamentals Of Operating Systems
+POOL|OE-02|Fundamentals Of Algorithms
+POOL|-|Remote Sensing
+POOL|-|Advanced Data Structures
+POOL|-|Parallel Computing
+POOL|-|Mobile And Ad-Hoc Networks
+POOL|-|System Administration
+POOL|-|Data Visualization
+POOL|-|Blockchain Technologies
+POOL|-|Data Science
+POOL|-|Advanced System Programming
