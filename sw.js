@@ -1,6 +1,6 @@
 // Offline cache so the app opens without internet.
-const CACHE = "bunkwise-v2";
-const FILES = ["./", "index.html", "css/styles.css", "js/app.js", "js/calc.js", "js/store.js", "js/assistant.js", "js/data/colleges.js", "js/data/curriculum.js", "assets/icon.svg", "manifest.webmanifest", "data/curricula/index.json"];
+const CACHE = "bunkwise-v3";
+const FILES = ["./", "index.html", "css/styles.css", "js/app.js", "js/calc.js", "js/store.js", "js/assistant.js", "js/account.js", "js/data/colleges.js", "js/data/curriculum.js", "assets/icon.svg", "manifest.webmanifest", "data/curricula/index.json"];
 
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => {
@@ -8,7 +8,7 @@ self.addEventListener("activate", (e) => {
   self.clients.claim();
 });
 self.addEventListener("fetch", (e) => {
-  if (e.request.method !== "GET") return;
+  if (e.request.method !== "GET" || new URL(e.request.url).pathname.startsWith("/api/")) return;
   e.respondWith(
     fetch(e.request).then((res) => {
       if (res.ok && new URL(e.request.url).origin === location.origin) {

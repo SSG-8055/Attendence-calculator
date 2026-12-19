@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" font-family="'Segoe UI', 'Inter', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0c22"/><stop offset="1" stop-color="#071824"/></linearGradient>
+    <linearGradient id="ok" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#34d399"/></linearGradient>
+    <linearGradient id="bad" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#f43f5e"/><stop offset="1" stop-color="#fb7185"/></linearGradient>
+  </defs>
+  <rect width="1200" height="330" rx="24" fill="url(#bg)"/>
+  <text x="40" y="52" font-size="24" font-weight="700" fill="#eef0ff">Subject-wise attendance, live</text>
+  <text x="40" y="80" font-size="15" fill="#9aa0c3">Every bar is a subject. The dashed line is your 75% minimum.</text>
+  <!-- 75% line: chart area y 290 (0%) to 110 (100%) => 75% at 155 -->
+  <line x1="40" x2="820" y1="155" y2="155" stroke="#fbbf24" stroke-width="2" stroke-dasharray="8 8"><animate attributeName="stroke-dashoffset" values="0;-32" dur="1.5s" repeatCount="indefinite"/></line>
+  <text x="826" y="160" font-size="14" fill="#fbbf24" font-weight="700">75%</text>
+  <g font-size="13" fill="#b6bbe0" text-anchor="middle">
+    <!-- bar helper: height = pct*1.8 -->
+    <rect x="70" width="70" rx="10" fill="url(#ok)" y="290" height="0"><animate attributeName="y" to="131" dur="1.2s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/><animate attributeName="height" to="159" dur="1.2s" begin="0.1s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></rect>
+    <text x="105" y="312">DSA · 88%</text>
+    <rect x="200" width="70" rx="10" fill="url(#ok)" y="290" height="0"><animate attributeName="y" to="144" dur="1.2s" begin="0.25s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/><animate attributeName="height" to="146" dur="1.2s" begin="0.25s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></rect>
+    <text x="235" y="312">DBMS · 81%</text>
+    <rect x="330" width="70" rx="10" fill="url(#bad)" y="290" height="0"><animate attributeName="y" to="167" dur="1.2s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/><animate attributeName="height" to="123" dur="1.2s" begin="0.4s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      <animate attributeName="opacity" values="1;0.45;1" dur="1.2s" begin="1.6s" repeatCount="indefinite"/></rect>
+    <text x="365" y="312" fill="#fb7185">OS · 68%</text>
+    <rect x="460" width="70" rx="10" fill="url(#ok)" y="290" height="0"><animate attributeName="y" to="140" dur="1.2s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/><animate attributeName="height" to="150" dur="1.2s" begin="0.55s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></rect>
+    <text x="495" y="312">CN · 83%</text>
+    <rect x="590" width="70" rx="10" fill="url(#ok)" y="290" height="0"><animate attributeName="y" to="117" dur="1.2s" begin="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/><animate attributeName="height" to="173" dur="1.2s" begin="0.7s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></rect>
+    <text x="625" y="312">ML · 96%</text>
+    <rect x="720" width="70" rx="10" fill="url(#ok)" y="290" height="0"><animate attributeName="y" to="153" dur="1.2s" begin="0.85s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/><animate attributeName="height" to="137" dur="1.2s" begin="0.85s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/></rect>
+    <text x="755" y="312">CD Lab · 76%</text>
+  </g>
+  <!-- alert card -->
+  <g opacity="0" transform="translate(880 110)">
+    <animate attributeName="opacity" values="0;1" begin="1.8s" dur="0.6s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="910 110;880 110" begin="1.8s" dur="0.6s" fill="freeze"/>
+    <rect width="290" height="180" rx="18" fill="#ffffff" fill-opacity="0.06" stroke="#fb7185" stroke-opacity="0.6"/>
+    <text x="22" y="40" font-size="18" font-weight="700" fill="#fb7185">🔔 Heads up</text>
+    <text x="22" y="74" font-size="15" fill="#eef0ff">OS is at 68%, below 75%.</text>
+    <text x="22" y="100" font-size="15" fill="#eef0ff">Attend the next <tspan font-weight="800" fill="#67e8f9">6</tspan> in a row</text>
+    <text x="22" y="124" font-size="15" fill="#eef0ff">to get back on track.</text>
+    <text x="22" y="158" font-size="13" fill="#9aa0c3">DSA: you can still skip 3 ✓</text>
+  </g>
+</svg>

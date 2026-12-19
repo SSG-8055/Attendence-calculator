@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" font-family="'Segoe UI', 'Inter', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0a1f"/><stop offset="1" stop-color="#06131f"/></linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.35" stop-color="#c4b5fd"/><stop offset="0.7" stop-color="#67e8f9"/><stop offset="1" stop-color="#ffffff"/>
+      <animate attributeName="x1" values="-1;0;-1" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0;1;0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+    <filter id="glow"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="type"><rect x="470" y="232" height="50" width="0">
+      <animate attributeName="width" values="0;640;640;0" keyTimes="0;0.45;0.85;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04"/></pattern>
+  </defs>
+  <rect width="1200" height="440" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="440" rx="28" fill="url(#grid)"/>
+  <g filter="url(#blur)" opacity="0.75">
+    <circle r="150" fill="#7c5cff"><animate attributeName="cx" values="150;260;150" dur="11s" repeatCount="indefinite"/><animate attributeName="cy" values="80;160;80" dur="9s" repeatCount="indefinite"/></circle>
+    <circle r="140" fill="#22d3ee"><animate attributeName="cx" values="1080;960;1080" dur="10s" repeatCount="indefinite"/><animate attributeName="cy" values="380;300;380" dur="12s" repeatCount="indefinite"/></circle>
+    <circle r="110" fill="#f472b6" opacity="0.6"><animate attributeName="cx" values="700;820;700" dur="13s" repeatCount="indefinite"/><animate attributeName="cy" values="420;360;420" dur="8s" repeatCount="indefinite"/></circle>
+  </g>
+  <!-- attendance ring -->
+  <g transform="translate(250 220)">
+    <circle r="120" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="22"/>
+    <circle r="120" fill="none" stroke="url(#ring)" stroke-width="22" stroke-linecap="round" stroke-dasharray="754" stroke-dashoffset="754" transform="rotate(-90)" filter="url(#glow)">
+      <animate attributeName="stroke-dashoffset" values="754;188;188;754" keyTimes="0;0.35;0.85;1" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.2 0.8 0.2 1;0 0 1 1;0.6 0 0.8 0.2"/>
+    </circle>
+    <line x1="0" y1="-134" x2="0" y2="-106" stroke="#fff" stroke-width="4" stroke-linecap="round" transform="rotate(270)" opacity="0.8"/>
+    <text text-anchor="middle" y="18" font-size="64" font-weight="800" fill="#fff">75<tspan font-size="30" fill="#b6bbe0">%</tspan>
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2;0.35;0.85;1" dur="7s" repeatCount="indefinite"/></text>
+    <text text-anchor="middle" y="56" font-size="16" fill="#9aa0c3" letter-spacing="3">SAFE ZONE
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3;0.42;0.85;1" dur="7s" repeatCount="indefinite"/></text>
+  </g>
+  <!-- title -->
+  <text x="468" y="190" font-size="104" font-weight="800" fill="url(#title)" letter-spacing="-2">Bunkwise</text>
+  <g clip-path="url(#type)"><text x="472" y="268" font-size="30" fill="#d4d7f5">Know exactly when you can skip, and when you can't.</text></g>
+  <rect x="472" y="242" width="3" height="34" fill="#67e8f9"><animate attributeName="x" values="472;1112;1112;472" keyTimes="0;0.45;0.85;1" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite"/></rect>
+  <!-- pills -->
+  <g font-size="17" font-weight="600" fill="#eef0ff">
+    <g opacity="0"><animate attributeName="opacity" values="0;1" begin="0.6s" dur="0.8s" fill="freeze"/>
+      <rect x="470" y="318" width="190" height="44" rx="22" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/><text x="565" y="346" text-anchor="middle">🏛️ 150+ colleges</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.0s" dur="0.8s" fill="freeze"/>
+      <rect x="674" y="318" width="230" height="44" rx="22" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/><text x="789" y="346" text-anchor="middle">📚 214 official syllabi</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;1" begin="1.4s" dur="0.8s" fill="freeze"/>
+      <rect x="918" y="318" width="200" height="44" rx="22" fill="#ffffff" fill-opacity="0.07" stroke="#ffffff" stroke-opacity="0.15"/><text x="1018" y="346" text-anchor="middle">🤖 Zero-guess AI</text></g>
+  </g>
+</svg>

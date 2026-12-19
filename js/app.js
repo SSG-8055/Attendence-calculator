@@ -3,13 +3,14 @@ import { BRANCH_LIST, getSubjects, KIND_LABEL } from "./data/curriculum.js";
 import { load, save, makeSubject, uid, validateImport, defaultState } from "./store.js";
 import { pct, fmtPct, canSkip, mustAttend, band, outlook, countScheduled, todayISO, addDays, effectiveAttended, net } from "./calc.js";
 import { answer, SUGGESTIONS } from "./assistant.js";
+import { ACCOUNT, initAccount, scheduleSync, openAuth, accountSectionHTML, bindAccountSection, accountChipHTML } from "./account.js";
 
 let S = load();
 const $ = (sel, el = document) => el.querySelector(sel);
 const $$ = (sel, el = document) => [...el.querySelectorAll(sel)];
 const esc = (x) => String(x ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const reqOf = (s) => s.required ?? S.settings.required;
-const persist = () => save(S);
+const persist = () => { S.updatedAt = Date.now(); save(S); scheduleSync(); };
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 const WEEK_ORDER = [1, 2, 3, 4, 5, 6, 0];
 
@@ -164,7 +165,8 @@ function intro(first) {
         <li style="animation-delay:1.9s">🤖 Buddy answers only from your real numbers</li>
       </ul>
       <button class="btn primary big intro-go" style="animation-delay:2.2s">${first ? "Let's set you up" : "Open my dashboard"} →</button>
-      <p class="intro-foot">Your data stays on this device. No sign-up.</p>
+      ${first ? `<p class="intro-login">Already have an account? <button class="link" id="intro-login">Log in</button></p>` : ""}
+      <p class="intro-foot">Works without an account. Sign up anytime to save your data.</p>
     </div>`;
   const fg = $(".ring-fg", el);
   const c = Number(fg.style.getPropertyValue("--c"));
@@ -182,6 +184,8 @@ function intro(first) {
   requestAnimationFrame(step);
   const close = () => { el.classList.add("out"); setTimeout(() => { el.hidden = true; el.classList.remove("out"); }, 600); };
   $(".intro-go", el).onclick = () => { close(); if (first) onboarding(); };
+  const il = $("#intro-login", el);
+  if (il) il.onclick = (e) => { e.stopPropagation(); close(); onboarding(); openAuth("login"); };
   if (!first) { el.onclick = close; setTimeout(() => { if (!el.hidden) close(); }, 3600); }
 }
 
@@ -211,7 +215,8 @@ function obStepHTML() {
   if (OB.step === 0) {
     body = `<h2>Hey there 👋</h2><p class="muted">What should Bunkwise call you? (optional)</p>
       <input class="input big" id="ob-name" placeholder="Your first name" value="${esc(S.profile.name)}" maxlength="30" autofocus>
-      <p class="hint">We'll only ask for things you actually know: your college, branch, semester and, for each subject, how many classes have happened and how many you attended.</p>`;
+      <p class="hint">We'll only ask for things you actually know: your college, branch, semester and, for each subject, how many classes have happened and how many you attended.</p>
+      <p class="hint">Already have an account? <button class="link" id="ob-login">Log in</button> to get your data back.</p>`;
   }
   if (OB.step === 1) {
     const q = OB.query.toLowerCase();
@@ -271,6 +276,7 @@ function drawOnboarding() {
   el.innerHTML = obStepHTML();
   const err = (m) => { $("#ob-err").textContent = m; };
   $("#ob-back").onclick = () => { OB.step--; drawOnboarding(); };
+  const obl = $("#ob-login"); if (obl) obl.onclick = () => openAuth("login");
   if (OB.step === 1) {
     const q = $("#ob-q");
     q.oninput = () => { OB.query = q.value; const pos = q.selectionStart; drawOnboarding(); const n = $("#ob-q"); n.focus(); n.setSelectionRange(pos, pos); };
@@ -533,7 +539,7 @@ function viewHistory() {
 
 function viewSettings() {
   const st = S.settings;
-  return `<section class="panel"><h2>⚙️ Settings</h2>
+  return `${accountSectionHTML()}<section class="panel"><h2>⚙️ Settings</h2>
     <div class="set-row"><div><b>Minimum attendance</b><p class="muted">Default for every subject. Override per subject under Subjects.</p></div><input class="input slim num" type="number" min="1" max="100" id="set-req" value="${st.required}"></div>
     <div class="set-row"><div><b>Count medical / duty leave as present</b><p class="muted">Only turn on if your institute counts approved leave towards attendance.</p></div><label class="switch"><input type="checkbox" id="set-leave" ${st.countLeave ? "checked" : ""}><span></span></label></div>
     <div class="set-row"><div><b>Net attendance method</b><p class="muted">All classes counted equally, or average of subject % weighted by credits.</p></div><div class="seg"><button data-net="classes" class="${st.netMode === "classes" ? "on" : ""}">Classes</button><button data-net="credits" class="${st.netMode === "credits" ? "on" : ""}">Credits</button></div></div>
@@ -556,8 +562,17 @@ function viewSettings() {
 
 const VIEWS = { home: viewHome, subjects: viewSubjects, timetable: viewTimetable, planner: viewPlanner, buddy: viewBuddy, history: viewHistory, settings: viewSettings };
 
+function renderChip() {
+  const slot = $("#acct-slot");
+  if (!slot) return;
+  slot.innerHTML = accountChipHTML();
+  $$("[data-auth]", slot).forEach((b) => (b.onclick = () => openAuth(b.dataset.auth)));
+  $$("[data-go]", slot).forEach((b) => (b.onclick = () => go(b.dataset.go)));
+}
+
 function render() {
   document.documentElement.dataset.theme = S.settings.theme;
+  renderChip();
   if (!S.onboarded) return;
   if (!VIEWS[VIEW]) VIEW = "home";
   $("#app").innerHTML = VIEWS[VIEW]();
@@ -676,6 +691,7 @@ function bind() {
   }
 
   if (VIEW === "settings") {
+    bindAccountSection($("#app"), { onLogout: (wipe) => { if (wipe) { localStorage.clear(); sessionStorage.clear(); location.reload(); } else render(); } });
     $("#set-req").onchange = (e) => { S.settings.required = Math.min(100, Math.max(1, Number(e.target.value) || 75)); persist(); toast("Saved"); };
     $("#set-leave").onchange = (e) => { S.settings.countLeave = e.target.checked; persist(); toast("Saved"); };
     $("#set-buf").onchange = (e) => { S.settings.warnBuffer = Math.max(0, Math.floor(Number(e.target.value) || 0)); persist(); toast("Saved"); };
@@ -795,6 +811,18 @@ function boot() {
   const v = location.hash.slice(1); if (VIEWS[v]) VIEW = v;
   if (!S.onboarded) intro(true);
   else { render(); if (S.settings.introEveryLaunch && !sessionStorage.getItem("bw-intro")) { sessionStorage.setItem("bw-intro", "1"); intro(false); } maybeNotify(); }
+  initAccount({
+    getState: () => S,
+    setState: (next) => {
+      const d = defaultState();
+      S = { ...d, ...next, profile: { ...d.profile, ...next.profile }, settings: { ...d.settings, ...next.settings }, timetable: { ...d.timetable, ...next.timetable } };
+      save(S);
+      if (S.onboarded) { $("#onboard").hidden = true; $("#intro").hidden = true; }
+      render();
+    },
+    onChange: () => { renderChip(); if (VIEW === "settings" && S.onboarded) render(); },
+    toast,
+  });
   if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
 }
 boot();

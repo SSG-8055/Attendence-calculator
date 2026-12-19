@@ -1,0 +1,15 @@
+{
+  "name": "bunkwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "B.Tech attendance calculator with subject-wise and net attendance, official syllabi and optional cloud sync.",
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/dev-server.mjs",
+    "build:curricula": "python3 tools/build_curricula.py data/raw data/curricula"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@libsql/client": "^0.18.0"
+  }
+}
