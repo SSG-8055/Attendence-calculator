@@ -1,51 +1,146 @@
 COLLEGE|NIT Durgapur
-URL|https://nitdgp.ac.in/uploads/userfiles/files/BTech_Curriculum-2023onwards.pdf
-BATCH|2023 admission onwards; semesters 1-2 follow a common Group 1 / Group 2 first year (group assignment not stated per branch, so omitted)
-B|BT|B.Tech. Biotechnology
-S3|MAC331|Mathematics III|4
-S3|BTC301|Biochemistry & Enzyme Technology|4
-S3|BTC302|Process Calculations and Thermodynamics|3
-S3|BTC303|Microbiology & Bioprocess Technology|4
-S3|CSC331|Database Management Systems|3
-S3|BTS351|Microbiology Laboratory|2
-S3|BTS352|Biochemistry Laboratory|2
-S3|CSS381|Database Management Systems Laboratory|2
-S4|BTC401|Molecular Biology & Genetic Engineering|3
-S4|BTC402|Cell Biology & Genetics|4
-S4|BTC403|Plant & Animal Biotechnology|4
-S4|BTC404|Immunology|3
-S4|CHC431|Unit Operations of Chemical Engineering I|4
-S4|CHS481|Unit Operations of Chemical Engineering Laboratory I|2
-S4|BTS451|Molecular Biology & Genetic Engineering Laboratory|2
-S4|BTS452|Cell Biology and Genetics Laboratory|2
-S5|BTC501|Bioreactor Design & Analysis|4
-S5|BTC502|Bioseparation Engineering|4
-S5|BTC503|Bioinformatics|3
-S5|CHC531|Unit Operations of Chemical Engineering II|4
-S5|-|Depth Elective - 1|3
-S5|BTS551|Immunology Laboratory|2
-S5|BTS552|Bioinformatics Laboratory|2
-S5|CHS581|Unit Operations of Chemical Engineering Laboratory II|2
-S6|CHC631|Process Control & Instrumentation|4
+URL|https://nitdgp.ac.in/uploads/d05efb55b5ddac5a22c6f8b2f2d538b0.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; total 166 (43+26+22+23+23+22+7); first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MAC01|Mathematics - I|4
+S1|CSC01|Computer Programming|3
+S1|XEC01|Engineering Mechanics|3
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
+S2|MAC02|Mathematics - II|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
+S3|MAC331|Mathematics - III|4
+S3|CSC301|Discrete Mathematics|4
+S3|CSC302|Digital Logic Design|4
+S3|CSC303|Algorithm Design and Analysis- I|4
+S3|CSC304|Object Oriented Programming|4
+S3|CSS351|Digital Logic Design Laboratory|2
+S3|CSS352|Algorithms Design Laboratory|2
+S3|CSS353|Object Oriented Programming Laboratory|2
+S4|CSC401|Computer Organization and Architecture|4
+S4|CSC402|Theory of Computation|4
+S4|CSC403|Operating Systems|4
+S4|CSC404|Database Management Systems|4
+S4|CSS451|Computer Organization Laboratory|2
+S4|CSS452|Operating Systems Laboratory|2
+S4|CSS453|Database Managements System Laboratory|2
+S5|CSC501|Compiler Design|4
+S5|CSC502|Data Communication and Computer Networks|4
+S5|CSC503|Embedded Systems|4
+S5|CSC504|Algorithm Design and Analysis- II|4
+S5|CSE5XX|Depth Elective - 1|3|E
+S5|CSS551|Compiler Laboratory|2
+S5|CSS552|Embedded System Laboratory|2
 S6|HSC631|Economics and Management Accountancy|3
-S6|CSC631|Artificial Intelligence & Machine Learning|4
-S6|-|Depth Elective - 2|3
-S6|-|Depth Elective - 3|3
-S6|BTS651|Plant and Animal Biotechnology Laboratory|2
-S6|BTS652|Bioseparation Engineering Laboratory|2
+S6|CSC601|Software Engineering|4
+S6|CSC602|Artificial Intelligence and Machine Learning|4
+S6|CSE6XX|Depth Elective – II|3|E
+S6|CSE6XX|Depth Elective – III|3|E
+S6|CSS651|Data Communication and Computer Networks Laboratory|2
+S6|CSS652|Software Engineering Laboratory|2
+S6|CSS653|Artificial Intelligence and Machine Learning Laboratory|2
 S7|MSC731|Principles of Management|3
-S7|BTC701|Data Analytics in Biotechnology|4
-S7|-|Depth Elective - 4|3
-S7|-|Depth Elective - 5|3
-S7|-|Open Elective - 1|3
-S7|BTS751|Bioprocess Engineering Laboratory|2
-S7|BTS752|Summer Internship|1|P
-S7|BTS753|Project - I|1|P
-S8|BTS851|Project - II|6|P
-S8|BTS852|Comprehensive Viva|1|P
-URL|https://nitdgp.ac.in/uploads/userfiles/files/EE_Curriculum_UG_2025.pdf
-BATCH|2023 admission onwards; semesters 1-2 follow a common Group 1 / Group 2 first year (omitted)
+S7|CSC701|Data Science|4
+S7|CSE7XX|Depth Elective – IV|3|E
+S7|CSE7XX|Depth Elective - V|3|E
+S7|YYO74*|Open Elective - I|3|E
+S7|CSS751|Data Science Laboratory|2
+S7|CSS752|Internet Technologies Laboratory|2
+S7|CSS753|Summer Internship|1|P
+S7|CSS754|Project-I|1|P
+S8|CSS851|Project – II|6|P
+S8|CSS852|Comprehensive Viva|1|P
+URL|https://nitdgp.ac.in/uploads/44facad01cef62fc71b1afa777952ae1.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; total 165 (43+25+25+23+23+19+7); optional 0-credit Co-curricular Activities III-VI omitted; first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MAC01|Mathematics - I|4
+S1|CSC01|Computer Programming|3
+S1|XEC01|Engineering Mechanics|3
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
+S2|MAC02|Mathematics - II|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
+S3|MAC331|Mathematics - III|4
+S3|ECC301|Network Analysis and Synthesis|4
+S3|ECC302|Semiconductor Devices and Technology|3
+S3|ECC303|Signals and Systems|4
+S3|ECC304|Digital Circuits and Systems|4
+S3|ECS351|Network Analysis and Synthesis Laboratory|2
+S3|ECS352|Semiconductor Devices Laboratory|2
+S3|ECS353|Digital Circuits and Systems Laboratory|2
+S4|ECC401|Communication Systems I|4
+S4|ECC402|Digital Signal Processing|4
+S4|ECC403|Electromagnetic Theory and Transmission Lines|4
+S4|EEC431|Control Systems|3
+S4|ECC404|Microelectronic Circuits|4
+S4|ECS451|Communication Systems Laboratory I|2
+S4|ECS452|Simulation Laboratory|2
+S4|ECS453|Microelectronic Circuits Laboratory|2
+S5|ECC501|Communication Systems II|4
+S5|ECC502|Computer Organization and Architecture|3
+S5|ECC503|Microcontrollers and Embedded Systems|4
+S5|ECE510-|Professional Elective Paper 1|3|E
+S5|ECC504|Artificial Intelligence and Machine Learning|3
+S5|ECS551|Communication Systems Laboratory II|2
+S5|ECS552|Digital Signal Processing Laboratory|2
+S5|ECS553|Microcontrollers and Embedded Systems Laboratory|2
+S6|HSC631|Economics and Accountancy|3
+S6|ECC601|VLSI Design|4
+S6|ECC602|Microwave and Antenna Engineering|4
+S6|ECE610-|Professional Elective Paper 2|3|E
+S6|ECE610-|Professional Elective Paper 3|3|E
+S6|ECS651|VLSI Design Laboratory|2
+S6|ECS652|Microwave and mm Wave Laboratory|2
+S6|ECS653|Capstone Project – I|2|P
+S7|MSC731|Professional Ethics for Engineers &/ Principles of Management|3
+S7|ECE710-|Professional Elective Paper 4|3|E
+S7|ECE710-|Professional Elective Paper 5|3|E
+S7|YYO74*|Open Elective 1|3|E
+S7|ECS751|Electronic System Design Laboratory|2
+S7|ECS752|Summer Internship and Seminar|1|P
+S7|ECS753|Capstone Project - II|4|P
+S8|**S851 / **S852|Capstone Project – III / Industry Internship|6|P
+S8|**S853|Comprehensive Viva|1|P
+URL|https://nitdgp.ac.in/uploads/59b86c26f752ea752f1b1691ff912495.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; total 168 (43+24+23+25+23+23+7); first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
 B|EE|B.Tech. Electrical Engineering
+S1|MAC01|Mathematics - I|4
+S1|CSC01|Computer Programming|3
+S1|XEC01|Engineering Mechanics|3
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
+S2|MAC02|Mathematics - II|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
 S3|MAC331|Mathematics - III|4
 S3|EEC301|Network Analysis and Synthesis|4
 S3|EEC302|Electrical and Electronics Measurements|4
@@ -88,74 +183,371 @@ S7|EES754|Vocational Training / Summer Internship and Seminar|1|P
 S7|EES755|Project - I|1|P
 S8|EES851|Project - II|6|P
 S8|EES852|Comprehensive Viva|1|P
-URL|https://nitdgp.ac.in/uploads/0ab966ed3896b37d1ac285c22d8b0e05.pdf
-BATCH|2021 admission onwards (older scheme; optional 0-credit co-curricular activities III-VI omitted)
+URL|https://nitdgp.ac.in/uploads/000bcfdc70abaab258a46bd5e5b25cc5.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; total 168 (43+26+24+24+22+22+7); entire curriculum approved by 73rd Senate 23.03.2025; optional 0-credit Co-curricular Activities omitted; first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
+B|ME|B.Tech. Mechanical Engineering
+S1|MAC01|Mathematics - I|4
+S1|CSC01|Computer Programming|3
+S1|XEC01|Engineering Mechanics|3
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
+S2|MAC02|Mathematics - II|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
+S3|MAC331|Mathematics - III|4
+S3|MEC301|Solid Mechanics|4
+S3|MEC302|Theory of Machines and Mechanisms|4
+S3|MEC303|Fluid Mechanics|4
+S3|MEC304|Engineering Thermodynamics|4
+S3|MES351|Machine Drawing & Solid Modeling|2
+S3|MES352|Fluid Mechanics Lab|2
+S3|WSS381|Workshop Practice-I|2
+S4|MEC401|Design of Machine Elements-I|4
+S4|MEC402|Casting, Forming and Welding|4
+S4|MEC403|Heat & Mass Transfer|4
+S4|MEC404|Dynamics of Machines|3
+S4|MEC405|Fluid Machines|3
+S4|MES451|Solid Mechanics Lab|2
+S4|MES452|Mechanism Lab|2
+S4|WSS481|Workshop Practice-II|2
+S5|MEC501|Machining and Machine Tools|4
+S5|MEC502|IC Engine & Gas Turbine|3
+S5|MEC503|Design of Machine Elements-II|4
+S5|MEC504|Computer Aided Manufacturing &Robotics|4
+S5|MEE510-MEE519|Depth Elective -- 1|3|E
+S5|MES551|Hydraulic Machines Laboratory|2
+S5|MES552|Heat Transfer Laboratory|2
+S5|MES553|Robotics, AI & Mechatronics Lab.|2
+S6|MEC601|Power Generation Technologies|3
+S6|HSC631|Economics and Management Accountancy|3
+S6|CSCXXX|AI & ML|4
+S6|MEE610-MEE619|Depth Elective -- 2|3|E
+S6|MEE620-MEE629|Depth Elective -- 3|3|E
+S6|MES651|Power Generation Laboratory|2
+S6|MES652|Machine Design Sessional|2
+S6|MES653|Manufacturing Laboratory|2
+S7|MSC731|Principle of Management|3
+S7|MEC701|Industrial Engineering & Engineering Measurement|4
+S7|MEE710-MEE719|Depth Elective -- 4|3|E
+S7|MEE720-MEE729|Depth Elective -- 5|3|E
+S7|YYO74*|Open Elective – 1|3|E
+S7|MES751|Machine Dynamics Laboratory|2
+S7|MES752|Engineering Measurement Laboratory|2
+S7|MES753|Summer Internship and Seminar|1|P
+S7|MES754|Project - I|1|P
+S8|MES851|Project – II / Industry Internship|6|P
+S8|MES852|Comprehensive Viva-Voce|1|P
+URL|https://nitdgp.ac.in/uploads/ace8b41cf310afb96776f42d2129d0aa.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; total 165 (43+24+25+24+22+20+7); optional 0-credit Co-curricular Activities III-VI omitted; first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
 B|CE|B.Tech. Civil Engineering
 S1|MAC01|Mathematics - I|4
-S1|PHC01|Engineering Physics|3
-S1|CYC01|Engineering Chemistry|3
+S1|CSC01|Computer Programming|3
 S1|XEC01|Engineering Mechanics|3
-S1|ESC01|Environmental Science|2
-S1|XES51|Engineering Graphics|2.5|L
-S1|HSS51|Professional Communication Laboratory|2
-S1|PHS51|Physics Laboratory|1
-S1|CYS51|Chemistry Laboratory|1
-S1|WSS51|Workshop Practice|1.5|L
-S1|XXS51|Co-curricular Activities - I|1
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
 S2|MAC02|Mathematics - II|4
-S2|CSC01|Introduction to Computing|3
-S2|ECC01|Basic Electronics|3
-S2|EEC01|Electrical Technology|3
-S2|BTC01|Life Science|2
-S2|XXC01|The Constitution of India and Civic Norms|1
-S2|XES52|Graphical Analysis Using CAD|1|L
-S2|CSS51|Computing Laboratory|1
-S2|ECS51|Basic Electronics Laboratory|1
-S2|EES51|Electrical Technology Laboratory|1
-S2|XXS52|Co-curricular Activities - II|1
-S3|MAC331|Mathematics - III|4
-S3|CEC301|Solid Mechanics|4
-S3|CEC302|Fluid Mechanics|3
-S3|CEC303|Building Construction and Concrete Technology|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
+S3|MAC331|Mathematics – III|4
 S3|ESC331|Geology for Civil Engineering|3
-S3|ESS381|Geology Laboratory for Civil Engineering|1.5
-S3|CES351|Fluid Mechanics and Strength of Material Laboratory|1.5
-S4|CEC401|Structural Analysis - I|4
+S3|CEC301|Solid Mechanics|4
+S3|CEC302|Construction, Material and Concrete Technology|4
+S3|CEC303|Fluid Mechanics|3
+S3|CES351|Mechanics Laboratory|2
+S3|CES352|Civil Engineering Drawing|2
+S3|CES353|Estimation and Costing Sessional|2
+S4|CEC401|Structural Analysis – I|4
 S4|CEC402|Design of Concrete Structures|4
-S4|CEC403|Surveying|3
-S4|CSC432|Data Structure|3
-S4|-|Open Elective - I|3
-S4|CES451|Structural Analysis Sessional - I|1.5|L
-S4|CES452|Design of Concrete Structures Sessional|1.5|L
-S4|CSS482|Data Structure Sessional|1.5|L
-S5|CEC501|Structural Analysis - II|4
+S4|CEC403|Water Resources Engineering|4
+S4|CEC404|Environmental Engineering|4
+S4|CEC405|Surveying|3
+S4|CES451|Structural Mechanics Laboratory|2
+S4|CES452|Design of Concrete Structures Sessional|2
+S4|CES553|Surveying Laboratory|2
+S5|CEC501|Structural Analysis – II|4
 S5|CEC502|Design of Steel Structures|4
-S5|CEC503|Soil Mechanics|3
-S5|CEC504|Transportation Engineering|4
-S5|-|Open Elective - 2|3
-S5|CES551|Structural Analysis Sessional - II|1.5|L
-S5|CES552|Design of Steel Structures Sessional|1.5|L
-S5|CES553|Transportation Engineering and Soil Mechanics Laboratory|1.5
-S5|CES554|Surveying Laboratory and Estimation Sessional|2.5
-S6|HSC631|Economics and Management Accountancy|3
-S6|CEC601|Water Resource Engineering|4
-S6|CEC602|Foundation Engineering|3
-S6|CEC603|Environmental Engineering|4
-S6|-|Depth Elective - 1|3
-S6|-|Depth Elective - 2|3
-S6|CES651|Environmental Engineering Laboratory and Computational Laboratory - I|1.5
-S6|CES652|Concrete Technology Laboratory|1.5
+S5|CEC503|Transportation Engineering|4
+S5|CEC504|Soil Mechanics|3
+S5|CEE510 to 519|Depth Elective – 1|3|E
+S5|CES551|Structural Analysis Sessional|2
+S5|CES552|Design of Steel Structures Sessional|2
+S5|CES553|Environmental and Water Resource Engineering Laboratory|2
+S6|HSC631|Economics and Accountancy|3
+S6|CEC601|Foundation Engineering|3
+S6|CSC631|AI & ML|4
+S6|CEE610 to 619|Depth Elective – 2|3|E
+S6|CEE620 to 629|Depth Elective – 3|3|E
+S6|CES651|Structural Engineering Laboratory|2
+S6|CES652|Civil Engineering Computation & Software Laboratory|2
+S6|CES653|Soil Mechanics and Foundation Engineering Laboratory|2
 S7|MSC731|Principles of Management|3
-S7|-|Depth Elective - 3|3
+S7|CEC701|Disaster Mitigation and Management|4
+S7|CEE710 to 719|Depth Elective – 4|3|E
+S7|CEE720 to 729|Depth Elective – 5|3|E
+S7|CEO***|Open Elective|3|E
+S7|CES751|Project - I|1|P
+S7|CES752|Summer Internship|1|P
+S7|CES753|Transportation Engineering Laboratory|2
+S8|CES851|Project – II|6|P
+S8|CES852|Comprehensive Viva|1|P
+URL|https://nitdgp.ac.in/uploads/92df806d30bd105f9af384bb6b771fa5.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; total 165 (43+22+23+22+23+22+10); S8 code CHS852 printed twice in source; first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
+B|CHE|B.Tech. Chemical Engineering
+S1|MAC01|Mathematics - I|4
+S1|CSC01|Computer Programming|3
+S1|XEC01|Engineering Mechanics|3
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
+S2|MAC02|Mathematics - II|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
+S3|CHC301|Process Calculations|4
+S3|CHC302|Chemical Engineering Thermodynamics|4
+S3|CHC303|Fluid Mechanics|4
+S3|CHC304|Numerical Methods in Chemical Engineering|3
+S3|CYC331|Industrial Chemistry|3
+S3|CYS381|Instrumental Analysis Laboratory|2
+S3|CHS351|Fuel Laboratory|2
+S4|CHC401|Heat Transfer|4
+S4|CHC402|Mechanical Operations|4
+S4|CHC403|Mass Transfer- I|4
+S4|CHC404|Chemical Reaction Engineering|4
+S4|CHE4**|Depth Elective-1|3|E
+S4|CHS451|Reaction Engineering Laboratory|2
+S4|CHS452|Fluid Mechanics Laboratory|2
+S5|CHC501|Instrumentation and Process Control|4
+S5|CHC502|Mass Transfer- II|4
+S5|CHC503|Chemical Process Technology|4
+S5|CHC504|Industrial Safety and Risk Management|3
+S5|CHE5**|Depth Elective-2|3|E
+S5|CHS551|Heat Transfer Laboratory|2
+S5|CHS552|Mechanical Operations Laboratory|2
+S6|HSC631|Economics and Accountancy|3
+S6|CHC601|Chemical Plant Design and Economics|3
+S6|CHC602|Petroleum Refining and Petrochemicals|4
+S6|CSC631|AI & ML|4
+S6|CHE6**|Depth Elective - 3|3|E
+S6|CHS651|Process Control Laboratory|2
+S6|CHS652|Mass Transfer Laboratory|2
+S6|CHS653|Chemical Process Equipment Design|2
+S7|MSC731|Principles of Management|3
+S7|CHC702|Transport Phenomena|4
+S7|CHE71*|Depth Elective - 4|3|E
+S7|CHE72*|Depth Elective -5|3|E
+S7|YYO74*|Open Elective-1|3|E
+S7|CHS751|Process Modelling and Simulation Laboratory|2
+S7|CHS752|Industrial Training / Internship and Seminar (6 weeks)|2|P
+S7|CHS753|Interdisciplinary Research-based Mini-Project|2|P
+S8|CHS851|Capstone Project/Internship project thesis|6|P
+S8|CHS852|Technical Communication on Project/Internship|2|P
+S8|CHS852|Comprehensive Viva Voce|2|P
+URL|https://nitdgp.ac.in/uploads/c790cba9308d5a14e9b9faecc399dd9c.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; semester totals 43+26+25+24+21+21+7 = 167; first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
+B|MME|B.Tech. Metallurgical and Materials Engineering
+S1|MAC01|Mathematics - I|4
+S1|CSC01|Computer Programming|3
+S1|XEC01|Engineering Mechanics|3
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
+S2|MAC02|Mathematics - II|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
+S3|MAC331|Mathematics- III|4
+S3|MMC301|Introduction to Metallurgy and Materials|4
+S3|MMC302|Metallurgical Thermodynamics and Kinetics|4
+S3|MMC303|Non - Ferrous Process Metallurgy|4
+S3|MMC304|Computational Materials Science|4
+S3|MMS351|Metallurgical Thermodynamics and Kinetics Laboratory|2
+S3|MMS352|Mineral Beneficiation Laboratory|2
+S3|MMS353|Computational Materials Science Laboratory|2
+S4|MMC401|Transport Phenomena in Metallurgical Processes|4
+S4|MMC402|Phase Transformation and Phase Equilibria|4
+S4|MMC403|Materials Characterization|4
+S4|MMC404|Physics of Materials|3
+S4|MMC405|Manufacturing Processes|4
+S4|MMS451|Transport Phenomena Laboratory|2
+S4|MMS452|Phase Transformation and Phase Equilibria Laboratory|2
+S4|MMS453|Materials Characterization Laboratory|2
+S5|MMC501|Modelling and Simulation of Metallurgical Processes|4
+S5|MMC502|Engineering Materials and Heat Treatment|4
+S5|MMC503|Mechanical Behaviour of Materials|4
+S5|MMC504|Iron Making|3
+S5|MME510--|Depth Elective - 1|3|E
+S5|MMS551|Manufacturing Processes Laboratory - I|2
+S5|MMS552|Heat Treatment of Materials Laboratory|2
+S5|MMS553|Mechanical Behaviour of Materials Laboratory|2
+S6|HSC631|Economics and Management Accountancy|3
+S6|MMC601|Mechanical Working of Materials|4
+S6|CSC631|Artificial Intelligence (AI) and Machine Learning (ML)|4
+S6|MME610--|Depth Elective - 2|3|E
+S6|MME610--|Depth Elective - 3|3|E
+S6|MMS651|Mechanical Working of Materials Laboratory|2
+S6|MMS652|Manufacturing Processes Laboratory - II|2
+S7|MSC731|Principles of Management|3
+S7|MMC701|Steel Making|3
+S7|MME710--|Depth Elective - 4|3|E
+S7|MME710--|Depth Elective - 5|3|E
+S7|YYO74*|Open Elective - 1|3|E
+S7|MMS751|Ferrous Process Metallurgy Laboratory|2
+S7|MMS752|Materials Testing Laboratory|2
+S7|MMS753|Summer Internship|1|P
+S7|MMS754|Project – I|1|P
+S8|MMS851|Project – II|6|P
+S8|MMS852|Comprehensive Viva|1|P
+URL|https://nitdgp.ac.in/uploads/4fd40912a4320522131d4c3032fca6a4.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; total 163 (43+24+24+24+21+20+7); first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
+B|BT|B.Tech. Biotechnology
+S1|MAC01|Mathematics - I|4
+S1|CSC01|Computer Programming|3
+S1|XEC01|Engineering Mechanics|3
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
+S2|MAC02|Mathematics - II|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
+S3|MAC331|Mathematics III|4
+S3|BTC301|Biochemistry & Enzyme Technology|4
+S3|BTC302|Process Calculations and Thermodynamics|3
+S3|BTC303|Microbiology & Bioprocess Technology|4
+S3|CSC331|Database Management Systems|3
+S3|BTS351|Microbiology Laboratory|2
+S3|BTS352|Biochemistry Laboratory|2
+S3|CSS381|Database Management Systems Laboratory|2
+S4|BTC401|Molecular Biology & Genetic Engineering|3
+S4|BTC402|Cell Biology & Genetics|4
+S4|BTC403|Plant & Animal Biotechnology|4
+S4|BTC404|Immunology|3
+S4|CHC431|Unit Operations of Chemical Engineering I|4
+S4|CHS481|Unit Operations of Chemical Engineering Laboratory I|2
+S4|BTS451|Molecular Biology & Genetic Engineering Laboratory|2
+S4|BTS452|Cell Biology and Genetics Laboratory|2
+S5|BTC501|Bioreactor Design & Analysis|4
+S5|BTC502|Bioseparation Engineering|4
+S5|BTC503|Bioinformatics|3
+S5|CHC531|Unit Operations of Chemical Engineering II|4
+S5|-|Depth Elective - 1|3
+S5|BTS551|Immunology Laboratory|2
+S5|BTS552|Bioinformatics Laboratory|2
+S5|CHS581|Unit Operations of Chemical Engineering Laboratory II|2
+S6|CHC631|Process Control & Instrumentation|4
+S6|HSC631|Economics and Management Accountancy|3
+S6|CSC631|Artificial Intelligence & Machine Learning|4
+S6|-|Depth Elective - 2|3
+S6|-|Depth Elective - 3|3
+S6|BTS651|Plant and Animal Biotechnology Laboratory|2
+S6|BTS652|Bioseparation Engineering Laboratory|2
+S7|MSC731|Principles of Management|3
+S7|BTC701|Data Analytics in Biotechnology|4
 S7|-|Depth Elective - 4|3
 S7|-|Depth Elective - 5|3
-S7|-|Open Elective - 3|3
-S7|CES751|Project - I|2|P
-S7|CES752|Structural Engineering Laboratory and Computational Laboratory - II|1.5
-S7|CES753|Vocational Training / Summer Internship and Seminar|1|P
-S8|-|Depth Elective - 6|3
-S8|-|Open Elective - 4|3
-S8|-|Open Elective - 5|3
-S8|CES851|Project - II|5|P
-S8|CES852|Project Seminar|1|P
-S8|CES853|Viva Voce|1|P
+S7|-|Open Elective - 1|3
+S7|BTS751|Bioprocess Engineering Laboratory|2
+S7|BTS752|Summer Internship|1|P
+S7|BTS753|Project - I|1|P
+S8|BTS851|Project - II|6|P
+S8|BTS852|Comprehensive Viva|1|P
+URL|https://nitdgp.ac.in/uploads/aa95591f099d00f45fdcbdf72bec9404.pdf
+BATCH|Curriculum & Syllabus, 2023 onward admission batch; programme started 2024; semester tables sum 43+26+24+23+23+20+7 = 166, but the printed credit-unit table (43/26/22/23/23/22/7) does not match S4 and S7; first year (43 cr) is common: Group 1 order used (S1 23 cr with Chemistry/BEEE, S2 20 cr with Physics/Graphics); Group 2 students take them in swapped order; footnote: from AY 2025-26 XEC02 becomes L-T-P 3-1-0, 4 credits (table value 3 kept)
+B|MNC|B.Tech. Mathematics and Computing
+S1|MAC01|Mathematics - I|4
+S1|CSC01|Computer Programming|3
+S1|XEC01|Engineering Mechanics|3
+S1|XEC02|Basic Electrical and Electronics Engineering|3
+S1|ESC01|Ecology and Environment|2
+S1|CYC01|Engineering Chemistry|3
+S1|CSS51|Computer Programming Laboratory|2
+S1|XES52|Basic Electrical and Electronics Engineering Laboratory|2
+S1|CYS51|Engineering Chemistry Laboratory|1
+S2|MAC02|Mathematics - II|4
+S2|CSC02|Data Structure and Algorithms|3
+S2|PHC01|Engineering Physics|3
+S2|HSC01|Professional Communication|3
+S2|CSS52|Data Structure and Algorithms Laboratory|2
+S2|XES51|Engineering Graphics|3
+S2|PHS51|Engineering Physics Laboratory|1
+S2|XXS51|Extra Academic Activities|1
+S3|MAC331|Mathematics – III|4
+S3|MAC332|Probability and Statistics|4
+S3|CSC301|Discrete Mathematics|4
+S3|CSC304|Object Oriented Programming|4
+S3|CSC305|Digital Computer Design|4
+S3|CSS353|Object Oriented Programming Laboratory|2
+S3|CSS354|Digital Computer Design Laboratory|2
+S3|MAS351|Statistical Methods Laboratory|2
+S4|MAC431|Optimization Techniques|4
+S4|CSC402|Theory of Computation|4
+S4|CSC403|Operating Systems|4
+S4|CSC404|Database Management Systems|4
+S4|CSC405|Design and Analysis of Algorithms|4
+S4|CSS452|Operating Systems Laboratory|2
+S4|CSS453|Database Managements System Laboratory|2
+S5|MSC531|Mathematical Finance|4
+S5|MAC531|Stochastic Process|4
+S5|MAC532|Real Analysis|4
+S5|CSC502|Data Communication and Computer Networks|4
+S5|CSE5XX/MAE5XX|Depth Elective - 1|3|E
+S5|MAS551|Stochastic Process Laboratory|2
+S5|MSS551|Finance Technology Laboratory|2
+S6|HSC631|Economics and Management Accountancy|3
+S6|CSC601|Software Engineering|4
+S6|CSC602|Artificial Intelligence and Machine Learning|4
+S6|CSE6XX/MAE6XX|Depth Elective – II|3|E
+S6|CSE6XX/MAE6XX|Depth Elective – III|3|E
+S6|MAS651|Numerical Analysis Laboratory|2
+S6|CSS653|Artificial Intelligence and Machine Learning Laboratory|2
+S6|CSS654|Design and Analysis of Algorithm Laboratory|2
+S7|MSC731|Principles of Management|3
+S7|MAC731|Functional Analysis|4
+S7|CSE7XX/MAE7XX|Depth Elective – IV|3|E
+S7|CSE7XX/MAE7XX|Depth Elective - V|3|E
+S7|YYO74*|Open Elective - I|3|E
+S7|CSS755|System Design Laboratory|2
+S7|CSS753|Summer Internship|1|P
+S7|CSS754|Project-I|1|P
+S8|CSS851|Project – II|6|P
+S8|CSS852|Comprehensive Viva|1|P

@@ -1,0 +1,249 @@
+COLLEGE|Shiv Nadar University
+URL|https://snu.edu.in/site/assets/files/21692/curriculum__computer_science_and_engineering.pdf
+BATCH|SNU School of Engineering "Curriculum 2025 onwards" (proposed curriculum, 2025 batch onwards; common first year). CCC = Core Common Curriculum, UWE = University Wide Elective. Credits copied from the semester tables; the same document's core-course list prints Discrete Mathematics 5, Computer Organization 4 and Advanced Computer Architecture 4 (semester table: 4, 5, 3). Document total 160.
+B|CSE|B.Tech Computer Science and Engineering
+S1|SOE4801|Introduction to Engineering: Ideas to Impact|2|P
+S1|CSD1001|Problem Solving Using Programming|4|T
+S1|PHY1001|Fields, Waves & Quanta|5|T
+S1|MAT1007|Multivariate Calculus|4|T
+S1|ECE1001|The Electron's Path: Fundamentals of EEE|3|T
+S1|SNS1001|Nature's Code: Chemistry & Biology|2|T
+S2|-|Connected Intelligence: Sensors and IoT|3|T
+S2|-|The Matter of Materials|2|T
+S2|-|Design to Reality: CAD and 3D Printing|2|L
+S2|-|Linear Systems and Transforms|4|T
+S2|-|Forces in Action|3|T
+S2|-|Environment & Sustainability (CCC)|4|T
+S3|CSD2001|Data Structures and Algorithms|4|T
+S3|CSD2002|Discrete Mathematics|4|T
+S3|CSD2003|Computer Organization|5|T
+S3|CSD2004|Object Oriented Programming|4|T
+S3|-|CCC/UWE|6|E
+S4|CSD3001|Operating Systems|4|T
+S4|CSD2006|Introduction to Probability and Statistics|4|T
+S4|CSD2007|Applied Linear Algebra|4|T
+S4|CSD4801|Introduction to Database Systems|4|T
+S4|-|CCC/UWE|3|E
+S4|-|Elective 1|3|E
+S5|CSD4001|Computer Networks|4|T
+S5|CSD4002|Artificial Intelligence and Machine Learning|4|T
+S5|-|Major Elective 2|3|E
+S5|-|Major Elective 3|3|E
+S5|-|CCC/UWE|9|E
+S6|CSD3002|Formal Languages and Automata Theory|4|T
+S6|CSD4004|Advanced Algorithms|4|T
+S6|CSD4007|Advanced Computer Architecture|3|T
+S6|-|Major Elective 4|3|E
+S6|CSD4902 / CSD4901|Software Project / Software Engineering (any one)|3|P
+S6|-|CCC/UWE|6|E
+S7|-|Major Elective 5|3|E
+S7|-|Major Elective 6|3|E
+S7|-|Major Elective 7|3|E
+S7|-|CCC/UWE|6|E
+S7|CSD4903|Project-1|6|P
+S8|CSD4904|Project-2/Internship|3|P
+S8|-|CCC/UWE|6|E
+URL|https://snu.edu.in/site/assets/files/21692/curriculum__electrical_engineering.pdf
+BATCH|SNU "Curriculum 2025 onwards" - B.Tech Electrical and Computer Engineering (Dept. of Electrical Engineering), 2025 batch onwards. Document total 163.
+B|ECE|B.Tech Electrical and Computer Engineering
+S1|CSD1001|Problem Solving Using Programming|4|T
+S1|MAT1003|Multivariate Calculus|4|T
+S1|PHY1001|Fields, Waves & Quanta|5|T
+S1|ECE1001|The Electron's Path: Fundamentals of EEE|3|T
+S1|SOE4801|Introduction to Engineering: Ideas to Impact|2|P
+S1|SNS1001|Nature's Code: Chemistry & Biology|2|T
+S2|MAT1004|Linear Systems and Transforms|4|T
+S2|MED1001|The Matter of Materials|2|T
+S2|CED1001|Forces in Action|3|T
+S2|SOE4802|Design to Reality: CAD & 3D Printing|2|L
+S2|ECE1002|Connected Intelligence: Sensors and IoT|3|T
+S2|-|Environmental & Sustainability (CCC)|4|T
+S3|MAT2004|Mathematics -3 -Probability & Statistics|3|T
+S3|CSD2001|Data Structures|4|T
+S3|ECE2001|Electric Machines & Power Systems|4|T
+S3|ECE2002|Digital Electronics|4|T
+S3|ECE2003|Signal Representation and Processing|4|T
+S3|-|CCC-2|3|E
+S4|ECE2004|Analog Circuits|4|T
+S4|ECE2005|Electromagnetic Engineering|4|T
+S4|ECE2006|Power Electronics and Machine Drives|4|T
+S4|ECE2007|Principles of Communication Engineering|4|T
+S4|ECE2008|Semiconductor Devices|4|T
+S4|ECE2009|Computer Organization and Design|3|T
+S5|ECE3001|Control Systems|4|T
+S5|ECE3002|Computer Communication Networks|4|T
+S5|ECE4801|Embedded Systems Hardware|4|T
+S5|-|Major Elective – 1|3|E
+S5|-|CCC-3|3|E
+S5|-|UWE-1|3|E
+S5|-|UWE-2|3|E
+S6|ECE3003|Artificial Intelligence and Machine Learning|3|T
+S6|-|Major Elective – 2|3|E
+S6|-|Major Elective – 3|3|E
+S6|-|Major Elective – 4|3|E
+S6|-|CCC-4|3|E
+S6|-|UWE-3|4|E
+S6|-|UWE-4|4|E
+S7|-|Major Elective – 5|4|E
+S7|-|Major Elective – 6|4|E
+S7|-|CCC-5|3|E
+S7|-|UWE-5|3|E
+S7|-|CCC/UWE|4|E
+S7|ECE4901|Major Project-1|6|P
+S8|-|CCC/UWE|3|E
+S8|ECE4902|Internship/ Major Project-2 (S/U graded)|6|P
+URL|https://snu.edu.in/site/assets/files/21692/curriculum__chemical_engineering.pdf
+BATCH|SNU "Curriculum 2025 onwards" - B.Tech Chemical Engineering (2025 batch onwards). Several course codes printed as TBA / blank in the document.
+B|CHE|B.Tech Chemical Engineering
+S1|PHY1001|Fields, Waves & Quanta|5|T
+S1|MAT1001|Multivariate Calculus|4|T
+S1|CSD1001|Problem solving using Programming|4|T
+S1|ECE1001|The Electron’s Path: Fundamentals of EEE|3|T
+S1|SOE1001|Introduction to Engineering: Ideas to Impact|2|P
+S1|ECB1001|Nature’s Code: Chemistry & Biology|2|T
+S2|-|Linear Systems and Transforms|4|T
+S2|-|Forces in Action|3|T
+S2|-|The Matter of Materials|2|T
+S2|-|Connected Intelligence: Sensors and IoT|3|T
+S2|-|Design to Reality: CAD & 3D Printing|2|L
+S2|CCC704|Envt. & Sustainability (guided CCC)|4|T
+S3|CHD2001|Material & Energy Balance|4|T
+S3|CHD2002|Chemical Eng. Thermodynamics|4|T
+S3|CHD2003|Fluid Mechanics|3|T
+S3|CHD2004|Mechanical Operations|2|T
+S3|-|Data Structures & Algorithms|4|T
+S3|-|UWE/CCC|4|E
+S4|CHD20xx|Introduction to Chem. Engg. Software|2|L
+S4|CHD2005|Heat Transfer|3|T
+S4|CHD2006|Numerical Methods|3|T
+S4|-|Elective from Pool 1/2|3|E
+S4|-|Elective from Pool 3|3|E
+S4|CHD4001|Fluid Mechanics Laboratory|1|L
+S4|CHD4002|Mechanical Operations Laboratory|1|L
+S4|-|Applied Linear Algebra (guided UWE)|4|T
+S4|-|UWE/CCC|4|E
+S5|CHD3001|Chemical Reaction Engineering|4|T
+S5|CHD3002|Mass Transfer|4|T
+S5|-|Artificial Intelligence & Machine Learning|4|T
+S5|CHD3003|Process Dynamics & Control|3|T
+S5|-|Elective from Pool 1/2/3|3|E
+S5|CHD4003|Heat Transfer Laboratory|1|L
+S5|-|UWE/CCC|4|E
+S6|CHD3004|Transport Phenomena|3|T
+S6|-|Major Elective - Elective from Pool 1/2|3|E
+S6|-|Major Elective - Elective from Pool 3|3|E
+S6|CHD3005|Chemical Technology|3|T
+S6|CHD4004|Mass Transfer Laboratory|1|L
+S6|CHD4005|Process Dynamics & Control Laboratory|1|L
+S6|CHD4801|Experiential Learning - I (Career dev.)|2|P
+S6|-|Natural Gas Engineering (guided UWE)|3|T
+S6|-|UWE/CCC|5|E
+S7|CHD4006|Chemical Reaction Eng. Laboratory|1|L
+S7|-|Elective from Pool 1/2|3|E
+S7|-|Elective from Pool 3|3|E
+S7|CHD4802|Experiential Learning - II (Career dev.)|2|P
+S7|CHD4901|Minor Project|6|P
+S7|-|UWE/CCC|6|E
+S8|CHD4902|Major Project|6|P
+S8|-|CCC/UWE|6|E
+URL|https://snu.edu.in/site/assets/files/21692/curriculum__civil_engineering.pdf
+BATCH|SNU "Curriculum 2025 onwards" - B.Tech Civil Engineering (2025 batch onwards). First-year course codes printed as "Not Assigned".
+B|CE|B.Tech Civil Engineering
+S1|-|Fields, Waves & Quanta|5|T
+S1|-|Multivariate Calculus|4|T
+S1|-|Problem solving using Programming|4|T
+S1|-|The Electron’s Path: Fundamentals of EEE|3|T
+S1|-|Nature’s Code: Chemistry & Biology|2|T
+S1|-|Introduction to Engineering: Ideas to Impact|2|P
+S2|-|Environmental & Sustainability (CCC)|4|T
+S2|-|Linear Systems and Transforms|4|T
+S2|-|Forces in Action|3|T
+S2|-|Connected Intelligence: Sensors and IoT|3|T
+S2|-|The Matter of Materials|2|T
+S2|-|Design to Reality: CAD & 3D Printing|2|L
+S3|-|CCC/UWE|8|E
+S3|CED 214|Building Information Modelling|2|T
+S3|CED 215|Mechanics of Solids|4|T
+S3|CED 216|Mechanics of Fluid|4|T
+S3|CED 324|Programming for Data Analytics|3|T
+S3|CED 222|Elements of Surveying|3|T
+S4|-|CCC/UWE|7|E
+S4|CED 203|Engineering Hydrology|2|T
+S4|CED 207|Hydraulic Engineering|3|T
+S4|CED 219|Concrete Technology|3|T
+S4|CED 220|Structural Analysis|3|T
+S4|CED 310|Introduction to Remote Sensing and GIS|3|T
+S4|CED 325|Geotechnical Engineering|3|T
+S5|-|CCC/UWE|6|E
+S5|CED 304|Transportation Engineering|4|T
+S5|CED 305|Design of RCC Structures|3|T
+S5|CED 306|Foundation Analysis and Design|3|T
+S5|CED 326|Water Resource Engineering|2|T
+S5|-|Major Elective I|3|E
+S5|-|Major Elective II|3|E
+S6|-|CCC/UWE|7|E
+S6|CED308|Environmental Engineering|4|T
+S6|-|Major Elective III|3|E
+S6|-|Major Elective –IV|3|E
+S6|-|Integrated Design Practicum|4|P
+S6|-|Project-I|3|P
+S7|-|CCC/UWE|5|E
+S7|-|Major Elective –V|3|E
+S7|-|Major Elective –VI|3|E
+S7|-|Major Elective –VII|3|E
+S7|CED444|Project-II|6|P
+S8|-|CCC/UWE|3|E
+S8|-|Major Elective –VIII|3|E
+S8|CED 419|Project III|3|P
+URL|https://snu.edu.in/site/assets/files/21692/med_curriculum_202529_onwards_1.pdf
+BATCH|SNU Undergraduate Curriculum - B.Tech Mechanical Engineering, 2025-29 batch onwards.
+B|ME|B.Tech Mechanical Engineering
+S1|PHY1011|Fields, Waves, and Quanta|5|T
+S1|MAT1003|Multivariate Calculus|4|T
+S1|CSD1001|Problem Solving Using Programming|4|T
+S1|ECE1001|The Electron's Path: Fundamentals of EEE|3|T
+S1|SOE4801|Introduction to Engineering: Ideas to Impact|2|P
+S1|SNS1001|Nature's Code: Chemistry and Biology|2|T
+S2|CED1001|Forces in Action|3|T
+S2|MAT1004|Linear Systems and Transforms|4|T
+S2|ECE1002|Connected Intelligence: Sensors and IoT|3|T
+S2|MED1001|The Matter of Materials|2|T
+S2|SOE4802|Design to Reality: CAD and 3D Printing|2|L
+S2|CCC|Environment & Sustainability|4|T
+S3|MED2001|Materials Science & Engineering|3|T
+S3|MED2002|Manufacturing Technology I|3|T
+S3|MED2003|Mechanics of Solids|4|T
+S3|MED2004|Mechanics of Fluids|4|T
+S3|-|CCC-1|3|E
+S3|-|CCC-2|3|E
+S3|-|UWE-1|3|E
+S4|MED2005|Engineering Thermodynamics|3|T
+S4|MED2006|Principles of Industrial Engineering|3|T
+S4|MED3001|Kinematics & Dynamics of Machines|4|T
+S4|MED3002|Manufacturing Technology II|3|T
+S4|MED3003|Computer-Aided Design|3|T
+S4|MED4801|Computer-Aided Manufacturing [Experiential Learning]|2|T
+S4|-|CCC-3|3|E
+S4|-|UWE-2|3|E
+S5|MED3004|Applied Thermodynamics|3|T
+S5|MED3005|Heat and Mass Transfer|4|T
+S5|MED4001|Operations Research|3|T
+S5|MED4002/MED4802|Mechatronics & Control System [Experiential Learning: 2 credits]|4|T
+S5|MED4003|Machine Design|3|T
+S5|MED33xx|Major Elective - 1|3|E
+S5|-|UWE-3|3|E
+S6|MED4004|I. C. Engines & Automobiles|4|T
+S6|MED33xx|Major Elective - 2|3|E
+S6|MED33xx|Major Elective - 3|3|E
+S6|MED33xx|Major Elective - 4|3|E
+S6|-|CCC-4|3|E
+S6|-|UWE-4|3|E
+S6|-|UWE-5|3|E
+S7|MED4901|Project I|6|P
+S7|MED42xx|Major Elective - 5|3|E
+S7|MED42xx|Major Elective - 6|3|E
+S7|MED42xx|Major Elective - 7|3|E
+S7|-|UWE-6|3|E
+S7|-|CCC/UWE|3|E
+S8|MED4902|Project II|6|P
+S8|-|CCC/UWE|3|E

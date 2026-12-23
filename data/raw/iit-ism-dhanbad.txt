@@ -1,0 +1,757 @@
+COLLEGE|IIT (ISM) Dhanbad
+URL|https://academics.iitism.ac.in/course_wise_ug
+BATCH|NEP-based B.Tech. course structure from AY 2024-25 (official Course Structure/Catalogue UG, Program-wise Course Structure). Optional Minor/Honours rows (DC/SDC/DP Minor-Hons) are shown as printed in sems 5-8 and are counted in the semester totals.
+B|CHE|B.Tech. Chemical Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/CHE.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NCHC101|Introduction to Chemical Engineering|3|T
+S1|NCHC102|Unit Operations Lab|1|L
+S1|NFME101|Introduction to Materials Science & Engineering|3|T
+S1|NHSA103|Understanding Human Behaviour|3|T
+S1|NMES101|Manufacturing Process|3.5|T
+S1|NCSV101|Computer Programming|3|T
+S1|NCSV102|Computer Programming Lab|1|L
+S2|NCYI101|Engineering Chemistry|3|T
+S2|NCYI102|Engineering Chemistry Lab|1|L
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NCHC103|Chemical Process Calculations|3|T
+S2|NCHC104|Computational Tools for Chemical Engineers Lab|1|L
+S2|NMEE102|Basic Mechanical Engineering|3|T
+S2|NHSA101|Communication Skills|1|T
+S2|NHSA102|Communication Skills Lab|1|L
+S2|NCES101|Engineering Graphics|2.5|T
+S2|NESV101|Environmental Science|3|T
+S3|NCHC201|Fluid Mechanics|4|T
+S3|NCHC202|Heat Transfer|4|T
+S3|NCHC203|Introduction to Engineering Thermodynamics|4|T
+S3|NCHC204|Fluid and Particle Mechanics Laboratory|1|L
+S3|NCHC205|Heat Transfer Laboratory|1|L
+S3|NCHE201|Chemical Process Technology|3|T
+S3|NCHA201|Mechanical Operations|3|T
+S4|NCHC206|Chemical Engineering Thermodynamics|4|T
+S4|NCHC207|Mass Transfer - I|4|T
+S4|NCHC208|Process Dynamics and Control|4|T
+S4|NCHC209|Analytical Instrumental Laboratory|1|L
+S4|NCHC210|Process Control Laboratory|1|L
+S4|NCHE202|Transport Phenomena|3|T
+S4|NCHS201|Chemical Plant Design and Economics|3|T
+S5|NCHC301|Mass Transfer - II|4|T
+S5|NCHC302|Chemical Kinetics and Reaction Engineering|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NCHC303|Mass Transfer Laboratory|1|L
+S5|NCHC304|Chemical Kinetics and Reaction Engineering Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NCHC305|Chemical Process Equipment Design|4|T
+S6|NCHC306|Process Modeling and Simulation|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NCHC307|Chemical Process Equipment Design Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NCHC401|Project - I|8|P
+S7|NCHS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NCHC402|Project - II|8|P
+B|CE|B.Tech. Civil Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/CIV.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NPHI101|Engineering Physics|3|T
+S1|NPHI102|Engineering Physics Lab|1|L
+S1|NCEC101|Building Materials and Building Construction|3|T
+S1|NCEC102|Material Testing Laboratory|1|L
+S1|NMEE101|Mechanics for Engineers|3|T
+S1|NHSA101|Communication Skills|1|T
+S1|NHSA102|Communication Skills Lab|1|L
+S1|NCES101|Engineering Graphics|2.5|T
+S1|NESV101|Environmental Science|3|T
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NCEC103|Surveying|3|T
+S2|NCEC104|Surveying Laboratory|1|L
+S2|NESE101|Basics of Environmental Engineering|3|T
+S2|NHSA103|Understanding Human Behaviour|3|T
+S2|NMES101|Manufacturing Process|3.5|T
+S2|NCSV101|Computer Programming|3|T
+S2|NCSV102|Computer Programming Lab|1|L
+S3|NCEC201|Geotechnical Engineering|4|T
+S3|NCEC202|Transportation Engineering|4|T
+S3|NCEC203|Environmental Engineering|4|T
+S3|NCEC204|Geotechnical Engineering Laboratory|1|L
+S3|NCEC205|Transportation Engineering Laboratory|1|L
+S3|NCEE201|Mechanics of Solids|3|T
+S3|NCEA201|Computational Methods in Civil Engineering|3|T
+S4|NCEC206|Foundation Engineering|4|T
+S4|NCEC207|Water Resources Engineering -I|4|T
+S4|NCEC208|Structural Analysis -I|4|T
+S4|NCEC209|Environmental Engineering Laboratory|1|L
+S4|NCEC210|Structural Engineering Laboratory|1|L
+S4|NCEE202|Fluid Mechanics and Machines|3|T
+S4|NCES201|Introduction to Civil Engineering Systems and Design|3|T
+S5|NCEC301|Design of Concrete Structures|4|T
+S5|NCEC302|Structural Analysis -II|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NCEC303|Foundation Engineering Laboratory|1|L
+S5|NCEC304|Structural Detailing Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NCEC305|Design of Steel Structures|4|T
+S6|NCEC306|Water Resources Engineering -II|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NCEC307|Water Resources Engineering Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NCEC401|Project - I|8|P
+S7|NCES401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NCEC402|Project - II|8|P
+B|CSE|B.Tech. Computer Science and Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/CSE.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NCSC101|Introduction to Unix and software Tools|3|T
+S1|NCSC102|Introduction to Unix and software Tools Lab|1|L
+S1|NMCE101|Statistical Methods|3|T
+S1|NHSA103|Understanding Human Behaviour|3|T
+S1|NMES101|Manufacturing Process|3.5|T
+S1|NCSV101|Computer Programming|3|T
+S1|NCSV102|Computer Programming Lab|1|L
+S2|NPHI101|Engineering Physics|3|T
+S2|NPHI102|Engineering Physics Lab|1|L
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NCSC103|Data Structures|3|T
+S2|NCSC104|Data Structures Lab|1|L
+S2|NECE102|Digital Electronics|3|T
+S2|NHSA101|Communication Skills|1|T
+S2|NHSA102|Communication Skills Lab|1|L
+S2|NCES101|Engineering Graphics|2.5|T
+S2|NESV101|Environmental Science|3|T
+S3|NCSC201|Discrete Mathematics|4|T
+S3|NCSC202|Computer Organization and Architecture|4|T
+S3|NCSC203|Algorithm Design and Analysis|4|T
+S3|NCSC204|Computer Organization and Architecture Laboratory|1|L
+S3|NCSC205|Algorithm Design and Analysis Laboratory|1|L
+S3|NCSE201|Computer Programming with C++|3|T
+S3|NMSA201|Microeconomics: Theory and Practice|3|T
+S4|NCSC206|Database Management Systems|4|T
+S4|NCSC207|Theory of Computation|4|T
+S4|NCSC208|Operating Systems|4|T
+S4|NCSC209|Database Management Systems Laboratory|1|L
+S4|NCSC210|Operating Systems Laboratory|1|L
+S4|NCSE202|Object Oriented Programming using Java|3|T
+S4|NMSS201|Fundamentals of Marketing|3|T
+S5|NCSC301|Software Engineering|4|T
+S5|NCSC302|Compiler Design|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NCSC303|Software Engineering Laboratory|1|L
+S5|NCSC304|Compiler Design Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NCSC305|Computer Networks|4|T
+S6|NCSC306|Principles of Artificial Intelligence|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NCSC307|Computer Networks Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NCSC401|Project - I|8|P
+S7|NCSS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NCSC402|Project - II|8|P
+B|EE|B.Tech. Electrical Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/EE.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NPHI101|Engineering Physics|3|T
+S1|NPHI102|Engineering Physics Lab|1|L
+S1|NEEC101|Basics of Electrical Engineering - I|3|T
+S1|NEEC102|Basics of Electrical Engineering - I Lab|1|L
+S1|NECE101|Basics of Electronics Engineering|3|T
+S1|NHSA101|Communication Skills|1|T
+S1|NHSA102|Communication Skills Lab|1|L
+S1|NCES101|Engineering Graphics|2.5|T
+S1|NESV101|Environmental Science|3|T
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NEEC103|Basics of Electrical Engineering - II|3|T
+S2|NEEC104|Basics of Electrical Engineering - II Lab|1|L
+S2|NCSE102|Introduction to Algorithms|3|T
+S2|NHSA103|Understanding Human Behaviour|3|T
+S2|NMES101|Manufacturing Process|3.5|T
+S2|NCSV101|Computer Programming|3|T
+S2|NCSV102|Computer Programming Lab|1|L
+S3|NEEC201|Signals, Systems and Networks|4|T
+S3|NEEC202|Analog and Digital Electronics|4|T
+S3|NEEC203|Electromagnetic Theory and Applications|4|T
+S3|NEEC204|Networks Laboratory|1|L
+S3|NEEC205|Analog and Digital Electronics Laboratory|1|L
+S3|NEEE201|Utilization of Electrical Energy|3|T
+S3|NEEA201|Numerical Simulation in Electrical Engineering|3|T
+S4|NEEC206|Electrical Machines I|4|T
+S4|NEEC207|Control System Engineering|4|T
+S4|NEEC208|Power System Engineering|4|T
+S4|NEEC209|Control Systems Laboratory|1|L
+S4|NEEC210|Elelctrical Machines and Power Laboratory|1|L
+S4|NEEE202|Applied Electrical Engineering|3|T
+S4|NEES201|Applications of Modern Processors in Electrical Engineering|3|T
+S5|NEEC301|Electrical Machines II|4|T
+S5|NEEC302|Power Electronics|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NEEC303|Electrical Machine II Laboratory|1|L
+S5|NEEC304|Power Electronics Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NEEC305|Power System Analysis and Control|4|T
+S6|NEEC306|Electric Drives and Applications|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NEEC307|Electrical Drives Lab|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NEEC401|Project - I|8|P
+S7|NEES401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NEEC402|Project - II|8|P
+B|ECE|B.Tech. Electronics and Communication Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/ECE.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NECC101|Introduction to Electronics Engineering|3|T
+S1|NECC102|Introduction to Electronics Engineering Lab|1|L
+S1|NEEE101|Electrical Devices and Circuits|3|T
+S1|NHSA103|Understanding Human Behaviour|3|T
+S1|NMES101|Manufacturing Process|3.5|T
+S1|NCSV101|Computer Programming|3|T
+S1|NCSV102|Computer Programming Lab|1|L
+S2|NPHI101|Engineering Physics|3|T
+S2|NPHI102|Engineering Physics Lab|1|L
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NECC103|Digital Circuits and System Design|3|T
+S2|NECC104|Digital Circuits and System Design Lab|1|L
+S2|NCSE102|Introduction to Algorithms|3|T
+S2|NHSA101|Communication Skills|1|T
+S2|NHSA102|Communication Skills Lab|1|L
+S2|NCES101|Engineering Graphics|2.5|T
+S2|NESV101|Environmental Science|3|T
+S3|NECC201|Electronic Devices|4|T
+S3|NECC202|Signals and Networks|4|T
+S3|NECC203|Microprocessors and Microcontrollers|4|T
+S3|NECC204|Signals and Networks Laboratory|1|L
+S3|NECC205|Microprocessors and Microcontrollers Laboratory|1|L
+S3|NECE201|Measurement and Instrumentation|3|T
+S3|NECA201|Digital System Design using HDL|3|T
+S4|NECC206|Analog Circuits|4|T
+S4|NECC207|Electromagnetic Theory|4|T
+S4|NECC208|Principles of Communication Systems|4|T
+S4|NECC209|Electronic Devices and Circuits Laboratory|1|L
+S4|NECC210|Communication System Laboratory|1|L
+S4|NCSE202|Object Oriented Programming using Java|3|T
+S4|NECS201|Circuit Simulation with SPICE|3|T
+S5|NECC301|Digital Communication|4|T
+S5|NECC302|Microwave Engineering|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NECC303|Digital Communication Laboratory|1|L
+S5|NECC304|Microwave Engineering Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NECC305|Digital Signal Processing|4|T
+S6|NECC306|Control Systems|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NECC307|Digital Signal Processing Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NECC401|Project - I|8|P
+S7|NECS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NECC402|Project - II|8|P
+B|ESE|B.Tech. Environmental Science and Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/ESE.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NCYI101|Engineering Chemistry|3|T
+S1|NCYI102|Engineering Chemistry Lab|1|L
+S1|NESC101|Drinking Water Supply and Treatment|3|T
+S1|NESC102|Water Pollution Practical|1|L
+S1|NCHE101|Unit operations and Unit Processes|3|T
+S1|NHSA101|Communication Skills|1|T
+S1|NHSA102|Communication Skills Lab|1|L
+S1|NCES101|Engineering Graphics|2.5|T
+S1|NESV101|Environmental Science|3|T
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NESC103|Air Pollution|3|T
+S2|NESC104|Air and Noise Pollution Practical|1|L
+S2|NMNE102|Introduction to Mining, Energy and Climate Change|3|T
+S2|NHSA103|Understanding Human Behaviour|3|T
+S2|NMES101|Manufacturing Process|3.5|T
+S2|NCSV101|Computer Programming|3|T
+S2|NCSV102|Computer Programming Lab|1|L
+S3|NESC201|Air Pollution Control|4|T
+S3|NESC202|Environmental Geotechnology|4|T
+S3|NESC203|Introduction to Ecology and Environmental Microbiology|4|T
+S3|NESC204|Environmental Geotechnology Practical|1|L
+S3|NESC205|Soil and Environmental Microbiology Practical|1|L
+S3|NESE201|Noise Pollution and Control|3|T
+S3|NESA201|Environmental Policy and Legislation|3|T
+S4|NESC206|Environmental Aspects of Industries|4|T
+S4|NESC207|Geology and Land Use Planning|4|T
+S4|NESC208|Wastewater Treatment|4|T
+S4|NESC209|Geology Practical|1|L
+S4|NESC210|Wastewater Engineering Practical|1|L
+S4|NCEE202|Fluid Mechanics and Machines|3|T
+S4|NESS201|Applied Statistics for Environmental Engineering|3|T
+S5|NESC301|Water Resource Engineering|4|T
+S5|NESC302|Geoinformatics|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NESC303|Water Resource Engineering Practical|1|L
+S5|NESC304|Geoinformatics Practical|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NESC305|Solid Waste Management|4|T
+S6|NESC306|Environmental Impact Assessment|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NESC307|Solid Waste Management Practical|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NESC401|Project - I|8|P
+S7|NESS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NESC402|Project - II|8|P
+B|FMME|B.Tech. Fuel, Minerals and Metallurgical Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/FMME.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NFMC101|Introduction to Metallurgical Engineering|3|T
+S1|NFMC102|Introduction to Metallurgical Engineering Lab|1|L
+S1|NMNE101|Mine to Mill Operations|3|T
+S1|NHSA103|Understanding Human Behaviour|3|T
+S1|NMES101|Manufacturing Process|3.5|T
+S1|NCSV101|Computer Programming|3|T
+S1|NCSV102|Computer Programming Lab|1|L
+S2|NCYI101|Engineering Chemistry|3|T
+S2|NCYI102|Engineering Chemistry Lab|1|L
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NFMC103|Introduction to Mineral Engineering|3|T
+S2|NFMC104|Introduction to Mineral Engineering Lab|1|L
+S2|NMEE102|Basic Mechanical Engineering|3|T
+S2|NHSA101|Communication Skills|1|T
+S2|NHSA102|Communication Skills Lab|1|L
+S2|NCES101|Engineering Graphics|2.5|T
+S2|NESV101|Environmental Science|3|T
+S3|NFMC201|Thermodynamics and Kinetics|4|T
+S3|NFMC202|Extractive Metallurgy|4|T
+S3|NFMC203|Physical Separation Processes - I|4|T
+S3|NFMC204|Comminution and Classification Laboratory|1|L
+S3|NFMC205|Extractive Metallurgy Laboratory|1|L
+S3|NGLE201|Geology for Engineering and Sciences|3|T
+S3|NFMA201|Communition and Classification|3|T
+S4|NFMC206|Physical Separation Processes - II|4|T
+S4|NFMC207|Phase Transformation and Heat Treatment|4|T
+S4|NFMC208|Iron Making|4|T
+S4|NFMC209|Introduction to Fuel Technology Laboratory|1|L
+S4|NFMC210|Phase Transformation and Heat Treatment Laboratory|1|L
+S4|NCEE202|Fluid Mechanics and Machines|3|T
+S4|NFMS201|Introduction to Fuel Technology|3|T
+S5|NFMC301|Coal and Mineral Process Equipment Selection|4|T
+S5|NFMC302|Steel Making|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NFMC303|Fine Particle Processing Laboratory|1|L
+S5|NFMC304|Physical Separation Processes Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NFMC305|Processing Plant Design and Practices|4|T
+S6|NFMC306|Mechanical Metallurgy|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NFMC307|Mechanical Metallurgy Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NFMC401|Project - I|8|P
+S7|NFMS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NFMC402|Project - II|8|P
+B|MNC|B.Tech. Mathematics and Computing|https://people1.iitism.ac.in/~download/Course%20Structure/UG/MC.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NMCC101|Computer Organization and Architecture|3|T
+S1|NMCC102|Computer Organization and Architecture Lab|1|L
+S1|NECE101|Basics of Electronics Engineering|3|T
+S1|NHSA103|Understanding Human Behaviour|3|T
+S1|NMES101|Manufacturing Process|3.5|T
+S1|NCSV101|Computer Programming|3|T
+S1|NCSV102|Computer Programming Lab|1|L
+S2|NPHI101|Engineering Physics|3|T
+S2|NPHI102|Engineering Physics Lab|1|L
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NMCC103|Data Structures|3|T
+S2|NMCC104|Data Structures Lab|1|L
+S2|NECE102|Digital Electronics|3|T
+S2|NHSA101|Communication Skills|1|T
+S2|NHSA102|Communication Skills Lab|1|L
+S2|NCES101|Engineering Graphics|2.5|T
+S2|NESV101|Environmental Science|3|T
+S3|NMCC201 / NMCC211|Computer Organization and Architecture (2025-26 batch onwards) / Algebra (2024-25 batch)|4|T
+S3|NMCC202|Design and Analysis of Algorithms|4|T
+S3|NMCC203|Differential Equations|4|T
+S3|NMCC204 / NMCC212|Computer Organization and Architecture Laboratory (2025-26 batch onwards) / Computing Laboratory (2024-25 batch)|1|L
+S3|NMCC205|Design and Analysis of Algorithms Laboratory|1|L
+S3|NMCE201|Basics on Probability and Statistics|3|T
+S3|NMCA201|Discrete Mathematics|3|T
+S4|NMCC206|Database Management Systems|4|T
+S4|NMCC207|Real Analysis|4|T
+S4|NMCC208|Operating Systems|4|T
+S4|NMCC209|Database Management Systems Laboratory|1|L
+S4|NMCC210|Operating Systems Laboratory|1|L
+S4|NMCE202|Operations Research|3|T
+S4|NMCS201|Introduction to Cryptography|3|T
+S5|NMCC301|GPU Computing|4|T
+S5|NMCC302|Numerical Methods|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NMCC303|GPU Computing Laboratory|1|L
+S5|NMCC304|Numerical Methods Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NMCC305|Mathematical Foundation for Machine Learning|4|T
+S6|NMCC306|Theory of Computation|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NMCC307|Mathematical Foundation for Machine Learning Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NMCC401|Project - I|8|P
+S7|NMCS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NMCC402|Project - II|8|P
+B|ME|B.Tech. Mechanical Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/MECH.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NPHI101|Engineering Physics|3|T
+S1|NPHI102|Engineering Physics Lab|1|L
+S1|NMEC101|Engineering Mechanics|3|T
+S1|NMEC102|Engineering Mechanic Lab|1|L
+S1|NEEE101|Electrical Devices and Circuits|3|T
+S1|NHSA101|Communication Skills|1|T
+S1|NHSA102|Communication Skills Lab|1|L
+S1|NCES101|Engineering Graphics|2.5|T
+S1|NESV101|Environmental Science|3|T
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NMEC103|Thermodynamics|3|T
+S2|NMEC104|Thermodynamics Lab|1|L
+S2|NECE102|Digital Electronics|3|T
+S2|NHSA103|Understanding Human Behaviour|3|T
+S2|NMES101|Manufacturing Process|3.5|T
+S2|NCSV101|Computer Programming|3|T
+S2|NCSV102|Computer Programming Lab|1|L
+S3|NMEC201|Solid Mechanics|4|T
+S3|NMEC202|Fluid Mechanics|4|T
+S3|NMEC203|Kinematics of Machines|4|T
+S3|NMEC204|Fluid Mechanics and Fluid Machines Laboratory|1|L
+S3|NMEC205|Applied Mechanics Laboratory|1|L
+S3|NMEE201|Engineering Materials|3|T
+S3|NMEA201|Introduction to MATLAB and SIMULINK|3|T
+S4|NMEC206|Production Technology|4|T
+S4|NMEC207|Dynamics of Machinery|4|T
+S4|NMEC208|Heat and Mass Transfer|4|T
+S4|NMEC209|Heat Transfer Laboratory|1|L
+S4|NMEC210|Production Technology Laboratory|1|L
+S4|NMEE202|Computer Aided Engineering Design|3|T
+S4|NMES201|Computer Aided Machine Drawing|3|T
+S5|NMEC301|Fluid Machines|4|T
+S5|NMEC302|Machine Design|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NMEC303|Heat Power, Refrigeration and Air Conditioning Laboratory|1|L
+S5|NMEC304|Machine Design Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NMEC305|Machining and Machine Tools|4|T
+S6|NMEC306|Internal Combustion Engines and Gas Turbines|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NMEC307|Machine Tools Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NMEC401|Project - I|8|P
+S7|NMES401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NMEC402|Project - II|8|P
+B|MME|B.Tech. Mining Machinery Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/MME.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NPHI101|Engineering Physics|3|T
+S1|NPHI102|Engineering Physics Lab|1|L
+S1|NMEC101|Engineering Mechanics|3|T
+S1|NMEC102|Engineering Mechanic Lab|1|L
+S1|NEEE101|Electrical Devices and Circuits|3|T
+S1|NHSA101|Communication Skills|1|T
+S1|NHSA102|Communication Skills Lab|1|L
+S1|NCES101|Engineering Graphics|2.5|T
+S1|NESV101|Environmental Science|3|T
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NMEC103|Thermodynamics|3|T
+S2|NMEC104|Thermodynamics Lab|1|L
+S2|NECE102|Digital Electronics|3|T
+S2|NHSA103|Understanding Human Behaviour|3|T
+S2|NMES101|Manufacturing Process|3.5|T
+S2|NCSV101|Computer Programming|3|T
+S2|NCSV102|Computer Programming Lab|1|L
+S3|NMMC201|Strength of Materials|4|T
+S3|NMMC202|Mechanics of Fluids|4|T
+S3|NMMC203|Theory of Machines|4|T
+S3|NMMC204|Strength of Materials and Theory of Machines Laboratory|1|L
+S3|NMMC205|Fluid Mechanics and Machines Laboratory|1|L
+S3|NMEE201|Engineering Materials|3|T
+S3|NMEA201|Introduction to MATLAB and SIMULINK|3|T
+S4|NMMC206|Opencast Mining Equipment|4|T
+S4|NMMC207|Hydraulics and Pneumatics|4|T
+S4|NMMC208|Fundamentals of Internal Combustion Engines|4|T
+S4|NMMC209|Hydraulics and Pneumatics Laboratory|1|L
+S4|NMMC210|Mining Machinery Laboratory - I|1|L
+S4|NMEE202|Computer Aided Engineering Design|3|T
+S4|NMES201|Computer Aided Machine Drawing|3|T
+S5|NMMC301|Underground Mining Equipment|4|T
+S5|NMMC302|Design of Machine Elements|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NMMC303|Design of Machine Laboratory|1|L
+S5|NMMC304|Mining Machinery Laboratory - II|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NMMC305|Mine Electrical Technology|4|T
+S6|NMMC306|Mineral Processing and Handling Equipment|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NMMC307|Mine Electrical Technology Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NMMC401|Project - I|8|P
+S7|NMMS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NMMC402|Project - II|8|P
+B|MIN|B.Tech. Mining Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/ME.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NPHI101|Engineering Physics|3|T
+S1|NPHI102|Engineering Physics Lab|1|L
+S1|NMNC101|Mine Economics|3|T
+S1|NMNC102|Mining Technology Lab|1|L
+S1|NMEE101|Mechanics For Engineers|3|T
+S1|NHSA101|Communication Skills|1|T
+S1|NHSA102|Communication Skills Lab|1|L
+S1|NCES101|Engineering Graphics|2.5|T
+S1|NESV101|Environmental Science|3|T
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NMNC103|Elements of Mining|3|T
+S2|NMNC104|Mine Model Laboratory|1|L
+S2|NECE102|Digital Electronics|3|T
+S2|NHSA103|Understanding Human Behaviour|3|T
+S2|NMES101|Manufacturing Process|3.5|T
+S2|NCSV101|Computer Programming|3|T
+S2|NCSV102|Computer Programming Lab|1|L
+S3|NMNC201|Mine Surveying|4|T
+S3|NMNC202|Rock Mechanics|4|T
+S3|NMNC203|Surface Mining|4|T
+S3|NMNC204|Mine Surveying Practical|1|L
+S3|NMNC205|Rock Mechanics Practical|1|L
+S3|NGLE201|Geology for Engineering and Sciences|3|T
+S3|NCSA201|Cyber Threat Awareness and Prevention|3|T
+S4|NMNC206|Rock Breakage|4|T
+S4|NMNC207|Mine Ventilation|4|T
+S4|NMNC208|Underground Coal Mining|4|T
+S4|NMNC209|Rock Excavation Practical|1|L
+S4|NMNC210|Mine Ventilation Practical|1|L
+S4|NMME201|Mining Machinery|3|T
+S4|NMSS201|Fundamentals of Marketing|3|T
+S5|NMNC301|Underground Metal Mining|4|T
+S5|NMNC302|Mine Planning and Design|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NMNC303|Numerical Modelling Practical|1|L
+S5|NMNC304|Mine Planning and Design Practical|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NMNC305|Mine Digitalization|4|T
+S6|NMNC306|Mine Legislation and Safety|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NMNC307|Mine Digitalization Practical|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NMNC401|Project - I|8|P
+S7|NMNS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NMNC402|Project - II|8|P
+B|PE|B.Tech. Petroleum Engineering|https://people1.iitism.ac.in/~download/Course%20Structure/UG/PE.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NPEC101|Elements of Reservoir Engineering|3|T
+S1|NPEC102|Reservoir Engineering Lab|1|L
+S1|NGLE101|Introduction to Earth Science|3|T
+S1|NHSA103|Understanding Human Behaviour|3|T
+S1|NMES101|Manufacturing Process|3.5|T
+S1|NCSV101|Computer Programming|3|T
+S1|NCSV102|Computer Programming Lab|1|L
+S2|NCYI101|Engineering Chemistry|3|T
+S2|NCYI102|Engineering Chemistry Lab|1|L
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NPEC103|Petroleum Engineering Thermodynamics and Transport Phenomena|3|T
+S2|NPEC104|Process Engineering Lab|1|L
+S2|NGPE102|Introduction to Geophysics|3|T
+S2|NHSA101|Communication Skills|1|T
+S2|NHSA102|Communication Skills Lab|1|L
+S2|NCES101|Engineering Graphics|2.5|T
+S2|NESV101|Environmental Science|3|T
+S3|NPEC201|Drilling Technology - I|4|T
+S3|NPEC202|Geoscience for Petroleum Engineers|4|T
+S3|NPEC203|Petroleum Formation Evaluation|4|T
+S3|NPEC204|Petroleum Product Testing Laboratory|1|L
+S3|NPEC205|Drilling Fluid and Cementing Laboratory|1|L
+S3|NPEE201|Health, Safety and Environment in Petroleum Industry|3|T
+S3|NPEA201|AI/ML for Petroleum Engineering|3|T
+S4|NPEC206|Drilling Technology -II|4|T
+S4|NPEC207|Applied Reservoir Engineering|4|T
+S4|NPEC208|Production Engineering - I|4|T
+S4|NPEC209|Formation Evalauation Laboratory|1|L
+S4|NPEC210|Drilling Simulation Laboratory|1|L
+S4|NPEE202|Fundamentals of Carbon Sequestration|3|T
+S4|NPES201|Matlab Appilcations for Subsurface Engineering|3|T
+S5|NPEC301|Oil and Gas Well Testing|4|T
+S5|NPEC302|Production Engineering - II|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NPEC303|Reservoir Characterization Laboratory|1|L
+S5|NPEC304|Petroleum Production Engineering Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NPEC305|Reservoir Modeling and Simulation|4|T
+S6|NPEC306|Enhanced Oil Recovery Techniques|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NPEC307|Enhanced Oil Recovery Practical|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NPEC401|Project-I|8|P
+S7|NPES401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NPEC402|Project-II|8|P
+B|EP|B.Tech. Engineering Physics|https://people1.iitism.ac.in/~download/Course%20Structure/UG/PHY.pdf
+S1|NMCI101|Engineering Mathematics - I|3|T
+S1|NPHC101|Wave and Acoustics|3|T
+S1|NPHC102|Wave and Acoustics Lab|1|L
+S1|NCSE101|Fundamental of Data Structures|3|T
+S1|NHSA103|Understanding Human Behaviour|3|T
+S1|NMES101|Manufacturing Process|3.5|T
+S1|NCSV101|Computer Programming|3|T
+S1|NCSV102|Computer Programming Lab|1|L
+S2|NCYI101|Engineering Chemistry|3|T
+S2|NCYI102|Engineering Chemistry Lab|1|L
+S2|NMCI102|Engineering Mathematics - II|3|T
+S2|NPHC103|Applied Optics|3|T
+S2|NPHC104|Optics Lab|1|L
+S2|NMCE102|Numerical Methods|3|T
+S2|NHSA101|Communication Skills|1|T
+S2|NHSA102|Communication Skills Lab|1|L
+S2|NCES101|Engineering Graphics|2.5|T
+S2|NESV101|Environmental Science|3|T
+S3|NPHC201|Classical Mechanics|4|T
+S3|NPHC202|Mathematical Physics|4|T
+S3|NPHC203|Electricity and Magnetism|4|T
+S3|NPHC204|Electricity and Magnetism Laboratory|1|L
+S3|NPHC205|Mechanics Laboratory|1|L
+S3|NMCE201|Basics on Probability and Statistics|3|T
+S3|NMCA201|Discrete Mathematics|3|T
+S4|NPHC206|Electronics|4|T
+S4|NPHC207|Introduction to Quantum Mechanics|4|T
+S4|NPHC208|Electrodynamics|4|T
+S4|NPHC209|Applied Optics Laboratory|1|L
+S4|NPHC210|Electronics Laboratory|1|L
+S4|NCSE202|Object Oriented Programming using Java|3|T
+S4|NMSS201|Fundamentals of Marketing|3|T
+S5|NPHC301|Thermal and Statistical Physics|4|T
+S5|NPHC302|Solid State Physics|4|T
+S5|-|Departmental Elective (DE1)|3|E
+S5|NPHC303|Thermal Physics Laboratory|1|L
+S5|NPHC304|Solid State Physics Laboratory|1|L
+S5|-|HSS Elective|3|E
+S5|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S5|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S6|NPHC305|Nuclear Science and Engineering|4|T
+S6|NPHC306|Atomic and Molecular Physics|4|T
+S6|-|Departmental Elective (DE2)|3|E
+S6|NPHC307|Spectroscopy Laboratory|1|L
+S6|-|HSS Elective|3|E
+S6|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S6|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|-|Departmental Elective (DE3)|3|E
+S7|-|Departmental Elective (DE4)|3|E
+S7|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S7|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S7|NPHC401|Project - I|8|P
+S7|NPHS401|Internship|4|P
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Course slot (DC Minor / DC Hons)|4|E
+S8|-|Minor/Honours Lab slot (SDC Minor / DP Hons)|1.5|E
+S8|NPHC402|Project - II|8|P

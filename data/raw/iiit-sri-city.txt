@@ -1,0 +1,194 @@
+COLLEGE|IIIT Sri City
+URL|https://iiits.ac.in/academics/b-tech-programme/computer-science-engineering/curriculum/
+BATCH|UG-CSE curriculum for students to be admitted (current page on iiits.ac.in, 2025-26). 144 credits total = 136 in semester tables + 8 BTP (Bachelor's Thesis Project across 2 semesters, from Sem 3 onward; not placed in a semester, so not listed). SLP (semester long project, 8 cr) may replace Sem 7 or 8 courses. Optional Honours (+8) / Specialization (+14) not listed. No course codes printed on page.
+B|CSE|B.Tech. Computer Science and Engineering
+S1|-|Computer Programming (CP)|4|T
+S1|-|Discrete Structures and Matrix Algebra (DSMA)|4|T
+S1|-|Overview of Computers Workshop (OCW)|4|T
+S1|-|Digital Logic Design (DLD)|4|T
+S1|-|SEED 1: Essential English (bridge course)|2|T
+S1|-|SEED 2 & 3: Foundations in Human Values and Ethics / Energy and Environment|2|T
+S2|-|Probability and Statistics (PS)|4|T
+S2|-|Data Structures and Algorithms (DSA)|4|T
+S2|-|Signals and Systems (S&S)|4|T
+S2|-|Computer Architecture (CA)|4|T
+S2|-|SEED 4: Operational Communication (OPC)|2|T
+S2|-|SEED 2 & 3: Foundations in Human Values and Ethics / Energy and Environment|2|T
+S3|-|Real Analysis, Numerical Analysis and Calculus (RANAC)|4|T
+S3|-|Object Oriented Programming (OOP)|4|T
+S3|-|Advanced Data Structures and Algorithms (ADSA)|4|T
+S3|-|Operating Systems (OS)|4|T
+S3|-|Database Management Systems (DBMS)|4|T
+S3|-|SEED 5: Professional Communication (PC)|2|T
+S4|-|Computer and Communication Networks (CCN)|4|T
+S4|-|Fundamentals of Full Stack Development (FFSD)|4|T
+S4|-|Theory of Computation (TOC)|4|T
+S4|-|Artificial Intelligence (AI)|4|T
+S4|-|SEED 6: Advanced Communication Skills|2|T
+S4|-|SEED 7|2|E
+S5|-|Framework Driven Front-End Development (FDFED)|4|T
+S5|-|Program Elective - 1|3|E
+S5|-|Program Elective - 2|3|E
+S5|-|Program Elective - 3|3|E
+S5|-|Program Elective - 4|3|E
+S5|-|SEED 8|2|E
+S5|-|SEED 9|2|E
+S6|-|Web Services and Backend Development (WBD)|4|T
+S6|-|Program Elective - 5|3|E
+S6|-|Program Elective - 6|3|E
+S6|-|Program Elective - 7|3|E
+S6|-|Institute Elective - 1|3|E
+S6|-|SEED 10|2|E
+S7|-|Program Elective - 8|3|E
+S7|-|Institute Elective - 2|3|E
+S7|-|SEED 11|2|E
+S8|-|Program Elective - 9|3|E
+S8|-|Institute Elective - 3|3|E
+S8|-|SEED 12|2|E
+POOL|-|Agent Based Modelling & Simulations
+POOL|-|Cloud Computing
+POOL|-|Compiler Design
+POOL|-|Computer Graphics and Multimedia
+POOL|-|Computer Vision
+POOL|-|Data Mining
+POOL|-|Distributed Computing
+POOL|-|High-Performance Computing
+POOL|-|Information Retrieval
+POOL|-|Introduction to Cyber Security
+POOL|-|Machine Learning
+POOL|-|Natural Language Processing
+POOL|-|Principles of Cyber Physical System Computation
+POOL|-|Soft Computing and evolutionary AI
+POOL|-|(Institute Elective) Applied Stochastic Models
+POOL|-|(Institute Elective) Brain Computer Interaction
+POOL|-|(Institute Elective) Cryptography
+POOL|-|(Institute Elective) Digital Image Processing
+POOL|-|(Institute Elective) Introduction to Data Analytics
+URL|https://iiits.ac.in/academics/b-tech-programme/electronics-communication-engineering/curriculum/
+BATCH|UG-ECE curriculum for students to be admitted (current page on iiits.ac.in). 144 credits total = 136 in semester tables + 8 BTP (Bachelor's Thesis Project across 2 semesters, from Sem 3 onward; not placed in a semester, so not listed). SLP (semester long project, 8 cr) may replace Sem 7 or 8 courses. Optional Honours (+8) / Specialization (+14) not listed. No course codes printed on page. CORRECTIONS: page lists 'Advanced Communication Skills (ACS)' in Sem 4 as 'Program Core 4'; it is the SEED 6 course (SEED courses are 2 cr each; 4 would break the 36 PC / 144 total), recorded as 2. Sem 7 rows on the page have blank credits; filled 3/3/2 from the same slots in the other semesters/category table.
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|-|Computer Programming (CP)|4|T
+S1|-|Discrete Structures and Matrix Algebra (DSMA)|4|T
+S1|-|Overview of Computers Workshop (OCW)|4|T
+S1|-|Digital Logic Design (DLD)|4|T
+S1|-|SEED 1: Essential English (bridge course)|2|T
+S1|-|SEED 2 & 3: Foundations in Human Values and Ethics / Energy and Environment|2|T
+S2|-|Probability and Statistics (PS)|4|T
+S2|-|Data Structures and Algorithms (DSA)|4|T
+S2|-|Signals and Systems (S&S)|4|T
+S2|-|Basic Electronics Circuits (BEC)|4|T
+S2|-|SEED 4: Operational Communication (OPC)|2|T
+S2|-|SEED 2 & 3: Foundations in Human Values and Ethics / Energy and Environment|2|T
+S3|-|Real Analysis, Numerical Analysis and Calculus (RANAC)|4|T
+S3|-|Object Oriented Programming (OOP)|4|T
+S3|-|Control Systems|4|T
+S3|-|Circuit and Network Analysis|4|T
+S3|-|Embedded Systems|4|T
+S3|-|SEED 5: Professional Communication|2|T
+S4|-|Computer and Communication Networks (CCN)|4|T
+S4|-|Fundamentals of Communication (FCOM)|4|T
+S4|-|Analog Circuits (AC)|4|T
+S4|-|Electromagnetics and Transmission Lines (EMTL)|4|T
+S4|-|SEED 6: Advanced Communication Skills (ACS)|2|T
+S4|-|SEED 7|2|E
+S5|-|Digital Signal Processing|4|T
+S5|-|Introduction to VLSI|4|T
+S5|-|Program Elective - 1|3|E
+S5|-|Program Elective - 2|3|E
+S5|-|Program Elective - 3|3|E
+S5|-|SEED 8 (Skills for Employability / Personal Growth Programme / Business Analytics)|2|E
+S5|-|SEED 9|2|E
+S6|-|Program Elective - 4|3|E
+S6|-|Program Elective - 5|3|E
+S6|-|Program Elective - 6|3|E
+S6|-|Program Elective - 7|3|E
+S6|-|Institute Elective - 1|3|E
+S6|-|SEED 10|2|E
+S7|-|Program Elective - 8|3|E
+S7|-|Institute Elective - 2|3|E
+S7|-|SEED 11|2|E
+S8|-|Program Elective - 9|3|E
+S8|-|Institute Elective - 3|3|E
+S8|-|SEED 12|2|E
+POOL|-|Advanced VLSI
+POOL|-|Automotive Electronics
+POOL|-|Digital System Design
+POOL|-|Electronic Packaging
+POOL|-|Measurement and Instrumentation
+POOL|-|Microprocessors and Microcontrollers
+POOL|-|Microsensors and Actuators
+POOL|-|Microwave Engineering and Radar Systems
+POOL|-|Model-based Signal Analysis
+POOL|-|Opto Nano Electronics
+POOL|-|Pattern Recognition
+POOL|-|Wireless Communication
+POOL|-|Verilog HDL
+POOL|-|SYstem-on-Chip
+POOL|-|Smart Manufacturing
+POOL|-|(Institute Elective) Introduction to Cyber Physical System
+POOL|-|(Institute Elective) Introduction to Robotics
+POOL|-|(Institute Elective) Wireless Networks
+URL|https://iiits.ac.in/academics/b-tech-programme/artificial-intelligence-and-data-science/b-tech-ai-ds-curriculum/
+BATCH|UG-AI&DS curriculum for students to be admitted (current page on iiits.ac.in). 144 credits total = 136 in semester tables + 8 BTP (Bachelor's Thesis Project across 2 semesters, from Sem 3 onward; not placed in a semester, so not listed). SLP (semester long project, 8 cr) may replace Sem 7 or 8 courses. Optional Honours (+8) / Specialization (+14) not listed. No course codes printed on page.
+B|AIDS|B.Tech. Artificial Intelligence and Data Science
+S1|-|Computer Programming (CP)|4|T
+S1|-|Discrete Structures and Matrix Algebra (DSMA)|4|T
+S1|-|Overview of Computers Workshop (OCW)|4|T
+S1|-|Digital Logic Design (DLD)|4|T
+S1|-|SEED 1: Essential English (bridge course)|2|T
+S1|-|SEED 2 & 3: Foundations in Human Values and Ethics / Energy and Environment|2|T
+S2|-|Probability and Statistics (PS)|4|T
+S2|-|Data Structures and Algorithms (DSA)|4|T
+S2|-|Signals and Systems (S&S)|4|T
+S2|-|Computer Architecture (CA)|4|T
+S2|-|SEED 4: Operational Communication (OPC)|2|T
+S2|-|SEED 2 & 3: Foundations in Human Values and Ethics / Energy and Environment|2|T
+S3|-|Real Analysis, Numerical Analysis and Calculus (RANAC)|4|T
+S3|-|Object Oriented Programming (OOP)|4|T
+S3|-|Advanced Data Structures and Algorithms (ADSA)|4|T
+S3|-|Machine Learning (ML)|4|T
+S3|-|Database Management Systems (DBMS)|4|T
+S3|-|SEED 5: Professional Communication (PC)|2|T
+S4|-|Computer and Communication Networks (CCN)|4|T
+S4|-|Artificial Intelligence & Knowledge Representation (AIKR)|4|T
+S4|-|Deep Learning (DL)|4|T
+S4|-|Introduction to Data Analysis (IDA)|4|T
+S4|-|SEED 6: Advanced Communication Skills (ACS)|2|T
+S4|-|SEED 7|2|E
+S5|-|Operating Systems (OS)|4|T
+S5|-|Python for Data Science (PDS)|4|T
+S5|-|Program Elective - 1|3|E
+S5|-|Program Elective - 2|3|E
+S5|-|Program Elective - 3|3|E
+S5|-|SEED 8|2|E
+S5|-|SEED 9|2|E
+S6|-|Program Elective - 4|3|E
+S6|-|Program Elective - 5|3|E
+S6|-|Program Elective - 6|3|E
+S6|-|Program Elective - 7|3|E
+S6|-|Institute Elective - 1|3|E
+S6|-|SEED 10|2|E
+S7|-|Program Elective - 8|3|E
+S7|-|Institute Elective - 2|3|E
+S7|-|SEED 11|2|E
+S8|-|Program Elective - 9|3|E
+S8|-|Institute Elective - 3|3|E
+S8|-|SEED 12|2|E
+POOL|-|Advanced Deep Learning
+POOL|-|Convex Optimization
+POOL|-|Robotic Intelligence
+POOL|-|Reinforcement Learning
+POOL|-|Soft Computing and Evolutionary AI
+POOL|-|Advanced Data Analytics
+POOL|-|Big Data Analytics
+POOL|-|Probabilistic Graphical Models
+POOL|-|Graph Neural Networks and Explainable AI
+POOL|-|Speech Processing
+POOL|-|Computer Vision
+POOL|-|Natural Language Processing
+POOL|-|Healthcare Informatics
+POOL|-|(Institute Elective) Applied Stochastic Models
+POOL|-|(Institute Elective) Brain Computer Interaction
+POOL|-|(Institute Elective) Cryptography
+POOL|-|(Institute Elective) Digital Image Processing
+POOL|-|(Institute Elective) Introduction to Data Analytics

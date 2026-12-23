@@ -1,0 +1,591 @@
+COLLEGE|BMS College of Engineering
+URL|https://bmsce.ac.in/Syllabus/CS/UG/UG syllabus 2024-2028 batch.pdf
+BATCH|S1-S2 from BMSCE First Year Scheme 2025-26 (https://bmsce.ac.in/Syllabus/FIRST YEAR SYLLABUS/6. FIRST YEAR/UG First Year Syllabus 2025-26.pdf; stream-based Physics/Chemistry cycle; a student does one cycle per semester - cycle order assigned by college; ESC/PSC/PLC are choice slots). S3-S8: CSE Scheme and Syllabus III to VIII Semester, 2024-2028 Batch; programme total 160 credits (S3-S8 = 120)
+B|CSE|B.E. Computer Science and Engineering|https://bmsce.ac.in/Syllabus/CS/UG/UG syllabus 2024-2028 batch.pdf
+S1|25MA1BSMCS|Mathematical foundation for Computer Science Stream– 1|4|T
+S1|25PH1BSPCS|Quantum Physics and Computation for Computer Science Engineering Stream|4|T
+S1|25ME1ESCED|Computer-Aided Engineering Drawing|3|T
+S1|-|Engineering Science Course (ESC-I)|3|E
+S1|-|Professional Science Course (PSC)|4|E
+S1|25MA1HSSSK|Soft Skills (NCMC, PP)|0|T
+S1|25ME1AEIDT|Innovation and Design Thinking|1|T
+S1|-|Balake Kannada / Samskrutika Kannada (HSMC)|1|T
+S2|25MA2BSMCS|Mathematical foundation for Computer Science Stream– 2|4|T
+S2|25CY2BSCCS|Applied Chemistry for Smart Systems (CS Stream)|4|T
+S2|25CS2ETIAA|Introduction to AI and Applications|3|T
+S2|-|Engineering Science Course (ESC-II)|3|E
+S2|-|Programming Language Course (PLC): Introduction to C Program / Introduction to PYTHON Programming|4|E
+S2|25MA2AECEN|Communication Skills|1|T
+S2|25MA2HSICE|Indian Constitution & Engineering Ethics (NCMC, PP)|0|T
+S2|25ME2AEIDL|IDEA Lab (Multidisciplinary)|1|T
+POOL|-|Building Science and Mechanics (ESC)
+POOL|-|Introduction to Electrical Engineering (ESC)
+POOL|-|Introduction to Electronics & Communication Engineering (ESC)
+POOL|-|Introduction to Mechanical Engineering (ESC)
+POOL|-|Essentials of Information Technology (ESC)
+POOL|-|Engineering Mechanics (PSC)
+POOL|-|Basics of Electrical Engineering (PSC)
+POOL|-|Fundamentals of Electronics & Communication Engineering (PSC)
+POOL|-|Structured Programming in C (PSC)
+POOL|-|Elements of Biotechnology and Biomimetics (PSC)
+S3|23MA3BSSDM|Statistics and Discrete Mathematics|3|T
+S3|23CS3ESCOA|Computer Organization and Architecture|3|T
+S3|23CS3PCOOJ|Object Oriented Java Programming|4|T
+S3|23CS3PCLOD|Logic Design|2|T
+S3|23CS3PCDBM|Database Management Systems|4|T
+S3|23CS3PCDST|Data Structures|4|T
+S3|23CS3PCUSP|Unix Shell Programming|1|L
+S3|-|Ability Enhancement Course (AE/SDC)|1|E
+S3|-|NCMC (NSS/Yoga/Physical Education/Music/Arts etc.)|0|T
+POOL|23CS3AEFWD|Full Stack Web development
+POOL|23CS3AETEW|Technical Writing
+POOL|23CS3AEASL|Assembly Language
+S4|23MA4BSLAO|Linear Algebra and Optimization|3|T
+S4|23CS4ESCRP|Cryptography|3|T
+S4|23CS4PCTFC|Theoretical Foundations of Computations|3|T
+S4|23CS4PCOPS|Operating Systems|4|T
+S4|23CS4PCADA|Analysis and Design of Algorithms|4|T
+S4|23CS4PCSED|Software Engineering|3|T
+S4|22MA4AEUHV|Universal Human Values|1|T
+S4|-|Ability Enhancement Course (AE)|1|E
+S4|-|NCMC (NSS/Yoga/Physical Education/Music/Arts etc.)|0|T
+POOL|23CS4AEMAD|Mobile Application Development
+POOL|23CS4AEUIX|UI/UX Design
+POOL|23CS4AEHID|Hardware interface design
+S5|23CS5PCOOM|Object Oriented Modelling|3|T
+S5|23CS5PCDEV|Data Exploration and Visualization|3|T
+S5|23CS5PCAIN|Artificial Intelligence|4|T
+S5|25CS5PCCON|Computer Networks|4|T
+S5|23CV5HSEVS|Environmental Studies|1|T
+S5|23CS5BSBIS|Bio Inspired Systems|1|L
+S5|23CS5PEXXX|Professional Elective (PE)|3|E
+S5|-|Ability Enhancement Course (AE)|1|E
+S5|23CS5PWMIP|Mini Project|2|P
+S5|-|NCMC (NSS/Yoga/Physical Education/Music/Arts etc.)|0|T
+POOL|RPA|Robot Process Automation Design and Development
+POOL|CPD|Compiler Design
+POOL|CGH|Computer Graphics
+POOL|AAM|Advanced Algorithms
+POOL|25CS5PEPSI|Product, Services and IT Service Management
+POOL|23CS5AEAST|Automated Software Testing
+POOL|23CS5AECCO|Competitive Coding
+POOL|23CS5AEDOP|DevOps -Tools
+S6|23CS6PCCCT|Cloud Computing|3|T
+S6|23CS6PCBDA|Big Data Analytics|4|T
+S6|23CS6PCMAL|Machine Learning|4|T
+S6|23CS6AERMI|Research Methodology and IPR|3|T
+S6|23CS6PEXXX|Professional Elective (PE)|3|E
+S6|25MC6OEXXX|Open Elective (OE/MOOC)|3|E
+S6|23CS6PWPP1|Major Project Phase-1|2|P
+S6|-|NCMC (NSS/Yoga/Physical Education/Music/Arts etc.)|0|T
+POOL|ACN|Advanced Computer Networks
+POOL|BLC|Blockchain Technology
+POOL|CVI|Computer Vision and Image Processing
+POOL|ADS|Advanced Data Structures
+S7|23CS7PCNWP|Network Programming|3|T
+S7|23CS7PCMNE|Management and Entrepreneurship|3|T
+S7|23CS7PEXXX|Professional Elective (PE)|3|E
+S7|25MC7OEXXX|Open Elective/ MOOC course|3|E
+S7|23CS7PWPP2|Major Project Phase-2|7|P
+S7|25MA7HSIKL|Indian Knowledge Systems|1|T
+POOL|SWA|Software Architecture
+POOL|SCN|Soft Computing
+POOL|NLP|Natural Language Processing
+POOL|WMC|Wireless and Mobile Communication
+POOL|25CS7PENP1|NPTEL Course-1
+S8|23CS8PEXXX|Professional Elective (PE)|3|E
+S8|25MC8OEXXX|Open Elective/ MOOC course|3|E
+S8|23CS8SRINT|Internship|6|P
+POOL|NES|Network Security
+POOL|NDL|Neural network and Deep Learning
+POOL|VAR|Virtual & Augmented Reality
+POOL|HPC|High Performance Computing
+POOL|25CS8PENP2|NPTEL Course-2
+URL|https://bmsce.ac.in/Syllabus/EC/UG/UG Syllabus 2025-26.pdf
+BATCH|S1-S2 from BMSCE First Year Scheme 2025-26 (https://bmsce.ac.in/Syllabus/FIRST YEAR SYLLABUS/6. FIRST YEAR/UG First Year Syllabus 2025-26.pdf; stream-based Physics/Chemistry cycle; a student does one cycle per semester - cycle order assigned by college; ESC/PSC/PLC are choice slots). S3-S8: ECE Scheme of Teaching and Examinations - 2025 Scheme, batch admitted 2025 (effective 2025-26)
+B|ECE|B.E. Electronics and Communication Engineering|https://bmsce.ac.in/Syllabus/EC/UG/UG Syllabus 2025-26.pdf
+S1|25MA1BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 1|4|T
+S1|25PH1BSPEC|Quantum Physics and Sensors for Electronics Engineering|4|T
+S1|25ME1ESCED|Computer-Aided Engineering Drawing|3|T
+S1|-|Engineering Science Course (ESC-I)|3|E
+S1|-|Professional Science Course (PSC)|4|E
+S1|25MA1HSSSK|Soft Skills (NCMC, PP)|0|T
+S1|25ME1AEIDT|Innovation and Design Thinking|1|T
+S1|-|Balake Kannada / Samskrutika Kannada (HSMC)|1|T
+S2|25MA2BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 2|4|T
+S2|25CY2BSCEE|Applied Chemistry for Emerging Electronics and Futuristic Devices (EEE & EC Stream)|4|T
+S2|25CS2ETIAA|Introduction to AI and Applications|3|T
+S2|-|Engineering Science Course (ESC-II)|3|E
+S2|-|Programming Language Course (PLC): Introduction to C Program / Introduction to PYTHON Programming|4|E
+S2|25MA2AECEN|Communication Skills|1|T
+S2|25MA2HSICE|Indian Constitution & Engineering Ethics (NCMC, PP)|0|T
+S2|25ME2AEIDL|IDEA Lab (Multidisciplinary)|1|T
+POOL|-|Building Science and Mechanics (ESC)
+POOL|-|Introduction to Electrical Engineering (ESC)
+POOL|-|Introduction to Electronics & Communication Engineering (ESC)
+POOL|-|Introduction to Mechanical Engineering (ESC)
+POOL|-|Essentials of Information Technology (ESC)
+POOL|-|Engineering Mechanics (PSC)
+POOL|-|Basics of Electrical Engineering (PSC)
+POOL|-|Fundamentals of Electronics & Communication Engineering (PSC)
+POOL|-|Structured Programming in C (PSC)
+POOL|-|Elements of Biotechnology and Biomimetics (PSC)
+S3|26MA3BSAMT|Applied Mathematical Techniques|4|T
+S3|26EC3IPAEC|Analog Electronic Circuits|4|T
+S3|26EC3IPDSD|Digital System Design|4|T
+S3|26EC3PCNAL|Network Analysis|3|T
+S3|26EC3PCCEN|Control Engineering|3|T
+S3|26EC3PLVSD|Verilog for System Design|1|L
+S3|26EC3AETCE|Technical Communication for Engineers|1|L
+S3|-|Skill Development Course (SDC)|1|E
+S3|-|NCMC (NSS/Physical Education/Yoga/Others)|0|T
+POOL|26EC3SDS1A|Cyber-Physical Systems and Firmware Development
+POOL|26EC3SDS1B|IoT and Sensor Systems
+POOL|26EC3SDS1C|System Engineering
+S4|26MA4BSCPS|Complex Analysis, Probability and Statistical Methods|3|T
+S4|26EC4IPAIC|Analog Integrated Circuits|3|T
+S4|26EC4IPAPP|ARM Processor and Programming|4|T
+S4|26EC4PCSAS|Signals and Systems|3|T
+S4|26EC4PCFAW|Fields and Waves|3|T
+S4|26EC4PCPCS|Principles of Communication System|3|T
+S4|26MC4HSRMI|Research Methodology and IPR (NPTEL COURSE 8 WEEKS)|2|T
+S4|26EC4PLPEL|Python for Electronics and Communication Laboratory|1|L
+S4|-|Skill Development Course (SDC)|1|E
+S4|26MC4HSEVS|Environmental Studies (BMSCE in-house MOOC course)|1|T
+S4|-|NCMC (NSS/Physical Education/Yoga/Cultural)|0|T
+S5|26EC5IPDCS|Digital Communication System|4|T
+S5|26EC5PCDSP|Digital Signal Processing|4|T
+S5|26EC5PCIVD|Introduction to VLSI Design|3|T
+S5|26EC5PCSDE|Sustainable Development in Electronics|2|T
+S5|-|Professional Elective Course I (Specialization based)|3|E
+S5|-|Professional Elective Course II (Specialization based)|3|E
+S5|26EC5BSBFE|Biology For Engineers (MOOC COURSE – 8 WEEKS)|2|T
+S5|26EC5PWHBP|Hackathon-Based Project/ Interdisciplinary Project (SDG)|2|P
+S5|-|Skill Development Course (SDC)|1|E
+S5|26MC5NCUHV|Universal Human Values (BMSCE in-house MOOC course)|0|T
+S6|26EC6IPCNS|Computer Networks|4|T
+S6|26EC6PCMTA|Microwave Theory and Antenna|3|T
+S6|26EC6PCESD|Embedded System Design|3|T
+S6|-|Professional elective-III (Specialization based)|3|E
+S6|26EC6HSPMF|Project Management and Finance|3|T
+S6|26EC6PLERT|Embedded and Real Time OS Laboratory|1|L
+S6|26EC6AEEDA|Design using EDA|1|L
+S6|-|Skill Development Course (SDC)|1|E
+S6|26EC6PWCP1|Capstone Project Phase I|2|P
+S6|26EC6NCNLH|National Level Hackathon / Project Competition / Certification Programme|0|P
+S7|26EC7ETQTS|Quantum/SDG related (ETC)|3|E
+S7|26EC7IPFPG|FPGA-based system design|4|T
+S7|-|Professional Elective Course IV|3|E
+S7|26MC7OE1xx|Open Elective Course I (MOOC Course 8 Weeks)|3|E
+S7|26EC7PWCP2|Capstone Project Phase II|7|P
+S7|26MC7NCIKS|Indian Knowledge System (BMSCE in-house MOOC course)|0|T
+S8|26MC8OE2xx|Open Elective Course II (MOOC Course – 8 Weeks)|3|E
+S8|26MC8OE3xx|Open Elective Course III (MOOC Course – 8 Weeks)|3|E
+S8|26EC8INTNP|Internship|9|P
+URL|https://bmsce.ac.in/Syllabus/EE/UG/UG Syllabus 2025-26.pdf
+BATCH|S1-S2 from BMSCE First Year Scheme 2025-26 (https://bmsce.ac.in/Syllabus/FIRST YEAR SYLLABUS/6. FIRST YEAR/UG First Year Syllabus 2025-26.pdf; stream-based Physics/Chemistry cycle; a student does one cycle per semester - cycle order assigned by college; ESC/PSC/PLC are choice slots). S3-S8: EEE Scheme of Teaching and Examinations - 2025 Scheme, batch admitted 2025-26; programme total printed 165 credits
+B|EE|B.E. Electrical and Electronics Engineering|https://bmsce.ac.in/Syllabus/EE/UG/UG Syllabus 2025-26.pdf
+S1|25MA1BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 1|4|T
+S1|25PH1BSPEE|Physics of Materials for Electrical Engineering|4|T
+S1|25ME1ESCED|Computer-Aided Engineering Drawing|3|T
+S1|-|Engineering Science Course (ESC-I)|3|E
+S1|-|Professional Science Course (PSC)|4|E
+S1|25MA1HSSSK|Soft Skills (NCMC, PP)|0|T
+S1|25ME1AEIDT|Innovation and Design Thinking|1|T
+S1|-|Balake Kannada / Samskrutika Kannada (HSMC)|1|T
+S2|25MA2BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 2|4|T
+S2|25CY2BSCEE|Applied Chemistry for Emerging Electronics and Futuristic Devices (EEE & EC Stream)|4|T
+S2|25CS2ETIAA|Introduction to AI and Applications|3|T
+S2|-|Engineering Science Course (ESC-II)|3|E
+S2|-|Programming Language Course (PLC): Introduction to C Program / Introduction to PYTHON Programming|4|E
+S2|25MA2AECEN|Communication Skills|1|T
+S2|25MA2HSICE|Indian Constitution & Engineering Ethics (NCMC, PP)|0|T
+S2|25ME2AEIDL|IDEA Lab (Multidisciplinary)|1|T
+POOL|-|Building Science and Mechanics (ESC)
+POOL|-|Introduction to Electrical Engineering (ESC)
+POOL|-|Introduction to Electronics & Communication Engineering (ESC)
+POOL|-|Introduction to Mechanical Engineering (ESC)
+POOL|-|Essentials of Information Technology (ESC)
+POOL|-|Engineering Mechanics (PSC)
+POOL|-|Basics of Electrical Engineering (PSC)
+POOL|-|Fundamentals of Electronics & Communication Engineering (PSC)
+POOL|-|Structured Programming in C (PSC)
+POOL|-|Elements of Biotechnology and Biomimetics (PSC)
+S3|26MA3BSAMT|Applied Mathematical Techniques|4|T
+S3|26EE3IPDEC|Digital Electronic Circuits|4|T
+S3|26EE3PCECA|Electric Circuit Analysis|4|T
+S3|26EE3PCTDC|Transformers and DC Machines|3|T
+S3|26EE3PCEFT|Electro Magnetic Field Theory|3|T
+S3|26EE3PLTDC|Professional Core Course Laboratory Transformers and DC Machines lab|1|L
+S3|26EE3AESIM|Simulation Lab|1|L
+S3|26XX3SDL1X|Skill Lab-1|1|L
+S3|26NCMC3XXX|NCMC (National Service Scheme/Physical Education/Yoga/Cultural)|0|T
+POOL|26ME3SDL1A|Electric Vehicle Systems (Skill Lab)
+POOL|26EC3SDL1B|IoT and Sensor Systems (Skill Lab)
+S4|26EE4ASGTD|Generation, Transmission and Distribution|3|T
+S4|26EE4IPAEL|Analog Electronics and Op Amps|4|T
+S4|26EE4IPMCS|Microcontrollers|4|T
+S4|26EE4PCCST|Control Systems|4|T
+S4|26EE4PCISM|Induction and synchronous machines|4|T
+S4|26MC4HSRMI|Research Methodology and IPR (NPTEL COURSE – 4 WEEKS)|2|T
+S4|26EE4PLISM|Professional Core Course Laboratory Inductions and synchronous machines Lab|1|L
+S4|26XX4SDL1X|Skill Lab-2|1|L
+S4|26MC4HSEVS|Environmental Studies (BMSCE in-house MOOC course)|1|T
+S4|26NCMC4XXX|NCMC (National Service Scheme/Physical Education/Yoga/Cultural)|0|T
+S5|26EE5IPPEL|Power Electronics|4|T
+S5|26EE5IPMNI|Measurements and Instrumentation|3|T
+S5|26EE5PCPS1|Power Systems – I|3|T
+S5|26EE5PCPSP|Power System Protection|3|T
+S5|26EE5EY1XX|Professional Elective Course I (Specialization based)|3|E
+S5|26EE5EY2XX|Professional Elective Course II (Specialization based)|3|E
+S5|26EE5BSBEL|Program Specific Biology course|2|T
+S5|26EE5PWMPW|Hackathon Based Project/ Inter-disciplinary Project (SDG)|2|P
+S5|26XX5SDL1X|Skill Lab-3|1|L
+S5|26MC5NCUHV|Universal Human Values (BMSCE in-house MOOC course)|0|T
+POOL|26EE5EA1SE|Sustainable Energy Systems (PEC I)
+POOL|26EE5EA1EM|Electrical Machine Design and Drawing (PEC I)
+POOL|26EE5EB1EA|Electrical Estimation, Costing and Auditing (PEC I)
+POOL|26EE5EB1DS|Digital System Design using Verilog (PEC I)
+POOL|26EE5EA2MC|Modern Control Theory (PEC II)
+POOL|26EE5EA2IS|Industrial Automation and SCADA (PEC II)
+POOL|26EE5EB2ES|Embedded Systems (PEC II)
+POOL|26EE5EB2CD|C++ and Data structures (PEC II)
+S6|26EE6IPAPD|Advanced Power Electronics and drives|4|T
+S6|26EE6PCSIP|Signal Processing|3|T
+S6|26EE6PCPS2|Power Systems – II|3|T
+S6|26EE6EYXXX|Professional Elective Course III (Specialization based)|3|E
+S6|26EE6HSPMF|Project Management and Finance|3|T
+S6|26EE6PLPSL|Professional Core Course Laboratory Power systems lab|1|L
+S6|26EE6AESGP|Ability Enhancement Course Laboratory Switchgear and Protection lab|1|L
+S6|26XX6SDL1X|Skill Lab-4|1|L
+S6|26EE6PWPW1|Capstone Project Phase I|2|P
+S6|26EE6NCXXX|National Level Hackathon / Project Competition / Certification Programme|0|P
+POOL|26EE6EAWSD|Wind and Solar system design (PEC III)
+POOL|26EE6EASPM|Battery Management systems (PEC III)
+POOL|26EE6EBIOT|IoT and its applications (PEC III)
+POOL|26EE6EBVLS|Fundamentals of VLSI (PEC III)
+S7|26EE7ETAME|AI-ML techniques in PSOC|3|T
+S7|26EE7IPHVE|High Voltage and Insulation Engineering|4|T
+S7|26EE7EYXXX|Professional Elective Course IV (Specialization based; scheme row printed as 'Professional Elective Course III')|3|E
+S7|26MC7OEXXX|Open Elective Course I (MOOC Course - 8 Weeks)|3|E
+S7|26EE7PWPW2|Capstone Project Phase II|7|P
+S7|26MC7NCIKS|Indian Knowledge System (BMSCE in-house MOOC course)|0|T
+POOL|26EE7EAMSG|Micro and Smart Grid Technologies (PEC IV)
+POOL|26EE7EAESS|Energy Storage Systems (PEC IV)
+POOL|26EE7EBUEP|Industrial Utilization of Electrical Power (PEC IV)
+POOL|26EE7EBHES|Holistic approach to electrical safety (PEC IV)
+S8|26MC8OEXXX|Open Elective Course II (MOOC Course - 8 Weeks)|3|E
+S8|26MC8OEXXX|Open Elective Course III (MOOC Course - 8 Weeks)|3|E
+S8|26EE8INXXX|Internship|9|P
+URL|https://bmsce.ac.in/Syllabus/ME/UG/UG Syllabus 2023-27.pdf
+BATCH|S1-S2 from BMSCE First Year Scheme 2025-26 (https://bmsce.ac.in/Syllabus/FIRST YEAR SYLLABUS/6. FIRST YEAR/UG First Year Syllabus 2025-26.pdf; stream-based Physics/Chemistry cycle; a student does one cycle per semester - cycle order assigned by college; ESC/PSC/PLC are choice slots). S3-S8: ME III to VIII Semester Scheme w.e.f. AY 2024-25 [students admitted during A.Y. 2023-24]; programme total 160 credits
+B|ME|B.E. Mechanical Engineering|https://bmsce.ac.in/Syllabus/ME/UG/UG Syllabus 2023-27.pdf
+S1|25MA1BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 1|4|T
+S1|25CY1BSCME|Applied Chemistry for Advanced Metal Protection and Sustainable Energy Systems (ME Stream)|4|T
+S1|25CS1ETIAA|Introduction to AI and Applications|3|T
+S1|-|Engineering Science Course (ESC-I)|3|E
+S1|-|Programming Language Course (PLC): Introduction to C Program / Introduction to PYTHON Programming|4|E
+S1|25MA1AECEN|Communication Skills|1|T
+S1|25MA1HSICE|Indian Constitution & Engineering Ethics (NCMC, PP)|0|T
+S1|25ME1AEIDL|IDEA Lab (Multidisciplinary)|1|T
+S2|25MA2BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 2|4|T
+S2|25PH2BSPME|Physics of Materials for Mechanical Engineering Stream|4|T
+S2|25ME2ESCED|Computer-Aided Engineering Drawing|3|T
+S2|-|Engineering Science Course (ESC-II)|3|E
+S2|-|Professional Science Course (PSC)|4|E
+S2|25MA2HSSSK|Soft Skills (NCMC, PP)|0|T
+S2|25ME2AEIDT|Innovation and Design Thinking|1|T
+S2|-|Balake Kannada / Samskrutika Kannada (HSMC)|1|T
+POOL|-|Building Science and Mechanics (ESC)
+POOL|-|Introduction to Electrical Engineering (ESC)
+POOL|-|Introduction to Electronics & Communication Engineering (ESC)
+POOL|-|Introduction to Mechanical Engineering (ESC)
+POOL|-|Essentials of Information Technology (ESC)
+POOL|-|Elements of Mechanical Engineering (PSC)
+POOL|-|Fundamentals of Electronics & Communication Engineering (PSC)
+POOL|-|Structured Programming in C (PSC)
+POOL|-|Elements of Chemical Engineering (PSC)
+S3|23MA3BSTFN|Transform Calculus, Fourier Series and Numerical Techniques|3|T
+S3|23ME3ESMSM|Materials Science and Metallurgy|3|T
+S3|23ME3PCETD|Engineering Thermodynamics|4|T
+S3|22ME3PCMAP|Manufacturing Processes|4|T
+S3|23ME3PCSOM|Strength of Materials|4|T
+S3|22ME3PCCMD|Computer Aided Machine Drawing|2|L
+S3|23ME3BSBFE|Biology for Engineers|1|T
+S3|23MA3AEMCL|Machine Learning for Mechanical Engineers|1|L
+S3|-|NCMC (NSS / YOGA / Physical Edu.)|0|T
+S4|23MA4BSCPS|Complex Analysis, Probability and Statistical Methods|3|T
+S4|23ME4ESORE|Operation Research|3|T
+S4|23ME4PCFME|Fluid Mechanics|4|T
+S4|23ME4PCMFT|Manufacturing Technology|3|T
+S4|23ME4PCTOM|Theory of Machines|4|T
+S4|23ME4PCDM1|Design of Machine Elements-I|3|T
+S4|23ME4AEDTI|Digital Twin and Ideation|1|L
+S4|23ME4AEUHV|Universal Human Values|1|T
+S4|-|NCMC (NSS / YOGA / Physical Edu.)|0|T
+S5|23ME5PCDM2|Design of Machine Elements– 2|3|T
+S5|23ME5PCMMM|Mechanical Measurements and Metrology|4|T
+S5|23ME5PCMEV|Mechanical Vibrations|3|T
+S5|23ME5PCTFE|Thermal and Fluids Engineering|4|T
+S5|23ME5PE***|Professional Elective -1|3|E
+S5|23ME5PWMPW|Mini Project work|2|P
+S5|23ME5HSEVS|Environmental Studies|1|T
+S5|23ME5AEREM|Research Methodology|2|T
+S5|-|NCMC (NSS / YOGA / Physical Edu.)|0|T
+POOL|23ME5PEAMS|Advanced Mechanics of solids
+POOL|23ME5PERES|Renewable Energy Sources
+POOL|23ME5PEIFD|Incompressible Fluid Dynamics
+POOL|23ME5PENTM|Non-traditional Machining
+POOL|23ME5PEPOM|Production and Operation Management
+POOL|23ME5PEPPM|Python Programming for Mechanical Engineers
+POOL|23ME5PEEHV|Electric Hybrid Vehicles
+POOL|23ME5PEDDC|Design & Development of composites
+POOL|23ME5PEDUT|Drones & UAV Technology
+POOL|23ME5PEBHM|Biomechanics of Human Movement
+POOL|23ME5PEAMM|Applied Electronics, Microprocessor and Microcontroller
+POOL|23ME5PEFMS|Flexible Manufacturing System
+POOL|23ME5PEAIM|Artificial Intelligence & Machine Learning
+POOL|23ME5PEGAD|Gas Dynamics
+POOL|23ME5PEMAE|Management and Entrepreneurship
+S6|23ME6PCMFE|Modelling and Finite Element Analysis|4|T
+S6|23ME6PCAUR|Automation and Robotics|3|T
+S6|23ME6PCHTR|Heat Transfer|4|T
+S6|23ME6PCCOE|Control Engineering|3|T
+S6|23ME6PE***|Professional Elective -2|3|E
+S6|23**OE***|Open Elective -1|3|E
+S6|23ME6PWMJ1|Project Work Phase -1|2|P
+S6|-|NCMC (NSS / YOGA / Physical Edu.)|0|T
+POOL|23ME6PECFD|Computational Fluid Dynamics
+POOL|23ME6PEBAT|Battery Technology
+POOL|23ME6PEADM|Additive Manufacturing
+POOL|23ME6PESUE|Surface Engineering
+POOL|23ME6PEFMA|Financial Management and Accounting
+POOL|23ME6PEEOP|Engineering Optimization
+POOL|23ME6PENVH|Noise, Vibration and Harshness (NVH)
+POOL|23ME6PEHVA|HVAC Industrial applications
+POOL|23ME6PEHRM|Human Resources Management
+POOL|23ME6PEDIM|Digital Manufacturing
+POOL|23ME6PECIM|Computer Integrated Manufacturing
+POOL|23ME6PEAEL|Automotive Electronics
+POOL|23ME6PEDSM|Data Science for Mechanical Engineers
+POOL|23ME6PEICE|Internal Combustion Engines
+S7|23ME7PCMCT|Mechatronics|3|T
+S7|23ME7PLDES|Design Lab|1|L
+S7|23ME7LAML|Advanced Manufacturing Lab|1|L
+S7|23ME7PE***|Professional Elective-3|3|E
+S7|23**7OE***|Open Elective-2|3|E
+S7|23ME7AEPMF|Project Management and Finance|2|T
+S7|23ME7PWMJ2|Project work Phase -2|7|P
+POOL|23ME7PENDT|Non-Destructive Testing
+POOL|23ME7PEPDM|Product Design and Manufacturing
+POOL|23ME7PEIN4|Industry 4.0
+POOL|23ME7PETQM|Total Quality Management
+POOL|23ME7PEEFD|Experimental Fluid Dynamics
+POOL|23ME7PETED|Tool Engineering Design
+POOL|23ME7PEHAP|Hydraulics and Pnuematics
+POOL|23ME7PEFBH|Fundamental of Boiling Heat Transfer
+POOL|23ME7PEESA|Experimental Stress Analysis
+POOL|23ME7PEBMS|Battery Management System
+POOL|23ME7PEPPE|Power Plant Engineering
+POOL|23ME7PEAUE|Automotive Engineering
+S8|23ME8PEXXX|Professional Elective-4|3|E
+S8|23**8OE**|Open Elective-3|3|E
+S8|23ME8SRINT|Internship|6|P
+POOL|23ME8PEFRM|Fracture Mechanics
+POOL|23ME8PEAMP|Advanced Material Processing
+POOL|23ME8PEEMA|Energy Management and Auditing
+POOL|23ME8PETRI|Tribology
+URL|https://bmsce.ac.in/Syllabus/CV/UG/UG syllabus 2022 ( for 2022 admitted & onwards).pdf
+BATCH|S1-S2 from BMSCE First Year Scheme 2025-26 (https://bmsce.ac.in/Syllabus/FIRST YEAR SYLLABUS/6. FIRST YEAR/UG First Year Syllabus 2025-26.pdf; stream-based Physics/Chemistry cycle; a student does one cycle per semester - cycle order assigned by college; ESC/PSC/PLC are choice slots). S3-S8: Civil Scheme and Syllabus III to VIII Semester (Admission year 2022 & onwards; latest CV scheme on bmsce.ac.in); programme total 160 credits
+B|CE|B.E. Civil Engineering|https://bmsce.ac.in/Syllabus/CV/UG/UG syllabus 2022 ( for 2022 admitted & onwards).pdf
+S1|25MA1BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 1|4|T
+S1|25PH1BSPCV|Physics of Structural Systems for Civil Engineering|4|T
+S1|25ME1ESCED|Computer-Aided Engineering Drawing|3|T
+S1|-|Engineering Science Course (ESC-I)|3|E
+S1|-|Professional Science Course (PSC)|4|E
+S1|25MA1HSSSK|Soft Skills (NCMC, PP)|0|T
+S1|25ME1AEIDT|Innovation and Design Thinking|1|T
+S1|-|Balake Kannada / Samskrutika Kannada (HSMC)|1|T
+S2|25MA2BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 2|4|T
+S2|25CY2BSCCV|Applied Chemistry for Sustainable Structures & Material Design (CV Stream)|4|T
+S2|25CS2ETIAA|Introduction to AI and Applications|3|T
+S2|-|Engineering Science Course (ESC-II)|3|E
+S2|-|Programming Language Course (PLC): Introduction to C Program / Introduction to PYTHON Programming|4|E
+S2|25MA2AECEN|Communication Skills|1|T
+S2|25MA2HSICE|Indian Constitution & Engineering Ethics (NCMC, PP)|0|T
+S2|25ME2AEIDL|IDEA Lab (Multidisciplinary)|1|T
+POOL|-|Building Science and Mechanics (ESC)
+POOL|-|Introduction to Electrical Engineering (ESC)
+POOL|-|Introduction to Electronics & Communication Engineering (ESC)
+POOL|-|Introduction to Mechanical Engineering (ESC)
+POOL|-|Essentials of Information Technology (ESC)
+POOL|-|Engineering Mechanics (PSC)
+POOL|-|Basics of Electrical Engineering (PSC)
+POOL|-|Fundamentals of Electronics & Communication Engineering (PSC)
+POOL|-|Structured Programming in C (PSC)
+POOL|-|Elements of Biotechnology and Biomimetics (PSC)
+S3|23MA3BSMCV|Mathematics for Civil Engineering-3|3|T
+S3|23CV3PCBMC|Building Materials and Construction|3|T
+S3|23CV3ESENG|Engineering Geology|3|T
+S3|23CV3PCFME|Fluid Mechanics|3|T
+S3|23CV3PCGDY|Geodesy|4|T
+S3|23CV3PCSOM|Strength of Materials|4|T
+S3|23CV3BSBFE|Biology for Engineers|1|T
+S3|23CV3AEIME|Introduction to MS Excel|1|L
+S3|-|NCMC (YOGA / NSS / Physical Education)|0|T
+S4|23CV4ESBDC|Building Drawing and CAD|3|T
+S4|23CV4PCCON|Concrete Technology|3|T
+S4|23CV4PCENV|Environmental Engineering -1|3|T
+S4|23CV4PCGTE|Geotechnical Engineering-1|4|T
+S4|23CV4PCHYE|Hydraulic Engineering|3|T
+S4|23CV4PCSTA|Structural Analysis|4|T
+S4|22MA4HSUHV|Universal Human Values|1|T
+S4|23CV4AEBIM|Introduction to Building Information Modeling|1|T
+S4|-|NCMC (NSS / YOGA / Physical Edu.)|0|T
+S5|23CV5PCDRC|Design of RC Structural Elements|3|T
+S5|23CV5PCENV|Environmental Engineering-II|3|T
+S5|23CV5PCGTE|Geotechnical Engineering-II|3|T
+S5|23CV5PCHEN|Highway Engineering|3|T
+S5|23CV5PCSSA|Structural Systems Analysis|2|T
+S5|23CV5PEXXX|Professional Elective -1|3|E
+S5|23CV5PWMIP|Minor Project|2|P
+S5|23CV5AERMY|Research Methodology|2|T
+S5|23CV5HSEVS|Environmental Studies|1|T
+S5|-|NCMC (NSS / YOGA / Physical Edu.)|0|T
+POOL|23CV5PEACT|Advanced Concrete Technology
+POOL|23CV5PEAPC|Air Pollution and Control
+POOL|23CV5PEABM|Alternative Building Materials and Technology
+POOL|23CV6PEGSS|Geospatial Survey
+POOL|23CV5PEMAE|Marine Engineering
+POOL|23CV5PETRF|Traffic Engineering
+S6|23CV6PCDSS|Design of Steel Structural Elements and Software applications lab|3|T
+S6|23CV6PCBFS|Bridge Engineering and Foundation systems|3|T
+S6|23CV6PCHIE|Hydrology and Irrigation Engineering|2|T
+S6|23CV6PCTSE|Transportation Systems Engineering|3|T
+S6|23CV6AEPMF|Project Management and Finance|2|T
+S6|23CV6PEXXX|Professional Elective -2|3|E
+S6|23CV6OEXXX|Open Elective -1|3|E
+S6|23CV6PWMP1|Major Project Phase 1|1|P
+S6|23CV6PWESP|Extensive survey project|2|P
+S6|-|NCMC (NSS / YOGA / Physical Edu.)|0|T
+POOL|23CV6PEBFA|Basics of flood analysis
+POOL|23CV6PECMA|Computational method of Structural Analysis
+POOL|23CV6PEDTS|Design of Tall structures
+POOL|23CV6PEGIT|Ground improvement Techniques
+POOL|23CVC6PEPAD|Pavement Design
+POOL|23CV6PEPMC|Pavement Materials and construction
+POOL|23CV6PESMA|Structural Masonry
+POOL|23CV6PESWM|Solid waste management
+POOL|23CV6OECCC|Climate change and Carbon capture (OE-1)
+POOL|23CV6OEDMM|Disaster Management and Mitigation Techniques (OE-1)
+POOL|23CV6OEMFC|Mechanics of FRP composites (OE-1)
+S7|23CV7PCQSC|Quantity survey and Estimation|3|T
+S7|23CV7BSMLC|Machine learning for Civil Engineering Applications|2|T
+S7|23CV7PCPPR|Professional Practice for civil Engineers|1|T
+S7|23CV7PEXXX|Professional Elective (PE-3)|3|E
+S7|23CV7OEXXX|Open Elective -2|3|E
+S7|23CV7PWMP2|Major project phase 2|7|P
+S7|25MA7HSIKL|Indian knowledge system|1|T
+POOL|23CV7PEADR|Advanced Design of RC structures
+POOL|23CV7PEERS|Earth Retaining structures
+POOL|23CV7PEIWT|Industrial Wastewater Treatment
+POOL|23CV7PESDY|Structural Dynamics
+POOL|23CV7PEGDR|Geometric Design of Roads
+POOL|23CV7PEGWH|Ground Water Hydrology
+POOL|23CV7PEPSC|Prestressed concrete structures
+POOL|23CV7OEFEA|Finite Element Analysis (OE-2)
+POOL|23CV7OERSG|Remote Sensing and GIS (OE-2)
+S8|23CV8OEXXX|Open Elective -3|3|E
+S8|23CV8PExxx|Program Elective-4|3|E
+S8|23CV8SRINT|Seminar on Internship|6|P
+POOL|23CV8PEERD|Earthquake Resistant Design of structures
+POOL|23CV8PEEIA|Environmental Impact assessment
+POOL|23CV8PEGSR|Geosynthetics and Soil Reinforcement
+POOL|23CV8PEIWM|Integrated watershed Management
+POOL|23CV8PEUTP|Urban Transport Planning
+POOL|23CV8OEOSH|Occupational safety and Health Administration (OE-3)
+POOL|23CV8OESLA|Sustainability and Life cycle assessment (OE-3)
+URL|https://bmsce.ac.in/Syllabus/CH/UG/UG Syllabus-2023-27.pdf
+BATCH|S1-S2 from BMSCE First Year Scheme 2025-26 (https://bmsce.ac.in/Syllabus/FIRST YEAR SYLLABUS/6. FIRST YEAR/UG First Year Syllabus 2025-26.pdf; stream-based Physics/Chemistry cycle; a student does one cycle per semester - cycle order assigned by college; ESC/PSC/PLC are choice slots). S3-S8: Chemical Engg Scheme 3rd to 8th Semester, Batch 2023-2027; programme total 160 credits. First-year physics/chemistry course for CH stream not named in FY scheme - shown as stream slot
+B|CHE|B.E. Chemical Engineering|https://bmsce.ac.in/Syllabus/CH/UG/UG Syllabus-2023-27.pdf
+S1|25MA1BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 1|4|T
+S1|-|Applied Chemistry course (ASC2, stream-specific)|4|T
+S1|25CS1ETIAA|Introduction to AI and Applications|3|T
+S1|-|Engineering Science Course (ESC-I)|3|E
+S1|-|Programming Language Course (PLC): Introduction to C Program / Introduction to PYTHON Programming|4|E
+S1|25MA1AECEN|Communication Skills|1|T
+S1|25MA1HSICE|Indian Constitution & Engineering Ethics (NCMC, PP)|0|T
+S1|25ME1AEIDL|IDEA Lab (Multidisciplinary)|1|T
+S2|25MA2BSCEM|Mathematical Foundation for Civil, Electrical and Mechanical Streams– 2|4|T
+S2|-|Applied Physics course (ASC2, stream-specific)|4|T
+S2|25ME2ESCED|Computer-Aided Engineering Drawing|3|T
+S2|-|Engineering Science Course (ESC-II)|3|E
+S2|-|Professional Science Course (PSC)|4|E
+S2|25MA2HSSSK|Soft Skills (NCMC, PP)|0|T
+S2|25ME2AEIDT|Innovation and Design Thinking|1|T
+S2|-|Balake Kannada / Samskrutika Kannada (HSMC)|1|T
+POOL|-|Building Science and Mechanics (ESC)
+POOL|-|Introduction to Electrical Engineering (ESC)
+POOL|-|Introduction to Electronics & Communication Engineering (ESC)
+POOL|-|Introduction to Mechanical Engineering (ESC)
+POOL|-|Essentials of Information Technology (ESC)
+POOL|-|Elements of Mechanical Engineering (PSC)
+POOL|-|Fundamentals of Electronics & Communication Engineering (PSC)
+POOL|-|Structured Programming in C (PSC)
+POOL|-|Elements of Chemical Engineering (PSC)
+S3|23MA3BSTFN|Transform Calculus, Fourier Series and Numerical Techniques|3|T
+S3|23CY3ESMCA|Material Chemistry and Applications|3|T
+S3|23CH3PCPPC|Process Principles and Calculations|3|T
+S3|23CH3PCMOP|Mechanical Operations|4|T
+S3|23CH3PCFME|Fluid Mechanics|4|T
+S3|23CH3PCTD1|Process Engineering Thermodynamics- I|2|T
+S3|23CH3BSBFE|Biology for Engineers|2|T
+S3|23CH3AEAWE|Advanced MS Word & Excel for Engineers|1|L
+S3|-|NCMC (NSS / Yoga / Physical Education / Music / Arts etc.)|0|T
+S4|23MA4BSSAP|Statistics and Probability|3|T
+S4|23CH4ESANI|Analytical Instruments|4|T
+S4|23CH4PCTD2|Process Engineering Thermodynamics - II|3|T
+S4|23CH4PCMT1|Mass Transfer-I|3|T
+S4|23CH4PCHTR|Process Heat Transfer|4|T
+S4|23CH4PCPCM|Pollution Control and Management|3|T
+S4|23MA4AEUHV|Universal Human Values|1|T
+S4|23CH4AESIM|Simulation Laboratory|1|L
+S4|-|NCMC (NSS / Yoga / Physical Education / Music / Arts etc.)|0|T
+S5|23CH5PCCR1|Chemical Reaction Engineering – I|4|T
+S5|23CH5PCTRP|Transport Phenomena|3|T
+S5|23CH5PCMT2|Mass Transfer - II|4|T
+S5|23CH5PCCTN|Chemical Technology|3|T
+S5|23CV5HSEVS|Environmental Studies|1|T
+S5|-|Professional Elective (PE)|3|E
+S5|23CH5AERMI|Research Methodology & IPR|2|T
+S5|23CH5PCPW1|Project Based on Modern Simulation Tools|2|P
+S5|-|NCMC (NSS / Yoga / Physical Education / Music / Arts etc.)|0|T
+POOL|23CH5PELA1|Computer Interface in Chemical Engineering
+POOL|23CH5PELA2|Numerical Techniques in Chemical Engineering
+POOL|23CH5PELA3|Optimization of Chemical Processes
+S6|23CH6PCCR2|Chemical Reaction Engineering – II|3|T
+S6|23CH6PCEIE|Economics in Engineering|2|T
+S6|23CH6PCPCE|Process Control Engineering|4|T
+S6|23CH6PCPMS|Process Modelling and Simulation|3|T
+S6|-|Professional Elective (PE)|3|E
+S6|-|Open Elective (OE)|3|E
+S6|23CH6PCPPW|Pre-Final Project Work|2|P
+S6|23CH6AEPMF|Project Management and Finance (MOOC)|2|T
+S6|-|NCMC (NSS / Yoga / Physical Education / Music / Arts etc.)|0|T
+POOL|23CH6PELB1|Interfacial Phenomena
+POOL|23CH6PELB2|Petroleum Refining
+POOL|23CH6PELB3|Polymer Processing
+S7|25CH7PCPED|Process Equipment Design|3|T
+S7|25CH7PCBCE|Biochemical Engineering|3|T
+S7|-|Professional Elective (PE)|3|E
+S7|-|Open Elective (OE)|3|E
+S7|23CH7PCFPW|Final Project Work|7|P
+S7|25MA7HSIKL|Indian Knowledge System|1|T
+POOL|23CH7PELC1|Food Engineering
+POOL|23CH7PELC2|Nanomaterials and Characterization
+POOL|23CH7PELC3|Recycle and Reuse of waste materials for sustainable development
+S8|-|Professional Elective (PE)|3|E
+S8|-|Open Elective (OE)|3|E
+S8|23CH8SRINT|Internship (16-20 weeks)|6|P
+POOL|23CH8PELD1|Advanced Separation Techniques
+POOL|23CH8PELD2|Pilot Plant and Scale-up Studies

@@ -1,0 +1,387 @@
+COLLEGE|Nirma University
+URL|https://technology.nirmauni.ac.in/wp-content/uploads/sites/22/2025/11/BTech-Booklet-Volume-2-2025-26.pdf
+BATCH|Institute of Technology, Nirma University - Students' Information Booklet 2025-26 Vol 2 (NEP 2020). Sem I/II TES effective for students admitted 2025-26 (Group I: CSE/EC/EI/CH take 'Sem I/II' table in Sem I; Group II: AIML/CL/EE/ME take 'Sem II/I' table in Sem I; booklet also notes Mathematics I & Computer Programming are offered to all in Sem I and Mathematics II & Intro to AI&ML to all in Sem II). Sem III-VIII TES w.e.f. first-year students admitted 2024-25. Course codes for Sem III-VIII mostly printed as XXXX in the booklet. Research Methodology and Seminar spans Sem VI-VII; 4 credits awarded at end of Sem VII.
+B|AIML|B.Tech CSE (Artificial Intelligence & Machine Learning)
+S1|1MH201CC25|Mathematics II|3
+S1|1CS201CC25|Introduction to Web programming|3
+S1|1ME801CC25|Engineering Drawing & Workshop|3
+S1|1HS102CC25|Written Communication|3
+S1|1CS101CC25|Introduction to AI&ML|3
+S1|1MH301CC25|Statistics|3
+S1|1MU801CC25|Contemporary India|3
+S2|1MH101CC25|Mathematics I|3
+S2|1SP201CC25|Physics|3
+S2|1CL501CC25|Environmental Science|3
+S2|1CS501CC25|Computer Programming|3
+S2|1EE801CC25|Electrical Science|3
+S2|1HS101CC25|General English|3
+S3|-|Data Structures|3
+S3|-|Object Oriented Programming|3
+S3|-|Digital Electronics|3
+S3|-|Mathematical Foundations for Computer Science|3
+S3|-|Economics|3
+S3|-|Indian Constitution and Citizenship|3
+S3|-|Internship-Community Services|3|P
+S3|-|Campus to Corporate-I (supplementary, non-credit)|
+S4|-|Computer Architecture|3
+S4|-|Database Management Systems|3
+S4|-|Operating Systems|3
+S4|-|Machine Learning|3
+S4|-|Design and Analysis of Algorithms|3
+S4|-|Organisational Behavior|3
+S5|-|Data Communication and Networking|4
+S5|-|Deep Learning|4
+S5|-|Artificial Intelligence|4
+S5|-|Computational Mathematics for AI&ML|4
+S5|-|Big Data Systems|4
+S5|-|Department Elective-I|4|E
+S6|-|Natural Language Computing|4
+S6|-|Software Engineering|4
+S6|-|MLOps|4
+S6|-|Research Methodology and Seminar||P
+S6|-|Department Elective-II|4|E
+S6|-|Open Elective-I|4|E
+S6|-|Summer Internship|6|P
+S6|-|Campus to Corporate-II (supplementary, non-credit)|
+S7|-|Responsible AI|4
+S7|-|Research Methodology and Seminar|4|P
+S7|-|Department Elective-III|4|E
+S7|-|Department Elective-IV|4|E
+S7|-|Open Elective-II|4|E
+S8|-|Internship/Research Project|12|P
+B|CHE|B.Tech Chemical Engineering
+S1|1MH101CC25|Mathematics I|3
+S1|1SP201CC25|Physics|3
+S1|1CL501CC25|Environmental Science|3
+S1|1CS501CC25|Computer Programming|3
+S1|1EE801CC25|Electrical Science|3
+S1|1HS101CC25|General English|3
+S2|1MH201CC25|Mathematics II|3
+S2|1SP101CC25|Chemistry|3
+S2|1ME801CC25|Engineering Drawing & Workshop|3
+S2|1HS102CC25|Written Communication|3
+S2|1CS101CC25|Introduction to AI&ML|3
+S2|1MH301CC25|Statistics|3
+S2|1MU801CC25|Contemporary India|3
+S3|-|Heat Transfer Operations|3
+S3|-|Solid Fluid Operations|3
+S3|-|Fluid Flow Operations|3
+S3|-|Mathematics for Chemical Engineering|3
+S3|-|Organizational Behaviour|3
+S3|-|Process Calculations|3
+S3|-|Internship-Community Services|3|P
+S4|-|Mass Transfer Operations-I|3
+S4|-|Chemical Process Industries|3
+S4|-|Organic Chemistry|3
+S4|-|Chemical Engineering Thermodynamics|3
+S4|-|Economics|3
+S4|-|Indian Constitution and Citizenship|3
+S4|-|Campus to Corporate-I (supplementary, non-credit)|
+S5|-|Mass Transfer Operations – II|4
+S5|-|Instrumentation and Process Control|4
+S5|-|Chemical Reaction Engineering – I|4
+S5|-|Petroleum Refining Engineering|4
+S5|-|Modelling & Process Simulations|4
+S5|-|Dept. Elective – I|4|E
+S5|-|Campus to Corporate-II (supplementary, non-credit)|
+S6|-|Chemical Reaction Engineering – II|4
+S6|-|Process Equipment Design|4
+S6|-|Environmental Pollution Control and Safety Management|4
+S6|-|Research Methodology and Seminar||P
+S6|-|Department Elective – II|4|E
+S6|-|Open Elective – I (Emerging Area, Department Specific)|4|E
+S6|-|Summer Internship|6|P
+S7|-|Plant Design Economics and Process Management|4
+S7|-|Research Methodology and Seminar|4|P
+S7|-|Department Elective – III|4|E
+S7|-|Open Elective – II|4|E
+S7|-|Open Elective - III|4|E
+S8|-|Internship/Research Project|12|P
+B|CE|B.Tech Civil Engineering
+S1|1MH201CC25|Mathematics II|3
+S1|1SP101CC25|Chemistry|3
+S1|1ME801CC25|Engineering Drawing & Workshop|3
+S1|1HS102CC25|Written Communication|3
+S1|1CS101CC25|Introduction to AI&ML|3
+S1|1MH301CC25|Statistics|3
+S1|1MU801CC25|Contemporary India|3
+S2|1MH101CC25|Mathematics I|3
+S2|1SP201CC25|Physics|3
+S2|1CL501CC25|Environmental Science|3
+S2|1CS501CC25|Computer Programming|3
+S2|1EE801CC25|Electrical Science|3
+S2|1HS101CC25|General English|3
+S3|2CL101|Mechanics of Solids|3
+S3|2CL701|Surveying|3
+S3|2CL102|Construction Materials|3
+S3|2CL801|Mathematics for Civil Engineers|3
+S3|2CL201|Civil Engineering Drawing and Building Planning|3
+S3|2HS302|Organizational Behaviour|3
+S3|2FT901|Internship-Community Services|3|P
+S4|2CL103|Structural Mechanics|3
+S4|2CL202|Construction Technology|3
+S4|-|Geotechnical Engineering|3
+S4|-|Fluid Mechanics|3
+S4|2HS401|Economics|3
+S4|1MU803|Indian Constitution and Citizenship|3
+S4|0FT002|Campus to Corporate-I (supplementary, non-credit)|
+S4|0CL001|Testing of Geotextiles for Infrastructure Applications (supplementary, non-credit)|
+S5|-|Design of Concrete Structures|4
+S5|-|Water Resources Engineering|4
+S5|-|Environmental Engineering|4
+S5|-|Foundation Engineering|4
+S5|-|Transportation Engineering|4
+S5|-|Department Elective-I|4|E
+S5|0FT003|Campus to Corporate-II (supplementary, non-credit)|
+S6|-|Construction Project Management|4
+S6|-|Design of Steel Structures|4
+S6|-|Port, Airport and Railway Engineering|4
+S6|-|Research Methodology and Seminar||P
+S6|-|Department Elective-II|4|E
+S6|-|Open Elective-I|4|E
+S6|-|Summer Internship|6|P
+S7|-|Professional Practice|4
+S7|-|Research Methodology and Seminar|4|P
+S7|-|Department Elective-III|4|E
+S7|-|Open Elective-II|4|E
+S7|-|Open Elective-III|4|E
+S8|-|Internship/Research Project|12|P
+B|CSE|B.Tech Computer Science and Engineering
+S1|1MH101CC25|Mathematics I|3
+S1|1SP201CC25|Physics|3
+S1|1CL501CC25|Environmental Science|3
+S1|1CS501CC25|Computer Programming|3
+S1|1EE801CC25|Electrical Science|3
+S1|1HS101CC25|General English|3
+S2|1MH201CC25|Mathematics II|3
+S2|1CS201CC25|Introduction to Web programming|3
+S2|1ME801CC25|Engineering Drawing & Workshop|3
+S2|1HS102CC25|Written Communication|3
+S2|1CS101CC25|Introduction to AI&ML|3
+S2|1MH301CC25|Statistics|3
+S2|1MU801CC25|Contemporary India|3
+S3|-|Data Structures|3
+S3|-|Object Oriented Programming|3
+S3|-|Digital Electronics|3
+S3|-|Mathematical Foundations for Computer Science|3
+S3|-|Economics|3
+S3|-|Indian Constitution and Citizenship|3
+S3|-|Internship-Community Services|3|P
+S3|-|Campus to Corporate-I (supplementary, non-credit)|
+S4|-|Computer Architecture|3
+S4|-|Database Management Systems|3
+S4|-|Operating Systems|3
+S4|-|Java Programming|3
+S4|-|Data Communication|3
+S4|-|Organisational Behavior|3
+S5|-|Machine Learning|4
+S5|-|Computer Networks|4
+S5|-|Design and Analysis of Algorithms|4
+S5|-|Microprocessor and Interfacing|4
+S5|-|Full Stack Development|4
+S5|-|Department Elective-I|4|E
+S6|-|Cloud Computing|4
+S6|-|Software Engineering|4
+S6|-|Hardware Programming|4
+S6|-|Research Methodology and Seminar||P
+S6|-|Department Elective-II|4|E
+S6|-|Open Elective-I|4|E
+S6|-|Summer Internship|6|P
+S6|-|Campus to Corporate-II (supplementary, non-credit)|
+S7|-|Principles of Compiler Design|4
+S7|-|Research Methodology and Seminar|4|P
+S7|-|Department Elective-III|4|E
+S7|-|Open Elective - II|4|E
+S7|-|Open Elective - III|4|E
+S8|-|Internship/Research Project|12|P
+B|ECE|B.Tech Electronics & Communication Engineering
+S1|1MH101CC25|Mathematics I|3
+S1|1SP201CC25|Physics|3
+S1|1CL501CC25|Environmental Science|3
+S1|1CS501CC25|Computer Programming|3
+S1|1EE801CC25|Electrical Science|3
+S1|1HS101CC25|General English|3
+S2|1MH201CC25|Mathematics II|3
+S2|1SP101CC25|Chemistry|3
+S2|1ME801CC25|Engineering Drawing & Workshop|3
+S2|1HS102CC25|Written Communication|3
+S2|1CS101CC25|Introduction to AI&ML|3
+S2|1MH301CC25|Statistics|3
+S2|1MU801CC25|Contemporary India|3
+S3|-|Electronic Devices|3
+S3|-|Digital Logic Design|3
+S3|-|Network Theory|3
+S3|-|Mathematics for Electronics & Communication Engineering|3
+S3|-|Economics|3
+S3|-|Indian Constitution and Citizenship|3
+S3|2FT901|Internship-Community Services|3|P
+S3|0FT002|Campus to Corporate-I (supplementary, non-credit)|
+S4|-|Electronics Circuits|3
+S4|-|Signals and Systems|3
+S4|-|Integrated Electronics|3
+S4|-|Communication Systems|3
+S4|-|FPGA based System Design|3
+S4|-|Organizational Behaviour|3
+S5|-|VLSI Design|4
+S5|-|Digital Communication|4
+S5|-|Electromagnetic & Wave Propagation|4
+S5|-|Digital Signal Processing|4
+S5|-|Microcontroller and Interfacing|4
+S5|-|Department Elective-I|4|E
+S6|-|Computer Architecture|4
+S6|-|Embedded Systems|4
+S6|-|Microwave and Antenna Engineering|4
+S6|-|Research Methodology and Seminar||P
+S6|-|Department Elective-II|4|E
+S6|-|Open Elective-I|4|E
+S6|-|Summer Internship|6|P
+S6|0FT003|Campus to Corporate-II (supplementary, non-credit)|
+S7|-|Data Communication & Networks|4
+S7|-|Research Methodology and Seminar|4|P
+S7|-|Department Elective- III|4|E
+S7|-|Open Elective-II|4|E
+S7|-|Open Elective-III|4|E
+S8|-|Internship/Research Project|12|P
+B|EE|B.Tech Electrical Engineering
+S1|1MH201CC25|Mathematics II|3
+S1|1SP101CC25|Chemistry|3
+S1|1ME801CC25|Engineering Drawing & Workshop|3
+S1|1HS102CC25|Written Communication|3
+S1|1CS101CC25|Introduction to AI&ML|3
+S1|1MH301CC25|Statistics|3
+S1|1MU801CC25|Contemporary India|3
+S2|1MH101CC25|Mathematics I|3
+S2|1SP201CC25|Physics|3
+S2|1CL501CC25|Environmental Science|3
+S2|1CS501CC25|Computer Programming|3
+S2|1EE801CC25|Electrical Science|3
+S2|1HS101CC25|General English|3
+S3|-|Mathematical Applications in Electrical Engineering|3
+S3|-|Analog Electronics|3
+S3|-|Digital Electronics|3
+S3|-|Electrical Measurements and Transducers|3
+S3|-|Network Analysis|3
+S3|-|Organisational Behaviour|3
+S3|-|Internship - Community Services|3|P
+S4|-|Fundamentals of Power System|3
+S4|-|Transformers and DC Machines|3
+S4|-|Microprocessor and Microcontrollers|3
+S4|-|Control System Theory|3
+S4|-|Economics|3
+S4|-|Indian Constitution and Citizenship|3
+S4|-|Campus to Corporate-I (supplementary, non-credit)|
+S5|-|Rotating AC Machines|4
+S5|-|Electrical Power System Analysis|4
+S5|-|Power Electronics and Applications|4
+S5|-|Power System Protection and Switchgears|4
+S5|-|Utilization of Electric Power|4
+S5|-|Department Elective-I|4|E
+S5|-|Campus to Corporate-II (supplementary, non-credit)|
+S6|-|Power System Operation and Control|4
+S6|-|Electric Drives|4
+S6|-|Electronic System Design|4
+S6|-|Research Methodology and Seminar||P
+S6|-|Department Elective-II|4|E
+S6|-|Open Elective-I|4|E
+S6|-|Summer Internship|6|P
+S7|-|Electrical Machine Design|4
+S7|-|Research Methodology and Seminar|4|P
+S7|-|Department Elective- III|4|E
+S7|-|Open Elective-II|4|E
+S7|-|Open Elective-III|4|E
+S8|-|Internship/Research Project|12|P
+B|EIE|B.Tech Electronics and Instrumentation Engineering
+S1|1MH101CC25|Mathematics I|3
+S1|1SP201CC25|Physics|3
+S1|1CL501CC25|Environmental Science|3
+S1|1CS501CC25|Computer Programming|3
+S1|1EE801CC25|Electrical Science|3
+S1|1HS101CC25|General English|3
+S2|1MH201CC25|Mathematics II|3
+S2|1SP101CC25|Chemistry|3
+S2|1ME801CC25|Engineering Drawing & Workshop|3
+S2|1HS102CC25|Written Communication|3
+S2|1CS101CC25|Introduction to AI&ML|3
+S2|1MH301CC25|Statistics|3
+S2|1MU801CC25|Contemporary India|3
+S3|-|Control Theory|3
+S3|-|Basic Electronics|3
+S3|-|Circuit Theory|3
+S3|-|Software For Engineers|3
+S3|-|Mathematics for Electronics and Instrumentation Engineers|3
+S3|-|Economics|3
+S3|-|Internship-Community Services|3|P
+S3|-|Campus to Corporate-I (supplementary, non-credit)|
+S4|-|Applied Electronics|3
+S4|-|Electronic Circuits|3
+S4|-|Microcontroller and its Applications|3
+S4|-|Programmable Logic Controllers|3
+S4|-|Organizational Behaviours|3
+S4|-|Indian Constitution and Citizenship|3
+S5|-|Industrial Controls|4
+S5|-|Transducers and Measurement|4
+S5|-|Industrial Drives|4
+S5|-|Fundamentals of Robotics|4
+S5|-|Image Processing and its Applications|4
+S5|-|Department Elective-I|4|E
+S6|-|Industrial Instrumentation|4
+S6|-|Process Automation|4
+S6|-|AI for Automation|4
+S6|-|Research Methodology and Seminar||P
+S6|-|Department Elective-II|4|E
+S6|-|Open Elective-I|4|E
+S6|-|Summer Internship|6|P
+S6|-|Campus to Corporate-II (supplementary, non-credit)|
+S7|-|Embedded System Design|4
+S7|-|Research Methodology and Seminar|4|P
+S7|-|Department Elective- III|4|E
+S7|-|Open Elective-II|4|E
+S7|-|Open Elective-III|4|E
+S8|-|Internship/Research Project|12|P
+B|ME|B.Tech Mechanical Engineering
+S1|1MH201CC25|Mathematics II|3
+S1|1SP101CC25|Chemistry|3
+S1|1ME801CC25|Engineering Drawing & Workshop|3
+S1|1HS102CC25|Written Communication|3
+S1|1CS101CC25|Introduction to AI&ML|3
+S1|1MH301CC25|Statistics|3
+S1|1MU801CC25|Contemporary India|3
+S2|1MH101CC25|Mathematics I|3
+S2|1SP201CC25|Physics|3
+S2|1CL501CC25|Environmental Science|3
+S2|1CS501CC25|Computer Programming|3
+S2|1EE801CC25|Electrical Science|3
+S2|1HS101CC25|General English|3
+S3|-|Mechanics of Solids|3
+S3|-|Manufacturing Processes-I|3
+S3|-|Material Science and Engineering|3
+S3|-|Mathematics for Mechanical Engineers|3
+S3|-|Industrial Drafting and Machine Element Design|3
+S3|-|Organizational Behaviour|3
+S3|-|Internship-Community Services|3|P
+S4|-|Theory of Machines|3
+S4|-|Manufacturing Processes-II|3
+S4|-|Metrology and Quality Control|3
+S4|-|Thermodynamics|3
+S4|-|Economics|3
+S4|-|Indian Constitution and Citizenship|3
+S4|-|Campus to Corporate-I (supplementary, non-credit)|
+S5|-|Dynamics of Machines|4
+S5|-|Machine Design –I|4
+S5|-|Fluid Mechanics and Fluid Power|4
+S5|-|Heat and Mass Transfer|4
+S5|-|Production Technology and Management|4
+S5|-|Department Elective-I|4|E
+S5|-|Campus to Corporate-II (supplementary, non-credit)|
+S6|-|Machine Design-II|4
+S6|-|Power Plant and Renewable Energy Systems|4
+S6|-|Applied Thermal Engineering|4
+S6|-|Research Methodology and Seminar||P
+S6|-|Department Elective-II|4|E
+S6|-|Open Elective-I|4|E
+S7|-|Computer Integrated Manufacturing|4
+S7|-|Research Methodology and Seminar|4|P
+S7|-|Department Elective- III|4|E
+S7|-|Open Elective-II|4|E
+S7|-|Open Elective-III|4|E
+S8|-|Internship/Research Project|12|P

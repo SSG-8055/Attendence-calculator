@@ -1,0 +1,139 @@
+COLLEGE|IIT Gandhinagar
+URL|https://iitgn.ac.in/academics/btech-curriculum
+BATCH|Institute-level first-year courses, AY 2022-23 onward. Only Semesters 1-2 are published semester-wise; Semesters 3-8 not available.
+B|CSE|Computer Science and Engineering
+S1|-|Foundation Programme|4
+S1|-|Introduction to Writing I|2
+S1|-|Calculus of Single Variable & Linear Algebra|4
+S1|-|Undergraduate Science Laboratory|3
+S1|-|Engineering Graphics|3
+S1|-|Computing|3
+S1|-|Design, Innovation & Prototyping|5
+S1|-|Physical Education|0
+S2|-|General Education I|2
+S2|-|Introduction to Writing II|2
+S2|-|Ordinary Differential Equations|2
+S2|-|Data Centric Computing|3
+S2|-|Probability, Statistics & Data Visualization|3
+S2|-|Principles & Applications of Electrical Engineering|5
+S2|-|The World of Engineering|2
+S2|-|Physical Education|0
+B|EE|Electrical Engineering
+S1|-|Foundation Programme|4
+S1|-|Introduction to Writing I|2
+S1|-|Calculus of Single Variable & Linear Algebra|4
+S1|-|Undergraduate Science Laboratory|3
+S1|-|Engineering Graphics|3
+S1|-|Computing|3
+S1|-|Design, Innovation & Prototyping|5
+S1|-|Physical Education|0
+S2|-|General Education I|2
+S2|-|Introduction to Writing II|2
+S2|-|Ordinary Differential Equations|2
+S2|-|Data Centric Computing|3
+S2|-|Probability, Statistics & Data Visualization|3
+S2|-|Principles & Applications of Electrical Engineering|5
+S2|-|The World of Engineering|2
+S2|-|Physical Education|0
+B|ME|Mechanical Engineering
+S1|-|Foundation Programme|4
+S1|-|Introduction to Writing I|2
+S1|-|Calculus of Single Variable & Linear Algebra|4
+S1|-|Undergraduate Science Laboratory|3
+S1|-|Engineering Graphics|3
+S1|-|Computing|3
+S1|-|Design, Innovation & Prototyping|5
+S1|-|Physical Education|0
+S2|-|General Education I|2
+S2|-|Introduction to Writing II|2
+S2|-|Ordinary Differential Equations|2
+S2|-|Data Centric Computing|3
+S2|-|Probability, Statistics & Data Visualization|3
+S2|-|Principles & Applications of Electrical Engineering|5
+S2|-|The World of Engineering|2
+S2|-|Physical Education|0
+B|CE|Civil Engineering
+S1|-|Foundation Programme|4
+S1|-|Introduction to Writing I|2
+S1|-|Calculus of Single Variable & Linear Algebra|4
+S1|-|Undergraduate Science Laboratory|3
+S1|-|Engineering Graphics|3
+S1|-|Computing|3
+S1|-|Design, Innovation & Prototyping|5
+S1|-|Physical Education|0
+S2|-|General Education I|2
+S2|-|Introduction to Writing II|2
+S2|-|Ordinary Differential Equations|2
+S2|-|Data Centric Computing|3
+S2|-|Probability, Statistics & Data Visualization|3
+S2|-|Principles & Applications of Electrical Engineering|5
+S2|-|The World of Engineering|2
+S2|-|Physical Education|0
+B|CHE|Chemical Engineering
+S1|-|Foundation Programme|4
+S1|-|Introduction to Writing I|2
+S1|-|Calculus of Single Variable & Linear Algebra|4
+S1|-|Undergraduate Science Laboratory|3
+S1|-|Engineering Graphics|3
+S1|-|Computing|3
+S1|-|Design, Innovation & Prototyping|5
+S1|-|Physical Education|0
+S2|-|General Education I|2
+S2|-|Introduction to Writing II|2
+S2|-|Ordinary Differential Equations|2
+S2|-|Data Centric Computing|3
+S2|-|Probability, Statistics & Data Visualization|3
+S2|-|Principles & Applications of Electrical Engineering|5
+S2|-|The World of Engineering|2
+S2|-|Physical Education|0
+B|MME|Materials Engineering
+S1|-|Foundation Programme|4
+S1|-|Introduction to Writing I|2
+S1|-|Calculus of Single Variable & Linear Algebra|4
+S1|-|Undergraduate Science Laboratory|3
+S1|-|Engineering Graphics|3
+S1|-|Computing|3
+S1|-|Design, Innovation & Prototyping|5
+S1|-|Physical Education|0
+S2|-|General Education I|2
+S2|-|Introduction to Writing II|2
+S2|-|Ordinary Differential Equations|2
+S2|-|Data Centric Computing|3
+S2|-|Probability, Statistics & Data Visualization|3
+S2|-|Principles & Applications of Electrical Engineering|5
+S2|-|The World of Engineering|2
+S2|-|Physical Education|0
+B|AI|Artificial Intelligence
+S1|-|Foundation Programme|4
+S1|-|Introduction to Writing I|2
+S1|-|Calculus of Single Variable & Linear Algebra|4
+S1|-|Undergraduate Science Laboratory|3
+S1|-|Engineering Graphics|3
+S1|-|Computing|3
+S1|-|Design, Innovation & Prototyping|5
+S1|-|Physical Education|0
+S2|-|General Education I|2
+S2|-|Introduction to Writing II|2
+S2|-|Ordinary Differential Equations|2
+S2|-|Data Centric Computing|3
+S2|-|Probability, Statistics & Data Visualization|3
+S2|-|Principles & Applications of Electrical Engineering|5
+S2|-|The World of Engineering|2
+S2|-|Physical Education|0
+B|ICDT|Integrated Circuit Design and Technology
+S1|-|Foundation Programme|4
+S1|-|Introduction to Writing I|2
+S1|-|Calculus of Single Variable & Linear Algebra|4
+S1|-|Undergraduate Science Laboratory|3
+S1|-|Engineering Graphics|3
+S1|-|Computing|3
+S1|-|Design, Innovation & Prototyping|5
+S1|-|Physical Education|0
+S2|-|General Education I|2
+S2|-|Introduction to Writing II|2
+S2|-|Ordinary Differential Equations|2
+S2|-|Data Centric Computing|3
+S2|-|Probability, Statistics & Data Visualization|3
+S2|-|Principles & Applications of Electrical Engineering|5
+S2|-|The World of Engineering|2
+S2|-|Physical Education|0

@@ -1,0 +1,632 @@
+COLLEGE|IIT Ropar
+URL|https://iitrpr.ac.in/downloads/sites/default/files/academic/Handbook%20of%20Information%20AY%202025-26.pdf
+BATCH|UG Handbook of Information AY 2025-26, sequence of courses for basic B.Tech (145 credits). First year: Plan A in Sem 1 and the matching Plan B in Sem 2 (about half the batch does the reverse order). Paired 'X / Y' courses are split across two semesters as printed. 2026-batch new 160-credit curriculum has only a generic template, not branch courses.
+B|AIDE|B.Tech. Artificial Intelligence & Data Engineering
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|CS111|Program Core: Mathematical Foundations of AI and DE|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|CSxxx|Foundation of Computer Systems|3
+S3|CSxxx|Foundation of Computer Systems Lab|1|L
+S3|MA201|Differential Equations|3
+S3|CSxxx|Data Structures and Algorithms|4
+S3|EE201|Signals and Systems|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S3|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|CS503|Machine Learning|4
+S4|EE207|Control Engineering|4
+S4|MA302|Optimization Techniques (Prog. specific Maths core)|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S5|CS301|Databases|4
+S5|CSxxx|Artificial Intelligence|4
+S5|EEXXX/CSXXX|HCI & Visualization|3
+S5|CSxxx|Ethics in AI|1
+S5|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S5|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S5|HS104|Professional Ethics [about 50% students]|1.5
+S6|XXX|Big Data Analytics: Tools & Techniques|3
+S6|XXX|Deep Learning|3
+S6|CSxxx|MLOps Lab|2|L
+S6|CSxxx/EExxx|Program Elective I|3|E
+S6|CP301|Development Engineering Project|3|P
+S6|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S6|HS104|Professional Ethics [about 50% students]|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|CSxxx/EExxx|Program Elective II|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|CSxxx/EExxx|Program Elective III|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|CHE|B.Tech. Chemical Engineering
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|CH101|Program Core: Introduction to Chemical Engineering|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|CH201|Thermodynamics|3
+S3|CH202|Transport Phenomena|3
+S3|CH230|CHE Simulation (Lab I)|2|L
+S3|MA201|Differential Equations|3
+S3|CH120|Seminar I (Technical communications for Chemical Engineers)|1|P
+S3|GE201|Materials Science and Engineering|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S3|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|CH203|Heat & Mass Transfer|3
+S4|CH204|Fluid Mechanics|3
+S4|CH231|Fluid Mechanics, Heat & Mass Transfer Lab|2|L
+S4|CH220|Seminar II (Data Analysis and Research Skills)|1|P
+S4|CY230|Introduction to Organic Chemistry and Biochemistry|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S5|CH301|Separation Processes|3
+S5|CH302|Chemical Reaction Engineering|3
+S5|CH303|Process Control|3
+S5|CH330|Chemical Reaction Engineering Lab (Lab III)|2|L
+S5|CH320|Seminar III (Chemical Engg. Applications)|1|P
+S5|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S5|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S5|HS104|Professional Ethics [about 50% students]|1.5
+S6|CH304|Process Equipment Design|3
+S6|CH305|Process Design and Economics|3
+S6|CH331|Process Control Lab|2|L
+S6|CH420|Seminar IV (Aspects of Chemical Business and Ethics)|1|P
+S6|CP301|Development Engineering Project|3|P
+S6|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S6|HS104|Professional Ethics [about 50% students]|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|CHXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective I|3|E
+S8|CHXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|CE|B.Tech. Civil Engineering
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|ME101|Program Core: Engineering Mechanics|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|CE201|Strength of Materials|3
+S3|CE202|Fundamentals of Fluid Mechanics|2
+S3|CE304|Geomatics|3
+S3|MA201|Differential Equations|3
+S3|GE203|Materials Science for Civil Engineers|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S3|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|CE301|Structural Analysis|2
+S4|CE302|Pipe and Open Channel Hydraulics|3
+S4|CE303|Soil Mechanics|3
+S4|MA202|Probability and Statistics|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S5|CE401|Structural Analysis II|2
+S5|CE402|Water Resources Engineering|3
+S5|CE203|Computer Aided Building Drawing|1|L
+S5|CE404|Reinforced Concrete Structures|4.5
+S5|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S5|GE111|Introduction to Environmental Science & Engineering|3
+S5|HS104|Professional Ethics [about 50% students]|1.5
+S6|CE405|Water and Wastewater Treatment|3.5
+S6|CE407|Transportation Engineering|4
+S6|CE403|Foundation Engineering|2
+S6|CE406|Steel Structures|3
+S6|CP301|Development Engineering Project|3|P
+S6|HS301|Industrial Management|3
+S6|HS104|Professional Ethics [about 50% students]|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|CEXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|CEXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|CS101|Program Core: Discrete Mathematical Structures|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|CS201|Data Structures|4
+S3|CS203|Digital Logic Design|4
+S3|MA201|Differential Equations|3
+S3|EE201|Signals and Systems|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S3|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|CS202|Programming Paradigms and Pragmatics|4
+S4|CS204|Computer Architecture|4
+S4|MA202|Probability and Statistics|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S5|CS301|Introduction to Database Systems|4
+S5|CS302|Analysis and Design of Algorithms|3
+S5|CS303|Operating Systems|4
+S5|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S5|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S5|HS104|Professional Ethics [about 50% students]|1.5
+S6|CS304|Computer Networks|4
+S6|CS305|Software Engineering|4
+S6|CS306|Theory of Computation|3
+S6|CP301|Development Engineering Project|3|P
+S6|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S6|HS104|Professional Ethics [about 50% students]|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|CSXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|CSXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|DA|B.Tech. Digital Agriculture
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|YYY|Program Core|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|BM101|Biology for Engineers|3
+S3|DA201|Introduction to farms of future|2
+S3|DA202|Introduction to AI tools|3
+S3|DA203|Foundations of big data Analytics|3
+S3|DAL01|Data Modeling|2|L
+S3|GE107|Tinkering Lab|1.5|L
+S3|NOIII / NSIII|NSO / NSS|1
+S3|CSxxx|Foundation of Computer Systems|3
+S3|CSxxx|Foundation of Computer Systems Lab|1|L
+S4|HS202|Human Geography and Societal Needs|3
+S4|EE102|Basic Electronics|3
+S4|GE109|Introduction to Engineering Products|1|L
+S4|NOIII/NSIII|NSO/NSS|1
+S4|MA202|Probability|3
+S4|DA204|Agriculture centric computing|3
+S4|DA205|Introduction to cyber-physical systems|3
+S4|DAL02|Agri - CPS (Basic Lab)|2|L
+S5|GE111|Introduction to Environmental Science and Engineering|3
+S5|HS104|Professional Ethics|1.5
+S5|DA301|AI / ML for agriculture systems|3
+S5|DAL03|Lab#3: Measurement & Interface|1.5|L
+S5|DA302|Process control and Industrial Automation|3
+S5|DA303|AI Ethics|3
+S5|DAL04|Lab#4 Agri - CPS (Advance)|3|L
+S6|CP301|Development Engineering Project|3|P
+S6|HS301|Industrial Management|3
+S6|PE#1|Program Elective I|3|E
+S6|DA304|Computer Vision for farm monitoring, assessment and surveillance|3
+S6|DA305|LMs / LLMs|3
+S6|DAL05|Lab#5: Data Modeling|3.5|L
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|DAXXX|Program Elective|3|E
+S7|DAXXX|Program Elective|3|E
+S7|XXXXX|Open Elective|3|E
+S7|XXXXX|Open Elective|3|E
+S8|XXXXX|Joint Industry Project|12|P
+S8|XXXXX|Project Presentation /Seminar|3|P
+B|EE|B.Tech. Electrical Engineering
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|GE106|Program-Specific General Engineering: Materials Science for Electrical and Electronics Engineers|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|EE201|Signals and Systems|3
+S3|EE203|Digital Circuits|3
+S3|EE204|Digital Circuits Lab|1.5|L
+S3|EE205|Electromechanics|3
+S3|MA201|Differential Equations|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S3|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|EE209|Circuit Theory|3
+S4|EE207|Control Engineering|3
+S4|EE307|Power Electronics|3
+S4|MA203|Probability and Stochastic Processes|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S5|EE208|Control Engineering Laboratory|1.5|L
+S5|EE301|Analog Circuits|3
+S5|EE302|Analog Circuits Lab|1.5|L
+S5|EE308|Power Electronics Lab|1.5|L
+S5|EE206|Electromechanics Lab|1.5|L
+S5|EE305|Engineering Electromagnetics|3
+S5|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S5|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S5|HS104|Professional Ethics [about 50% students]|1.5
+S6|EE304|Communication Lab|1.5|L
+S6|EE306|Electromagnetics Lab|1.5|L
+S6|EE303|Communication Engineering|3
+S6|EE309|Power Systems|3
+S6|EE310|Power Systems Laboratory|1.5|L
+S6|CP301|Development Engineering Project|3|P
+S6|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S6|HS104|Professional Ethics [about 50% students]|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|EEXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|EEXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|EEIC|B.Tech. Electrical Engineering (Integrated Circuit Design and Technology)
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|GE106|Program-Specific General Engineering: Materials Science for Electrical and Electronics Engineers|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|EE201|Signals and Systems|3
+S3|EE203|Digital Circuits|3
+S3|EE204|Digital Circuits Lab|1.5|L
+S3|CSxyz|Fundamentals of Artificial Intelligence and Data Science|3
+S3|MA201|Differential Equations|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|GE108|Basic Electronics|3
+S3|GE107|Tinkering Lab|1.5|L
+S4|EE209|Circuit Theory|3
+S4|EE207|Control Engineering|3
+S4|MA203|Probability and Stochastic Processes|3
+S4|BM101|Biology for Engineers|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|CSxyz|Introduction to Computer Architecture|3
+S4|GE109|Introduction to Engineering Products|1|L
+S5|EExyz|Electronic Devices|3
+S5|EE301|Analog Circuits|3
+S5|EE302|Analog Circuits Lab|1.5|L
+S5|EE303|Communication Engineering|3
+S5|EE305|Engineering Electromagnetics|3
+S5|HS202|Human Geography and Societal Needs|3
+S5|HS301|Industrial Management|3
+S6|EE307|Power Electronics|3
+S6|EExyz|Digital Signal Processing|3
+S6|EE530|VLSI Fabrication Technology|3
+S6|CP301|Development Engineering Project|3|P
+S6|GE111|Introduction to Environmental Science & Engineering|3
+S6|HS201|Economics|3
+S6|HS104|Professional Ethics|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|EEXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|EEXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|EP|B.Tech. Engineering Physics
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|GE106|Program-Specific General Engineering: Materials Science for Electrical and Electronics Engineers|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|PH202|Applied Mathematical Physics|3
+S3|PH203|Classical Mechanics|3
+S3|PH204|Electromagnetic Theory|3
+S3|PH201|Physics Lab-I|1.5|L
+S3|EE201|Signals and Systems|3
+S3|GE108 / HS201|Basic Electronics / Economics (one in each of Sem 3 and 4)|3
+S3|GE109 / GE107|Introduction to Engineering Products / Tinkering Lab (one in each of Sem 3 and 4; 1 / 1.5 credits)||L
+S3|NSO-III / NSS-III|NSO / NSS|1
+S4|MA203|Probability and Stochastic Process|3
+S4|PH210|Physics Lab-II|1.5|L
+S4|EE207|Control Engineering|3
+S4|EE209|Circuit Theory|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|NSO-IV / NSS-IV|NSO / NSS|1
+S5|PH30X|Quantum Physics (subject to Senate approval)|3
+S5|PH30X|Thermal and Statistical physics (subject to Senate approval)|3
+S5|EE208|Control Engineering Lab|1.5|L
+S5|EE301|Analog Circuits|3
+S5|EE302|Analog Circuits Lab|1.5|L
+S5|BM101 / HS202|Biology for Engineers / Human Geography & Societal Needs (one in each of Sem 4 and 5)|3
+S5|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S5|HS104|Professional Ethics|1.5
+S6|PH30X|Optics & Photonics (subject to Senate approval)|3
+S6|PH30X|Quantum Theory of Solids (subject to Senate approval)|3
+S6|PH30X|Semiconductor Physics and Applications (subject to Senate approval)|3
+S6|PH30X|Numerical Methods and Analysis (subject to Senate approval)|3
+S6|GE111 / HS301|Introduction to Environmental Science & Engineering / Industrial Management (one in each of Sem 5 and 6)|3
+S6|CP301|Development Engineering Project|3|P
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|EEXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|EEXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|MNC|B.Tech. Mathematics and Computing
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|CS101|Program Core: Discrete Mathematical Structures|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|CS201|Data Structures|4
+S3|MA411|Real Analysis|3
+S3|MA201|Differential Equations|3
+S3|EE201|Signals and Systems|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S3|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|MA204|Introduction to Numerical Analysis|3
+S4|MA426|Theory of computation|3
+S4|MA205|Computing Lab|2|L
+S4|MA202|Probability and Statistics|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S5|MA514|Analysis & Design Of Algorithms|3
+S5|MA515|Foundations Of Data Science|4
+S5|MA301|Computational Algebra|3
+S5|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S5|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S5|HS104|Professional Ethics [about 50% students]|1.5
+S6|MA302|Optimization Techniques|3
+S6|MA303|Computing Lab-II|2|L
+S6|CS503|Machine Learning|4
+S6|CP301|Development Engineering Project|3|P
+S6|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S6|HS104|Professional Ethics [about 50% students]|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|MAXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|MAXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|ME|B.Tech. Mechanical Engineering
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|ME101|Program Core: Engineering Mechanics|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|ME102|Engineering Thermodynamics|3
+S3|ME201|Solid Mechanics|3
+S3|ME202|Machine Drawing|2|L
+S3|GE201|Introduction to Materials Science and Engineering|3
+S3|MA201|Differential Equations|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S3|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|ME203|Theory of Machines|3
+S4|ME204|Fluid Mechanics|3
+S4|ME205|Design Lab-I|2|L
+S4|MA202|Probability and Statistics|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S5|ME206|Manufacturing Technology-I|3
+S5|ME207|Manufacturing Lab-I|2|L
+S5|ME301|Vibrations and Control|3
+S5|ME302|Heat and Mass Transfer|3
+S5|ME303|Thermo-Fluids Lab-I|1|L
+S5|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S5|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S5|HS104|Professional Ethics [about 50% students]|1.5
+S6|ME304|Machine Design|3
+S6|ME305|Manufacturing Technology-II|3
+S6|ME306|Design Lab-II|1.5|L
+S6|ME307|Thermo-Fluids Lab-II|1.5|L
+S6|ME308|Manufacturing Lab-II|2|L
+S6|CP301|Development Engineering Project|3|P
+S6|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S6|HS104|Professional Ethics [about 50% students]|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|MEXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|MEXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+B|MME|B.Tech. Metallurgical and Materials Engineering
+S1|MA101|Calculus|3
+S1|HS103 / HS102|Professional English Communication (or English Language Skills for students weak in English)|3
+S1|NS101 / NO101|NSS I / NSO I|1
+S1|PH101|Physics for Engineers|3
+S1|PH102|Physics for Engineers Lab|2|L
+S1|GE104|Introduction to Electrical Engineering|3
+S1|GE102|Workshop Practice|2|L
+S1|HS101|History of Technology|1.5
+S2|MA102|Linear Algebra, Integral Transforms and Special Functions|3
+S2|GE110|Program-Specific General Engineering (GE110)|3
+S2|NO102 / NS102|NSO II / NSS II|1
+S2|CY101|Chemistry for Engineers|4
+S2|GE103|Introduction to Computer Programming & Data Structure|4.5
+S2|GE105|Engineering Drawing|1.5|L
+S2|GE101|Technology Museum Lab|1|L
+S3|MM201|Metallurgical Thermodynamics and Kinetics|3
+S3|MM221|Introduction to Materials Modeling Lab|1|L
+S3|MM203|Materials Characterization Techniques|3
+S3|MM204|Materials Characterization Techniques Lab|1|L
+S3|MM205|Physical Metallurgy Lab|1|L
+S3|MA201|Differential Equations|3
+S3|NOIII / NSIII|NSO / NSS|1
+S3|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S3|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S4|MM206|Principles of Extractive Metallurgy|3
+S4|MM207|Phase Transformation and Heat Treatment|3
+S4|MM208|Phase Transformation and Heat Treatment Lab|1|L
+S4|MM222|Computational Thermodynamics Lab|1|L
+S4|MA202|Probability and Statistics|3
+S4|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S4|NOIV / NSIV|NSO / NSS|1
+S4|HS201 / GE108|Economics / Basic Electronics (one in each of Sem 3 and 4)|3
+S4|GE107 / GE109|Tinkering Lab / Introduction to Engineering Products (one in each of Sem 3 and 4; 1.5 / 1 credits)||L
+S5|MM301|Iron and Steel Making|3
+S5|MM302|Mechanical Behaviour and Testing of Materials|3
+S5|MM303|Materials Processing|3
+S5|MM304|Mechanical Behavior and Testing Lab|1.5|L
+S5|MM305|Materials Processing Lab|1.5|L
+S5|MM321|Mesoscale Modeling Lab|1|L
+S5|HS202 / BM101|Human Geography and Societal Needs / Biology for Engineers (one in each of Sem 4 and 5)|3
+S5|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S5|HS104|Professional Ethics [about 50% students]|1.5
+S6|MM202|Transport Phenomena|3
+S6|MM306|Corrosion And Its Prevention|2
+S6|MM307|Electronic, Magnetic and Optical Materials|3
+S6|MM322|Modeling of Metallurgical System Lab|1|L
+S6|MM310|Corrosion Lab|1|L
+S6|MM311|Modeling and Simulation Lab|2|L
+S6|CP301|Development Engineering Project|3|P
+S6|HS301 / GE111|Industrial Management / Introduction to Environmental Science & Engineering (one in each of Sem 5 and 6)|3
+S6|HS104|Professional Ethics [about 50% students]|1.5
+S7|II301|Industrial Internship and Comprehensive Viva Voce (summer after Sem 6; registered in Sem 7)|3.5|P
+S7|CP302|Capstone Project I|3|P
+S7|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S7|-|Science Maths Elective I|3|E
+S7|MMXXX|Program Elective I|3|E
+S7|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E
+S8|CP303|Capstone Project II|3|P
+S8|HSXXX|English Language/Literature elective (for students who had English Language Skills in Sem 1)|3|E
+S8|-|Science Maths Elective II|3|E
+S8|MMXXX|Program Elective II|3|E
+S8|XXXXX|Any extra credits under HS Elective/Program Elective/Science Maths Elective (Open Elective)|3|E

@@ -1,14 +1,15 @@
 COLLEGE|NIT Rourkela
-URL|https://www.nitrkl.ac.in/EC/Curriculum/?id=10
-BATCH|Current curriculum on NITR website (year not stated)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=10
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
 B|ECE|Electronics and Communication Engineering
 S1|CH1400|Environment and Safety Engineering|3
 S1|CY1001|Electrochemistry and Conducting Polymers|3
 S1|EC1000|Basic Electronics Engineering|3
 S1|MA1003|Mathematics I|3
 S1|HS1300|Communicative English|2
-S1|CE1010|Computer Aided Drawing and Graphics|2|L
+S1|CE1010|Computer Aided Drawing and Graphics|2
 S1|CY1170|Chemistry Laboratory|2
+S1|-|Extra Academic Activity I|1
 S2|EE1000|Basic Electrical Engineering|3
 S2|MA1004|Mathematics II|3
 S2|ME1002|Basic Thermal Engineering|3
@@ -55,9 +56,9 @@ S6|-|Value Added Course III||E
 S6|-|Stream Elective III||E
 S6|-|Stream Elective IV||E
 S6|-|Multidisciplinary Elective II||E
-S7|EC4095|Capstone Project I|4|P
+S7|EC4095|Capstone Project I|4
 S7|EC4555|Special Topics by Industry Experts|1
-S7|EC4901|Seminar and Technical Writing|1|P
+S7|EC4901|Seminar and Technical Writing|1
 S7|-|Stream Elective Laboratory I||E
 S7|-|Stream Elective Laboratory II||E
 S7|-|Stream Elective Laboratory III||E
@@ -65,13 +66,227 @@ S7|-|Stream Elective V||E
 S7|-|Cluster Elective I||E
 S7|-|SIRE / EPICS Elective||E
 S7|-|Multidisciplinary Elective III||E
-S8|EC4908|Comprehensive Viva Voce|2|P
+S8|EC4908|Comprehensive Viva Voce|2
 S8|-|Cluster Elective II||E
 S8|-|Multidisciplinary Elective IV||E
 S8|-|Multidisciplinary Elective V||E
 S8|-|Capstone Project Elective II||E
-URL|https://nitrkl.ac.in/CS/Curriculum/8
-BATCH|Current curriculum on NITR website (year not stated)
+POOL|EC2001|Analog Electronics (4 cr)
+POOL|EC2002|Digital Electronics (3 cr)
+POOL|EC2003|Signals and Networks (3 cr)
+POOL|EC2005|Network Analysis and Synthesis (3 cr)
+POOL|EC2007|Analog Electronics (3 cr)
+POOL|EC2012|Introduction to IoT (2 cr)
+POOL|EC2302|Electrical and Electronic Measurements (3 cr)
+POOL|EC2502|Electromagnetic Theory (3 cr)
+POOL|EC2601|Signals and Systems (3 cr)
+POOL|EC3001|Semiconductor Devices (3 cr)
+POOL|EC3002|Advanced Electronics Circuits and Applications (3 cr)
+POOL|EC3004|Power Electronics (3 cr)
+POOL|EC3201|Microprocessors and Microcontrollers (3 cr)
+POOL|EC3202|Embedded Systems (3 cr)
+POOL|EC3203|Electronic System Design (2 cr)
+POOL|EC3205|Computer Organization & Architecture (3 cr)
+POOL|EC3301|Control System Engineering (3 cr)
+POOL|EC3302|Electronic Instrumentation (3 cr)
+POOL|EC3303|Instrumentation Devices (3 cr)
+POOL|EC3304|Process Control (3 cr)
+POOL|EC3501|Principles of Communication Systems (3 cr)
+POOL|EC3502|Digital Communication (3 cr)
+POOL|EC3503|Probability and Random Variables (3 cr)
+POOL|EC3504|Satellite Communication (3 cr)
+POOL|EC3505|Microwave Engineering (3 cr)
+POOL|EC3601|Digital Signal Processing (3 cr)
+POOL|EC3602|Digital Image Processing (3 cr)
+POOL|EC3604|Soft Computing (3 cr)
+POOL|EC3606|Introduction to Machine Intelligence (3 cr)
+POOL|EC3608|Neural Networks and Deep Learning (3 cr)
+POOL|EC4201|VLSI Design Techniques (3 cr)
+POOL|EC4202|Embedded Computing System (3 cr)
+POOL|EC4203|IoT and Applications (3 cr)
+POOL|EC4205|Reconfigurable System Design (3 cr)
+POOL|EC4301|Industrial Instrumentation (3 cr)
+POOL|EC4302|PC Based Instrumentation (3 cr)
+POOL|EC4303|Biomedical Instrumentation (3 cr)
+POOL|EC4305|Analytical Instrumentation (3 cr)
+POOL|EC4306|Optical Instrumentation (3 cr)
+POOL|EC4308|Virtual Instrumentation (3 cr)
+POOL|EC4309|Advanced Process Control (3 cr)
+POOL|EC4501|Antenna Engineering (3 cr)
+POOL|EC4502|Coding Theory and Secured Communication (3 cr)
+POOL|EC4506|Optical Communication (3 cr)
+POOL|EC4507|Information Theory and Coding (3 cr)
+POOL|EC4508|Mobile Communication (3 cr)
+POOL|EC4511|Computer Communication Network (3 cr)
+POOL|EC4512|Radar Engineering (3 cr)
+POOL|EC4513|Optical and Satellite Communication (3 cr)
+POOL|EC4514|Telecommunication and Switching Networks (3 cr)
+POOL|EC4516|Advanced Wireless Communication (3 cr)
+POOL|EC4902|Special Topics in Electronics and Instrumentation Engineering (1 cr)
+POOL|EC4906|Special Topics in Electronics and Communication (1 cr)
+POOL|EC6201|Digital VLSI Design (3 cr)
+POOL|EC6202|Analog and Mixed Signal VLSI Circuits (3 cr)
+POOL|EC6203|Reconfigurable System Design (3 cr)
+POOL|EC6204|Embedded Computing Systems (3 cr)
+POOL|EC6205|Integrated Circuit for Digital Signal Processing (3 cr)
+POOL|EC6206|VLSI Signal Processing (3 cr)
+POOL|EC6207|Modeling and Circuit Simulators for VLSI Systems (3 cr)
+POOL|EC6208|Testing and Verification of VLSI Circuits (3 cr)
+POOL|EC6209|IoT and Applications (3 cr)
+POOL|EC6210|Low Power VLSI Design (3 cr)
+POOL|EC6211|VLSI Fabrication Technology (3 cr)
+POOL|EC6213|Micro-Electronic Devices and Applications (3 cr)
+POOL|EC6301|Industrial Instrumentation (3 cr)
+POOL|EC6302|Industrial Automation (3 cr)
+POOL|EC6303|Advanced Instrumentation and Signal Conditioning (3 cr)
+POOL|EC6304|Advanced Process Control (3 cr)
+POOL|EC6305|Analytical Instrumentation (3 cr)
+POOL|EC6306|Sensor Signal Processing (3 cr)
+POOL|EC6307|PC Based Instrumentation (3 cr)
+POOL|EC6308|Medical Instrumentation (3 cr)
+POOL|EC6309|Analog Signal Processing (3 cr)
+POOL|EC6310|Virtual Instrumentation (3 cr)
+POOL|EC6311|Optical Instrumentation (3 cr)
+POOL|EC6312|Optical Engineering and Laser Instrumentation (3 cr)
+POOL|EC6313|Microsystems-Materials, Processes and Devices (3 cr)
+POOL|EC6314|Instrumentation for Energy Conservation and Management (3 cr)
+POOL|EC6316|Digital Design of Instrumentation (3 cr)
+POOL|EC6318|Digital Control System (3 cr)
+POOL|EC6401|Microwave Devices and Circuits (3 cr)
+POOL|EC6402|Antenna Analysis and Synthesis (3 cr)
+POOL|EC6403|Modern Radar Systems (3 cr)
+POOL|EC6404|Analytical and Computational Techniques in Electromagnetics (3 cr)
+POOL|EC6405|Advanced Electromagnetic Theory (3 cr)
+POOL|EC6406|Radar System Design and Modelling (3 cr)
+POOL|EC6407|EMI and EMC (3 cr)
+POOL|EC6408|RF and Microwave Integrated Circuits (3 cr)
+POOL|EC6409|Antennas and Propagation for Wireless Communication Systems (3 cr)
+POOL|EC6410|Microstrip Components and Circuits (3 cr)
+POOL|EC6411|Remote Sensing (3 cr)
+POOL|EC6412|Antenna Theory with Applications in Radar (3 cr)
+POOL|EC6413|Microwave and Millimeter Wave Circuits (3 cr)
+POOL|EC6414|Adaptive and Smart Antenna (3 cr)
+POOL|EC6416|Advanced Radar Signal Processing (3 cr)
+POOL|EC6418|High Resolution and Imaging Radar (3 cr)
+POOL|EC6501|Data Communication Networks (3 cr)
+POOL|EC6502|Advanced Wireless Communication (3 cr)
+POOL|EC6503|Statistical Signal Theory (3 cr)
+POOL|EC6504|Estimation and Detection Theory (3 cr)
+POOL|EC6505|Advanced Digital Communication (3 cr)
+POOL|EC6506|Information Theory and Coding (3 cr)
+POOL|EC6507|Signal Processing for Communication (3 cr)
+POOL|EC6508|Wireless Sensor Networks (3 cr)
+POOL|EC6509|Satellite Communication (3 cr)
+POOL|EC6510|5G and Beyond Communications (3 cr)
+POOL|EC6511|Optical Communication and Networks (3 cr)
+POOL|EC6512|Optical Communication (3 cr)
+POOL|EC6513|Telecommunication and Switching Networks (3 cr)
+POOL|EC6514|Optimization Methods in Signal Processing for Communication Systems (3 cr)
+POOL|EC6515|Mobile Communication (3 cr)
+POOL|EC6517|Wireless Communication (3 cr)
+POOL|EC6518|UAV Communications and Networks (3 cr)
+POOL|EC6601|Advanced Digital Signal Processing (3 cr)
+POOL|EC6602|Multimedia Signal Processing (3 cr)
+POOL|EC6603|Computer Vision (3 cr)
+POOL|EC6604|Machine Intelligence (3 cr)
+POOL|EC6605|Pattern Recognition and Applications (3 cr)
+POOL|EC6606|Statistical Signal Processing (3 cr)
+POOL|EC6607|Transform Domain Signal Processing and Applications (3 cr)
+POOL|EC6608|Digital Array Signal Processing (3 cr)
+POOL|EC6609|Soft Computing (3 cr)
+POOL|EC6610|Evolutionary Computing Techniques (3 cr)
+POOL|EC6612|Bayesian Signal Processing (3 cr)
+POOL|EC6613|Model Based Signal Processing (3 cr)
+POOL|EC6614|Data Compression (3 cr)
+POOL|EC6615|Biometrics (3 cr)
+POOL|EC6617|Signal and Image Processing (3 cr)
+POOL|EC6618|Optimization Techniques (3 cr)
+POOL|EC6801|Neural Networks and Deep Learning (3 cr)
+POOL|EC6802|Reinforcement Learning (3 cr)
+POOL|EC6803|Stochastic Processes and Statistical Learning Theory (3 cr)
+POOL|EC2700|Basic Electronics Laboratory (1 cr)
+POOL|EC2701|Circuit Simulation Laboratory (1 cr)
+POOL|EC2702|Digital Electronics and HDL Laboratory (2 cr)
+POOL|EC2703|Analog Electronics Laboratory (2 cr)
+POOL|EC2705|System Modelling and Design Laboratory (1 cr)
+POOL|EC2707|Circuit Simulation Laboratory (2 cr)
+POOL|EC2708|Microprocessors Laboratory (2 cr)
+POOL|EC2710|System Modelling and Design Laboratory (1 cr)
+POOL|EC3670|Product Development Laboratory (1 cr)
+POOL|EC3701|Microprocessors Laboratory (2 cr)
+POOL|EC3702|Embedded Systems Design Laboratory (2 cr)
+POOL|EC3703|Communication Engineering Laboratory (2 cr)
+POOL|EC3704|Digital Communication Laboratory (2 cr)
+POOL|EC3705|Digital Signal Processing Laboratory (1 cr)
+POOL|EC3706|Instrumentation Devices Laboratory (2 cr)
+POOL|EC3707|Communication System Design Laboratory (1 cr)
+POOL|EC3708|Control System Laboratory (1 cr)
+POOL|EC3709|Control System Laboratory (2 cr)
+POOL|EC3712|Product Development Laboratory (1 cr)
+POOL|EC3714|Microprocessors Laboratory (2 cr)
+POOL|EC3716|Microwave Engineering Laboratory (2 cr)
+POOL|EC3718|Process Control Laboratory (2 cr)
+POOL|EC4701|Soft Computing Laboratory (1 cr)
+POOL|EC4702|Advanced Process Control Laboratory (1 cr)
+POOL|EC4703|Communication Networks Laboratory (1 cr)
+POOL|EC4704|Advanced Communication Laboratory (1 cr)
+POOL|EC4705|IoT Laboratory (1 cr)
+POOL|EC4709|Virtual Instrumentation Laboratory (1 cr)
+POOL|EC4711|Optical Fiber Communication Laboratory (1 cr)
+POOL|EC4712|Digital Image Processing Laboratory (1 cr)
+POOL|EC4713|Reconfigurable System Design Laboratory (1 cr)
+POOL|EC4714|DSP Processor Laboratory (1 cr)
+POOL|EC4715|VLSI Design Laboratory (2 cr)
+POOL|EC4716|Analytical and Biomedical Instrumentation Laboratory (1 cr)
+POOL|EC4717|Mobile Communication Simulation Laboratory (1 cr)
+POOL|EC4719|Process Control Laboratory (2 cr)
+POOL|EC4720|Microwave Engineering Laboratory (1 cr)
+POOL|EC4721|PCB Design and Fabrication Laboratory (1 cr)
+POOL|EC4722|Digital Radio Laboratory (1 cr)
+POOL|EC4724|Microwave Engineering Laboratory (2 cr)
+POOL|EC6215|Optical Fiber Communication Laboratory (2 cr)
+POOL|EC6271|VLSI Design Laboratory (2 cr)
+POOL|EC6272|ASIC Design Laboratory (2 cr)
+POOL|EC6273|VLSI Devices and Process Simulation Laboratory (2 cr)
+POOL|EC6274|Embedded Computing System Laboratory (2 cr)
+POOL|EC6275|Reconfigurable System Design Laboratory (2 cr)
+POOL|EC6276|Analog and Mixed Signal IC Laboratory (2 cr)
+POOL|EC6277|IoT Laboratory (2 cr)
+POOL|EC6371|Advanced Instrumentation Laboratory (2 cr)
+POOL|EC6372|Advanced Process Control Laboratory (2 cr)
+POOL|EC6373|Virtual and Intelligent Instrumentation Laboratory (2 cr)
+POOL|EC6374|Biomedical and Analytical Instrumentation Laboratory (2 cr)
+POOL|EC6376|Industrial Automation Laboratory (2 cr)
+POOL|EC6378|Microsystem Simulation and Fabrication Laboratory (2 cr)
+POOL|EC6471|Microwave Circuits Design Laboratory (2 cr)
+POOL|EC6472|Antenna Design and Simulation Laboratory (2 cr)
+POOL|EC6473|Radar Signal Processing Laboratory (2 cr)
+POOL|EC6474|Radar System Design Laboratory (2 cr)
+POOL|EC6571|Data Communication Networks Laboratory (2 cr)
+POOL|EC6572|Advance Wireless Communication Laboratory (2 cr)
+POOL|EC6573|Communication Systems Design Laboratory (2 cr)
+POOL|EC6574|Digital Radio Laboratory (2 cr)
+POOL|EC6575|Advanced Digital Communication Laboratory (2 cr)
+POOL|EC6670|Biomedical Signal Processing Laboratory (2 cr)
+POOL|EC6671|Advanced Digital Signal Processing Laboratory (2 cr)
+POOL|EC6672|Multimedia Signal Processing Laboratory (2 cr)
+POOL|EC6673|Computer Vision Laboratory (2 cr)
+POOL|EC6674|Machine Intelligence Laboratory (2 cr)
+POOL|EC6675|Signal Processing Application Laboratory (2 cr)
+POOL|EC6676|Image and Video Processing Application Laboratory (2 cr)
+POOL|EC6677|Soft Computing Laboratory (2 cr)
+POOL|EC6678|DSP Hardware Laboratory (2 cr)
+POOL|EC6871|Neural Networks and Deep Learning Laboratory (2 cr)
+POOL|EC2010|Digital System Design (3 cr)
+POOL|EC2610|Fundamentals of Signals and Systems (3 cr)
+POOL|EC3210|Embedded Systems and Applications (3 cr)
+POOL|EC3510|Fundamentals of Communication Systems (3 cr)
+POOL|EC4310|Principles of Electronic Instrumentation (3 cr)
+POOL|EC4610|Fundamentals of Digital Signal Processing (3 cr)
+POOL|EC3710|Electronics Circuit Design Laboratory (1 cr)
+POOL|EC4710|Communication System Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=8
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
 B|CSE|Computer Science and Engineering
 S1|CH1400|Environment and Safety Engineering|3
 S1|CY1001|Electrochemistry and Conducting Polymers|3
@@ -80,6 +295,7 @@ S1|MA1003|Mathematics I|3
 S1|HS1300|Communicative English|2
 S1|CE1010|Computer Aided Drawing and Graphics|2
 S1|CY1170|Chemistry Laboratory|2
+S1|-|Extra Academic Activity I|1
 S2|CE1100|Engineering Mechanics|3
 S2|EE1000|Basic Electrical Engineering|3
 S2|MA1004|Mathematics II|3
@@ -113,8 +329,8 @@ S5|CS3009|Operating Systems|3
 S5|CS3011|Formal Language and Automata Theory|3
 S5|CS3071|Operating Systems Laboratory|2
 S5|CS3065|IoT Prototyping Laboratory|1
-S5|-|Stream / Cluster Elective I||E
-S5|-|Stream / Cluster Elective II||E
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
 S5|-|Multidisciplinary Elective I||E
 S5|-|Advanced Skill Development I||E
 S6|CS3002|Computer Networks|3
@@ -123,26 +339,364 @@ S6|CS3068|Compiler Design Laboratory|2
 S6|CS3072|Data Comm and Computer Networks Laboratory|2
 S6|CS3670|Product Development Laboratory|1
 S6|-|Value Added Course III||E
-S6|-|Stream / Cluster Elective III||E
-S6|-|Stream / Cluster Elective IV||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
 S6|-|Multidisciplinary Elective II||E
-S7|CS4095|Capstone Project I|4|P
+S7|CS4095|Capstone Project I|4
 S7|CS4555|Special Topics by Industry Experts|1
-S7|CS4901|Seminar and Technical Writing|1|P
-S7|-|Stream / Cluster Laboratory Elective I||E
-S7|-|Stream / Cluster Laboratory Elective II||E
-S7|-|Stream / Cluster Laboratory Elective III||E
-S7|-|Stream / Cluster Elective V||E
-S7|-|Stream / Cluster Elective VI||E
+S7|CS4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
 S7|-|SIRE / EPICS Elective||E
 S7|-|Multidisciplinary Elective III||E
-S8|CS4908|Comprehensive Viva Voce|2|P
-S8|-|Stream / Cluster Elective VII||E
+S8|CS4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
 S8|-|Multidisciplinary Elective IV||E
 S8|-|Multidisciplinary Elective V||E
 S8|-|Capstone Project Elective II||E
-URL|https://www.nitrkl.ac.in/EE/Curriculum/?id=12
-BATCH|Current curriculum on NITR website (year not stated)
+POOL|CS1002|Programming Fundamentals (2 cr)
+POOL|CS2001|Digital System Design (3 cr)
+POOL|CS2002|Computer Organization and Architecture (3 cr)
+POOL|CS2003|Discrete Structures (3 cr)
+POOL|CS2004|Formal Languages and Automata Theory (3 cr)
+POOL|CS2005|Data Structures and Algorithms (3 cr)
+POOL|CS2006|Design and Analysis of Algorithms (3 cr)
+POOL|CS2008|Database Engineering (3 cr)
+POOL|CS2010|Introduction to AI and ML (3 cr)
+POOL|CS2011|Introduction to AI and ML (2 cr)
+POOL|CS2012|Data Structures (3 cr)
+POOL|CS2013|Data Structures (3 cr)
+POOL|CS2014|Data Science (3 cr)
+POOL|CS2015|Computer Organization and Architecture (3 cr)
+POOL|CS2016|Object Oriented Design and Programming (3 cr)
+POOL|CS2102|Cross Platform Application Developement (2 cr)
+POOL|CS2104|Microcontroller Systems and Applications (3 cr)
+POOL|CS2801|Discrete Mathematical Structures (3 cr)
+POOL|CS2802|Design and Analysis of Advanced Data Structures (3 cr)
+POOL|CS3001|Data Communication (3 cr)
+POOL|CS3002|Computer Networks (3 cr)
+POOL|CS3003|Object-Oriented System Design (3 cr)
+POOL|CS3004|Software Engineering (3 cr)
+POOL|CS3005|Microprocessors and Microcontrollers (3 cr)
+POOL|CS3006|Distributed Systems (3 cr)
+POOL|CS3007|Compiler Design (3 cr)
+POOL|CS3008|Computer Architecture for Machine Learning (3 cr)
+POOL|CS3009|Operating Systems (3 cr)
+POOL|CS3010|Robotics and Industrial Automation (3 cr)
+POOL|CS3011|Formal Language and Automata Theory (3 cr)
+POOL|CS3012|Quantum Computing (3 cr)
+POOL|CS3013|Natural language Processing (3 cr)
+POOL|CS3014|IoT and Embedded Systems (3 cr)
+POOL|CS3015|Object Oriented Programming using Java (3 cr)
+POOL|CS3017|Deep Learning (3 cr)
+POOL|CS3019|Optimization Methods in Machine Learning (3 cr)
+POOL|CS3021|Linear Algebra & Random Process (3 cr)
+POOL|CS3063|Object Oriented System Design (3 cr)
+POOL|CS3064|Foundations of Data Science (3 cr)
+POOL|CS3101|Principles of Programming Languages (3 cr)
+POOL|CS3102|System Analysis and Design (3 cr)
+POOL|CS3103|Real Time Systems (3 cr)
+POOL|CS3303|Computer Vision (3 cr)
+POOL|CS3304|Computer Graphics (3 cr)
+POOL|CS3305|Digital Signal Processing (3 cr)
+POOL|CS3306|Machine Learning (3 cr)
+POOL|CS3307|Information Theory and Coding (3 cr)
+POOL|CS3406|System Software (3 cr)
+POOL|CS3781|Cybersecurity (2 cr)
+POOL|CS3801|IoT and Embedded Systems (3 cr)
+POOL|CS3802|Computational and Intelligent Algorithms (3 cr)
+POOL|CS3888|Special Topic by Industry experts I (1 cr)
+POOL|CS4064|AI in Healthcare (3 cr)
+POOL|CS4065|Machine Learning for Non-Programmers (3 cr)
+POOL|CS4066|Programming for Machine Learning (3 cr)
+POOL|CS4067|Principles of Soft Computing (3 cr)
+POOL|CS4107|Optmization Techniques (3 cr)
+POOL|CS4108|Advanced Data Structures (3 cr)
+POOL|CS4109|Advanced Database (3 cr)
+POOL|CS4110|Internet and Web Technology (3 cr)
+POOL|CS4212|Cryptographic Foundation (3 cr)
+POOL|CS4213|Cybersecurity for Cyber Physical Systems (3 cr)
+POOL|CS4214|Data Acquisition and Signal Processing (3 cr)
+POOL|CS4319|Graph Theory and Network Algorithms (3 cr)
+POOL|CS4326|Robotics (3 cr)
+POOL|CS4327|Human Computer Interaction (3 cr)
+POOL|CS4328|Information Retrieval (3 cr)
+POOL|CS4429|Ad-hoc and Wireless Networks (3 cr)
+POOL|CS4430|Distributed Operating Systems (3 cr)
+POOL|CS4431|Multi-core Architecture and Programming (3 cr)
+POOL|CS4433|Embedded Systems (3 cr)
+POOL|CS4434|Cluster and Grid Computing (3 cr)
+POOL|CS4435|Parallel Algorithms (3 cr)
+POOL|CS4437|Mobile Computing (3 cr)
+POOL|CS4439|Internet of Objects (3 cr)
+POOL|CS4440|Fault Tolerant Systems (3 cr)
+POOL|CS4441|Low Power Systems (3 cr)
+POOL|CS4781|Agriculture & AgriTech Innovation (2 cr)
+POOL|CS4783|Healthcare & Social Wellbeing (2 cr)
+POOL|CS4801|Distributed Systems (3 cr)
+POOL|CS4802|Advanced Computer Architecture (3 cr)
+POOL|CS6101|Computer Architecture (3 cr)
+POOL|CS6102|Algorithm and Computational Complexity (3 cr)
+POOL|CS6103|Data Structure and Algorithm Design (3 cr)
+POOL|CS6108|Linear Algebra and Random Processes (3 cr)
+POOL|CS6112|Principles of Advanced Computer Networking (3 cr)
+POOL|CS6113|Distributed Computing (3 cr)
+POOL|CS6114|Wireless Sensor Networks (3 cr)
+POOL|CS6115|Advanced Computer Architecture (3 cr)
+POOL|CS6116|Cluster and Grid Computing (3 cr)
+POOL|CS6118|Fault Tolerant Computing (3 cr)
+POOL|CS6119|Parallel and Distributed Computing (3 cr)
+POOL|CS6121|Fault Tolerant Distributed System (3 cr)
+POOL|CS6122|Performance Evaluation of Computer Systems (3 cr)
+POOL|CS6123|Vlsi System Design (3 cr)
+POOL|CS6124|Web Technologies (3 cr)
+POOL|CS6125|IOT Based Systems (3 cr)
+POOL|CS6126|Advanced Data Structure (3 cr)
+POOL|CS6128|Cloud Computing (3 cr)
+POOL|CS6129|Introduction To High Performance Computing (3 cr)
+POOL|CS6130|Distributed Operating Systems (3 cr)
+POOL|CS6131|Ad-Hoc and Wireless Networks (3 cr)
+POOL|CS6146|Mobile computing (3 cr)
+POOL|CS6148|Principles of Mobile Computing (3 cr)
+POOL|CS6150|Principles of Mobile computing (0 cr)
+POOL|CS6151|Biometric Systems (3 cr)
+POOL|CS6211|Combinatorial Optimization (3 cr)
+POOL|CS6212|Graph Theory (3 cr)
+POOL|CS6213|Combinatorics: Principles and Techniques (3 cr)
+POOL|CS6214|Image Processing (3 cr)
+POOL|CS6215|Game Theory (3 cr)
+POOL|CS6216|Approximation Algorithms and Hardness of Approximation (3 cr)
+POOL|CS6217|Biometric Security (3 cr)
+POOL|CS6218|Machine Learning (3 cr)
+POOL|CS6219|Advanced Digital Signal Processing (3 cr)
+POOL|CS6220|Computer Vision (3 cr)
+POOL|CS6221|Blockchain and Cryptocurrency Technology (3 cr)
+POOL|CS6223|Approximation and Randomized Algorithms (3 cr)
+POOL|CS6303|Information Theory and Coding (3 cr)
+POOL|CS6306|Intrusion Detection Systems (3 cr)
+POOL|CS6312|Data Warehousing and Mining (3 cr)
+POOL|CS6313|Database Engineering (3 cr)
+POOL|CS6315|Data Science (3 cr)
+POOL|CS6316|Internet of Things (3 cr)
+POOL|CS6319|Next Generation Networking Systems (3 cr)
+POOL|CS6401|Advanced Software Engineering (3 cr)
+POOL|CS6402|Service- Oriented Architecture (3 cr)
+POOL|CS6403|Software Architecture (3 cr)
+POOL|CS6411|Foundations of E – Commerce (3 cr)
+POOL|CS6412|Artificial Intelligence (3 cr)
+POOL|CS6413|Software Project, Process and Quality Management (3 cr)
+POOL|CS6414|Real-Time Systems Design (3 cr)
+POOL|CS6415|Bioinformatics (3 cr)
+POOL|CS6416|Soft Computing (3 cr)
+POOL|CS6417|Software Metrics (3 cr)
+POOL|CS6418|Software Reliability (3 cr)
+POOL|CS6420|Software Agent (3 cr)
+POOL|CS6421|Software Processes (3 cr)
+POOL|CS6422|Software Configuration Management (3 cr)
+POOL|CS6423|Software Design Pattern (3 cr)
+POOL|CS6425|Principles of Management (3 cr)
+POOL|CS6426|Knowledge Management (3 cr)
+POOL|CS6427|Computational Geometry (3 cr)
+POOL|CS6429|Foundations of Computer Security (3 cr)
+POOL|CS6430|Recommender Systems (3 cr)
+POOL|CS6504|Performance Analysis of Computing Systems (3 cr)
+POOL|CS6510|Deep Learning (3 cr)
+POOL|CS6512|Robotics and Industrial Automation (3 cr)
+POOL|CS6520|Quantum Computing (3 cr)
+POOL|CS6530|GPU Architecture and Programming (3 cr)
+POOL|CS6550|Advances in 5G and 6G Networks. (3 cr)
+POOL|CS6570|Cyber Security (3 cr)
+POOL|CS6571|Payment Security (3 cr)
+POOL|CS6572|Data Security and Privacy (3 cr)
+POOL|CS6573|Incident Management and Response (3 cr)
+POOL|CS6574|Security and Privacy in IoT (3 cr)
+POOL|CS6575|Lightweight cryptography and it's Application (3 cr)
+POOL|CS6576|Cryptography and Security Protocols (3 cr)
+POOL|CS6601|Predictive Analysis (3 cr)
+POOL|CS6602|Time Series Analysis (3 cr)
+POOL|CS6603|Graph Analytics for Big Data (3 cr)
+POOL|CS6604|Big Data: Tools and Techniques (3 cr)
+POOL|CS6605|Brain Machine Interface (3 cr)
+POOL|CS6606|AI in Healthcare (3 cr)
+POOL|CS6607|Ethical Issues in AI (3 cr)
+POOL|CS6608|Explainable AI (3 cr)
+POOL|CS6609|Statistical Learning Theory (3 cr)
+POOL|CS6610|Optimization Methods in Machine Learning (3 cr)
+POOL|CS6611|Bayesian Data Analysis (3 cr)
+POOL|CS6612|Advanced Topics in Natural Language Processing (3 cr)
+POOL|CS6613|Surveillance Video Analytics (3 cr)
+POOL|CS6614|Image and Video Processing (3 cr)
+POOL|CS6615|Advanced Topics in Compiler Design (3 cr)
+POOL|CS6616|Topics in Mathematics for Computer Science (3 cr)
+POOL|CS6617|Probabilistic Models and Optimization Techniques in Computer Science (3 cr)
+POOL|CS6618|Complex Netoworks (3 cr)
+POOL|CS6619|Intelligent Data Management (3 cr)
+POOL|CS6620|Big Data Analytics Laboratory (3 cr)
+POOL|CS6625|Dialogue Systems and Chatbots (2 cr)
+POOL|CS6626|Programming for Language Technologies (2 cr)
+POOL|CS6627|Deep Learning for NLP (2 cr)
+POOL|CS6628|Cloud and Edge Computing (3 cr)
+POOL|CS6629|Natural Language Understanding and Generation (3 cr)
+POOL|CS6630|Edge Computing and IoT (3 cr)
+POOL|CS6657|Quantitative Finance (3 cr)
+POOL|CS6659|Number Theory and Cryptography (3 cr)
+POOL|CS6660|Quantum Cryptography (3 cr)
+POOL|CS6661|Cloud Security and Data Privacy (3 cr)
+POOL|CS6664|Movement Sciences and Disorders (3 cr)
+POOL|CS6665|Theoretical and Computational Neurosciences (3 cr)
+POOL|CS6666|Robotics Programming (3 cr)
+POOL|CS6667|Robot Dynamics and Control (3 cr)
+POOL|CS6668|Mathematical Foundation of Robotics (3 cr)
+POOL|CS6669|Humanoid Robotics (3 cr)
+POOL|CS6672|System and Network Security (3 cr)
+POOL|CS6673|Cybersecurity and Data Privacy (3 cr)
+POOL|CS6674|OS and Database Security (3 cr)
+POOL|CS6675|Artificial Intelligence in Cybersecurity (3 cr)
+POOL|CS6676|Cyber-Physical Systems (3 cr)
+POOL|CS6677|Networked Control Systems (3 cr)
+POOL|CS6678|Machine Learning for CPS (3 cr)
+POOL|CS6680|Data Mining (3 cr)
+POOL|CS6681|Data Visualisation and Interpretation (3 cr)
+POOL|CS6682|Software Engineering for Data Science (3 cr)
+POOL|CS6683|Statistical Natural Language Processing (3 cr)
+POOL|CS6684|Geographical Information System (3 cr)
+POOL|CS6685|Graph Theory and Network Analytics (3 cr)
+POOL|CS6686|Neural Natural Language Processing (3 cr)
+POOL|CS6687|Speech Processing (3 cr)
+POOL|CS6688|Information Retrieval (3 cr)
+POOL|CS6689|Social Network Analysis (3 cr)
+POOL|CS6690|Business Intelligence and Analytics (3 cr)
+POOL|CS1001|Data Structures and Algorithms using Python (1 cr)
+POOL|CS1010|Programming for Problem Solving (2 cr)
+POOL|CS2064|Database Design Laboratory (2 cr)
+POOL|CS2066|Algorithm Design Laboratory (2 cr)
+POOL|CS2071|Data Structure and Algorithms Laboratory (2 cr)
+POOL|CS2072|Database Engineering Laboratory (2 cr)
+POOL|CS2073|Digital System Design Laboratory (2 cr)
+POOL|CS2074|Computer Organization Laboratory (2 cr)
+POOL|CS2075|Data Structures Laboratory (2 cr)
+POOL|CS2076|Design and Analysis of Algorithms Laboratory (2 cr)
+POOL|CS2077|Computer Organization Laboratory (2 cr)
+POOL|CS2078|Data Science Laboratory (1 cr)
+POOL|CS2083|Hands-On with Operating Systems (2 cr)
+POOL|CS2084|Object-Oriented Design & Development Laboratory (2 cr)
+POOL|CS2085|Formal Language and Automata Theory Laboratory (1 cr)
+POOL|CS2090|Python Programming for AI Laboratory (1 cr)
+POOL|CS2091|Python Programming for ML Laboratory (1 cr)
+POOL|CS2093|Data Preprocessing Laboratory (1 cr)
+POOL|CS2094|Text Analysis and NLP Laboratory (1 cr)
+POOL|CS2095|IoT Prototyping Laboratory (1 cr)
+POOL|CS2096|Cybersecurity for Cyber Physical Systems Laboratory (1 cr)
+POOL|CS2098|Industrial IoT (1 cr)
+POOL|CS2099|IoT Data analytics (1 cr)
+POOL|CS2555|Database Design Laboratory (2 cr)
+POOL|CS2672|AI and ML Laboratory (1 cr)
+POOL|CS3065|IoT Prototyping Laboratory (1 cr)
+POOL|CS3066|Machine Learning Laboratory (2 cr)
+POOL|CS3067|Natural Language Processing Laboratory (1 cr)
+POOL|CS3068|Compiler Design Laboratory (2 cr)
+POOL|CS3069|Deep Learning Laboratory (2 cr)
+POOL|CS3070|GPU Programming Laboratory (2 cr)
+POOL|CS3071|Operating Systems Laboratory (2 cr)
+POOL|CS3072|Data Comm and Computer Networks Laboratory (2 cr)
+POOL|CS3073|Microprocessors Laboratory (2 cr)
+POOL|CS3074|Software Engineering Laboratory (2 cr)
+POOL|CS3075|Compiler Design Laboratory (2 cr)
+POOL|CS3076|AI Applications Laboratory (2 cr)
+POOL|CS3077|Web and Mobile Application Development (2 cr)
+POOL|CS3078|Time Series Analysis Laboratory (1 cr)
+POOL|CS3080|Time Series Analysis Laboratory (2 cr)
+POOL|CS3097|Basic Quantum Computing Programming Laboratory (1 cr)
+POOL|CS3171|Systems Analysis and Design Laboratory (2 cr)
+POOL|CS3172|Real Time Systems Laboratory (2 cr)
+POOL|CS3173|Advanced Linux Programming Laboratory (2 cr)
+POOL|CS3174|Advanced Programming Laboratory (2 cr)
+POOL|CS3175|Problem Solving Laboratory (2 cr)
+POOL|CS3376|Digital Signal Processing Laboratory (2 cr)
+POOL|CS3377|Computer Graphics Laboratory (2 cr)
+POOL|CS3602|Computing Architectures & Accelerators Laboratory (2 cr)
+POOL|CS4278|Network Security Laboratory (2 cr)
+POOL|CS4370|Optimization Techniques Laboratory (2 cr)
+POOL|CS4373|Artificial Intelligence Laboratory (2 cr)
+POOL|CS4374|Computer Vision Laboratory (2 cr)
+POOL|CS4376|Information Retrieval Laboratory (2 cr)
+POOL|CS4470|Distributed Computing Laboratory (2 cr)
+POOL|CS4477|Systems Programming Laboratory (2 cr)
+POOL|CS4478|Network Design and Simulation Laboratory (2 cr)
+POOL|CS4479|Parallel Computing Laboratory (2 cr)
+POOL|CS4480|Product Engineering and Innovation Laboratory (2 cr)
+POOL|CS6171|Biometric Systems Laboratory (2 cr)
+POOL|CS6172|Network Simulation Laboratory (2 cr)
+POOL|CS6173|Advanced Data Structure Laboratory (2 cr)
+POOL|CS6174|Cloud Computing Laboratory (2 cr)
+POOL|CS6175|Network Programming Laboratory (2 cr)
+POOL|CS6176|Algorithm Design Laboratory (2 cr)
+POOL|CS6271|Image Processing Laboratory (2 cr)
+POOL|CS6272|Machine Learning Laboratory (2 cr)
+POOL|CS6371|Cryptography Laboratory (2 cr)
+POOL|CS6372|Network Security Laboratory (2 cr)
+POOL|CS6373|OS and Database Security Laboratory (2 cr)
+POOL|CS6374|Data Mining Laboratory (2 cr)
+POOL|CS6375|Network Simulation Laboratory (2 cr)
+POOL|CS6376|Cryptography Laboratory (2 cr)
+POOL|CS6377|OS and Database Security Laboratory (2 cr)
+POOL|CS6379|Natural Language Processing Laboratory (2 cr)
+POOL|CS6380|Internet of Things Laboratory (2 cr)
+POOL|CS6381|Advanced Programming Laboratory (2 cr)
+POOL|CS6385|Data Science Laboratory (2 cr)
+POOL|CS6471|Advanced Software Engineering Laboratory (2 cr)
+POOL|CS6472|Service-Oriented Architecture Laboratory (2 cr)
+POOL|CS6473|Software Architecture Laboratory (2 cr)
+POOL|CS6474|Software Testing Laboratory (2 cr)
+POOL|CS6475|Soft Computing Laboratory (2 cr)
+POOL|CS6478|Software Project, Process and Quality Management Laboratory (3 cr)
+POOL|CS6479|Real-Time Systems Design Laboratory (2 cr)
+POOL|CS6511|Deep Learning Laboratory (2 cr)
+POOL|CS6513|Robot Motion and Planning Laboratory (2 cr)
+POOL|CS6514|AI Applications Laboratory (2 cr)
+POOL|CS6531|GPU Programming Laboratory (2 cr)
+POOL|CS6555|Network Programming using Rust (2 cr)
+POOL|CS6621|Time Series Analysis Laboratory (1 cr)
+POOL|CS6622|Data Visualisation Laboratory (1 cr)
+POOL|CS6623|Excel Analytics Laboratory (1 cr)
+POOL|CS6624|Data Analytics Tools and Software Laboratory (1 cr)
+POOL|CS6631|Intrusion Detection System Laboratory (2 cr)
+POOL|CS6632|Block chain Laboratory (1 cr)
+POOL|CS6633|Cyber Forensics Laboratory (1 cr)
+POOL|CS6634|Cybersecurity and Data Privacy Laboratory (1 cr)
+POOL|CS6635|Network Security Protocol Laboratory (1 cr)
+POOL|CS6636|Encryption Algorithms Laboratory (1 cr)
+POOL|CS6651|Machine Translation Laboratory (1 cr)
+POOL|CS6652|Sentiment Analysis Laboratory (1 cr)
+POOL|CS6653|CPU/GPU Simulator Laboratory (2 cr)
+POOL|CS6654|Embedded Systems Laboratory (2 cr)
+POOL|CS6655|Quantum Computing Laboratory (2 cr)
+POOL|CS6656|Computer Science Capstone Project (1 cr)
+POOL|CS6658|Data Analytics Capstone Project (1 cr)
+POOL|CS6662|Cyber Security Capstone Project (1 cr)
+POOL|CS6663|Movement Sciences Laboratory (2 cr)
+POOL|CS6670|Computational Intelligence Laboratory (2 cr)
+POOL|CS6671|Reinforcement Learning and Optimal Control for Robotics Laboratory (2 cr)
+POOL|CS6679|Real-Time Operating Systems (RTOS) Laboratory (2 cr)
+POOL|CS6692|Computer Vision Laboratory (2 cr)
+POOL|CS6693|Speech Processing Laboratory (2 cr)
+POOL|CS2061|Data Structure Applications and Algorithms (3 cr)
+POOL|CS2062|Database Management Systems (3 cr)
+POOL|CS3061|Computer Architecture (3 cr)
+POOL|CS3062|Principles of Operating Systems (3 cr)
+POOL|CS3091|Introduction to Quantum Computation (3 cr)
+POOL|CS3092|Quantum Machine Learning (3 cr)
+POOL|CS4061|Fundamentals of Software Engineering (3 cr)
+POOL|CS4062|Fundamentals of Computer Networks (3 cr)
+POOL|CS4151|Biometric Systems (3 cr)
+POOL|CS2081|Data Structure Applications and Algorithms Laboratory (2 cr)
+POOL|CS2082|Database Management Systems Laboratory (2 cr)
+POOL|CS3099|Quantum Machine Learning Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=12
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
 B|EE|Electrical Engineering
 S1|CH1400|Environment and Safety Engineering|3
 S1|CY1001|Electrochemistry and Conducting Polymers|3
@@ -151,6 +705,7 @@ S1|MA1003|Mathematics I|3
 S1|HS1300|Communicative English|2
 S1|CE1010|Computer Aided Drawing and Graphics|2
 S1|CY1170|Chemistry Laboratory|2
+S1|-|Extra Academic Activity I|1
 S2|CE1100|Engineering Mechanics|3
 S2|EC1000|Basic Electronics Engineering|3
 S2|MA1004|Mathematics II|3
@@ -197,23 +752,235 @@ S6|-|Value Added Course III||E
 S6|-|Stream Elective III||E
 S6|-|Stream Elective IV||E
 S6|-|Multidisciplinary Elective II||E
-S7|EE4095|Capstone Project I|4|P
+S7|EE4095|Capstone Project I|4
 S7|EE4555|Special Topics by Industry Experts|1
-S7|EE4901|Seminar and Technical Writing|1|P
-S7|-|Stream Elective V||E
+S7|EE4901|Seminar and Technical Writing|1
 S7|-|Stream Elective Laboratory I||E
 S7|-|Stream Elective Laboratory II||E
 S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
 S7|-|Cluster Elective I||E
 S7|-|SIRE / EPICS Elective||E
 S7|-|Multidisciplinary Elective III||E
-S8|EE4908|Comprehensive Viva Voce|2|P
+S8|EE4908|Comprehensive Viva Voce|2
 S8|-|Cluster Elective II||E
 S8|-|Multidisciplinary Elective IV||E
 S8|-|Multidisciplinary Elective V||E
 S8|-|Capstone Project Elective II||E
-URL|https://www.nitrkl.ac.in/ME/Curriculum/?id=16
-BATCH|Current curriculum on NITR website (year not stated)
+POOL|EE2000|Computational Electrical Engineering (3 cr)
+POOL|EE2001|Electrical Machines I (4 cr)
+POOL|EE2002|Electrical Machines II (4 cr)
+POOL|EE2003|Electrical Measurement and Instrumentation (3 cr)
+POOL|EE2004|Instrumentation and Sensors (3 cr)
+POOL|EE2006|Advanced Electrical Machines (3 cr)
+POOL|EE2013|Optimization Techniques (3 cr)
+POOL|EE2060|ELECTRICAL INSTALLATION DESIGN (2 cr)
+POOL|EE2201|Electrical Machines (3 cr)
+POOL|EE2202|Power Electronics (3 cr)
+POOL|EE2203|Power Semiconductor Devices (3 cr)
+POOL|EE2205|Electrical Machines (3 cr)
+POOL|EE2302|Linear Systems (3 cr)
+POOL|EE2304|Instrumentation and Sensors (3 cr)
+POOL|EE2401|Network Theory (3 cr)
+POOL|EE2402|Digital Electronics (3 cr)
+POOL|EE2403|Analog Electronics (3 cr)
+POOL|EE2406|Electronic Circuits (3 cr)
+POOL|EE2407|Signals and Networks (3 cr)
+POOL|EE3002|Advanced Machine Learning (3 cr)
+POOL|EE3004|Electromagnetic Field Theory (3 cr)
+POOL|EE3006|Industrial Insrumentation (3 cr)
+POOL|EE3008|Digital Control (3 cr)
+POOL|EE3011|Electrical Machines (3 cr)
+POOL|EE3100|Power Systems Operation and Control (3 cr)
+POOL|EE3102|Utilization of Electrical Energy (3 cr)
+POOL|EE3103|Power Generation, Transmission and Distribution (3 cr)
+POOL|EE3105|Transmission and Distribution of Electrical Power (3 cr)
+POOL|EE3112|Power Systems (3 cr)
+POOL|EE3201|Electric Drives (3 cr)
+POOL|EE3203|Machine Drives (3 cr)
+POOL|EE3204|Special Machines (3 cr)
+POOL|EE3205|Superconducting Magnets and Devices (3 cr)
+POOL|EE3206|Industrial Machine Drives (3 cr)
+POOL|EE3207|Silicon Solar Cell Technology (3 cr)
+POOL|EE3209|Thermal Analysis of Electrical Systems (3 cr)
+POOL|EE3211|Intelligent Control of Electric Drives (3 cr)
+POOL|EE3213|Semiconductor Fabrication Technology (2 cr)
+POOL|EE3301|Principles of Control Systems Engineering (3 cr)
+POOL|EE3302|Advanced Control Systems (4 cr)
+POOL|EE3304|Optimal Control (3 cr)
+POOL|EE3306|Digital Control (3 cr)
+POOL|EE3308|Digital Control (3 cr)
+POOL|EE3310|Advanced Control Systems (3 cr)
+POOL|EE3311|Industrial Automation, Control and Communication (3 cr)
+POOL|EE3401|Embedded Systems (4 cr)
+POOL|EE3402|Communication Systems (3 cr)
+POOL|EE3403|Digital Signal Processing (3 cr)
+POOL|EE3404|Artificial Neural Network and Fuzzy Logic (3 cr)
+POOL|EE3405|Communication Systems (3 cr)
+POOL|EE3406|Probability and Random Process (3 cr)
+POOL|EE3408|Embedded Systems (3 cr)
+POOL|EE3410|Digital Communication (3 cr)
+POOL|EE3412|Digital Electronics and Microprocessors (3 cr)
+POOL|EE4002|Special Machines (3 cr)
+POOL|EE4004|Biomedical Instrumentation (3 cr)
+POOL|EE4101|Power System Protection (3 cr)
+POOL|EE4102|Renewable Energy Systems (3 cr)
+POOL|EE4103|High Voltage Engineering and HVDC Transmission (3 cr)
+POOL|EE4104|Green Energy Technology (3 cr)
+POOL|EE4105|Smart Grid (3 cr)
+POOL|EE4106|High Voltage Engineering and HVDC Transmission (3 cr)
+POOL|EE4107|Renewable Energy Systems (3 cr)
+POOL|EE4201|Modelling and Control of Power Electronics Systems (3 cr)
+POOL|EE4202|Switched-Mode DC-DC Conveters (3 cr)
+POOL|EE4203|Switched Mode Power Conversion (3 cr)
+POOL|EE4204|Special Topics in Machine Drives (3 cr)
+POOL|EE4206|Hybrid Electric Vehicle (3 cr)
+POOL|EE4208|Utilization of Electrical Energy (3 cr)
+POOL|EE4301|Robust and Optimal Control (3 cr)
+POOL|EE4302|Robotics and Computer Vision (3 cr)
+POOL|EE4303|Robotic Control (3 cr)
+POOL|EE4304|Robust Control (3 cr)
+POOL|EE4305|Industrial Automation (1 cr)
+POOL|EE4306|Dynamics and Control of Biomolecular Systems (3 cr)
+POOL|EE4307|Data-Driven Control (3 cr)
+POOL|EE4401|Digital Image Processing (3 cr)
+POOL|EE4402|Wireless and Cellular Communication (3 cr)
+POOL|EE4403|VLSI Technology (3 cr)
+POOL|EE4404|Information Theory and Coding (3 cr)
+POOL|EE4405|Digital Communication (3 cr)
+POOL|EE4406|Advanced Topics in Signal Processing (3 cr)
+POOL|EE4407|MEMS and Nano Electronics (3 cr)
+POOL|EE4408|Advanced Mobile Communication: 5G and Beyond (3 cr)
+POOL|EE4409|Embedded Computing Systems (3 cr)
+POOL|EE4410|Computer Vision (3 cr)
+POOL|EE4411|Wireless Communication and Networking (3 cr)
+POOL|EE4412|Biomedical Signal Processing (3 cr)
+POOL|EE4413|Image Processing (3 cr)
+POOL|EE4501|Speech Processing (3 cr)
+POOL|EE4502|Statistical Signal Processing (3 cr)
+POOL|EE4503|Pattern Recognition (3 cr)
+POOL|EE4601|Introduction to Machine Learning (3 cr)
+POOL|EE4602|Optimization Techniques (3 cr)
+POOL|EE6106|Advanced Wireless Communication for 5G and Beyond (3 cr)
+POOL|EE6108|Electronic Systems Design (3 cr)
+POOL|EE6109|Computer Aided Design and Analysis of Circuit (3 cr)
+POOL|EE6111|Machine Learning Applications in Signal and Communication Systems (3 cr)
+POOL|EE6112|Wireless Sensor Network and IoT (3 cr)
+POOL|EE6114|Embedded Computing and Systems (3 cr)
+POOL|EE6116|Digital Image Processing and Computer Vision (3 cr)
+POOL|EE6117|Optical Communication and Network (3 cr)
+POOL|EE6118|Biomedical Signal Processing (3 cr)
+POOL|EE6119|Computer Aided Design and Analysis of Circuits (3 cr)
+POOL|EE6120|Computer Aided Design and Analysis of Circuits (3 cr)
+POOL|EE6131|Digital Image Processing (3 cr)
+POOL|EE6157|Antenna Theory and Design (3 cr)
+POOL|EE6159|Mobile Communication (3 cr)
+POOL|EE6217|Extra High Voltage Transmission (3 cr)
+POOL|EE6243|Soft Computing Techniques (3 cr)
+POOL|EE6245|Silicon Solar Cell Technology (3 cr)
+POOL|EE6254|Semiconductor Fabrication Technology (3 cr)
+POOL|EE6255|Energy Management and Economics (3 cr)
+POOL|EE6268|Energy Storage Systems (3 cr)
+POOL|EE6306|Nonlinear Control (3 cr)
+POOL|EE6307|Estimation of Signals and Systems (3 cr)
+POOL|EE6308|Optimal and Robust Control (3 cr)
+POOL|EE6311|Mathematical Methods for Control (3 cr)
+POOL|EE6312|System Identification and Adaptive Control (3 cr)
+POOL|EE6313|Modelling of Dynamical Systems (3 cr)
+POOL|EE6315|Industrial Automation and Control (3 cr)
+POOL|EE6317|Robotics and Automation (3 cr)
+POOL|EE6319|Introduction to ML and Data Science (3 cr)
+POOL|EE6352|Chaos Synchronization and Control (3 cr)
+POOL|EE6354|Networked and Multi-agent Control Systems (3 cr)
+POOL|EE6405|Control of Electric Drives (3 cr)
+POOL|EE6407|Modelling and Analysis of Electrical Machines (3 cr)
+POOL|EE6409|Power Electronics Converters (3 cr)
+POOL|EE6411|Intelligent Control of Power Electronic Drives (3 cr)
+POOL|EE6421|Wide Band Gap Power Semiconductor Devices (3 cr)
+POOL|EE6431|ML Application in Power Engineering (3 cr)
+POOL|EE6448|Industrial Drives (3 cr)
+POOL|EE2062|Electrical Installation and Estimation (2 cr)
+POOL|EE2071|Electrical Network Simulation Laboratory (2 cr)
+POOL|EE2271|Electrical Machines Laboratory (2 cr)
+POOL|EE2272|Power Electronics Laboratory (2 cr)
+POOL|EE2370|Sensors and Data Acquisition Laboratory (1 cr)
+POOL|EE2472|Electronic Circuits Laboratory (2 cr)
+POOL|EE2700|Basic Electrical Engineering Laboratory (1 cr)
+POOL|EE2701|Electrical Network Simulation Laboratory (1 cr)
+POOL|EE2702|Electrical Machine Laboratory I (2 cr)
+POOL|EE2703|Electrical Measurement and Instrumentation Laboratory (1 cr)
+POOL|EE2704|Sensors and Data Acquisition Laboratory (2 cr)
+POOL|EE2706|Analog Electronics Laboratory (1 cr)
+POOL|EE2707|Electrical Network Simulation Laboratory (2 cr)
+POOL|EE2708|Electrical Engineering Laboratory (2 cr)
+POOL|EE2720|Power Electronics Laboratory (2 cr)
+POOL|EE2725|Electrical Machines Laboratory (2 cr)
+POOL|EE2740|Electronic Circuits Laboratory (2 cr)
+POOL|EE3174|Power Systems Simulation Laboratory (2 cr)
+POOL|EE3177|Power Systems Laboratory (2 cr)
+POOL|EE3263|Electrical Machine Winding Design (2 cr)
+POOL|EE3265|PCB Fabrication (2 cr)
+POOL|EE3267|Semiconductor Fabrication Technology (2 cr)
+POOL|EE3269|Power Converter Design and Fabrication Laboratory (2 cr)
+POOL|EE3272|Machine Drives Laboratory (2 cr)
+POOL|EE3273|Electrical Machine and Winding Design (2 cr)
+POOL|EE3274|Power Converter Design and Testing Lab. (2 cr)
+POOL|EE3371|Control Systems Laboratory (2 cr)
+POOL|EE3472|Embedded Systems Laboratory (2 cr)
+POOL|EE3670|Product Development Laboratory (1 cr)
+POOL|EE3701|Electrical Machine Laboratory II (2 cr)
+POOL|EE3702|Control Systems Laboratory (2 cr)
+POOL|EE3703|Power Electronics Laboratory (2 cr)
+POOL|EE3704|Embedded Systems Laboratory (1 cr)
+POOL|EE3705|Electronics Circuits Laboratory (1 cr)
+POOL|EE3706|Electrical Machine Design (2 cr)
+POOL|EE3707|Control Systems Laboratory (2 cr)
+POOL|EE3712|Control Systems Laboratory (1 cr)
+POOL|EE3713|Power Electronics Laboratory (1 cr)
+POOL|EE3714|Power Systems Simulation Laboratory (2 cr)
+POOL|EE3717|Power Systems Laboratory (2 cr)
+POOL|EE3718|Power Systems Laboratory (2 cr)
+POOL|EE3722|Machine Drives Laboratory (2 cr)
+POOL|EE3731|Control Systems Laboratory (2 cr)
+POOL|EE3748|Embedded Systems Laboratory (2 cr)
+POOL|EE4171|Renewable Energy Laboratory (2 cr)
+POOL|EE4271|Advanced Power Electronics & Drives Simulation Laboratory (2 cr)
+POOL|EE4273|Power Converter Design and Fabrication Laboratory (2 cr)
+POOL|EE4371|Control Systems Design Laboratory (2 cr)
+POOL|EE4471|Image Processing Laboratory (2 cr)
+POOL|EE4473|Communication Systems Laboratory (2 cr)
+POOL|EE4475|Digital Signal Processing Laboratory (2 cr)
+POOL|EE4701|Power Systems Laboratory (2 cr)
+POOL|EE4702|Digital Signal Processing Laboratory (1 cr)
+POOL|EE4703|Communication Systems Laboratory (1 cr)
+POOL|EE4704|Soft Computing Laboratory (1 cr)
+POOL|EE4705|Control and Electrical System Design (1 cr)
+POOL|EE4706|Power System Simulation Laboratory (1 cr)
+POOL|EE4707|Power Electronics Simulation Laboratory (1 cr)
+POOL|EE4708|Renewable Energy Laboratory (1 cr)
+POOL|EE4711|Power Systems Laboratory (1 cr)
+POOL|EE4901|Research Project – I (2 cr)
+POOL|EE4902|Research Project – II (4 cr)
+POOL|EE6163|Image Processing and Vision Lab (2 cr)
+POOL|EE6175|Advanced Signal Processing Lab (2 cr)
+POOL|EE6177|Antenna Design and Simulation Lab (2 cr)
+POOL|EE6179|PCB Design and Fabrication Lab (2 cr)
+POOL|EE6275|High Voltage Engineering Laboratory (2 cr)
+POOL|EE6277|Machine Learning Applications to Power Systems Lab (2 cr)
+POOL|EE6377|Embedded Control Laboratory (2 cr)
+POOL|EE6475|Power Electronic Converters Design and Fabrication Lab (2 cr)
+POOL|EE6477|Power Converter and Drives Simulation Lab (2 cr)
+POOL|EE6479|Intelligent Power Engineering Laboratory (2 cr)
+POOL|EE2200|Power Electronics (3 cr)
+POOL|EE2400|Network Analysis (3 cr)
+POOL|EE3000|Electrical Machines (3 cr)
+POOL|EE3110|Power Systems (3 cr)
+POOL|EE3200|Electrical Drives (3 cr)
+POOL|EE3300|Principles of Control Systems Engineering (3 cr)
+POOL|EE3700|Electrical Machines Laboratory (1 cr)
+POOL|EE4700|Power Systems Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=16
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
 B|ME|Mechanical Engineering
 S1|EE1000|Basic Electrical Engineering|3
 S1|MA1003|Mathematics I|3
@@ -223,6 +990,7 @@ S1|EA1270|Value Education and Ethics|1
 S1|CS1010|Programming for Problem Solving|2
 S1|ME1000|Workshop Practice|2
 S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
 S2|CE1100|Engineering Mechanics|3
 S2|CH1400|Environment and Safety Engineering|3
 S2|CY1002|Chemistry of Materials for Energy Applications|3
@@ -261,16 +1029,16 @@ S5|-|Multidisciplinary Elective I||E
 S5|-|Advanced Skill Development I||E
 S6|ME3304|Heat Transfer|3
 S6|ME3070|Mechanical Engineering Advanced Laboratory|2
-S6|ME3270|Production Engineering Project|2|P
+S6|ME3270|Production Engineering Project|2
 S6|ME3370|Computational Fluid Dynamics Laboratory|2
 S6|ME3670|Product Development Laboratory|1
 S6|-|Value Added Course III||E
 S6|-|Stream Elective III||E
 S6|-|Stream Elective IV||E
 S6|-|Multidisciplinary Elective II||E
-S7|ME4095|Capstone Project I|4|P
+S7|ME4095|Capstone Project I|4
 S7|ME4555|Special Topics by Industry Experts|1
-S7|ME4901|Seminar and Technical Writing|1|P
+S7|ME4901|Seminar and Technical Writing|1
 S7|-|Stream Elective Laboratory I||E
 S7|-|Stream Elective Laboratory II||E
 S7|-|Stream Elective Laboratory III||E
@@ -278,13 +1046,117 @@ S7|-|Stream Elective V||E
 S7|-|Cluster Elective I||E
 S7|-|SIRE / EPICS Elective||E
 S7|-|Multidisciplinary Elective III||E
-S8|ME4908|Comprehensive Viva Voce|2|P
+S8|ME4908|Comprehensive Viva Voce|2
 S8|-|Cluster Elective II||E
 S8|-|Multidisciplinary Elective IV||E
 S8|-|Multidisciplinary Elective V||E
 S8|-|Capstone Project Elective II||E
-URL|https://www.nitrkl.ac.in/CE/Curriculum/?id=3
-BATCH|Current curriculum on NITR website (year not stated)
+POOL|ME1002|Basic Thermal Engineering (3 cr)
+POOL|ME2101|Mechanics of Solids (4 cr)
+POOL|ME2103|Kinematics of Machines (3 cr)
+POOL|ME2104|Kinematics of Machines (3 cr)
+POOL|ME2105|Mechanics of Solids (3 cr)
+POOL|ME2202|Primary Production Processes (3 cr)
+POOL|ME2204|CAD and CNC Programming Techniques (2 cr)
+POOL|ME2206|CAD and 3-D Printing Technology (2 cr)
+POOL|ME2301|Engineering Thermodynamics (4 cr)
+POOL|ME2302|Fluid Mechanics (3 cr)
+POOL|ME2303|Engineering Thermodynamics (3 cr)
+POOL|ME2304|Basics of Electrical Vehicle Technology (2 cr)
+POOL|ME2314|Introduction to Electric Vehicle Technology (2 cr)
+POOL|ME3010|Artificial Intelligence in Mechanical Engineering (2 cr)
+POOL|ME3011|Introduction to Drone Technology (2 cr)
+POOL|ME3012|Design and Analysis of Experiments (3 cr)
+POOL|ME3101|Design of Machine Elements (3 cr)
+POOL|ME3102|Dynamics of Machinery (3 cr)
+POOL|ME3103|System Dynamics and Control (2 cr)
+POOL|ME3105|Computer Aided Design and Analysis (2 cr)
+POOL|ME3113|System Dynamics and Control (3 cr)
+POOL|ME3201|Metal Machining and Automation (3 cr)
+POOL|ME3202|Metal Cutting and Tool Design (3 cr)
+POOL|ME3231|Metrology, Quality Control and Reliability (3 cr)
+POOL|ME3301|Heat Transfer (3 cr)
+POOL|ME3302|Internal Combustion Engines and Gas Turbines (3 cr)
+POOL|ME3303|Fluid Dynamics and Hydraulic Machines (3 cr)
+POOL|ME3304|Heat Transfer (3 cr)
+POOL|ME3305|Industrial Refrigeration and Cryogenics (2 cr)
+POOL|ME3334|Power Plant Engineering (3 cr)
+POOL|ME4001|Industrial Applications of Mechanical Engineering (1 cr)
+POOL|ME4131|Mechanical Vibration (3 cr)
+POOL|ME4132|Mechatronics (3 cr)
+POOL|ME4136|Robotics (3 cr)
+POOL|ME4138|Computer Aided Design and Graphics (3 cr)
+POOL|ME4232|Production and Operations Management (3 cr)
+POOL|ME4237|Decision Modeling (3 cr)
+POOL|ME4254|Semiconductor Manufacturing (3 cr)
+POOL|ME4255|Product Innovation and Startup Strategy (3 cr)
+POOL|ME4321|Artificial Intelligence for Computational Fluid Dynamics (3 cr)
+POOL|ME4323|Hydrogen and Fuel Cell Technology (3 cr)
+POOL|ME4333|Refrigeration and Air-Conditioning (3 cr)
+POOL|ME4334|Renewable Energy (3 cr)
+POOL|ME4336|Electric Vehicle Technology (3 cr)
+POOL|ME6142|Fundamentals of Tribology (3 cr)
+POOL|ME6145|Advanced Robotics (3 cr)
+POOL|ME6148|Nonlinear Oscillation (3 cr)
+POOL|ME6151|Materials for Tribological Applications (3 cr)
+POOL|ME6154|Advanced Mechatronics (3 cr)
+POOL|ME6211|Fundamentals of MEMS Technology (3 cr)
+POOL|ME6212|Micro and Nano Manufacturing Technology (3 cr)
+POOL|ME6232|Optimization Method in Engineering Design (3 cr)
+POOL|ME6235|Neural Network and Artificial Intelligence (3 cr)
+POOL|ME6237|Production Planning and Control (3 cr)
+POOL|ME6241|Production Management (3 cr)
+POOL|ME6244|Quality Engineering and Reliability (3 cr)
+POOL|ME6251|Additive Manufacturing (3 cr)
+POOL|ME6253|Reliability Analysis and Maintenance Management (3 cr)
+POOL|ME6254|Semiconductor Manufacturing Technology (3 cr)
+POOL|ME6255|Product Innovation and Startup Strategy (3 cr)
+POOL|ME6335|Thermodynamics of Cryogenic System (3 cr)
+POOL|ME6344|Heat Transfer Equipments (3 cr)
+POOL|ME6353|Non-Conventional Energy Systems (3 cr)
+POOL|ME6363|Gas Turbine and Jet Propulsion (3 cr)
+POOL|ME6540|Fuel Cell Technology (3 cr)
+POOL|ME6545|Power Plant Technology (3 cr)
+POOL|ME2072|Mechanical Engineering Testing Laboratory (2 cr)
+POOL|ME2074|Mechanical Engineering Foundation Laboratory (2 cr)
+POOL|ME2076|Mechanical Engineering DIY Laboratory (1 cr)
+POOL|ME2171|Machine Drawing and Solid Modelling (2 cr)
+POOL|ME2172|Mechanics of Solids Laboratory (1 cr)
+POOL|ME2271|Advanced Manufacturing Practice (2 cr)
+POOL|ME2272|Advanced Manufacturing Practice (2 cr)
+POOL|ME3070|Mechanical Engineering Advanced Laboratory (2 cr)
+POOL|ME3073|Mechanical Engineering Application Laboratory (1 cr)
+POOL|ME3074|Tools for Scientific Computing (2 cr)
+POOL|ME3171|Machine Element Design Practice (2 cr)
+POOL|ME3270|Production Engineering Project (2 cr)
+POOL|ME3271|Production Engineering Laboratory (1 cr)
+POOL|ME3272|Production Engineering Project (1 cr)
+POOL|ME3274|Product Development Project (1 cr)
+POOL|ME3370|Computational Fluid Dynamics Laboratory (2 cr)
+POOL|ME3371|Fluid Mechanics and Fluid Machinery Laboratory (2 cr)
+POOL|ME3372|Internal Combustion Engines Laboratory (2 cr)
+POOL|ME3670|Product Development Laboratory (1 cr)
+POOL|ME4171|Mechanical System Design Project (1 cr)
+POOL|ME4172|Design Engineering Laboratory (1 cr)
+POOL|ME4174|Mechatronics and Robotics Laboratory (1 cr)
+POOL|ME4272|Industrial Engineering Project (1 cr)
+POOL|ME4274|Innovative Project (1 cr)
+POOL|ME4371|Computational Fluid Dynamics Laboratory (2 cr)
+POOL|ME4372|Thermal Engineering Design Project (1 cr)
+POOL|ME4373|Heat Transfer and Refrigeration Laboratory (2 cr)
+POOL|ME6070|Product Development Laboratory (1 cr)
+POOL|ME6271|System Simulation Laboratory (2 cr)
+POOL|ME6279|Precession Engineering Laboratory (2 cr)
+POOL|ME2261|Basic Manufacturing Processes (3 cr)
+POOL|ME2362|Thermal Engineering (3 cr)
+POOL|ME3161|Mechanics of Materials (3 cr)
+POOL|ME3262|Advanced Manufacturing Processes (3 cr)
+POOL|ME4162|Dynamics and Design of Machines (3 cr)
+POOL|ME4361|Fluid Mechanics and Fluid Machinery (3 cr)
+POOL|ME3071|Basic Mechanical Engineering Laboratory (1 cr)
+POOL|ME3072|Advanced Mechanical Engineering Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=3
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
 B|CE|Civil Engineering
 S1|CE1100|Engineering Mechanics|3
 S1|MA1003|Mathematics I|3
@@ -294,6 +1166,7 @@ S1|EA1270|Value Education and Ethics|1
 S1|CS1010|Programming for Problem Solving|2
 S1|ME1000|Workshop Practice|2
 S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
 S2|CH1400|Environment and Safety Engineering|3
 S2|CY1002|Chemistry of Materials for Energy Applications|3
 S2|EC1000|Basic Electronics Engineering|3
@@ -339,23 +1212,146 @@ S6|-|Value Added Course III||E
 S6|-|Stream Elective III||E
 S6|-|Stream Elective IV||E
 S6|-|Multidisciplinary Elective II||E
-S7|CE4095|Capstone Project I|4|P
+S7|CE4095|Capstone Project I|4
 S7|CE4555|Special Topics by Industry Experts|1
-S7|CE4901|Seminar and Technical Writing|1|P
-S7|-|Stream Elective V||E
+S7|CE4901|Seminar and Technical Writing|1
 S7|-|Stream Elective Laboratory I||E
 S7|-|Stream Elective Laboratory II||E
 S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
 S7|-|Cluster Elective I||E
 S7|-|SIRE / EPICS Elective||E
 S7|-|Multidisciplinary Elective III||E
-S8|CE4908|Comprehensive Viva Voce|2|P
+S8|CE4908|Comprehensive Viva Voce|2
 S8|-|Cluster Elective II||E
 S8|-|Multidisciplinary Elective IV||E
 S8|-|Multidisciplinary Elective V||E
 S8|-|Capstone Project Elective II||E
-URL|https://www.nitrkl.ac.in/CH/Curriculum/?id=6
-BATCH|Current curriculum on NITR website (year not stated)
+POOL|CE1500|Environment and Safety Engineering (3 cr)
+POOL|CE2001|Civil Engineering Materials and Construction (3 cr)
+POOL|CE2003|Mechanics of Solids (3 cr)
+POOL|CE2005|Surveying (3 cr)
+POOL|CE2102|Mechanics of Soil (3 cr)
+POOL|CE2201|Concrete Technology (3 cr)
+POOL|CE2202|Structural Analysis (3 cr)
+POOL|CE2204|Disaster Management (2 cr)
+POOL|CE2302|Transportation Engineering (3 cr)
+POOL|CE2402|Fluid Mechanics (3 cr)
+POOL|CE2502|Environmental Engineering (3 cr)
+POOL|CE3001|Estimation and Construction Management (3 cr)
+POOL|CE3003|Remote Sensing and Geographical Information System (3 cr)
+POOL|CE3010|Optimization in Civil Engineering (3 cr)
+POOL|CE3107|Foundation Engineering (3 cr)
+POOL|CE3201|Advanced Structural Analysis (3 cr)
+POOL|CE3202|Design of Steel Structure (3 cr)
+POOL|CE3203|Reinforced Concrete Design (3 cr)
+POOL|CE3204|Advanced Structural Analysis (3 cr)
+POOL|CE3205|Structural Analysis (3 cr)
+POOL|CE3206|Finite Element Method (3 cr)
+POOL|CE3208|Reinforced Concrete Design (3 cr)
+POOL|CE3301|Transportation Engineering (3 cr)
+POOL|CE3302|Advanced Transportation Engineering (3 cr)
+POOL|CE3303|Mechanics of Solids (3 cr)
+POOL|CE3401|Water Resources Engineering (3 cr)
+POOL|CE3402|Advanced Fluid Mechanics (3 cr)
+POOL|CE3404|Irrigation Engineering (3 cr)
+POOL|CE3501|Environmental Engineering (3 cr)
+POOL|CE3505|Environmental Engineering (3 cr)
+POOL|CE3601|Sustainable Infrastructure Systems (2 cr)
+POOL|CE4001|Estimation and Construction Management (3 cr)
+POOL|CE4010|Application of AI and ML in Civil Engineering (3 cr)
+POOL|CE4101|Design of Steel Structure (3 cr)
+POOL|CE4103|Advanced Foundation Engineering (3 cr)
+POOL|CE4106|Soil Structure Interaction (3 cr)
+POOL|CE4107|Fundamentals of Geoenvironmental Engineering (3 cr)
+POOL|CE4108|Introduction to Soil Dynamics (3 cr)
+POOL|CE4201|Seismic Hazard and Risk Mitigation (3 cr)
+POOL|CE4203|Advanced Design of Reinforced Concrete Structures (3 cr)
+POOL|CE4205|Advanced Mechanics of Solids (3 cr)
+POOL|CE4207|Theory of Vibrations in Structures (3 cr)
+POOL|CE4209|Design of Steel Structure (3 cr)
+POOL|CE4301|Advanced Transportation Engineering (3 cr)
+POOL|CE4302|Traffic Engineering and Transportation Planning (3 cr)
+POOL|CE4303|Pavement Design (3 cr)
+POOL|CE4304|Pavement Materials (3 cr)
+POOL|CE4305|Planning and Design of Airports (3 cr)
+POOL|CE4306|Railway and Tunnel Engineering (3 cr)
+POOL|CE4400|Hydraulic Engineering (3 cr)
+POOL|CE4401|Irrigation Engineering (3 cr)
+POOL|CE4403|Computational Fluid Dynamics (3 cr)
+POOL|CE4502|Advanced Environmental Engineering (3 cr)
+POOL|CE4503|Environmental Impact Assessment (3 cr)
+POOL|CE4504|Air Quality Management (3 cr)
+POOL|CE4505|Environmental Management in Industry (3 cr)
+POOL|CE4508|Earth and Environment (2 cr)
+POOL|CE6003|AI Applications in Civil Engineering (3 cr)
+POOL|CE6101|Advanced Soil Mechanics (3 cr)
+POOL|CE6138|Numerical Methods in Geotechnical Engineering (3 cr)
+POOL|CE6139|Subsurface Geomechanics and Applications (3 cr)
+POOL|CE6140|Constitutive Modelling and Granular Mechanics (3 cr)
+POOL|CE6234|Pre-Stressed Concrete (3 cr)
+POOL|CE6237|Bridge Engineering (3 cr)
+POOL|CE6238|Fracture Mechanics of Civil Engineering Materials (3 cr)
+POOL|CE6240|Non-linear Finite Element Analysis (3 cr)
+POOL|CE6242|Maintenance and Retrofitting of Structures (3 cr)
+POOL|CE6244|Advanced Mechanics of Composite Structures (3 cr)
+POOL|CE6245|Application of AI in Structural Optimization (3 cr)
+POOL|CE6344|Transport Project Evaluation and Decision making (3 cr)
+POOL|CE6538|Environmental Statistics (3 cr)
+POOL|CE6601|Modern Construction Materials (3 cr)
+POOL|CE6602|Construction Methods, Equipment, and Safety Management (3 cr)
+POOL|CE6603|Construction Planning, Scheduling and Control (3 cr)
+POOL|CE6604|Construction Laws and Personnel Management (3 cr)
+POOL|CE6605|Economics and Finance Management in Construction (3 cr)
+POOL|CE6610|Disaster Mitigation and Management (3 cr)
+POOL|CE6611|Offshore Engineering (3 cr)
+POOL|CE6612|Statistical Methods for Engineers (3 cr)
+POOL|CE6613|Sustainable Materials (3 cr)
+POOL|CE6614|Forensic Engineering and Rehabilitation of Structures (3 cr)
+POOL|CE6615|Shoring, Scaffolding, and Formwork (3 cr)
+POOL|CE6616|Quality Control and Assurance in Construction (3 cr)
+POOL|CE6618|Artificial Intelligence in the Construction Industry (3 cr)
+POOL|CE6619|Design and Construction of Underground Structures (3 cr)
+POOL|CE2701|Mechanics of Solids Laboratory (1 cr)
+POOL|CE2702|Building Drawing Practice (1 cr)
+POOL|CE2703|Surveying Field Work (2 cr)
+POOL|CE2704|Surveying Field Work (2 cr)
+POOL|CE2705|Structural Engineering Laboratory (2 cr)
+POOL|CE2706|Geotechnical Engineering Laboratory (2 cr)
+POOL|CE2708|Highway Engineering Laboratory (1 cr)
+POOL|CE2710|Building Drawing Practice (2 cr)
+POOL|CE3670|Product Development Laboratory (1 cr)
+POOL|CE3701|Highway Engineering Laboratory (2 cr)
+POOL|CE3702|RC Structures Design Practice (1 cr)
+POOL|CE3703|Fluid Mechanics and Hydraulic Machines Laboratory (2 cr)
+POOL|CE3704|Structural Engineering Laboratory (2 cr)
+POOL|CE3705|Geotechnical Engineering Laboratory (2 cr)
+POOL|CE3706|Environmental Engineering Laboratory (2 cr)
+POOL|CE3707|Mechanics of Solids Laboratory (1 cr)
+POOL|CE3708|Fluid Mechanics and Hydraulic Machines Laboratory (2 cr)
+POOL|CE3709|Transportation Engineering Design Practice (2 cr)
+POOL|CE3710|RC Structures Design Practice (2 cr)
+POOL|CE3711|Computer Application in Civil Engineering (2 cr)
+POOL|CE3712|Advanced Computational Laboratory (2 cr)
+POOL|CE3713|Mechanics of Solids Laboratory (2 cr)
+POOL|CE3715|Environmental Engineering Design Practice (1 cr)
+POOL|CE3717|Mechanics of Solids Laboratory (2 cr)
+POOL|CE4701|Geotechnical Engineering Design Practice (1 cr)
+POOL|CE4702|Water resources Engineering Design Practice (1 cr)
+POOL|CE4703|Steel Structures Design Practice (1 cr)
+POOL|CE4704|Transportation Engineering Design Practice (1 cr)
+POOL|CE4705|Environmental Engineering Design Practice (1 cr)
+POOL|CE4706|Computer Aided Design Practice (1 cr)
+POOL|CE4707|Geotechnical Engineering Design Practice (2 cr)
+POOL|CE4708|Water Resources Engineering Design Practice (2 cr)
+POOL|CE4709|Steel Structures Design Practice (2 cr)
+POOL|CE6606|Advanced Construction Materials Laboratory II (2 cr)
+POOL|CE6607|Advanced Construction Materials Laboratory I (2 cr)
+POOL|CE6609|Computer Application in Construction Management (2 cr)
+POOL|CE6674|Statistical Laboratory (2 cr)
+POOL|CE2221|Structural Analysis (3 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=6
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
 B|CHE|Chemical Engineering
 S1|CE1100|Engineering Mechanics|3
 S1|MA1003|Mathematics I|3
@@ -365,6 +1361,7 @@ S1|EA1270|Value Education and Ethics|1
 S1|CS1010|Programming for Problem Solving|2
 S1|ME1000|Workshop Practice|2
 S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
 S2|CH1400|Environment and Safety Engineering|3
 S2|CY1004|Analytical Chemistry and Biomolecules|3
 S2|EC1000|Basic Electronics Engineering|3
@@ -410,9 +1407,9 @@ S6|-|Value Added Course III||E
 S6|-|Stream Elective III||E
 S6|-|Stream Elective IV||E
 S6|-|Multidisciplinary Elective II||E
-S7|CH4095|Capstone Project I|4|P
+S7|CH4095|Capstone Project I|4
 S7|CH4555|Special Topics by Industry Experts|1
-S7|CH4901|Seminar and Technical Writing|1|P
+S7|CH4901|Seminar and Technical Writing|1
 S7|-|Stream Elective Laboratory I||E
 S7|-|Stream Elective Laboratory II||E
 S7|-|Stream Elective Laboratory III||E
@@ -420,8 +1417,1913 @@ S7|-|Stream Elective V||E
 S7|-|Cluster Elective I||E
 S7|-|SIRE / EPICS Elective||E
 S7|-|Multidisciplinary Elective III||E
-S8|CH4908|Comprehensive Viva Voce|2|P
+S8|CH4908|Comprehensive Viva Voce|2
 S8|-|Cluster Elective II||E
 S8|-|Multidisciplinary Elective IV||E
 S8|-|Multidisciplinary Elective V||E
 S8|-|Capstone Project Elective II||E
+POOL|CH1400|Environment and Safety Engineering (3 cr)
+POOL|CH2110|Mass Transfer Operations (3 cr)
+POOL|CH2111|Fluid Dynamics (4 cr)
+POOL|CH2112|Mass Transfer Operations I (4 cr)
+POOL|CH2113|Fluid Dynamics (3 cr)
+POOL|CH2114|Heat Transfer Operations (3 cr)
+POOL|CH2116|Mass Transfer Operations (3 cr)
+POOL|CH2210|Chemical Reaction Engineering (3 cr)
+POOL|CH2211|Chemical Process Calculations (3 cr)
+POOL|CH2212|Chemical Process Technology (2 cr)
+POOL|CH2410|Fuels and Combustion (3 cr)
+POOL|CH2411|Chemical Engineering Thermodynamics (3 cr)
+POOL|CH3111|Process Equipment Design (4 cr)
+POOL|CH3113|Mass Transfer Operations II (3 cr)
+POOL|CH3115|Process Equipment Design (3 cr)
+POOL|CH3116|Transport Phenomena (4 cr)
+POOL|CH3117|Design and Analysis of Mass Transfer Applications (3 cr)
+POOL|CH3118|Transport Phenomena (3 cr)
+POOL|CH3210|Petroleum Production Engineering (3 cr)
+POOL|CH3211|Principles and Applications of Nanotechnology (3 cr)
+POOL|CH3213|Colloidal and Interfacial Science and Engineering (3 cr)
+POOL|CH3215|Processing and Handling of Materials (3 cr)
+POOL|CH3217|Chemical Process Technology (3 cr)
+POOL|CH3310|Process Dynamics and Control (4 cr)
+POOL|CH3311|Chemical Engineering Mathematics (3 cr)
+POOL|CH3312|Process Instrumentation (3 cr)
+POOL|CH3313|Process Dynamics and Control (3 cr)
+POOL|CH3314|Modeling, Simulation and Optimization of Chemical Processes (3 cr)
+POOL|CH3412|Fundamental of Biochemical Engineering (3 cr)
+POOL|CH3414|Environmental Biotechnology (3 cr)
+POOL|CH3418|Coal Processing Technology (3 cr)
+POOL|CH3511|Microfabrication Techniques (2 cr)
+POOL|CH4111|Separation Process in Chemical Engineering (3 cr)
+POOL|CH4112|Fluidization Engineering (3 cr)
+POOL|CH4114|Analysis of Pharmaceutical Process (3 cr)
+POOL|CH4118|Particulate Science and Technology (3 cr)
+POOL|CH4211|Principles and Applications of Nanotechnology (3 cr)
+POOL|CH4213|Colloidal and Interfacial Science and Engineering (3 cr)
+POOL|CH4215|Drops and Bubbles in Chemical Processes (3 cr)
+POOL|CH4216|Polymer science and Technology (3 cr)
+POOL|CH4311|Process Modeling and Simulation (3 cr)
+POOL|CH4312|Optimization Techniques in Process Design (3 cr)
+POOL|CH4313|Computational Fluid Dynamics (3 cr)
+POOL|CH4314|Applied Statistics for Chemical Engineers (3 cr)
+POOL|CH4315|Application of Molecular Simulation in Chemical engineering (2 cr)
+POOL|CH4317|Project Engineering (3 cr)
+POOL|CH4319|Process Plant Safety (3 cr)
+POOL|CH4411|Environmental Engineering (3 cr)
+POOL|CH4412|Energy Conservation and Renewable Sources of Energy (3 cr)
+POOL|CH4413|Nuclear Energy Technology (3 cr)
+POOL|CH4418|Disaster Management in Chemical Industries (3 cr)
+POOL|CH4511|Industrial Separation Practices (1 cr)
+POOL|CH4513|Petroleum Refinery Engineering (3 cr)
+POOL|CH6200|Advanced Reaction Engineering and Reactor Design (3 cr)
+POOL|CH6234|Nanomaterials in Energy and Environmental Applications (3 cr)
+POOL|CH6235|Resource Recovery From Waste (3 cr)
+POOL|CH6237|Life Cycle Assessment for Process System (3 cr)
+POOL|CH6301|Modeling and Analysis of Energy Systems (3 cr)
+POOL|CH6331|Process Plant Simulation (3 cr)
+POOL|CH6430|Green Technology and Engineering (3 cr)
+POOL|CH6433|Environmental Management System (3 cr)
+POOL|CH6437|Special Topics in Energy and Environment I (3 cr)
+POOL|CH6438|Energy Management and Economics (3 cr)
+POOL|CH2171|Fluid Dynamics Laboratory (2 cr)
+POOL|CH2172|Fluid Dynamics Laboratory (2 cr)
+POOL|CH2174|Heat Transfer Operations Laboratory (2 cr)
+POOL|CH2178|Mass Transfer Operations Laboratory (2 cr)
+POOL|CH2271|Process Technology Laboratory (1 cr)
+POOL|CH2273|Processing and Handling of Materials Laboratory (2 cr)
+POOL|CH2471|Biochemical Engineering Laboratory (2 cr)
+POOL|CH2472|Fuels and Combustion Laboratory (1 cr)
+POOL|CH3171|Heat Transfer Operations Laboratory (2 cr)
+POOL|CH3172|Mass Transfer Operations Laboratory (2 cr)
+POOL|CH3174|Process Equipment Design Laboratory (1 cr)
+POOL|CH3271|Chemical Process Technology Laboratory (1 cr)
+POOL|CH3275|Chemical Reaction Engineering Laboratory (2 cr)
+POOL|CH3372|Process Dynamics and Control Laboratory (2 cr)
+POOL|CH3374|Computer Aided Design Laboratory (2 cr)
+POOL|CH3470|Environmental Engineering Laboratory (2 cr)
+POOL|CH3471|Fuels and Combustion Laboratory (1 cr)
+POOL|CH3670|Product Development Laboratory (1 cr)
+POOL|CH4271|Materials Handling Laboratory (1 cr)
+POOL|CH4371|Process Plant Simulation Laboratory (1 cr)
+POOL|CH4372|Computer Aided Design Laboratory (1 cr)
+POOL|CH4373|Computational Fluid Dynamics Laboratory (2 cr)
+POOL|CH4374|Chemical Engineering Data Analysis Laboratory (1 cr)
+POOL|CH4375|Chemical Engineering Data Analysis Laboratory (2 cr)
+POOL|CH4377|Process Plant Simulation Laboratory (2 cr)
+POOL|CH4902|Research project-2 (4 cr)
+POOL|CH2121|Introduction to Fluid Dynamics (3 cr)
+POOL|CH2122|Fundamentals of Heat and Mass Transfer (3 cr)
+POOL|CH3221|Chemical Engineering Thermodynamics and Reaction Engineering (3 cr)
+POOL|CH3422|Fundamentals of Fuels and Combustion (3 cr)
+POOL|CH4121|Introduction to Process Equipment Design (3 cr)
+POOL|CH4522|Fundamentals of Separation Processes (3 cr)
+POOL|CH2176|Unit Operation Laboratory -I (1 cr)
+POOL|CH3273|Unit Operation Laboratory II (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=1
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
+B|BME|Biomedical Engineering
+S1|EC1000|Basic Electronics Engineering|3
+S1|MA1003|Mathematics I|3
+S1|PH1005|Statistical and Quantum Physics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
+S2|BM1002|Introduction to Bioengineering|3
+S2|CE1100|Engineering Mechanics|3
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1004|Analytical Chemistry and Biomolecules|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|BM2213|Analog and Digital Electronics for Bioengineers|3
+S3|BM2215|Medical Science I|3
+S3|MA2005|Numerical Methods|3
+S3|CS2011|Introduction to AI and ML|2
+S3|BM2719|Bio-Heat and Mass Transfer Laboratory|2
+S3|BM2761|Medical Science Laboratory I|2
+S3|BM2763|Bio-engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|BM2116|Biomedical Instrumentation I|3
+S4|BM2216|Biomechanics|3
+S4|BM2218|Biomaterials|3
+S4|BM2760|Biomechanics Laboratory|2
+S4|BM2764|Biomaterials Laboratory|2
+S4|BM2762|Biomedical Instrumentation Laboratory|1
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|BM3115|Biomedical Signal Processing|3
+S5|BM3215|Medical Science II|3
+S5|BM3763|Medical Science Laboratory II|2
+S5|BM3765|Health Informatics Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|BM3216|Tissue Engineering|3
+S6|BM3762|Tissue Engineering Laboratory|2
+S6|BM3764|Biomedical Signal Processing Laboratory|2
+S6|BM3766|Artificial Intelligence and Machine Learning Laboratory|2
+S6|BM3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|BM4095|Capstone Project I|4
+S7|BM4555|Special Topics by Industry Experts|1
+S7|BM4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|BM4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+POOL|BM2001|Medical Science I (3 cr)
+POOL|BM2003|Medical Science II (3 cr)
+POOL|BM2005|Biostatistics (4 cr)
+POOL|BM2007|Biochemistry (3 cr)
+POOL|BM2009|Microbiology (3 cr)
+POOL|BM2020|Technologies for Community Healthcare (2 cr)
+POOL|BM2101|Cell and Molecular Biology (3 cr)
+POOL|BM2111|Human Anatomy and Physiology (3 cr)
+POOL|BM2116|Biomedical Instrumentation I (3 cr)
+POOL|BM2142|Biomechanics of Human Movement (3 cr)
+POOL|BM2213|Analog and Digital Electronics for Bioengineers (3 cr)
+POOL|BM2215|Medical Science I (3 cr)
+POOL|BM2216|Biomechanics (3 cr)
+POOL|BM2218|Biomaterials (3 cr)
+POOL|BM2300|Bioprocess Engineering I (3 cr)
+POOL|BM2315|Biochemistry and Microbiology (3 cr)
+POOL|BM2316|Bioprocess Engineering (3 cr)
+POOL|BM2317|Applied Microbiology (3 cr)
+POOL|BM2318|Biosensor and Biotransducers (3 cr)
+POOL|BM2320|Thermodynamics and Biochemical Reactions (3 cr)
+POOL|BM2342|Biomolecular Characterisation Techniques (3 cr)
+POOL|BM2417|Cell and Molecular Biology (3 cr)
+POOL|BM2419|Immunology (3 cr)
+POOL|BM2500|Biomechanics (3 cr)
+POOL|BM2502|Thermodynamics and Biochemical Reaction (3 cr)
+POOL|BM2504|Transport Processes in Biological System (3 cr)
+POOL|BM2601|Analog and Digital Electronics for Bioengineers (4 cr)
+POOL|BM3000|Medical Diagnostic Techniques (3 cr)
+POOL|BM3001|Analytical Instrumentation and Techniques (3 cr)
+POOL|BM3002|Analytical Techniques in Biotechnology (3 cr)
+POOL|BM3101|Genetic Engineering (4 cr)
+POOL|BM3102|Enzymology and Protein Engineering (3 cr)
+POOL|BM3104|Immunotechnology (3 cr)
+POOL|BM3106|Applied Cell Biology (3 cr)
+POOL|BM3110|Immunology (3 cr)
+POOL|BM3111|Biochemistry and Microbiology for Bioengineers (3 cr)
+POOL|BM3115|Biomedical Signal Processing (3 cr)
+POOL|BM3116|Medical Imaging and Image Processing (3 cr)
+POOL|BM3117|Diagnostic and Therapeutic Technologies (3 cr)
+POOL|BM3118|Medical Diagnostic Techniques (3 cr)
+POOL|BM3119|Health Informatics (3 cr)
+POOL|BM3120|Bioelectronics and Telemetry (3 cr)
+POOL|BM3122|Cloud Computing for Healthcare Data (3 cr)
+POOL|BM3124|Biosensors and Biotransducers (3 cr)
+POOL|BM3126|Artificial Intelligence and Machine Learning (3 cr)
+POOL|BM3201|Biomaterials (4 cr)
+POOL|BM3202|Tissue Engineering (4 cr)
+POOL|BM3203|Health Informatics (2 cr)
+POOL|BM3215|Medical Science II (3 cr)
+POOL|BM3216|Tissue Engineering (3 cr)
+POOL|BM3217|Transport Processes in Biological System (3 cr)
+POOL|BM3218|Biofluid Mechanics (3 cr)
+POOL|BM3219|Laser and Fiber Optics for Bioengineers (3 cr)
+POOL|BM3220|Artificial Organs (3 cr)
+POOL|BM3221|Kinesiology and Ergonomics (3 cr)
+POOL|BM3222|Mechanobiology and Mechanotransduction (3 cr)
+POOL|BM3243|Biomaterials of Regenerative Medicine (3 cr)
+POOL|BM3244|Translational Technologies for Medical Industry (3 cr)
+POOL|BM3301|Bioprocess Instrumentation and Control (3 cr)
+POOL|BM3302|Pharmaceutical Biotechnology (3 cr)
+POOL|BM3303|Biochemical Engineering (4 cr)
+POOL|BM3305|Fermentation Technology (3 cr)
+POOL|BM3307|Immunotechnology (2 cr)
+POOL|BM3321|Bioprocess Instrumentation and Control (3 cr)
+POOL|BM3323|Environmental Biotechnology (3 cr)
+POOL|BM3324|Enzymology and Protein Engineering (3 cr)
+POOL|BM3326|Food Technology, Safety and Quality (3 cr)
+POOL|BM3332|Biochemical Engineering (3 cr)
+POOL|BM3334|Industrial Biotechnology (3 cr)
+POOL|BM3335|Analytical Instrumentation Techniques (3 cr)
+POOL|BM3341|Biorefinery of Wastes (3 cr)
+POOL|BM3344|Recombinant DNA Technology (3 cr)
+POOL|BM3400|Environmental Biotechnology (3 cr)
+POOL|BM3419|Genetic Engineering (3 cr)
+POOL|BM3427|Biostatistics (3 cr)
+POOL|BM3429|Animal Biotechnology (3 cr)
+POOL|BM3430|Structural Biology (3 cr)
+POOL|BM3431|Immunotechnology (3 cr)
+POOL|BM3436|Computer Aided Drug Design (3 cr)
+POOL|BM3500|Biofluid Mechanics (3 cr)
+POOL|BM3601|Biomedical Instrumentation I (4 cr)
+POOL|BM3602|Biomedical Instrumentation II (3 cr)
+POOL|BM3603|Biomedical Signal Processing (3 cr)
+POOL|BM3604|Medical Imaging and Image Processing (3 cr)
+POOL|BM3606|Laser and Fiber Optics (3 cr)
+POOL|BM4001|Statistics for Bioengineers (3 cr)
+POOL|BM4002|Hospital Management (3 cr)
+POOL|BM4003|Analytical Techniques (3 cr)
+POOL|BM4004|Statistics and Physiological Modeling (3 cr)
+POOL|BM4006|Metabolic Engineering (3 cr)
+POOL|BM4008|Occupational Safety and Hazards (3 cr)
+POOL|BM4010|Introduction to Self Healthcare (3 cr)
+POOL|BM4101|Bioinformatics (3 cr)
+POOL|BM4102|Animal Biotechnology (3 cr)
+POOL|BM4104|Structural Biology (3 cr)
+POOL|BM4105|Biomolecular Engineering (3 cr)
+POOL|BM4106|System Biology (3 cr)
+POOL|BM4107|Fundamentals of Genomics,Transcriptomics and Proteomics (3 cr)
+POOL|BM4113|Medical Imaging and Image processing (3 cr)
+POOL|BM4115|Medical Embedded Systems (3 cr)
+POOL|BM4116|BioMEMS and Biomicrofluidics (3 cr)
+POOL|BM4117|Computational Neuroscience (3 cr)
+POOL|BM4118|Computers in Medicine (3 cr)
+POOL|BM4119|Physiological Monitoring and Data Analysis (3 cr)
+POOL|BM4120|Application Specific Integrated Circuits (ASICs) for Bioengineers (3 cr)
+POOL|BM4121|Deep Learning for Healthcare Applications (3 cr)
+POOL|BM4122|Medical Ethics, Safety and Standards (3 cr)
+POOL|BM4123|AI for Healthcare (3 cr)
+POOL|BM4124|Brain Machine Interfaces (3 cr)
+POOL|BM4125|Digital VLSI Design for Biomedical Instrumentation (3 cr)
+POOL|BM4126|Medical Device Entrepreneurship (3 cr)
+POOL|BM4127|Healthcare, Science and Technology (3 cr)
+POOL|BM4201|Nanobiotechnology (3 cr)
+POOL|BM4203|Surface Engineering of Biomaterials (3 cr)
+POOL|BM4204|Nanotechnology in Bioengineering (3 cr)
+POOL|BM4215|Computational Fluid Dynamics (3 cr)
+POOL|BM4216|Sports Biomechanics (3 cr)
+POOL|BM4217|Biomimetics (3 cr)
+POOL|BM4218|Human Neuromechanical Control and Learning (3 cr)
+POOL|BM4219|Rehabilitation Engineering (3 cr)
+POOL|BM4220|Biocybernetics and Medical Robotics (3 cr)
+POOL|BM4222|Cellular and Molecular Mechanotransduction (3 cr)
+POOL|BM4241|Clinical Engineering and Medical Device Regulation (3 cr)
+POOL|BM4301|Downstream Processing and Bioseparation (3 cr)
+POOL|BM4302|Bioseparation Techniques (3 cr)
+POOL|BM4304|Food Technology,Safety and Quality (3 cr)
+POOL|BM4337|Plant Biotechnology (3 cr)
+POOL|BM4338|Pharmaceutical Biotechnology (3 cr)
+POOL|BM4339|Downstream Processing and Bioseparation (3 cr)
+POOL|BM4340|Environment and Water Treatment (3 cr)
+POOL|BM4341|Fermentation Technology (3 cr)
+POOL|BM4342|Nanobiotechnology (3 cr)
+POOL|BM4343|Biological Waste Treatment (3 cr)
+POOL|BM4344|Bioinstrumentation in Environment Management (3 cr)
+POOL|BM4346|Bioenergy (3 cr)
+POOL|BM4348|Measurements, Sensors, and Transducer (3 cr)
+POOL|BM4350|Waste to Value-added Products (3 cr)
+POOL|BM4400|Plant Secondary Metabolites Engineering (3 cr)
+POOL|BM4401|Plant Biotechnology (3 cr)
+POOL|BM4402|Agricultural Biotechnology (3 cr)
+POOL|BM4403|Bioenergy and Biofuels Energy (3 cr)
+POOL|BM4404|Biological Waste Treatment (3 cr)
+POOL|BM4443|Bioinformatics (3 cr)
+POOL|BM4444|Statistics for Bioengineers (3 cr)
+POOL|BM4445|Applied Cell Biology (3 cr)
+POOL|BM4446|Bioethics, Safety and Standards (3 cr)
+POOL|BM4447|Systems Biology (3 cr)
+POOL|BM4448|Synthetic Biology (3 cr)
+POOL|BM4450|Modelling and Simulation in Bioengineering (3 cr)
+POOL|BM4452|Fundamentals of Genomics, Transcriptomics and Proteomics (3 cr)
+POOL|BM4454|Entrepreneurship in Bioengineering (3 cr)
+POOL|BM4601|Medical Embedded Systems (3 cr)
+POOL|BM4603|Measurements,Sensors and Transducers (3 cr)
+POOL|BM4606|Rehabilitation Engineering and Robotics (3 cr)
+POOL|BM4608|BioMEMS and Biomicrofluidics (3 cr)
+POOL|BM4610|Biosensor Technology (3 cr)
+POOL|BM4612|Artificial Intelligence and Machine Learning (3 cr)
+POOL|BM6031|Anatomy and Physiology (3 cr)
+POOL|BM6102|Advanced Biomaterials (3 cr)
+POOL|BM6132|Advanced Tissue Engineering (3 cr)
+POOL|BM6133|Nanotechnology in Medical Applications (3 cr)
+POOL|BM6137|Regenerative Medicine (3 cr)
+POOL|BM6202|Advanced Biomechanics (3 cr)
+POOL|BM6231|Computational Methods in Biomedical Engineering (3 cr)
+POOL|BM6236|Artificial Organs and Rehabilitation Engineering (3 cr)
+POOL|BM6303|Biomedical Instrumentation (3 cr)
+POOL|BM6332|Medical Imaging and Image Processing (3 cr)
+POOL|BM6334|Pattern Recognition (3 cr)
+POOL|BM6401|Advanced Recombinant DNA Technology (3 cr)
+POOL|BM6402|Advanced Protein Engineering (3 cr)
+POOL|BM6442|Advanced Cell and Molecular Engineering (3 cr)
+POOL|BM6501|Bioprocess Engineering (3 cr)
+POOL|BM6534|Bioreactor and Plant Design (3 cr)
+POOL|BM6602|Biotechnology of Plant Metabolites (3 cr)
+POOL|BM6631|Industrial Biotechnology (3 cr)
+POOL|BM6633|Advanced Environmental Biotechnology (3 cr)
+POOL|BM6644|Animal Biotechnology (3 cr)
+POOL|BM2700|Biomechanics Laboratory (2 cr)
+POOL|BM2701|Medical Science Laboratory (2 cr)
+POOL|BM2702|Bioprocess Engineering Laboratory (2 cr)
+POOL|BM2703|Biochemistry and Microbiology Laboratory (1 cr)
+POOL|BM2705|Cell and Molecular Biology Laboratory (2 cr)
+POOL|BM2710|Bioreactor Design Laboratory (1 cr)
+POOL|BM2713|Cell and Molecular Biology Laboratory (2 cr)
+POOL|BM2716|Heat and Mass Transfer Laboratory (2 cr)
+POOL|BM2717|Biochemistry and Microbiology Laboratory (2 cr)
+POOL|BM2718|Bioprocess Engineering Laboratory (2 cr)
+POOL|BM2719|Bio-Heat and Mass Transfer Laboratory (2 cr)
+POOL|BM2720|Biological Thermodynamics Laboratory (1 cr)
+POOL|BM2721|Immunology Laboratory (2 cr)
+POOL|BM2722|Cell and Molecular Biology Laboratory (2 cr)
+POOL|BM2758|Data Structures and Algorithms using Python (1 cr)
+POOL|BM2760|Biomechanics Laboratory (2 cr)
+POOL|BM2761|Medical Science Laboratory I (2 cr)
+POOL|BM2762|Biomedical Instrumentation Laboratory (1 cr)
+POOL|BM2763|Bio-engineering Laboratory (1 cr)
+POOL|BM2764|Biomaterials Laboratory (2 cr)
+POOL|BM3700|Tissue Engineering Laboratory (2 cr)
+POOL|BM3701|Biomedical Instrumentation Laboratory (2 cr)
+POOL|BM3702|Medical Diagnostic Techniques Laboratory (1 cr)
+POOL|BM3703|Biomaterials Laboratory (2 cr)
+POOL|BM3704|Medical Image Processing Laboratory (2 cr)
+POOL|BM3705|Biomedical Signal Processing Laboratory (1 cr)
+POOL|BM3706|Immunotechnology Laboratory (2 cr)
+POOL|BM3707|Biochemical Engineering Laboratory (2 cr)
+POOL|BM3708|Analytical Techniques in Biotechnology Laboratory (1 cr)
+POOL|BM3709|Bioprocess Optimization Laboratory (1 cr)
+POOL|BM3710|Environmental Biotechnology Laboratory (2 cr)
+POOL|BM3711|Genetic Engineering Laboratory (2 cr)
+POOL|BM3721|Bioreactor Design Laboratory (2 cr)
+POOL|BM3723|Genetic Engineering Laboratory (2 cr)
+POOL|BM3724|Biotech Product Development Laboratory (1 cr)
+POOL|BM3725|Bioprocess Optimization Laboratory (1 cr)
+POOL|BM3726|Immunotechnology Laboratory (2 cr)
+POOL|BM3728|Environmental Biotechnology Laboratory (2 cr)
+POOL|BM3730|Enzymology and Protein Engineering Laboratory (2 cr)
+POOL|BM3746|Design and Biofabrication Laboratory (2 cr)
+POOL|BM3748|Recombinant DNA Laboratory (2 cr)
+POOL|BM3760|Biomedical Product Development Laboratory (1 cr)
+POOL|BM3761|Microprocessor and Microcontroller Laboratory (2 cr)
+POOL|BM3762|Tissue Engineering Laboratory (2 cr)
+POOL|BM3763|Medical Science Laboratory II (2 cr)
+POOL|BM3764|Biomedical Signal Processing Laboratory (2 cr)
+POOL|BM3765|Health Informatics Laboratory (1 cr)
+POOL|BM3766|Artificial Intelligence and Machine Learning Laboratory (2 cr)
+POOL|BM4700|Transport Processes in Biological System Laboratory (1 cr)
+POOL|BM4701|Microprocessor and Microcontroller Laboratory (2 cr)
+POOL|BM4702|Computational methods in Bioengineering Laboratory (1 cr)
+POOL|BM4703|Health Informatics and Telemedicine Laboratory (1 cr)
+POOL|BM4704|Soft computing Laboratory (1 cr)
+POOL|BM4705|Bioinformatics Laboratory (1 cr)
+POOL|BM4706|Food and Fermentation Laboratory (1 cr)
+POOL|BM4707|Downstream Processing and Bioseparation Laboratory (2 cr)
+POOL|BM4708|Computer Aided Drug Design Laboratory (1 cr)
+POOL|BM4709|Enzymology and Protein Engineering Laboratory (1 cr)
+POOL|BM4710|Programming and Simulation Laboratory (1 cr)
+POOL|BM4711|Plant Biotechnology Laboratory (1 cr)
+POOL|BM4713|MATLAB Programming for Bioengineering Analysis (1 cr)
+POOL|BM4727|Computer-Aided Drug Design Laboratory (2 cr)
+POOL|BM4729|Plant Biotechnology Laboratory (2 cr)
+POOL|BM4731|Downstream Processing and Bioseparation Laboratory (2 cr)
+POOL|BM4733|Bioinformatics Laboratory (2 cr)
+POOL|BM4735|Pollutant Detection and Treatment Laboratory (2 cr)
+POOL|BM4761|Medical Embedded Systems Laboratory (2 cr)
+POOL|BM4763|Computational Fluid Dynamics Laboratory (2 cr)
+POOL|BM4765|Soft Computing Laboratory (2 cr)
+POOL|BM4767|Medical Image Processing Laboratory (2 cr)
+POOL|BM4769|Telemedicine Laboratory (2 cr)
+POOL|BM4771|Biotransport Laboratory (2 cr)
+POOL|BM4775|Biosignal and Processing Laboratory (2 cr)
+POOL|BM4777|Medical Data Science Laboratory (2 cr)
+POOL|BM4779|Computer Aided Tissue Engineering Laboratory (2 cr)
+POOL|BM4781|Process Control Laboratory (2 cr)
+POOL|BM6172|Biomaterials and Tissue Engineering Laboratory (2 cr)
+POOL|BM6272|Biomechanics Laboratory (2 cr)
+POOL|BM6371|Biomedical Signal Processing Laboratory (2 cr)
+POOL|BM6373|Biomedical Instrumentation Laboratory (2 cr)
+POOL|BM6471|Advanced Cell and Molecular Engineering Laboratory (2 cr)
+POOL|BM6474|Analytical Techniques in Bioengineering Laboratory (2 cr)
+POOL|BM6573|Bioprocess Engineering Laboratory (2 cr)
+POOL|BM6672|Plant Molecular Biology Laboratory (2 cr)
+POOL|BM4129|Special Topics by Industry Experts (1 cr)
+POOL|BM4555|Special Topics by Industry Experts (1 cr)
+POOL|BM0001|Fundamentals of Mechanobiology (3 cr)
+POOL|BM0002|Cellular and Molecular Engineering (3 cr)
+POOL|BM0003|Healthcare Instrumentation (3 cr)
+POOL|BM0004|Bioprocess Technology (3 cr)
+POOL|BM0005|Biomaterials and Tissue Engineering (3 cr)
+POOL|BM0006|Biotechnology for Energy and Environment (3 cr)
+POOL|BM3230|Computer Aided Diagnostics and Drug Discovery (3 cr)
+POOL|BM3231|Medical Signal and Images (3 cr)
+POOL|BM3340|Fundamentals of Bioprocess Technology (3 cr)
+POOL|BM4230|Fundamentals of Biomaterials and Tissue engineering (3 cr)
+POOL|BM0007|Biomedical Engineering Laboratory (1 cr)
+POOL|BM0008|Biotechnology Laboratory (1 cr)
+POOL|BM2766|3D Bioprinting Laboratory (1 cr)
+POOL|BM3767|Medical Signal and Image Processing Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=7
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
+B|CER|Ceramic Engineering
+S1|EE1000|Basic Electrical Engineering|3
+S1|MA1003|Mathematics I|3
+S1|PH1003|Waves and Optics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
+S2|CE1100|Engineering Mechanics|3
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1002|Chemistry of Materials for Energy Applications|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|CR2101|Materials Thermodynamics|3
+S3|CR2403|Ceramic Raw Materials|3
+S3|MA2001|Probability and Statistics|3
+S3|CS2011|Introduction to AI and ML|2
+S3|CR2271|Ceramic Modelling Laboratory|2
+S3|CR2471|Chemical Analysis Laboratory|2
+S3|EE2700|Basic Electrical Engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|CR2110|Ceramic Fabrication Processes|3
+S4|CR2202|Structure and Phase Equilibrium in Ceramics|3
+S4|CR2204|High Temperature Processes in Ceramics|3
+S4|CR2472|Ceramic Fabrication Laboratory|2
+S4|CR2474|Cement Laboratory|2
+S4|CR2172|High Temperature Processing Laboratory|1
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|CR3101|Physical Ceramics: Properties|3
+S5|CR3401|Refractory Technology|3
+S5|CR3473|Refractory Laboratory|2
+S5|CR3371|Ceramography and Microscopy Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|CR3402|Glass Technology|3
+S6|CR3272|Instrumental Characterization Laboratory|2
+S6|CR3474|Glass Laboratory|2
+S6|CR3476|Whiteware Laboratory|2
+S6|CR3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|CR4095|Capstone Project I|4
+S7|CR4555|Special Topics by Industry Experts|1
+S7|CR4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|CR4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+POOL|CR2101|Materials Thermodynamics (3 cr)
+POOL|CR2102|Structure and Phase Equilibrium in Ceramics (3 cr)
+POOL|CR2103|Composite Materials (3 cr)
+POOL|CR2104|Process Ceramics (3 cr)
+POOL|CR2106|High Temperature Processes in Ceramics (3 cr)
+POOL|CR2110|Ceramic Fabrication Processes (3 cr)
+POOL|CR2202|Structure and Phase Equilibrium in Ceramics (3 cr)
+POOL|CR2204|High Temperature Processes in Ceramics (3 cr)
+POOL|CR2401|Unit Operations in Ceramic Processing (3 cr)
+POOL|CR2402|Ceramics for Societal Applications (2 cr)
+POOL|CR2403|Ceramic Raw Materials (3 cr)
+POOL|CR2408|Fuels and Furnace Technology (3 cr)
+POOL|CR3101|Physical Ceramics: Properties (3 cr)
+POOL|CR3103|Application of Phase Diagram (3 cr)
+POOL|CR3105|Heat Transfer and Fluid Flow (3 cr)
+POOL|CR3106|Application of Phase Diagram (3 cr)
+POOL|CR3107|Ceramic Manufacturing (3 cr)
+POOL|CR3108|Mechanical Behavior of Ceramics (3 cr)
+POOL|CR3116|Metallurgical Processes (3 cr)
+POOL|CR3123|Functional Glasses (3 cr)
+POOL|CR3201|Instrumental Characterization (3 cr)
+POOL|CR3202|Interface Science and Sol-gel Processing (3 cr)
+POOL|CR3207|Bioceramics (2 cr)
+POOL|CR3211|Ceramics in Energy Sector (3 cr)
+POOL|CR3301|Functional Materials and Devices (3 cr)
+POOL|CR3302|Electroceramics (3 cr)
+POOL|CR3401|Refractory Technology (3 cr)
+POOL|CR3402|Glass Technology (3 cr)
+POOL|CR3404|Whiteware Technology (3 cr)
+POOL|CR3406|Cement Technology (3 cr)
+POOL|CR3411|Fuel Furnace Technology (3 cr)
+POOL|CR3414|Unshaped Refractories (3 cr)
+POOL|CR3416|Metallurgical Processes (3 cr)
+POOL|CR4101|Structural Ceramics (3 cr)
+POOL|CR4102|Tribology of Materials (3 cr)
+POOL|CR4107|Mechanical Behaviour of Ceramics (3 cr)
+POOL|CR4109|Phase Transformation and Reaction Kinetics (3 cr)
+POOL|CR4201|Nanoceramics (3 cr)
+POOL|CR4203|Bioceramics (3 cr)
+POOL|CR4204|Ceramic Coating (3 cr)
+POOL|CR4205|Composite Materials (3 cr)
+POOL|CR4206|Nanoscience and Nanotechnology (3 cr)
+POOL|CR4207|Porous Ceramics (3 cr)
+POOL|CR4208|Interface Science and sol-gel Processing (3 cr)
+POOL|CR4209|Nanoceramics (3 cr)
+POOL|CR4210|Cellular Ceramics (3 cr)
+POOL|CR4302|Electroceramics (3 cr)
+POOL|CR4306|Ceramics in Energy Sectors (3 cr)
+POOL|CR4308|Optical Ceramics (3 cr)
+POOL|CR4401|Industrial Applications of Refractories (3 cr)
+POOL|CR4402|Waste Management of Ceramic Industries (3 cr)
+POOL|CR4403|Ceramic Equipment Design (3 cr)
+POOL|CR4404|Industrial Furnace Design (3 cr)
+POOL|CR4409|Lecture series by Ceramic Industry expert (1 cr)
+POOL|CR4414|Unshaped Refractories (3 cr)
+POOL|CR6103|Advanced Materials Processing (3 cr)
+POOL|CR6105|Structure and Properties of Materials (3 cr)
+POOL|CR6107|Mechanical Behavior of Materials (3 cr)
+POOL|CR6135|Optical Ceramics (3 cr)
+POOL|CR6202|Biomaterials (3 cr)
+POOL|CR6204|Thin Film and Coating Technology (3 cr)
+POOL|CR6212|Energy Materials (3 cr)
+POOL|CR6231|Advanced Materials Characterization (3 cr)
+POOL|CR6236|Functional Glasses (3 cr)
+POOL|CR6301|Functional Materials and Devices (3 cr)
+POOL|CR6403|Waste Management in Ceramic Industries (3 cr)
+POOL|CR6409|Advanced Ceramic Manufacturing (3 cr)
+POOL|CR2108|High Temperature Processing Laboratory (1 cr)
+POOL|CR2172|High Temperature Processing Laboratory (1 cr)
+POOL|CR2271|Ceramic Modelling Laboratory (2 cr)
+POOL|CR2405|Unit Operations Laboratory (1 cr)
+POOL|CR2410|Chemical Analysis Laboratory (2 cr)
+POOL|CR2471|Chemical Analysis Laboratory (2 cr)
+POOL|CR2472|Ceramic Fabrication Laboratory (2 cr)
+POOL|CR2474|Cement Laboratory (2 cr)
+POOL|CR3203|Instrumental Characterization Laboratory (2 cr)
+POOL|CR3205|MATLAB and Simulink Laboratory (1 cr)
+POOL|CR3272|Instrumental Characterization Laboratory (2 cr)
+POOL|CR3371|Ceramography and Microscopy Laboratory (1 cr)
+POOL|CR3373|Equipment Design Laboratory (2 cr)
+POOL|CR3403|Refractory Laboratory (2 cr)
+POOL|CR3408|Glass Laboratory (2 cr)
+POOL|CR3410|Whiteware Technology Laboratory (2 cr)
+POOL|CR3412|Cement Technology Laboratory (1 cr)
+POOL|CR3471|Ceramics and Glass Studio (2 cr)
+POOL|CR3472|Ceramic Product Development Laboratory (1 cr)
+POOL|CR3473|Refractory Laboratory (2 cr)
+POOL|CR3474|Glass Laboratory (2 cr)
+POOL|CR3476|Whiteware Laboratory (2 cr)
+POOL|CR4103|Mechanical Testing Laboratory (2 cr)
+POOL|CR4105|Ceramography and Microscopy Laboratory (2 cr)
+POOL|CR4171|Mechanical Testing Laboratory (2 cr)
+POOL|CR4202|Finite Element Laboratory (1 cr)
+POOL|CR4271|Finite Element Laboratory (2 cr)
+POOL|CR4273|Powder Synthesis Laboratory (2 cr)
+POOL|CR4304|Electroceramics Laboratory (2 cr)
+POOL|CR4371|Electroceramics Laboratory (2 cr)
+POOL|CR6142|Mechanical Behavior of Materials Laboratory (2 cr)
+POOL|CR6272|Advanced Materials Characterization Laboratory (2 cr)
+POOL|CR6273|Advanced Materials Processing Laboratory (2 cr)
+POOL|CR0001|Introduction to ceramics (3 cr)
+POOL|CR0002|Properties of Ceramics (3 cr)
+POOL|CR0003|Ceramic Fabrication (3 cr)
+POOL|CR0004|Industrial Ceramics (3 cr)
+POOL|CR0005|Ceramic Testing and Characterization (3 cr)
+POOL|CR0006|Advanced Ceramics (3 cr)
+POOL|CR0007|Industrial Ceramics Processing Laboratory (1 cr)
+POOL|CR0008|Ceramic characterization Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=11
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
+B|EIE|Electronics and Instrumentation Engineering
+S1|CH1400|Environment and Safety Engineering|3
+S1|CY1001|Electrochemistry and Conducting Polymers|3
+S1|EC1000|Basic Electronics Engineering|3
+S1|MA1003|Mathematics I|3
+S1|HS1300|Communicative English|2
+S1|CE1010|Computer Aided Drawing and Graphics|2
+S1|CY1170|Chemistry Laboratory|2
+S1|-|Extra Academic Activity I|1
+S2|EE1000|Basic Electrical Engineering|3
+S2|MA1004|Mathematics II|3
+S2|ME1002|Basic Thermal Engineering|3
+S2|PH1004|Electromagnetic and Quantum Physics|3
+S2|LS1001|Biology|2
+S2|EA1270|Value Education and Ethics|1
+S2|CS1010|Programming for Problem Solving|2
+S2|ME1000|Workshop Practice|2
+S2|PH1070|Physics Laboratory|2
+S3|EC2003|Signals and Networks|3
+S3|EC2007|Analog Electronics|3
+S3|MA2001|Probability and Statistics|3
+S3|CS2011|Introduction to AI and ML|2
+S3|EC2703|Analog Electronics Laboratory|2
+S3|EC2707|Circuit Simulation Laboratory|2
+S3|EE2700|Basic Electrical Engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|EC2002|Digital Electronics|3
+S4|EC2302|Electrical and Electronic Measurements|3
+S4|EC2502|Electromagnetic Theory|3
+S4|EC2702|Digital Electronics and HDL Laboratory|2
+S4|EC2708|Microprocessors Laboratory|2
+S4|CS2672|AI and ML Laboratory|1
+S4|EC2710|System Modelling and Design Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|EC3301|Control System Engineering|3
+S5|EC3303|Instrumentation Devices|3
+S5|EC3709|Control System Laboratory|2
+S5|EC3705|Digital Signal Processing Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|EC3304|Process Control|3
+S6|EC3702|Embedded Systems Design Laboratory|2
+S6|EC3706|Instrumentation Devices Laboratory|2
+S6|EC3718|Process Control Laboratory|2
+S6|EC3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|EC4095|Capstone Project I|4
+S7|EC4555|Special Topics by Industry Experts|1
+S7|EC4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|EC4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+POOL|EC2001|Analog Electronics (4 cr)
+POOL|EC2002|Digital Electronics (3 cr)
+POOL|EC2003|Signals and Networks (3 cr)
+POOL|EC2005|Network Analysis and Synthesis (3 cr)
+POOL|EC2007|Analog Electronics (3 cr)
+POOL|EC2012|Introduction to IoT (2 cr)
+POOL|EC2302|Electrical and Electronic Measurements (3 cr)
+POOL|EC2502|Electromagnetic Theory (3 cr)
+POOL|EC2601|Signals and Systems (3 cr)
+POOL|EC3001|Semiconductor Devices (3 cr)
+POOL|EC3002|Advanced Electronics Circuits and Applications (3 cr)
+POOL|EC3004|Power Electronics (3 cr)
+POOL|EC3201|Microprocessors and Microcontrollers (3 cr)
+POOL|EC3202|Embedded Systems (3 cr)
+POOL|EC3203|Electronic System Design (2 cr)
+POOL|EC3205|Computer Organization & Architecture (3 cr)
+POOL|EC3301|Control System Engineering (3 cr)
+POOL|EC3302|Electronic Instrumentation (3 cr)
+POOL|EC3303|Instrumentation Devices (3 cr)
+POOL|EC3304|Process Control (3 cr)
+POOL|EC3501|Principles of Communication Systems (3 cr)
+POOL|EC3502|Digital Communication (3 cr)
+POOL|EC3503|Probability and Random Variables (3 cr)
+POOL|EC3504|Satellite Communication (3 cr)
+POOL|EC3505|Microwave Engineering (3 cr)
+POOL|EC3601|Digital Signal Processing (3 cr)
+POOL|EC3602|Digital Image Processing (3 cr)
+POOL|EC3604|Soft Computing (3 cr)
+POOL|EC3606|Introduction to Machine Intelligence (3 cr)
+POOL|EC3608|Neural Networks and Deep Learning (3 cr)
+POOL|EC4201|VLSI Design Techniques (3 cr)
+POOL|EC4202|Embedded Computing System (3 cr)
+POOL|EC4203|IoT and Applications (3 cr)
+POOL|EC4205|Reconfigurable System Design (3 cr)
+POOL|EC4301|Industrial Instrumentation (3 cr)
+POOL|EC4302|PC Based Instrumentation (3 cr)
+POOL|EC4303|Biomedical Instrumentation (3 cr)
+POOL|EC4305|Analytical Instrumentation (3 cr)
+POOL|EC4306|Optical Instrumentation (3 cr)
+POOL|EC4308|Virtual Instrumentation (3 cr)
+POOL|EC4309|Advanced Process Control (3 cr)
+POOL|EC4501|Antenna Engineering (3 cr)
+POOL|EC4502|Coding Theory and Secured Communication (3 cr)
+POOL|EC4506|Optical Communication (3 cr)
+POOL|EC4507|Information Theory and Coding (3 cr)
+POOL|EC4508|Mobile Communication (3 cr)
+POOL|EC4511|Computer Communication Network (3 cr)
+POOL|EC4512|Radar Engineering (3 cr)
+POOL|EC4513|Optical and Satellite Communication (3 cr)
+POOL|EC4514|Telecommunication and Switching Networks (3 cr)
+POOL|EC4516|Advanced Wireless Communication (3 cr)
+POOL|EC4902|Special Topics in Electronics and Instrumentation Engineering (1 cr)
+POOL|EC4906|Special Topics in Electronics and Communication (1 cr)
+POOL|EC6201|Digital VLSI Design (3 cr)
+POOL|EC6202|Analog and Mixed Signal VLSI Circuits (3 cr)
+POOL|EC6203|Reconfigurable System Design (3 cr)
+POOL|EC6204|Embedded Computing Systems (3 cr)
+POOL|EC6205|Integrated Circuit for Digital Signal Processing (3 cr)
+POOL|EC6206|VLSI Signal Processing (3 cr)
+POOL|EC6207|Modeling and Circuit Simulators for VLSI Systems (3 cr)
+POOL|EC6208|Testing and Verification of VLSI Circuits (3 cr)
+POOL|EC6209|IoT and Applications (3 cr)
+POOL|EC6210|Low Power VLSI Design (3 cr)
+POOL|EC6211|VLSI Fabrication Technology (3 cr)
+POOL|EC6213|Micro-Electronic Devices and Applications (3 cr)
+POOL|EC6301|Industrial Instrumentation (3 cr)
+POOL|EC6302|Industrial Automation (3 cr)
+POOL|EC6303|Advanced Instrumentation and Signal Conditioning (3 cr)
+POOL|EC6304|Advanced Process Control (3 cr)
+POOL|EC6305|Analytical Instrumentation (3 cr)
+POOL|EC6306|Sensor Signal Processing (3 cr)
+POOL|EC6307|PC Based Instrumentation (3 cr)
+POOL|EC6308|Medical Instrumentation (3 cr)
+POOL|EC6309|Analog Signal Processing (3 cr)
+POOL|EC6310|Virtual Instrumentation (3 cr)
+POOL|EC6311|Optical Instrumentation (3 cr)
+POOL|EC6312|Optical Engineering and Laser Instrumentation (3 cr)
+POOL|EC6313|Microsystems-Materials, Processes and Devices (3 cr)
+POOL|EC6314|Instrumentation for Energy Conservation and Management (3 cr)
+POOL|EC6316|Digital Design of Instrumentation (3 cr)
+POOL|EC6318|Digital Control System (3 cr)
+POOL|EC6401|Microwave Devices and Circuits (3 cr)
+POOL|EC6402|Antenna Analysis and Synthesis (3 cr)
+POOL|EC6403|Modern Radar Systems (3 cr)
+POOL|EC6404|Analytical and Computational Techniques in Electromagnetics (3 cr)
+POOL|EC6405|Advanced Electromagnetic Theory (3 cr)
+POOL|EC6406|Radar System Design and Modelling (3 cr)
+POOL|EC6407|EMI and EMC (3 cr)
+POOL|EC6408|RF and Microwave Integrated Circuits (3 cr)
+POOL|EC6409|Antennas and Propagation for Wireless Communication Systems (3 cr)
+POOL|EC6410|Microstrip Components and Circuits (3 cr)
+POOL|EC6411|Remote Sensing (3 cr)
+POOL|EC6412|Antenna Theory with Applications in Radar (3 cr)
+POOL|EC6413|Microwave and Millimeter Wave Circuits (3 cr)
+POOL|EC6414|Adaptive and Smart Antenna (3 cr)
+POOL|EC6416|Advanced Radar Signal Processing (3 cr)
+POOL|EC6418|High Resolution and Imaging Radar (3 cr)
+POOL|EC6501|Data Communication Networks (3 cr)
+POOL|EC6502|Advanced Wireless Communication (3 cr)
+POOL|EC6503|Statistical Signal Theory (3 cr)
+POOL|EC6504|Estimation and Detection Theory (3 cr)
+POOL|EC6505|Advanced Digital Communication (3 cr)
+POOL|EC6506|Information Theory and Coding (3 cr)
+POOL|EC6507|Signal Processing for Communication (3 cr)
+POOL|EC6508|Wireless Sensor Networks (3 cr)
+POOL|EC6509|Satellite Communication (3 cr)
+POOL|EC6510|5G and Beyond Communications (3 cr)
+POOL|EC6511|Optical Communication and Networks (3 cr)
+POOL|EC6512|Optical Communication (3 cr)
+POOL|EC6513|Telecommunication and Switching Networks (3 cr)
+POOL|EC6514|Optimization Methods in Signal Processing for Communication Systems (3 cr)
+POOL|EC6515|Mobile Communication (3 cr)
+POOL|EC6517|Wireless Communication (3 cr)
+POOL|EC6518|UAV Communications and Networks (3 cr)
+POOL|EC6601|Advanced Digital Signal Processing (3 cr)
+POOL|EC6602|Multimedia Signal Processing (3 cr)
+POOL|EC6603|Computer Vision (3 cr)
+POOL|EC6604|Machine Intelligence (3 cr)
+POOL|EC6605|Pattern Recognition and Applications (3 cr)
+POOL|EC6606|Statistical Signal Processing (3 cr)
+POOL|EC6607|Transform Domain Signal Processing and Applications (3 cr)
+POOL|EC6608|Digital Array Signal Processing (3 cr)
+POOL|EC6609|Soft Computing (3 cr)
+POOL|EC6610|Evolutionary Computing Techniques (3 cr)
+POOL|EC6612|Bayesian Signal Processing (3 cr)
+POOL|EC6613|Model Based Signal Processing (3 cr)
+POOL|EC6614|Data Compression (3 cr)
+POOL|EC6615|Biometrics (3 cr)
+POOL|EC6617|Signal and Image Processing (3 cr)
+POOL|EC6618|Optimization Techniques (3 cr)
+POOL|EC6801|Neural Networks and Deep Learning (3 cr)
+POOL|EC6802|Reinforcement Learning (3 cr)
+POOL|EC6803|Stochastic Processes and Statistical Learning Theory (3 cr)
+POOL|EC2700|Basic Electronics Laboratory (1 cr)
+POOL|EC2701|Circuit Simulation Laboratory (1 cr)
+POOL|EC2702|Digital Electronics and HDL Laboratory (2 cr)
+POOL|EC2703|Analog Electronics Laboratory (2 cr)
+POOL|EC2705|System Modelling and Design Laboratory (1 cr)
+POOL|EC2707|Circuit Simulation Laboratory (2 cr)
+POOL|EC2708|Microprocessors Laboratory (2 cr)
+POOL|EC2710|System Modelling and Design Laboratory (1 cr)
+POOL|EC3670|Product Development Laboratory (1 cr)
+POOL|EC3701|Microprocessors Laboratory (2 cr)
+POOL|EC3702|Embedded Systems Design Laboratory (2 cr)
+POOL|EC3703|Communication Engineering Laboratory (2 cr)
+POOL|EC3704|Digital Communication Laboratory (2 cr)
+POOL|EC3705|Digital Signal Processing Laboratory (1 cr)
+POOL|EC3706|Instrumentation Devices Laboratory (2 cr)
+POOL|EC3707|Communication System Design Laboratory (1 cr)
+POOL|EC3708|Control System Laboratory (1 cr)
+POOL|EC3709|Control System Laboratory (2 cr)
+POOL|EC3712|Product Development Laboratory (1 cr)
+POOL|EC3714|Microprocessors Laboratory (2 cr)
+POOL|EC3716|Microwave Engineering Laboratory (2 cr)
+POOL|EC3718|Process Control Laboratory (2 cr)
+POOL|EC4701|Soft Computing Laboratory (1 cr)
+POOL|EC4702|Advanced Process Control Laboratory (1 cr)
+POOL|EC4703|Communication Networks Laboratory (1 cr)
+POOL|EC4704|Advanced Communication Laboratory (1 cr)
+POOL|EC4705|IoT Laboratory (1 cr)
+POOL|EC4709|Virtual Instrumentation Laboratory (1 cr)
+POOL|EC4711|Optical Fiber Communication Laboratory (1 cr)
+POOL|EC4712|Digital Image Processing Laboratory (1 cr)
+POOL|EC4713|Reconfigurable System Design Laboratory (1 cr)
+POOL|EC4714|DSP Processor Laboratory (1 cr)
+POOL|EC4715|VLSI Design Laboratory (2 cr)
+POOL|EC4716|Analytical and Biomedical Instrumentation Laboratory (1 cr)
+POOL|EC4717|Mobile Communication Simulation Laboratory (1 cr)
+POOL|EC4719|Process Control Laboratory (2 cr)
+POOL|EC4720|Microwave Engineering Laboratory (1 cr)
+POOL|EC4721|PCB Design and Fabrication Laboratory (1 cr)
+POOL|EC4722|Digital Radio Laboratory (1 cr)
+POOL|EC4724|Microwave Engineering Laboratory (2 cr)
+POOL|EC6215|Optical Fiber Communication Laboratory (2 cr)
+POOL|EC6271|VLSI Design Laboratory (2 cr)
+POOL|EC6272|ASIC Design Laboratory (2 cr)
+POOL|EC6273|VLSI Devices and Process Simulation Laboratory (2 cr)
+POOL|EC6274|Embedded Computing System Laboratory (2 cr)
+POOL|EC6275|Reconfigurable System Design Laboratory (2 cr)
+POOL|EC6276|Analog and Mixed Signal IC Laboratory (2 cr)
+POOL|EC6277|IoT Laboratory (2 cr)
+POOL|EC6371|Advanced Instrumentation Laboratory (2 cr)
+POOL|EC6372|Advanced Process Control Laboratory (2 cr)
+POOL|EC6373|Virtual and Intelligent Instrumentation Laboratory (2 cr)
+POOL|EC6374|Biomedical and Analytical Instrumentation Laboratory (2 cr)
+POOL|EC6376|Industrial Automation Laboratory (2 cr)
+POOL|EC6378|Microsystem Simulation and Fabrication Laboratory (2 cr)
+POOL|EC6471|Microwave Circuits Design Laboratory (2 cr)
+POOL|EC6472|Antenna Design and Simulation Laboratory (2 cr)
+POOL|EC6473|Radar Signal Processing Laboratory (2 cr)
+POOL|EC6474|Radar System Design Laboratory (2 cr)
+POOL|EC6571|Data Communication Networks Laboratory (2 cr)
+POOL|EC6572|Advance Wireless Communication Laboratory (2 cr)
+POOL|EC6573|Communication Systems Design Laboratory (2 cr)
+POOL|EC6574|Digital Radio Laboratory (2 cr)
+POOL|EC6575|Advanced Digital Communication Laboratory (2 cr)
+POOL|EC6670|Biomedical Signal Processing Laboratory (2 cr)
+POOL|EC6671|Advanced Digital Signal Processing Laboratory (2 cr)
+POOL|EC6672|Multimedia Signal Processing Laboratory (2 cr)
+POOL|EC6673|Computer Vision Laboratory (2 cr)
+POOL|EC6674|Machine Intelligence Laboratory (2 cr)
+POOL|EC6675|Signal Processing Application Laboratory (2 cr)
+POOL|EC6676|Image and Video Processing Application Laboratory (2 cr)
+POOL|EC6677|Soft Computing Laboratory (2 cr)
+POOL|EC6678|DSP Hardware Laboratory (2 cr)
+POOL|EC6871|Neural Networks and Deep Learning Laboratory (2 cr)
+POOL|EC2010|Digital System Design (3 cr)
+POOL|EC2610|Fundamentals of Signals and Systems (3 cr)
+POOL|EC3210|Embedded Systems and Applications (3 cr)
+POOL|EC3510|Fundamentals of Communication Systems (3 cr)
+POOL|EC4310|Principles of Electronic Instrumentation (3 cr)
+POOL|EC4610|Fundamentals of Digital Signal Processing (3 cr)
+POOL|EC3710|Electronics Circuit Design Laboratory (1 cr)
+POOL|EC4710|Communication System Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=13
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
+B|FPE|Food Process Engineering
+S1|EE1000|Basic Electrical Engineering|3
+S1|MA1003|Mathematics I|3
+S1|PH1005|Statistical and Quantum Physics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
+S2|CE1100|Engineering Mechanics|3
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1004|Analytical Chemistry and Biomolecules|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|FP2101|Food Chemistry|3
+S3|FP2501|Food Processing Operations|3
+S3|MA2005|Numerical Methods|3
+S3|CS2011|Introduction to AI and ML|2
+S3|FP2171|Food Properties Laboratory|2
+S3|FP2673|Horticultural Processing Laboratory|2
+S3|EE2700|Basic Electrical Engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|FP2102|Food Microbiology and Safety|3
+S4|FP2402|Food Grains Processing|3
+S4|FP2502|Principles of Food Technology|3
+S4|FP2476|Food Microbiology and Safety Laboratory|2
+S4|FP2576|Food Grains Processing Laboratory|2
+S4|CS2672|AI and ML Laboratory|1
+S4|FP2574|Food Product Technology Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|FP3401|Food Analysis and Quality Control|3
+S5|FP3601|Food Packaging and Storage Engineering|3
+S5|FP3473|Food Analysis and Quality Control Laboratory|2
+S5|FP3671|Food Packaging and Storage Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|FP3622|Bakery and Confectionery Technology|3
+S6|FP3474|Livestock, Fish and Marine Products Laboratory|2
+S6|FP3572|Food Engineering Laboratory|2
+S6|FP3672|Food Refrigeration and Cold Chain Laboratory|2
+S6|FP3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|FP4095|Capstone Project I|4
+S7|FP4555|Special Topics by Industry Experts|1
+S7|FP4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|FP4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+POOL|FP2101|Food Chemistry (3 cr)
+POOL|FP2102|Food Microbiology and Safety (3 cr)
+POOL|FP2103|Principles of Food Technology (3 cr)
+POOL|FP2201|Food Processing Operations I (3 cr)
+POOL|FP2202|Food Processing Operations II (3 cr)
+POOL|FP2301|Food Ingredients and Additives (3 cr)
+POOL|FP2302|Horticultural Product Processing (3 cr)
+POOL|FP2402|Food Grains Processing (3 cr)
+POOL|FP2474|Food Microbiology and Safety Laboratory (2 cr)
+POOL|FP2501|Food Processing Operations (3 cr)
+POOL|FP2502|Principles of Food Technology (3 cr)
+POOL|FP2504|Fluid Mechanics in Food Processing (3 cr)
+POOL|FP2572|Food Grains Processing Laboratory (2 cr)
+POOL|FP2602|Indian Knowledge Systems in Food Processing (2 cr)
+POOL|FP3101|Food Process Modeling (3 cr)
+POOL|FP3105|Food Analysis and Quality Control (3 cr)
+POOL|FP3301|Processing of Spices, Condiments and Plantation crops (3 cr)
+POOL|FP3401|Food Analysis and Quality Control (3 cr)
+POOL|FP3404|Bakery and Confectionery Technology (3 cr)
+POOL|FP3471|Food Analysis Laboratory (2 cr)
+POOL|FP3501|Dairy Process Engineering (3 cr)
+POOL|FP3503|Processing of Livestock, Fish and Marine Products (3 cr)
+POOL|FP3513|Experimental Design and Statistical Methods (3 cr)
+POOL|FP3515|Transfer Process in Food Engineering (3 cr)
+POOL|FP3517|Horticultural Product Processing (2 cr)
+POOL|FP3519|Dairy Process Engineering (3 cr)
+POOL|FP3601|Food Packaging and Storage Engineering (3 cr)
+POOL|FP3602|Food Refrigeration and Cold Chain (3 cr)
+POOL|FP3604|Processing of Livestock, Fish and Marine Products (3 cr)
+POOL|FP3606|Food Laws, Regulations and Certifications (3 cr)
+POOL|FP3608|Process Control and Instrumentation in Food Industry (3 cr)
+POOL|FP3612|Separation Techniques in Food Processing (3 cr)
+POOL|FP3622|Bakery and Confectionery Technology (3 cr)
+POOL|FP4108|Food Laws, Regulations and Certifications (3 cr)
+POOL|FP4109|Food Ingredients and Additives (3 cr)
+POOL|FP4110|Functional Foods and Nutraceuticals (3 cr)
+POOL|FP4111|Biochemistry and Human Nutrition (3 cr)
+POOL|FP4131|Food Process Modeling (3 cr)
+POOL|FP4206|Emerging Technologies in Food Processing (3 cr)
+POOL|FP4207|Food Industry By-Product and Waste Management (3 cr)
+POOL|FP4208|Experimental Design and Statistical Methods (3 cr)
+POOL|FP4209|Separation Techniques in Food Processing (3 cr)
+POOL|FP4210|Food Business Management and Entrepreneurship Development (3 cr)
+POOL|FP4211|Process Control and instrumentation in Food industry (3 cr)
+POOL|FP4212|IT Applications in Food industry (3 cr)
+POOL|FP4213|Food Process Modeling and Simulation (3 cr)
+POOL|FP4215|Emerging Technologies in Food Processing (3 cr)
+POOL|FP4231|Food Process Equipment and Plant Design (3 cr)
+POOL|FP4303|Beverage Technology (3 cr)
+POOL|FP4401|Hygienic Design of Equipment in Food Processing (1 cr)
+POOL|FP4531|Food Process Equipment and Plant Design (3 cr)
+POOL|FP4732|Separation Techniques in Food Processing (3 cr)
+POOL|FP4734|IT Applications in Food Industry (3 cr)
+POOL|FP4736|Food Business Management and Entrepreneurship Development (3 cr)
+POOL|FP4738|Process Control and Instrumentation in Food Industry (3 cr)
+POOL|FP6101|Advanced Food Analysis and Quality Control (3 cr)
+POOL|FP6402|Post-Harvest Operations and Management (3 cr)
+POOL|FP2171|Food Properties Laboratory (2 cr)
+POOL|FP2172|Food Microbiology and Safety Laboratory (1 cr)
+POOL|FP2472|Food Grains and Horticultural Processing Laboratory (2 cr)
+POOL|FP2476|Food Microbiology and Safety Laboratory (2 cr)
+POOL|FP2574|Food Product Technology Laboratory (1 cr)
+POOL|FP2576|Food Grains Processing Laboratory (2 cr)
+POOL|FP2671|Horticultural Processing Laboratory (2 cr)
+POOL|FP2673|Horticultural Processing Laboratory (2 cr)
+POOL|FP3172|Food Analysis and Quality Control Laboratory (1 cr)
+POOL|FP3271|Food Engineering Laboratory (2 cr)
+POOL|FP3272|Experimental Design and Statistical Methods Laboratory (2 cr)
+POOL|FP3473|Food Analysis and Quality Control Laboratory (2 cr)
+POOL|FP3474|Livestock, Fish and Marine Products Laboratory (2 cr)
+POOL|FP3571|Dairy Process Engineering Laboratory (2 cr)
+POOL|FP3572|Food Engineering Laboratory (2 cr)
+POOL|FP3670|Product Development Laboratory (1 cr)
+POOL|FP3671|Food Packaging and Storage Laboratory (1 cr)
+POOL|FP3672|Food Refrigeration and Cold Chain Laboratory (2 cr)
+POOL|FP3674|Bakery and Confectionery Technology Laboratory (1 cr)
+POOL|FP4171|Food Product Technology Laboratory (2 cr)
+POOL|FP4172|Advanced Food Testing Laboratory (2 cr)
+POOL|FP4271|Food Process Equipment and Plant Design Laboratory (2 cr)
+POOL|FP4471|Bakery and Confectionery Technology Laboratory (2 cr)
+POOL|FP4571|Dairy Process Engineering Laboratory (2 cr)
+POOL|FP4572|Livestock, Fish and Marine Products Laboratory (2 cr)
+POOL|FP4573|Experimental Design and Statistical Methods Laboratory (2 cr)
+POOL|FP4575|Food Process Equipment and Plant Design Laboratory (2 cr)
+POOL|FP2112|Food Microbiology and Safety (3 cr)
+POOL|FP2312|Horticultural Product Processing (3 cr)
+POOL|FP2412|Food Grains Processing (3 cr)
+POOL|FP3115|Food Analysis and Quality Control (3 cr)
+POOL|FP3511|Dairy Process Engineering (3 cr)
+POOL|FP3611|Food Packaging and Storage Engineering (3 cr)
+POOL|FP3174|Food Analysis and Quality Control Laboratory (1 cr)
+POOL|FP3673|Food Packaging and Storage Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=14
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
+B|ID|Industrial Design
+S1|CE1100|Engineering Mechanics|3
+S1|MA1003|Mathematics I|3
+S1|PH1003|Waves and Optics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1002|Chemistry of Materials for Energy Applications|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|EE1000|Basic Electrical Engineering|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|ID2103|Art and Aesthetics in Design|3
+S3|MA2001|Probability and Statistics|3
+S3|ME2105|Mechanics of Solids|3
+S3|CS2011|Introduction to AI and ML|2
+S3|ID2703|Design Workshop I|2
+S3|ID2705|Design workshop II|2
+S3|EC2700|Basic Electronics Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|ID2104|Design Thinking|3
+S4|ID2108|Elements and Principles of Design|3
+S4|ME2104|Kinematics of Machines|3
+S4|ID2704|Visual Communication Laboratory|2
+S4|ID2706|Design workshop III|2
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|ID2708|Simulation Laboratory I|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|ID3101|Communication Design|3
+S5|ID3201|Creative Engineering Design|3
+S5|ID3801|Industrial Design Project- I|2
+S5|ID3703|Ergonomics Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|ID3204|Product Design|3
+S6|ID3706|Design Workshop V|2
+S6|ID3710|Simulation Laboratory II|2
+S6|ID3802|Industrial Design Project- II|2
+S6|ID3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|ID4095|Capstone Project I|4
+S7|ID4555|Special Topics by Industry Experts|1
+S7|ID4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|ID4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+POOL|ID2101|Elements and Principles of Design (3 cr)
+POOL|ID2102|Art and Aesthetics in Design (3 cr)
+POOL|ID2103|Art and Aesthetics in Design (3 cr)
+POOL|ID2104|Design Thinking (3 cr)
+POOL|ID2106|Communication Design (3 cr)
+POOL|ID2108|Elements and Principles of Design (3 cr)
+POOL|ID2202|Materials and Processes for Design (3 cr)
+POOL|ID2204|2D and 3D Visualization and Rendering (2 cr)
+POOL|ID2208|Inclusive Design (3 cr)
+POOL|ID3101|Communication Design (3 cr)
+POOL|ID3102|Visual Design (3 cr)
+POOL|ID3103|Form Design (3 cr)
+POOL|ID3201|Creative Engineering Design (3 cr)
+POOL|ID3202|Sustainable Design (3 cr)
+POOL|ID3203|Introduction to Ergonomics (3 cr)
+POOL|ID3204|Product Design (3 cr)
+POOL|ID3205|Interaction Design (3 cr)
+POOL|ID3206|Embodiment Design (3 cr)
+POOL|ID3207|Geometric and Solid Modelling (3 cr)
+POOL|ID3208|Intelligent Human Computer Interaction (3 cr)
+POOL|ID3209|Work Systems Design and Analytics (3 cr)
+POOL|ID3301|Manufacturing Process (3 cr)
+POOL|ID3302|Instrumentation and Control (3 cr)
+POOL|ID3303|Work Systems Design and Analytics (3 cr)
+POOL|ID3304|Industrial Robotics (3 cr)
+POOL|ID3305|Experimental Design and Analytics (3 cr)
+POOL|ID4101|Photo Communication (3 cr)
+POOL|ID4102|Photo Communication (3 cr)
+POOL|ID4103|Rapid Product Development Technologies (3 cr)
+POOL|ID4301|Computer Aided Manufacturing (3 cr)
+POOL|ID4302|Design Management (3 cr)
+POOL|ID4303|Industrial Automation (3 cr)
+POOL|ID4304|Rapid Product Development Technologies (3 cr)
+POOL|ID4305|Work Systems Design and Analytics (3 cr)
+POOL|ID4306|Design for Manufacturing and Assembly (3 cr)
+POOL|ID4307|Optimization Methods in Industrial Design (3 cr)
+POOL|ID2206|2D and 3D Visualization and Rendering (2 cr)
+POOL|ID2701|Design Workshop I (1 cr)
+POOL|ID2702|Design Workshop II (2 cr)
+POOL|ID2703|Design Workshop I (2 cr)
+POOL|ID2704|Visual Communication Laboratory (2 cr)
+POOL|ID2705|Design workshop II (2 cr)
+POOL|ID2706|Design workshop III (2 cr)
+POOL|ID2708|Simulation Laboratory I (1 cr)
+POOL|ID3701|Design Workshop III (2 cr)
+POOL|ID3702|Simulation Laboratory- I (1 cr)
+POOL|ID3703|Ergonomics Laboratory (1 cr)
+POOL|ID3704|Product Design and Development Laboratory (1 cr)
+POOL|ID3706|Design Workshop V (2 cr)
+POOL|ID3707|Design Workshop V (2 cr)
+POOL|ID3708|Design Workshop VI (2 cr)
+POOL|ID3709|Design Workshop IV (2 cr)
+POOL|ID3710|Simulation Laboratory II (2 cr)
+POOL|ID3801|Industrial Design Project- I (2 cr)
+POOL|ID3802|Industrial Design Project- II (2 cr)
+POOL|ID4701|Design Workshop IV (1 cr)
+POOL|ID4702|Creative Automation Laboratory (1 cr)
+POOL|ID4703|Simulation Laboratory- II (1 cr)
+POOL|ID4704|Reverse Engineering and Rapid Manufacturing Laboratory (1 cr)
+POOL|ID4705|Computer Aided Manufacturing Laboratory (1 cr)
+POOL|ID4706|Photography Laboratory (2 cr)
+POOL|ID4707|Simulation Laboratory -III (2 cr)
+POOL|ID4708|Simulation Laboratory -IV (2 cr)
+POOL|ID4709|Simulation Laboratory -IV (2 cr)
+POOL|ID4711|Design Studio Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=17
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
+B|MME|Metallurgical and Materials Engineering
+S1|CE1100|Engineering Mechanics|3
+S1|MA1003|Mathematics I|3
+S1|PH1003|Waves and Optics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1002|Chemistry of Materials for Energy Applications|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|EE1000|Basic Electrical Engineering|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|MA2001|Probability and Statistics|3
+S3|MM2101|Principle of Physical Metallurgy|3
+S3|MM2309|Metallurgical Thermodynamics and Kinetics|3
+S3|CS2011|Introduction to AI and ML|2
+S3|MM2363|Mineral Dressing Laboratory|2
+S3|EC2700|Basic Electronics Laboratory|1
+S3|MM2460|Computational and Numerical Techniques for Materials Engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|MM2102|Phase Transformation|3
+S4|MM2302|Transport Phenomena|3
+S4|MM2318|Iron and Steel Making|3
+S4|MM2162|Metallography Laboratory|2
+S4|MM2362|Process Metallurgy Laboratory|2
+S4|MM2463|Thermodynamic Modelling of Metallic Systems|2
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|MM3201|Deformation Behavior of Materials|3
+S5|MM3301|Non-ferrous Metal Extraction|3
+S5|MM3563|Polymer and Composite Laboratory|2
+S5|MM3467|Molecular Modeling of Materials Deformation Behavior Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|MM3510|Characterization of Materials|3
+S6|MM3264|Mechanical Testing Laboratory|2
+S6|MM3460|Finite Element Modelling of Materials Laboratory|2
+S6|MM3564|Structural Characterization Laboratory|2
+S6|MM3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|MM4095|Capstone Project I|4
+S7|MM4555|Special Topics by Industry Experts|1
+S7|MM4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|MM4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+POOL|MM1701|Introduction to Materials Engineering (3 cr)
+POOL|MM2101|Principle of Physical Metallurgy (3 cr)
+POOL|MM2102|Phase Transformation (3 cr)
+POOL|MM2105|Physics of Materials (3 cr)
+POOL|MM2107|Basic Physical Metallurgy (2 cr)
+POOL|MM2301|Metallurgical Thermodynamics and Kinetics (4 cr)
+POOL|MM2302|Transport Phenomena (3 cr)
+POOL|MM2303|Iron Making (3 cr)
+POOL|MM2305|Fuels and Refractories (3 cr)
+POOL|MM2306|Non Ferrous Metal Extraction-Principle and Practice (3 cr)
+POOL|MM2307|Introduction to Metal Extraction and Refining (3 cr)
+POOL|MM2309|Metallurgical Thermodynamics and Kinetics (3 cr)
+POOL|MM2318|Iron and Steel Making (3 cr)
+POOL|MM2502|History and Evolution of Materials (2 cr)
+POOL|MM3102|Phase Transformation (3 cr)
+POOL|MM3103|Heat treatment of Metallic Materials (3 cr)
+POOL|MM3105|Physics of Materials (3 cr)
+POOL|MM3107|Fundamentals of Physical Metallurgy (3 cr)
+POOL|MM3201|Deformation Behavior of Materials (3 cr)
+POOL|MM3202|Mechanical Properties of Materials (3 cr)
+POOL|MM3203|Manufacturing Processes (3 cr)
+POOL|MM3205|Non-Destructive Evaluation of Metallic Materials (2 cr)
+POOL|MM3206|Fundamentals of Mechanical Metallurgy (3 cr)
+POOL|MM3301|Non-ferrous Metal Extraction (3 cr)
+POOL|MM3302|Secondary Steel Making (3 cr)
+POOL|MM3304|Steel Making (3 cr)
+POOL|MM3501|Corrosion and Degradation of Materials (3 cr)
+POOL|MM3502|Additive Manufacturing (3 cr)
+POOL|MM3503|Material Characterization Techniques (3 cr)
+POOL|MM3504|Non-Metallic and Composite Materials (3 cr)
+POOL|MM3505|Advances in Materials (3 cr)
+POOL|MM3506|Vacuum Technology in Materials Engineering (3 cr)
+POOL|MM3508|Science and Engineering of Composite Materials (3 cr)
+POOL|MM3509|Composite Materials: Principle and Practice (3 cr)
+POOL|MM3510|Characterization of Materials (3 cr)
+POOL|MM4106|Casting and Solidification of Metals (3 cr)
+POOL|MM4107|Joining of Metals (3 cr)
+POOL|MM4108|Stainless steel Technologies (3 cr)
+POOL|MM4109|Stainless Steel Technology (3 cr)
+POOL|MM4111|Casting and Solidification of Metals (3 cr)
+POOL|MM4161|complex Ferrous and Non-ferrous alloys (3 cr)
+POOL|MM4205|Mechanical Working of Metallic Materials (3 cr)
+POOL|MM4207|Metallurgical Failure: Detection and Analysis (3 cr)
+POOL|MM4301|Secondary Steel Making (3 cr)
+POOL|MM4401|Modelling of Materials Processes (3 cr)
+POOL|MM4501|Corrosion and Environmental Degradation of Materials (3 cr)
+POOL|MM4502|Advanced Materials and Processing (3 cr)
+POOL|MM4504|High Temperature Materials (3 cr)
+POOL|MM4506|Nanostructured Materials (3 cr)
+POOL|MM4507|High Temperature Materials (3 cr)
+POOL|MM4508|Surface Engineering (3 cr)
+POOL|MM4509|Nanostructured Materials (3 cr)
+POOL|MM4510|Advanced Processing of Materials (3 cr)
+POOL|MM4513|Vacuum Technology in Materials Engineering (3 cr)
+POOL|MM4514|Materials and Manufacturing Informatics (3 cr)
+POOL|MM5122|Joining of Metals (3 cr)
+POOL|MM5221|Metallurgical Failure: Detection and Analysis (3 cr)
+POOL|MM5312|Casting and Solidification of Metals (3 cr)
+POOL|MM5422|Molecular Modelling of Materials (3 cr)
+POOL|MM5511|Corrosion and Environmental Degradation of Materials (3 cr)
+POOL|MM5523|Surface Engineering (3 cr)
+POOL|MM5532|High Temperature Materials (3 cr)
+POOL|MM6523|Experimental Techniques in Materials Engineering (3 cr)
+POOL|MM2161|Fundamentals of Metallurgical Engineering Laboratory (1 cr)
+POOL|MM2162|Metallography Laboratory (2 cr)
+POOL|MM2321|Mineral Dressing (1 cr)
+POOL|MM2322|Process MEtallurgy Laboratory (2 cr)
+POOL|MM2323|Mineral Dressing Laboratory (2 cr)
+POOL|MM2362|Process Metallurgy Laboratory (2 cr)
+POOL|MM2363|Mineral Dressing Laboratory (2 cr)
+POOL|MM2460|Computational and Numerical Techniques for Materials Engineering Laboratory (1 cr)
+POOL|MM2463|Thermodynamic Modelling of Metallic Systems (2 cr)
+POOL|MM2511|Polymer and Composite Laboratory (1 cr)
+POOL|MM3121|Metallography Laboratory (2 cr)
+POOL|MM3122|Heat Treatment Laboratory (1 cr)
+POOL|MM3123|Product Developement Laboratory (1 cr)
+POOL|MM3124|Heat Treatment Laboratory (2 cr)
+POOL|MM3221|Mechanical Testing (1 cr)
+POOL|MM3223|Mechanical Testing Laboratory (2 cr)
+POOL|MM3264|Mechanical Testing Laboratory (2 cr)
+POOL|MM3421|Computational Metallurgy Laboratory (1 cr)
+POOL|MM3460|Finite Element Modelling of Materials Laboratory (2 cr)
+POOL|MM3467|Molecular Modeling of Materials Deformation Behavior Laboratory (1 cr)
+POOL|MM3521|Characterization of Materials Laboratory (1 cr)
+POOL|MM3523|Characterization of Materials Laboratory (2 cr)
+POOL|MM3563|Polymer and Composite Laboratory (2 cr)
+POOL|MM3564|Structural Characterization Laboratory (2 cr)
+POOL|MM3670|Product Development Laboratory (1 cr)
+POOL|MM4261|Joining of Metals Laboratory (2 cr)
+POOL|MM4422|Design and Calculation Laboratory (1 cr)
+POOL|MM4423|Atomistic Modelling of Materials Laboratory (1 cr)
+POOL|MM4424|Thermodynamic Modelling of Metallic Systems Laboratory (2 cr)
+POOL|MM4425|Molecular Modelling of Materials Deformation Behavior Laboratory (2 cr)
+POOL|MM4427|Atomistic Modelling of Materials Laboratory (2 cr)
+POOL|MM4462|Design and Calculation Laboratory (2 cr)
+POOL|MM4521|Electrometallurgy and Corrosion Laboratory (1 cr)
+POOL|MM4523|Electrometallurgy and Corrosion Laboratory (2 cr)
+POOL|MM4560|Thermal Analysis Laboratory (2 cr)
+POOL|MM4563|Electrometallurgy and Corrosion Laboratory (2 cr)
+POOL|MM4910|Industrial Internship/Start-up (6 cr)
+POOL|MM4992|Comprehensive Viva Voce (2 cr)
+POOL|MM4993|Research Project I (3 cr)
+POOL|MM4994|Research Project II (3 cr)
+POOL|MM5109|EPICS in Metallurgy (2 cr)
+POOL|MM6070|Product Development Laboratory (1 cr)
+POOL|MM2108|Structure and Properties of Materials (3 cr)
+POOL|MM2308|Iron Making and Steel Making (3 cr)
+POOL|MM3109|Fundamentals of Physical Metallurgy (3 cr)
+POOL|MM3207|Mechanical Metallurgy (3 cr)
+POOL|MM4208|Manufacturing Processes (3 cr)
+POOL|MM4511|Texture of Materials (3 cr)
+POOL|MM4512|Materials Characterization Techniques (3 cr)
+POOL|MM4123|Physical Metallurgy Laboratory (1 cr)
+POOL|MM4222|Mechanical Metallurgy Laboratory (1 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=18
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
+B|MIN|Mining Engineering
+S1|CE1100|Engineering Mechanics|3
+S1|MA1003|Mathematics I|3
+S1|PH1003|Waves and Optics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1002|Chemistry of Materials for Energy Applications|3
+S2|EC1000|Basic Electronics Engineering|3
+S2|EE1000|Basic Electrical Engineering|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|MN2101|Surface Mining Technology|4
+S3|MN2105|Underground Coal Mining|4
+S3|ER2251|Mining Geology|3
+S3|CS2011|Introduction to AI and ML|2
+S3|ER2271|Mining Geology Laboratory|2
+S3|MN2701|Hazard and Rescue Laboratory|2
+S3|EC2700|Basic Electronics Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|MN2202|Mine Ventilation|4
+S4|MN2104|Mine Surveying|3
+S4|MN2106|Rock Mechanics|3
+S4|MN2702|Mine Surveying Laboratory|2
+S4|MN2704|Rock Mechanics Laboratory|2
+S4|MN2706|Mine ventilation Laboratory|2
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|MN3103|Mining Machinery|4
+S5|MN3107|Underground Metal Mining|3
+S5|MN3701|Mining Machinery Laboratory|2
+S5|MN3703|Coal and Mineral Processing Laboratory|2
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|MN3202|Mine Legislation and Safety|3
+S6|MN3702|Environmental Engineering Laboratory|2
+S6|MN3704|Coal Characterization Laboraory|2
+S6|MN3706|Geomechanics Laboratory|2
+S6|MN3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|MN4095|Capstone Project I|4
+S7|MN4555|Special Topics by Industry Experts|1
+S7|MN4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|MN4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+POOL|MN2001|Mine Development (3 cr)
+POOL|MN2002|Sustainable Development of Mineral Resources (2 cr)
+POOL|MN2004|Mine Surveying (3 cr)
+POOL|MN2101|Surface Mining Technology (4 cr)
+POOL|MN2102|Underground Coal Mining (3 cr)
+POOL|MN2103|Rock Mechanics (3 cr)
+POOL|MN2104|Mine Surveying (3 cr)
+POOL|MN2105|Underground Coal Mining (4 cr)
+POOL|MN2106|Rock Mechanics (3 cr)
+POOL|MN2202|Mine Ventilation (4 cr)
+POOL|MN2206|Mine Ventilation (3 cr)
+POOL|MN3001|Mining Machinery (3 cr)
+POOL|MN3003|Statistics for Engineers (3 cr)
+POOL|MN3004|Data Analytics for Mining (3 cr)
+POOL|MN3005|Mine Economics (3 cr)
+POOL|MN3006|Mineral Resource Evaluation and Geostatistics (3 cr)
+POOL|MN3007|Introduction to Numerical Modelling (3 cr)
+POOL|MN3024|Ground Control Instrumentation (3 cr)
+POOL|MN3025|Blasting Technology (3 cr)
+POOL|MN3101|Underground Metal Mining (3 cr)
+POOL|MN3103|Mining Machinery (4 cr)
+POOL|MN3104|Surface Mining Technology (3 cr)
+POOL|MN3105|Mining Machinery (4 cr)
+POOL|MN3106|Geomechanics (3 cr)
+POOL|MN3107|Underground Metal Mining (3 cr)
+POOL|MN3109|Coal and Mineral Processing Technology (3 cr)
+POOL|MN3201|Mine Waste Management (3 cr)
+POOL|MN3202|Mine Legislation and Safety (3 cr)
+POOL|MN3203|Underground Hazards and Rescue (3 cr)
+POOL|MN3204|Surface Mine Environmental Engineering (3 cr)
+POOL|MN3206|Solid Fuels and Clean Coal Technology (3 cr)
+POOL|MN3207|Coal and Mineral Processing Technology (3 cr)
+POOL|MN3208|Mine Economics (3 cr)
+POOL|MN3222|Solid Fuel and Clean Coal Technology (3 cr)
+POOL|MN4001|Mining Technology (1 cr)
+POOL|MN4021|Mine Planning and Design (3 cr)
+POOL|MN4101|Mine System Engineering (3 cr)
+POOL|MN4103|Computerized Mine Planning and Design (3 cr)
+POOL|MN4105|Computer Application in Mining (3 cr)
+POOL|MN4201|Surface Mine Environmental Engineering (3 cr)
+POOL|MN4223|Eco-friendly Mining (3 cr)
+POOL|MN5002|Computer Application in Mining (3 cr)
+POOL|MN5021|Bulk Material Handling (3 cr)
+POOL|MN5027|Novel and innovative mining practices (3 cr)
+POOL|MN5242|Advanced Mine Ventilation (3 cr)
+POOL|MN5244|Coal Bed Methane (3 cr)
+POOL|MN5246|Mine Waste Management (3 cr)
+POOL|MN6043|Ground Control Instrumentation (3 cr)
+POOL|MN6103|Design of Underground Structures (3 cr)
+POOL|MN6120|Mining of Deep Seated Deposits (3 cr)
+POOL|MN6122|Rock Slope Technology (3 cr)
+POOL|MN6124|Design of Underground Structures (3 cr)
+POOL|MN6162|Advanced Coal Mining (3 cr)
+POOL|MN2074|Mine Surveying Laboratory (1 cr)
+POOL|MN2172|Rock Mechanics Laboratory (2 cr)
+POOL|MN2271|Mining Geology Laboratory (2 cr)
+POOL|MN2701|Hazard and Rescue Laboratory (2 cr)
+POOL|MN2702|Mine Surveying Laboratory (2 cr)
+POOL|MN2704|Rock Mechanics Laboratory (2 cr)
+POOL|MN2706|Mine ventilation Laboratory (2 cr)
+POOL|MN3010|Product Development (1 cr)
+POOL|MN3073|Mining Machinery Laboratory (1 cr)
+POOL|MN3172|Geomechanics Laboratory (1 cr)
+POOL|MN3271|Mine Ventilation Laboratory (2 cr)
+POOL|MN3272|Hazard and Rescue Laboratory (2 cr)
+POOL|MN3273|Coal and Mineral Processing Laboratory (2 cr)
+POOL|MN3274|Coal Characterization Laboratory (2 cr)
+POOL|MN3301|Mini Project (2 cr)
+POOL|MN3670|Product Development Laboratory (1 cr)
+POOL|MN3701|Mining Machinery Laboratory (2 cr)
+POOL|MN3702|Environmental Engineering Laboratory (2 cr)
+POOL|MN3703|Coal and Mineral Processing Laboratory (2 cr)
+POOL|MN3704|Coal Characterization Laboraory (2 cr)
+POOL|MN3706|Geomechanics Laboratory (2 cr)
+POOL|MN3708|Mine Modelling , Automation and Digitization Laboratory (2 cr)
+POOL|MN3724|Ground Control Instrumentation Laboratory (2 cr)
+POOL|MN4072|Mine System Laboratory (2 cr)
+POOL|MN4271|Environmental Engineering Laboratory (2 cr)
+POOL|MN4303|Summer Project/ Research Experience/ Community Service Project (2 cr)
+POOL|MN4701|Mine System Laboratory (2 cr)
+POOL|MN4703|Computerized Mine Planning and Design Laboratory (2 cr)
+POOL|MN4705|Computer Application in Mining Laboratory (2 cr)
+POOL|MN4721|Mine Planning and Design Laboratory (2 cr)
+POOL|MN5022|Computer Application in Mining Laboratory (3 cr)
+POOL|MN5023|Computer Application in Mining Laboratory (2 cr)
+POOL|MN6074|Mine Planning and Design Laboratory (2 cr)
+POOL|MN6171|Geotechnical Laboratory (2 cr)
+POOL|MN6701|Ground Control Instrumentation Laboratory (2 cr)
+URL|https://www.nitrkl.ac.in/Academic/Curriculum/?id=23
+BATCH|Current B.Tech curriculum on NITR website (batch year not stated). Elective/slot rows (Stream/Cluster/Multidisciplinary/Humanities elective, Value Added Course, Technology in Society, Advanced Skill Development, SIRE/EPICS) are listed on the official page WITHOUT credits so their credits are left empty; Additional Course slots (optional extra load) omitted; Extra Academic Activity = 1 credit per NITR B.Tech academic regulation 4.7
+B|BT|Biotechnology
+S1|EC1000|Basic Electronics Engineering|3
+S1|MA1003|Mathematics I|3
+S1|PH1005|Statistical and Quantum Physics|3
+S1|LS1001|Biology|2
+S1|EA1270|Value Education and Ethics|1
+S1|CS1010|Programming for Problem Solving|2
+S1|ME1000|Workshop Practice|2
+S1|PH1070|Physics Laboratory|2
+S1|-|Extra Academic Activity I|1
+S2|BM1002|Introduction to Bioengineering|3
+S2|CE1100|Engineering Mechanics|3
+S2|CH1400|Environment and Safety Engineering|3
+S2|CY1004|Analytical Chemistry and Biomolecules|3
+S2|MA1004|Mathematics II|3
+S2|HS1300|Communicative English|2
+S2|CE1010|Computer Aided Drawing and Graphics|2
+S2|CY1170|Chemistry Laboratory|2
+S3|BM2315|Biochemistry and Microbiology|3
+S3|BM2417|Cell and Molecular Biology|3
+S3|MA2005|Numerical Methods|3
+S3|CS2011|Introduction to AI and ML|2
+S3|BM2717|Biochemistry and Microbiology Laboratory|2
+S3|BM2719|Bio-Heat and Mass Transfer Laboratory|2
+S3|BM2763|Bio-engineering Laboratory|1
+S3|-|Value Added Course I||E
+S3|-|Humanities Elective I||E
+S4|BM2316|Bioprocess Engineering|3
+S4|BM2318|Biosensor and Biotransducers|3
+S4|BM2320|Thermodynamics and Biochemical Reactions|3
+S4|BM2718|Bioprocess Engineering Laboratory|2
+S4|BM2722|Cell and Molecular Biology Laboratory|2
+S4|BM2720|Biological Thermodynamics Laboratory|1
+S4|CS2672|AI and ML Laboratory|1
+S4|HS2270|Language Laboratory|1
+S4|-|Value Added Course II||E
+S4|-|Technology in Society I||E
+S4|-|Humanities Elective II||E
+S5|BM3321|Bioprocess Instrumentation and Control|3
+S5|BM3419|Genetic Engineering|3
+S5|BM3723|Genetic Engineering Laboratory|2
+S5|BM3725|Bioprocess Optimization Laboratory|1
+S5|-|Stream Elective I||E
+S5|-|Stream Elective II||E
+S5|-|Multidisciplinary Elective I||E
+S5|-|Advanced Skill Development I||E
+S6|BM3324|Enzymology and Protein Engineering|3
+S6|BM3726|Immunotechnology Laboratory|2
+S6|BM3728|Environmental Biotechnology Laboratory|2
+S6|BM3730|Enzymology and Protein Engineering Laboratory|2
+S6|BM3670|Product Development Laboratory|1
+S6|-|Value Added Course III||E
+S6|-|Stream Elective III||E
+S6|-|Stream Elective IV||E
+S6|-|Multidisciplinary Elective II||E
+S7|BM4095|Capstone Project I|4
+S7|BM4555|Special Topics by Industry Experts|1
+S7|BM4901|Seminar and Technical Writing|1
+S7|-|Stream Elective Laboratory I||E
+S7|-|Stream Elective Laboratory II||E
+S7|-|Stream Elective Laboratory III||E
+S7|-|Stream Elective V||E
+S7|-|Cluster Elective I||E
+S7|-|SIRE / EPICS Elective||E
+S7|-|Multidisciplinary Elective III||E
+S8|BM4908|Comprehensive Viva Voce|2
+S8|-|Cluster Elective II||E
+S8|-|Multidisciplinary Elective IV||E
+S8|-|Multidisciplinary Elective V||E
+S8|-|Capstone Project Elective II||E
+POOL|BM2001|Medical Science I (3 cr)
+POOL|BM2003|Medical Science II (3 cr)
+POOL|BM2005|Biostatistics (4 cr)
+POOL|BM2007|Biochemistry (3 cr)
+POOL|BM2009|Microbiology (3 cr)
+POOL|BM2020|Technologies for Community Healthcare (2 cr)
+POOL|BM2101|Cell and Molecular Biology (3 cr)
+POOL|BM2111|Human Anatomy and Physiology (3 cr)
+POOL|BM2116|Biomedical Instrumentation I (3 cr)
+POOL|BM2142|Biomechanics of Human Movement (3 cr)
+POOL|BM2213|Analog and Digital Electronics for Bioengineers (3 cr)
+POOL|BM2215|Medical Science I (3 cr)
+POOL|BM2216|Biomechanics (3 cr)
+POOL|BM2218|Biomaterials (3 cr)
+POOL|BM2300|Bioprocess Engineering I (3 cr)
+POOL|BM2315|Biochemistry and Microbiology (3 cr)
+POOL|BM2316|Bioprocess Engineering (3 cr)
+POOL|BM2317|Applied Microbiology (3 cr)
+POOL|BM2318|Biosensor and Biotransducers (3 cr)
+POOL|BM2320|Thermodynamics and Biochemical Reactions (3 cr)
+POOL|BM2342|Biomolecular Characterisation Techniques (3 cr)
+POOL|BM2417|Cell and Molecular Biology (3 cr)
+POOL|BM2419|Immunology (3 cr)
+POOL|BM2500|Biomechanics (3 cr)
+POOL|BM2502|Thermodynamics and Biochemical Reaction (3 cr)
+POOL|BM2504|Transport Processes in Biological System (3 cr)
+POOL|BM2601|Analog and Digital Electronics for Bioengineers (4 cr)
+POOL|BM3000|Medical Diagnostic Techniques (3 cr)
+POOL|BM3001|Analytical Instrumentation and Techniques (3 cr)
+POOL|BM3002|Analytical Techniques in Biotechnology (3 cr)
+POOL|BM3101|Genetic Engineering (4 cr)
+POOL|BM3102|Enzymology and Protein Engineering (3 cr)
+POOL|BM3104|Immunotechnology (3 cr)
+POOL|BM3106|Applied Cell Biology (3 cr)
+POOL|BM3110|Immunology (3 cr)
+POOL|BM3111|Biochemistry and Microbiology for Bioengineers (3 cr)
+POOL|BM3115|Biomedical Signal Processing (3 cr)
+POOL|BM3116|Medical Imaging and Image Processing (3 cr)
+POOL|BM3117|Diagnostic and Therapeutic Technologies (3 cr)
+POOL|BM3118|Medical Diagnostic Techniques (3 cr)
+POOL|BM3119|Health Informatics (3 cr)
+POOL|BM3120|Bioelectronics and Telemetry (3 cr)
+POOL|BM3122|Cloud Computing for Healthcare Data (3 cr)
+POOL|BM3124|Biosensors and Biotransducers (3 cr)
+POOL|BM3126|Artificial Intelligence and Machine Learning (3 cr)
+POOL|BM3201|Biomaterials (4 cr)
+POOL|BM3202|Tissue Engineering (4 cr)
+POOL|BM3203|Health Informatics (2 cr)
+POOL|BM3215|Medical Science II (3 cr)
+POOL|BM3216|Tissue Engineering (3 cr)
+POOL|BM3217|Transport Processes in Biological System (3 cr)
+POOL|BM3218|Biofluid Mechanics (3 cr)
+POOL|BM3219|Laser and Fiber Optics for Bioengineers (3 cr)
+POOL|BM3220|Artificial Organs (3 cr)
+POOL|BM3221|Kinesiology and Ergonomics (3 cr)
+POOL|BM3222|Mechanobiology and Mechanotransduction (3 cr)
+POOL|BM3243|Biomaterials of Regenerative Medicine (3 cr)
+POOL|BM3244|Translational Technologies for Medical Industry (3 cr)
+POOL|BM3301|Bioprocess Instrumentation and Control (3 cr)
+POOL|BM3302|Pharmaceutical Biotechnology (3 cr)
+POOL|BM3303|Biochemical Engineering (4 cr)
+POOL|BM3305|Fermentation Technology (3 cr)
+POOL|BM3307|Immunotechnology (2 cr)
+POOL|BM3321|Bioprocess Instrumentation and Control (3 cr)
+POOL|BM3323|Environmental Biotechnology (3 cr)
+POOL|BM3324|Enzymology and Protein Engineering (3 cr)
+POOL|BM3326|Food Technology, Safety and Quality (3 cr)
+POOL|BM3332|Biochemical Engineering (3 cr)
+POOL|BM3334|Industrial Biotechnology (3 cr)
+POOL|BM3335|Analytical Instrumentation Techniques (3 cr)
+POOL|BM3341|Biorefinery of Wastes (3 cr)
+POOL|BM3344|Recombinant DNA Technology (3 cr)
+POOL|BM3400|Environmental Biotechnology (3 cr)
+POOL|BM3419|Genetic Engineering (3 cr)
+POOL|BM3427|Biostatistics (3 cr)
+POOL|BM3429|Animal Biotechnology (3 cr)
+POOL|BM3430|Structural Biology (3 cr)
+POOL|BM3431|Immunotechnology (3 cr)
+POOL|BM3436|Computer Aided Drug Design (3 cr)
+POOL|BM3500|Biofluid Mechanics (3 cr)
+POOL|BM3601|Biomedical Instrumentation I (4 cr)
+POOL|BM3602|Biomedical Instrumentation II (3 cr)
+POOL|BM3603|Biomedical Signal Processing (3 cr)
+POOL|BM3604|Medical Imaging and Image Processing (3 cr)
+POOL|BM3606|Laser and Fiber Optics (3 cr)
+POOL|BM4001|Statistics for Bioengineers (3 cr)
+POOL|BM4002|Hospital Management (3 cr)
+POOL|BM4003|Analytical Techniques (3 cr)
+POOL|BM4004|Statistics and Physiological Modeling (3 cr)
+POOL|BM4006|Metabolic Engineering (3 cr)
+POOL|BM4008|Occupational Safety and Hazards (3 cr)
+POOL|BM4010|Introduction to Self Healthcare (3 cr)
+POOL|BM4101|Bioinformatics (3 cr)
+POOL|BM4102|Animal Biotechnology (3 cr)
+POOL|BM4104|Structural Biology (3 cr)
+POOL|BM4105|Biomolecular Engineering (3 cr)
+POOL|BM4106|System Biology (3 cr)
+POOL|BM4107|Fundamentals of Genomics,Transcriptomics and Proteomics (3 cr)
+POOL|BM4113|Medical Imaging and Image processing (3 cr)
+POOL|BM4115|Medical Embedded Systems (3 cr)
+POOL|BM4116|BioMEMS and Biomicrofluidics (3 cr)
+POOL|BM4117|Computational Neuroscience (3 cr)
+POOL|BM4118|Computers in Medicine (3 cr)
+POOL|BM4119|Physiological Monitoring and Data Analysis (3 cr)
+POOL|BM4120|Application Specific Integrated Circuits (ASICs) for Bioengineers (3 cr)
+POOL|BM4121|Deep Learning for Healthcare Applications (3 cr)
+POOL|BM4122|Medical Ethics, Safety and Standards (3 cr)
+POOL|BM4123|AI for Healthcare (3 cr)
+POOL|BM4124|Brain Machine Interfaces (3 cr)
+POOL|BM4125|Digital VLSI Design for Biomedical Instrumentation (3 cr)
+POOL|BM4126|Medical Device Entrepreneurship (3 cr)
+POOL|BM4127|Healthcare, Science and Technology (3 cr)
+POOL|BM4201|Nanobiotechnology (3 cr)
+POOL|BM4203|Surface Engineering of Biomaterials (3 cr)
+POOL|BM4204|Nanotechnology in Bioengineering (3 cr)
+POOL|BM4215|Computational Fluid Dynamics (3 cr)
+POOL|BM4216|Sports Biomechanics (3 cr)
+POOL|BM4217|Biomimetics (3 cr)
+POOL|BM4218|Human Neuromechanical Control and Learning (3 cr)
+POOL|BM4219|Rehabilitation Engineering (3 cr)
+POOL|BM4220|Biocybernetics and Medical Robotics (3 cr)
+POOL|BM4222|Cellular and Molecular Mechanotransduction (3 cr)
+POOL|BM4241|Clinical Engineering and Medical Device Regulation (3 cr)
+POOL|BM4301|Downstream Processing and Bioseparation (3 cr)
+POOL|BM4302|Bioseparation Techniques (3 cr)
+POOL|BM4304|Food Technology,Safety and Quality (3 cr)
+POOL|BM4337|Plant Biotechnology (3 cr)
+POOL|BM4338|Pharmaceutical Biotechnology (3 cr)
+POOL|BM4339|Downstream Processing and Bioseparation (3 cr)
+POOL|BM4340|Environment and Water Treatment (3 cr)
+POOL|BM4341|Fermentation Technology (3 cr)
+POOL|BM4342|Nanobiotechnology (3 cr)
+POOL|BM4343|Biological Waste Treatment (3 cr)
+POOL|BM4344|Bioinstrumentation in Environment Management (3 cr)
+POOL|BM4346|Bioenergy (3 cr)
+POOL|BM4348|Measurements, Sensors, and Transducer (3 cr)
+POOL|BM4350|Waste to Value-added Products (3 cr)
+POOL|BM4400|Plant Secondary Metabolites Engineering (3 cr)
+POOL|BM4401|Plant Biotechnology (3 cr)
+POOL|BM4402|Agricultural Biotechnology (3 cr)
+POOL|BM4403|Bioenergy and Biofuels Energy (3 cr)
+POOL|BM4404|Biological Waste Treatment (3 cr)
+POOL|BM4443|Bioinformatics (3 cr)
+POOL|BM4444|Statistics for Bioengineers (3 cr)
+POOL|BM4445|Applied Cell Biology (3 cr)
+POOL|BM4446|Bioethics, Safety and Standards (3 cr)
+POOL|BM4447|Systems Biology (3 cr)
+POOL|BM4448|Synthetic Biology (3 cr)
+POOL|BM4450|Modelling and Simulation in Bioengineering (3 cr)
+POOL|BM4452|Fundamentals of Genomics, Transcriptomics and Proteomics (3 cr)
+POOL|BM4454|Entrepreneurship in Bioengineering (3 cr)
+POOL|BM4601|Medical Embedded Systems (3 cr)
+POOL|BM4603|Measurements,Sensors and Transducers (3 cr)
+POOL|BM4606|Rehabilitation Engineering and Robotics (3 cr)
+POOL|BM4608|BioMEMS and Biomicrofluidics (3 cr)
+POOL|BM4610|Biosensor Technology (3 cr)
+POOL|BM4612|Artificial Intelligence and Machine Learning (3 cr)
+POOL|BM6031|Anatomy and Physiology (3 cr)
+POOL|BM6102|Advanced Biomaterials (3 cr)
+POOL|BM6132|Advanced Tissue Engineering (3 cr)
+POOL|BM6133|Nanotechnology in Medical Applications (3 cr)
+POOL|BM6137|Regenerative Medicine (3 cr)
+POOL|BM6202|Advanced Biomechanics (3 cr)
+POOL|BM6231|Computational Methods in Biomedical Engineering (3 cr)
+POOL|BM6236|Artificial Organs and Rehabilitation Engineering (3 cr)
+POOL|BM6332|Medical Imaging and Image Processing (3 cr)
+POOL|BM6334|Pattern Recognition (3 cr)
+POOL|BM6401|Advanced Recombinant DNA Technology (3 cr)
+POOL|BM6402|Advanced Protein Engineering (3 cr)
+POOL|BM6442|Advanced Cell and Molecular Engineering (3 cr)
+POOL|BM6501|Bioprocess Engineering (3 cr)
+POOL|BM6534|Bioreactor and Plant Design (3 cr)
+POOL|BM6602|Biotechnology of Plant Metabolites (3 cr)
+POOL|BM6631|Industrial Biotechnology (3 cr)
+POOL|BM6633|Advanced Environmental Biotechnology (3 cr)
+POOL|BM6644|Animal Biotechnology (3 cr)
+POOL|BM2700|Biomechanics Laboratory (2 cr)
+POOL|BM2701|Medical Science Laboratory (2 cr)
+POOL|BM2702|Bioprocess Engineering Laboratory (2 cr)
+POOL|BM2703|Biochemistry and Microbiology Laboratory (1 cr)
+POOL|BM2705|Cell and Molecular Biology Laboratory (2 cr)
+POOL|BM2710|Bioreactor Design Laboratory (1 cr)
+POOL|BM2713|Cell and Molecular Biology Laboratory (2 cr)
+POOL|BM2716|Heat and Mass Transfer Laboratory (2 cr)
+POOL|BM2717|Biochemistry and Microbiology Laboratory (2 cr)
+POOL|BM2718|Bioprocess Engineering Laboratory (2 cr)
+POOL|BM2719|Bio-Heat and Mass Transfer Laboratory (2 cr)
+POOL|BM2720|Biological Thermodynamics Laboratory (1 cr)
+POOL|BM2721|Immunology Laboratory (2 cr)
+POOL|BM2722|Cell and Molecular Biology Laboratory (2 cr)
+POOL|BM2758|Data Structures and Algorithms using Python (1 cr)
+POOL|BM2760|Biomechanics Laboratory (2 cr)
+POOL|BM2761|Medical Science Laboratory I (2 cr)
+POOL|BM2762|Biomedical Instrumentation Laboratory (1 cr)
+POOL|BM2763|Bio-engineering Laboratory (1 cr)
+POOL|BM2764|Biomaterials Laboratory (2 cr)
+POOL|BM3700|Tissue Engineering Laboratory (2 cr)
+POOL|BM3701|Biomedical Instrumentation Laboratory (2 cr)
+POOL|BM3702|Medical Diagnostic Techniques Laboratory (1 cr)
+POOL|BM3703|Biomaterials Laboratory (2 cr)
+POOL|BM3704|Medical Image Processing Laboratory (2 cr)
+POOL|BM3705|Biomedical Signal Processing Laboratory (1 cr)
+POOL|BM3706|Immunotechnology Laboratory (2 cr)
+POOL|BM3707|Biochemical Engineering Laboratory (2 cr)
+POOL|BM3708|Analytical Techniques in Biotechnology Laboratory (1 cr)
+POOL|BM3709|Bioprocess Optimization Laboratory (1 cr)
+POOL|BM3710|Environmental Biotechnology Laboratory (2 cr)
+POOL|BM3711|Genetic Engineering Laboratory (2 cr)
+POOL|BM3721|Bioreactor Design Laboratory (2 cr)
+POOL|BM3723|Genetic Engineering Laboratory (2 cr)
+POOL|BM3724|Biotech Product Development Laboratory (1 cr)
+POOL|BM3725|Bioprocess Optimization Laboratory (1 cr)
+POOL|BM3726|Immunotechnology Laboratory (2 cr)
+POOL|BM3728|Environmental Biotechnology Laboratory (2 cr)
+POOL|BM3730|Enzymology and Protein Engineering Laboratory (2 cr)
+POOL|BM3746|Design and Biofabrication Laboratory (2 cr)
+POOL|BM3748|Recombinant DNA Laboratory (2 cr)
+POOL|BM3760|Biomedical Product Development Laboratory (1 cr)
+POOL|BM3761|Microprocessor and Microcontroller Laboratory (2 cr)
+POOL|BM3762|Tissue Engineering Laboratory (2 cr)
+POOL|BM3763|Medical Science Laboratory II (2 cr)
+POOL|BM3764|Biomedical Signal Processing Laboratory (2 cr)
+POOL|BM3765|Health Informatics Laboratory (1 cr)
+POOL|BM3766|Artificial Intelligence and Machine Learning Laboratory (2 cr)
+POOL|BM4700|Transport Processes in Biological System Laboratory (1 cr)
+POOL|BM4701|Microprocessor and Microcontroller Laboratory (2 cr)
+POOL|BM4702|Computational methods in Bioengineering Laboratory (1 cr)
+POOL|BM4703|Health Informatics and Telemedicine Laboratory (1 cr)
+POOL|BM4704|Soft computing Laboratory (1 cr)
+POOL|BM4705|Bioinformatics Laboratory (1 cr)
+POOL|BM4706|Food and Fermentation Laboratory (1 cr)
+POOL|BM4707|Downstream Processing and Bioseparation Laboratory (2 cr)
+POOL|BM4708|Computer Aided Drug Design Laboratory (1 cr)
+POOL|BM4709|Enzymology and Protein Engineering Laboratory (1 cr)
+POOL|BM4710|Programming and Simulation Laboratory (1 cr)
+POOL|BM4711|Plant Biotechnology Laboratory (1 cr)
+POOL|BM4713|MATLAB Programming for Bioengineering Analysis (1 cr)
+POOL|BM4727|Computer-Aided Drug Design Laboratory (2 cr)
+POOL|BM4729|Plant Biotechnology Laboratory (2 cr)
+POOL|BM4731|Downstream Processing and Bioseparation Laboratory (2 cr)
+POOL|BM4733|Bioinformatics Laboratory (2 cr)
+POOL|BM4735|Pollutant Detection and Treatment Laboratory (2 cr)
+POOL|BM4761|Medical Embedded Systems Laboratory (2 cr)
+POOL|BM4763|Computational Fluid Dynamics Laboratory (2 cr)
+POOL|BM4765|Soft Computing Laboratory (2 cr)
+POOL|BM4767|Medical Image Processing Laboratory (2 cr)
+POOL|BM4769|Telemedicine Laboratory (2 cr)
+POOL|BM4771|Biotransport Laboratory (2 cr)
+POOL|BM4775|Biosignal and Processing Laboratory (2 cr)
+POOL|BM4777|Medical Data Science Laboratory (2 cr)
+POOL|BM4779|Computer Aided Tissue Engineering Laboratory (2 cr)
+POOL|BM4781|Process Control Laboratory (2 cr)
+POOL|BM6172|Biomaterials and Tissue Engineering Laboratory (2 cr)
+POOL|BM6272|Biomechanics Laboratory (2 cr)
+POOL|BM6471|Advanced Cell and Molecular Engineering Laboratory (2 cr)
+POOL|BM6474|Analytical Techniques in Bioengineering Laboratory (2 cr)
+POOL|BM6573|Bioprocess Engineering Laboratory (2 cr)
+POOL|BM6672|Plant Molecular Biology Laboratory (2 cr)
+POOL|BM4129|Special Topics by Industry Experts (1 cr)
+POOL|BM4555|Special Topics by Industry Experts (1 cr)
+POOL|BM0001|Fundamentals of Mechanobiology (3 cr)
+POOL|BM0002|Cellular and Molecular Engineering (3 cr)
+POOL|BM0003|Healthcare Instrumentation (3 cr)
+POOL|BM0004|Bioprocess Technology (3 cr)
+POOL|BM0005|Biomaterials and Tissue Engineering (3 cr)
+POOL|BM0006|Biotechnology for Energy and Environment (3 cr)
+POOL|BM3230|Computer Aided Diagnostics and Drug Discovery (3 cr)
+POOL|BM3231|Medical Signal and Images (3 cr)
+POOL|BM3340|Fundamentals of Bioprocess Technology (3 cr)
+POOL|BM4230|Fundamentals of Biomaterials and Tissue engineering (3 cr)
+POOL|BM0007|Biomedical Engineering Laboratory (1 cr)
+POOL|BM0008|Biotechnology Laboratory (1 cr)
+POOL|BM2766|3D Bioprinting Laboratory (1 cr)
+POOL|BM3767|Medical Signal and Image Processing Laboratory (1 cr)

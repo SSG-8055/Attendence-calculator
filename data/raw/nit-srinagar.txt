@@ -1,0 +1,309 @@
+COLLEGE|NIT Srinagar
+URL|https://www.nitsri.ac.in/Department/Mechanical%20Engineering/NIT_Sri_Mech_Syllabus_2023_onwards.pdf
+BATCH|Academic curriculum and course scheme for B.Tech Mechanical Engineering, batch 2023 onwards (first year = Group A, per document; 160 credits minimum, Honors electives excluded)
+B|ME|B.Tech. Mechanical Engineering
+S1|HST101|Basic English and Communication Skills|3
+S1|MAT101|Mathematics-I|3
+S1|EET101|Basic Electrical Engineering|3
+S1|ITT101|Computer Programming|3
+S1|CHT101|Engineering Chemistry|3
+S1|CVT101|Engineering Drawing|3
+S1|CHL101|Chemistry Laboratory|1|L
+S1|ITL101|Computer Programming Laboratory|1|L
+S1|NBA101|Fundamental Knowledge of Accreditation (Compulsory Audit Course)|0
+S2|HST102|Advanced English and Communication Skills|3
+S2|MAT102|Mathematics-II|3
+S2|MET101|Elements of Mechanical Engineering|3
+S2|PHT101|Engineering Physics|3
+S2|CHT102|Environmental Studies|3
+S2|CVT102|Engineering Mechanics|3
+S2|HSL101|English Language Laboratory|1|L
+S2|PHL101|Engineering & Applied Physics Laboratory|1|L
+S2|WSL101|Workshop Practice|2|L
+S3|MET201|Mechanics of Materials-I|3
+S3|MET202|Fundamentals of Dynamics|3
+S3|MET203|Manufacturing Processes-I|3
+S3|MET204|Engineering Thermodynamics|3
+S3|MET205|Fluid Mechanics-I|3
+S3|HST059|Society and Sensitivity|3
+S3|MEL211|Manufacturing Processes-I Lab|1|L
+S3|MEL212|Fluid Mechanics Lab|1|L
+S3|MEL213|Machine Drawing & Solid Modeling Lab|1|L
+S4|MET251|Mechanics of Materials-II|3
+S4|MET252|Theory of Machines-I|3
+S4|MET253|Manufacturing Processes-II|3
+S4|MET254|Heat Transfer|3
+S4|MET255|Applied Thermodynamics-I|3
+S4|MAT204|Mathematics-III|3
+S4|MEL261|Mechanics of Materials Lab|1|L
+S4|MEL262|Theory of Machines–I Lab|1|L
+S4|MEL263|Manufacturing Processes-II Lab|1|L
+S4|MEL264|Heat Transfer Lab|1|L
+S5|MET301|Machine Design-I|3
+S5|MET302|Theory of Machines-II|3
+S5|MET303|Material Science and Engineering|3
+S5|MET304|Applied Thermodynamics-II|3
+S5|MET305|Industrial Engineering-I|3
+S5|-|Open Elective-I|3|E
+S5|MEL311|Theory of Machines-II Lab|1|L
+S5|MEL312|Thermal Engineering Lab|1|L
+S5|MEL313|Research Lab|1|L
+S6|MET351|Machine Design-II|3
+S6|MET352|Fluid Mechanics-II|3
+S6|MET353|Industrial Engineering-II|3
+S6|MAT214|Mathematics-IV|3
+S6|MET0##|Elective-I|3|E
+S6|-|Open Elective-II|3|E
+S6|MEL361|Industrial Engineering Lab|1|L
+S6|MEI371|Industrial Training|1|P
+S6|MES381|Seminar|1|P
+S7|MET401|Measurement and Instrumentation|3
+S7|HST052|Engineering Economics|3
+S7|MET0##|Elective-II|3|E
+S7|MET0##|Elective-III|3|E
+S7|MET0##|Elective-IV|3|E
+S7|MEL411|Simulation Lab|1|L
+S7|MEP421|Pre Project|2|P
+S8|MEP451|Project|6|P
+S8|MET0##|Elective-V|3|E
+S8|MET0##|Elective-VI|3|E
+S8|MET0##|Elective-VII|3|E
+POOL|MET001|Additive Manufacturing
+POOL|MET002|Advanced Casting Processes
+POOL|MET003|Advanced Fluid Mechanics
+POOL|MET004|Advanced Machining Processes
+POOL|MET005|Advanced Manufacturing Technology
+POOL|MET006|Advanced Solid Mechanics
+POOL|MET007|Advanced Thermodynamics
+POOL|MET008|Applied Design Thinking for Innovation and IPR
+POOL|MET009|Artificial Intelligence in Engineering
+POOL|MET010|Automation in Production
+POOL|MET011|Automobile Technology
+POOL|MET012|Basic Fracture Mechanics
+POOL|MET013|Computer Integrated Manufacturing
+POOL|MET014|Condition Monitoring
+POOL|MET015|Conduction Heat Transfer
+POOL|MET016|Continuum Mechanics
+POOL|MET017|Control Systems
+POOL|MET018|Cryogenics
+POOL|MET019|Design for Production Tooling
+POOL|MET020|Design of Energy Systems
+POOL|MET021|Design of Experiments
+POOL|MET022|Design of Refrigeration and Air Conditioning Systems
+POOL|MET023|Entrepreneurship Development and Risk Management
+POOL|MET024|Experimental Stress Analysis
+POOL|MET025|Fundamentals of Acoustics
+POOL|MET026|Fundamentals of Tribology
+POOL|MET027|Heating, Ventilation, and Air Conditioning
+POOL|MET028|Industry 5.0
+POOL|MET029|Internal Combustion Engines
+POOL|MET030|Introduction to Computational Fluid Dynamics
+POOL|MET031|Introduction to Electric Vehicle
+POOL|MET032|Introduction to Finite Element Method
+POOL|MET033|Introduction to MEMS
+POOL|MET034|Introduction to Microfluidics
+POOL|MET035|MATLAB Programming
+POOL|MET036|Mechanics of Composite Materials
+POOL|MET037|Noise Monitoring and Control
+POOL|MET038|Operations Management
+POOL|MET039|Power Plant Engineering
+POOL|MET040|Product Development and Value Engineering
+POOL|MET041|Renewable and Alternate Energy Systems
+POOL|MET042|Solar Thermal Engineering
+POOL|MET043|Theory of Elasticity
+POOL|MET044|Theory of Plates and Shells
+POOL|MET045|Total Quality Management
+POOL|MET046|Welding and Allied Processes
+URL|https://nitsri.ac.in/Department/Computer%20Science%20&%20Engineering/Syllabus_2023Batch_Updated_19Aug2024_pdf.pdf
+BATCH|B.Tech CSE scheme for 2023 batch (updated 19 Aug 2024); first year = Group B; 160 credits minimum, Honors electives excluded
+B|CSE|B.Tech. Computer Science & Engineering
+S1|HST101|Basic English and Communication Skills|3
+S1|MAT101|Mathematics I|3
+S1|MET101|Elements of Mechanical Engineering|3
+S1|PHT101|Engineering Physics|3
+S1|CHT102|Environmental Studies|3
+S1|CVT102|Engineering Mechanics|3
+S1|HSL101|English Language Laboratory|1|L
+S1|PHL101|Engineering & Applied Physics Laboratory|1|L
+S1|WSL101|Workshop Practice|2|L
+S2|HST102|Advanced English and Comm. Skills|3
+S2|MAT102|Mathematics II|3
+S2|EET101|Basic Electrical Engineering|3
+S2|ITT101|Computer Programming|3
+S2|CHT101|Engineering Chemistry|3
+S2|CVT102|Engineering Drawing|3
+S2|CHL101|Chemistry Laboratory|1|L
+S2|ITL101|Computer Programming Laboratory|1|L
+S2|NBA101|Fundamental Knowledge of Accreditation (Compulsory Audit Course)|0
+S3|CST201|Object Oriented Programming|3
+S3|CSL202|Object Oriented Programming -Lab|1|L
+S3|CST203|Database Management Systems|3
+S3|CSL204|Database Management Systems - Lab|1|L
+S3|CST205|Software Engineering|3
+S3|ECT205|Electronic Devices and Circuits|3
+S3|ECL206|Electronic Devices and Circuits Lab|1|L
+S3|MAT207|Discrete Mathematics|3
+S3|HST006|Entrepreneurship Development|3
+S4|CST250|Data Structures|3
+S4|CSL251|Data Structures – Lab|1|L
+S4|CST252|Internet & Web Technologies|3
+S4|CST253|Theory of Computation|3
+S4|ECT251|Digital Electronics & Logic Design|3
+S4|ECL255|Digital Electronics & Logic Design – Lab|1|L
+S4|MAT217|Probability & Statistics|3
+S4|HST058|Project Management|3
+S5|CST306|Design & Analysis of Algorithms|3
+S5|CST307|Microprocessor|3
+S5|CSL308|Microprocessor - Lab|1|L
+S5|CST309|Operating Systems|3
+S5|CST310|Python Programming|3
+S5|CSL311|Python Programming - Lab|1|L
+S5|CST312|Compiler Design|3
+S5|ECT307|Communication Systems|3
+S5|ECL308|Communication Systems Lab|1|L
+S6|CST354|Artificial Intelligence|3
+S6|CSL355|Artificial Intelligence - Lab|1|L
+S6|CST356|Computer Networks|3
+S6|CSL357|Computer Networks - Lab|1|L
+S6|CST358|Computer Organization & Architecture|3
+S6|CST359|Java Programming|3
+S6|CSL360|Java Programming Lab|1|L
+S6|-|Open Elective-I|3|E
+S6|CSI361|Industrial Training or internship|1|P
+S6|CST0XX|Elective-I|3|E
+S7|CST414|Network Security|3
+S7|CSL415|Network Security - Lab|1|L
+S7|CSP416|Pre-Project|2|P
+S7|CSS417|Seminar|1|P
+S7|-|Open Elective-II|3|E
+S7|CST0XX|Elective-II|3|E
+S7|CST0XX|Elective-III|3|E
+S7|CST0XX|Elective-IV|3|E
+S8|CST0XX|Elective V|3|E
+S8|CST0XX|Elective VI|3|E
+S8|CST0XX|Elective VII|3|E
+S8|CSP464|Project|6|P
+POOL|CST001|Simulation & Modeling
+POOL|CST002|Graph Theory
+POOL|CST003|Digital Signal Processing
+POOL|CST004|Multimedia Technology
+POOL|CST005|Logic Programming
+POOL|CST006|Embedded Systems
+POOL|CST007|Advanced Java & Android Programming
+POOL|CST008|System on Chip (SoC)
+POOL|CST009|Advanced Internet Technologies
+POOL|CST010|Wireless Communication
+POOL|CST011|Fault Tolerant Computing
+POOL|CST012|Image Processing
+POOL|CST013|System Design using HDL
+POOL|CST014|Real Time Systems
+POOL|CST015|Unix & Shell Programming
+POOL|CST016|High Speed Networks
+POOL|CST017|Advanced Algorithms
+POOL|CST018|Reconfigurable Computing
+POOL|CST019|Computer Vision
+POOL|CST020|Advanced Computer Networks
+POOL|CST021|Advanced Computer Graphics
+POOL|CST022|Advanced DBMS
+POOL|CST023|Advanced Computer Architecture
+POOL|CST024|Advanced Compilation Techniques
+POOL|CST025|Principles of Cryptography
+POOL|CST026|Neural Networks
+POOL|CST027|Pervasive Computing
+POOL|CST028|Distributed and Parallel Computing
+POOL|CST029|Cloud Computing
+POOL|CST030|Software Project Management
+POOL|CST031|Big Data
+POOL|CST032|Cyber laws and Forensics
+POOL|CST033|Expert Systems
+POOL|CST034|Mobile Computing
+POOL|CST035|Green Computing
+POOL|CST036|Introduction to Robotics
+POOL|CST037|Data Analytics
+POOL|CST038|Computational Biology
+POOL|CST039|Special topics in Computer Science
+POOL|CST040|System & Network Administration
+POOL|CST041|Pattern Recognition
+POOL|CST042|Natural Language Processing
+POOL|CST043|Quantum Computing
+POOL|CST044|Deep Learning
+POOL|CST045|Introduction to Data Science
+POOL|CST046|Internet of Things
+POOL|CST047|Advanced Cryptography
+POOL|CST048|Data Mining
+POOL|CST049|Advanced Graph Algorithms
+POOL|CST050|Advanced Java
+POOL|CST051|Machine Learning
+POOL|CST052|Computer Graphics
+POOL|CST053|Advanced Data Structures
+POOL|MTH707|Numerical Methods
+POOL|MAT-02|Operations Research
+URL|https://nitsri.ac.in/department/Electronics%20&%20Communication%20Engineering/Scheme_07July_2025_website.pdf
+BATCH|B.Tech ECE scheme effective batch 2023 (minimum 160 credits; I+II semester = 42 from institute first-year scheme Group B, https://nitsri.ac.in/uploaded_files/B.Tech_scheme_2023_and_onwards_28052026.pdf)
+B|ECE|B.Tech. Electronics & Communication Engineering
+S1|HST101|Basic English and Communication Skills|3
+S1|MAT101|Mathematics I|3
+S1|MET101|Elements of Mechanical Engineering|3
+S1|PHT101|Engineering Physics|3
+S1|CHT102|Environmental Studies|3
+S1|CVT102|Engineering Mechanics|3
+S1|HSL101|English Language Laboratory|1|L
+S1|PHL101|Engineering & Applied Physics Laboratory|1|L
+S1|WSL101|Workshop Practice|2|L
+S2|HST102|Advanced English and Comm. Skills|3
+S2|MAT102|Mathematics II|3
+S2|EET101|Basic Electrical Engineering|3
+S2|ITT101|Computer Programming|3
+S2|CHT101|Engineering Chemistry|3
+S2|CVT102|Engineering Drawing|3
+S2|CHL101|Chemistry Laboratory|1|L
+S2|ITL101|Computer Programming Laboratory|1|L
+S2|NBA101|Fundamental Knowledge of Accreditation (Compulsory Audit Course)|0
+S3|ECT201|Electronics-I|3
+S3|ECT202|Network Analysis|3
+S3|ECT203|Signals and Systems|3
+S3|ECT208|Electronic Engineering Materials|3
+S3|HST009|Philosophy for Engineers: Society, Culture and Ethics|3
+S3|MAT203|Mathematics III|3
+S3|ECL204|Electronics-I Lab.|1|L
+S3|ECL205|Circuit Analysis Lab|1|L
+S3|ECL209|Signals & Systems Lab|1|L
+S4|ECT250|Electronics-II|3
+S4|ECT251|Digital Elect.& Logic Design|3
+S4|ECT252|Communication-I|3
+S4|ECT253|Applied EMF& Waves|3
+S4|ECT259|Control Systems|3
+S4|MAT213|Mathematics IV|3
+S4|ECL254|Electronics-II Lab.|1|L
+S4|ECL255|DELD Lab|1|L
+S4|ECL256|Communication-I Lab.|1|L
+S5|ECT301|Microprocessor|3
+S5|ECT302|Electronic Devices|3
+S5|ECT303|Communication - II|3
+S5|ECT304|Antenna and Wave Propagation|3
+S5|MAT301|Mathematics-V|3
+S5|DPTBy9xx|Institute Elective I|3|E
+S5|ECL305|Microprocessor Lab.|1|L
+S5|ECL306|Communication – II Lab|1|L
+S6|ECT350|Digital Signal Processing|3
+S6|ECT351|VLSI Design|3
+S6|ECT352|Computer Organization & Architecture|3
+S6|ECT353|Data Communication|3
+S6|ECT0xx|Elective II|3|E
+S6|DPTBy9xx|Institute Elective-II|3|E
+S6|ECS355|Seminar|1|P
+S6|ECL356|VLSI Design Lab|1|L
+S6|ECL357|Digital Signal Processing Lab|1|L
+S6|ECI358|Industrial Training|1|P
+S7|ECT401|Microwave Engineering|3
+S7|ECT402|Wireless Communication|3
+S7|ECT403|Electronic M&I|3
+S7|HST010|Industrial Organization & Management|3
+S7|ECP404|Project pre-work|2|P
+S7|ECT0xx|Elective IV|3|E
+S7|ECL405|Microwave Engineering Lab.|1|L
+S7|ECL407|EDA Tools I|1|L
+S8|ECP450|Project Major|6|P
+S8|ECT0xx|Elective VI|3|E
+S8|ECT0xx|Elective-VII|3|E
+S8|ECT0xx|Elective-VIII|3|E

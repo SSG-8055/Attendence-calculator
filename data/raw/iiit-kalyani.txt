@@ -1,0 +1,260 @@
+COLLEGE|IIIT Kalyani
+URL|https://iiitkalyani.ac.in/api/serve/2026/06/16/CSE_Course_Structure__with_Syllabus_Batch2024-2025_onwards_Updated_June2026_-1.pdf
+BATCH|CSE Course Structure with Syllabus, Batch 2024-2025 onwards (updated June 2026). Total Program Credit 186 (24+22+24+24+23+23+24+22) - matches.
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MAC101|Mathematics - I (Linear Algebra)|4|T
+S1|PHC101|Physics-I|4|T
+S1|ECC101|Basic Electrical and Electronics Engineering|3|T
+S1|CSC101|Programming -I (C Language)|3|T
+S1|HUC101|English for Communication|3|T
+S1|HUC102|Humanities - I (Values & Ethics in Profession)|3|T
+S1|CSC111|Programming-I (C Language) Laboratory|2|L
+S1|ECC111|Basic Electronics Engineering Laboratory|2|L
+S2|MAC201|Mathematics-II (Probability and Statistics)|4|T
+S2|PHC201|Physics-II|4|T
+S2|ECC201|Digital Logic Design and Circuit|3|T
+S2|CSC201|Data Structures and Algorithms|4|T
+S2|HUC201|Humanities - II (Economics)|3|T
+S2|ECC211|Digital Logic Design and Circuit Laboratory|2|L
+S2|CSC211|Data Structures and Algorithms Laboratory|2|L
+S3|MAC301|Mathematics - III (Calculus and Differential Equations)|4|T
+S3|CSC301|Computer Organization and Architecture|3|T
+S3|CSC302|Algorithms - I|4|T
+S3|CSC303|Discrete Mathematics|4|T
+S3|HUC301|Humanities - III (Psychology)|3|T
+S3|CSC311|Computer Organization and Architecture Laboratory|2|L
+S3|CSC312|Algorithms - I Laboratory|2|L
+S3|CSC313|Programming - II Laboratory (Python)|2|L
+S4|MAC401|Mathematics - IV (Numerical Analysis and Computing)|4|T
+S4|CSC401|Operating Systems|4|T
+S4|CSC402|Formal Languages and Automata Theory|3|T
+S4|CSC403|Object Oriented Programming (JAVA)|4|T
+S4|HUC404|IPR Law: Concepts and Applications|3|T
+S4|CSC411|Operating Systems Laboratory|2|L
+S4|CSC412|Numerical Analysis and Computing Laboratory (R/Sci Lab)|2|L
+S4|CSC413|Programming- III Laboratory (JAVA)|2|L
+S5|CSC501|Compiler Design|4|T
+S5|CSC502|Artificial Intelligence|4|T
+S5|ECC502|Microprocessor and Microcontroller System|3|T
+S5|HUC501|Humanities - IV (Organizational Behaviour)|3|T
+S5|CSC511|Compiler Design Laboratory|2|L
+S5|ECC512|Microprocessor and Microcontroller System Laboratory|2|L
+S5|HUC511|Soft Skill Development|2|L
+S5|CSC591|Project - I (A)|3|P
+S6|CSC601|Computer Networks|4|T
+S6|CSC602|Machine Learning|3|T
+S6|CSC603|Database Management System|4|T
+S6|CSC604|Cryptography and Network Security|3|T
+S6|CSC611|Computer Networks Laboratory|2|L
+S6|CSC612|Machine Learning Laboratory|2|L
+S6|CSC613|Database Management System Laboratory|2|L
+S6|CSC691|Project - I (B)|3|P
+S7|CSC701|Algorithms - II|3|T
+S7|CSC702|Software Engineering|3|T
+S7|CSE7XX|Elective - I|3|E
+S7|CSE7XX|Elective - II|3|E
+S7|CSC711|Algorithms - II Laboratory|2|L
+S7|CSC791|Project - II (A)|10|P
+S8|CSE8XX|Elective - III|3|E
+S8|CSE8XX|Elective - IV|3|E
+S8|CSE8XX|Elective - V|3|E
+S8|CSC891|Project - II (B)|10|P
+S8|CSC892|Comprehensive Viva|3|P
+POOL|CSE721|Logic & Reasoning
+POOL|CSE722|Data Analytics & Optimization Techniques
+POOL|CSE723|Ad-Hoc and Sensor Networks
+POOL|CSE724|Mobile Computing
+POOL|CSE725|Cyber Law and Security
+POOL|CSE726|Computational Number Theory
+POOL|CSE727|Computational Complexity
+POOL|CSE728|Computer Graphics and Multimedia
+POOL|CSE729|Computational Geometry
+POOL|CSE730|Computer Vision and Image Understanding
+POOL|CSE731|Fuzzy Logic and Applications
+POOL|CSE732|Mathematical Methods
+POOL|CSE733|Neural Networks and Deep Learning
+POOL|CSE734|Data Communications
+POOL|CSE735|Digital Signal Processing
+POOL|ECE721|Optical Communication
+POOL|ECE722|Remote Sensing and GIS
+POOL|ECE723|Modern Radar Systems
+POOL|ECE724|Satellite Communication Systems
+POOL|ECE725|Mixed-Signal and RF Design
+POOL|ECE726|Principle of Nano-electronics and devices
+POOL|ECE727|VLSI Technology
+POOL|ECE728|Embedded System Design
+POOL|ECE729|Fundamentals of RISC-V Processor Architecture and Design
+POOL|ECE730|Antenna Engineering
+POOL|ECE731|Wireless Communications
+POOL|ECE732|Advanced Semiconductor Devices
+POOL|ECE733|Analog IC Design
+POOL|CSE821|Data Mining
+POOL|CSE822|Speech and Natural Language Processing
+POOL|CSE823|Soft Computing
+POOL|CSE824|Big Data Analytics
+POOL|CSE825|Coding Theory
+POOL|CSE826|Distributed Operating Systems
+POOL|CSE827|Distributed Database Management System
+POOL|CSE828|Advanced Computer Architecture
+POOL|CSE829|Fault Tolerant Computing
+POOL|CSE830|Real Time Systems
+POOL|CSE831|Robotics: Machines and Control
+POOL|CSE832|Internet of Things
+POOL|CSE833|Blockchain Technology
+POOL|CSE834|Information Theory and Coding
+POOL|CSE835|Advanced Cryptography
+POOL|CSE836|Digital and Cyber Forensics
+POOL|CSE837|Cyber Physical Systems
+POOL|CSE838|Cloud Computing
+POOL|CSE839|Parallel and Distributed Computing
+POOL|CSE840|Quantum Computing
+POOL|CSE841|Quantum AI
+POOL|CSE842|Graph Theory and Applications
+POOL|CSE843|Operation Research
+POOL|ECE821|Multiple Input Multiple Output System
+POOL|ECE822|Sensors and Instrumentation
+POOL|ECE823|Adaptive Systems and Signal Processing
+POOL|ECE824|Satellite Communication Systems
+POOL|ECE825|Low power circuits and systems
+POOL|ECE826|RF and Microwave Networks
+POOL|ECE827|MEMs and Applications
+POOL|ECE828|Biomedical System Engineering and Automation
+POOL|ECE829|5G and Wireless Technology
+POOL|ECE830|Integrated Nano photonics
+POOL|ECE831|Mobile Communication and Fading
+POOL|ECE832|Fiber Optics, Components and Devices
+POOL|ECE833|Signal Theory
+POOL|ECE834|RF CMOS Circuits
+POOL|ECE835|CAD for VLSI
+POOL|ECE836|Mixed-Signal IC Design
+POOL|ECE837|Nanoelectronics and Nanotechnology
+POOL|ECE838|MEMs and Applications
+URL|https://iiitkalyani.ac.in/api/serve/2026/06/16/ECE___Course_Structure__with_Syllabus__24-25_updated_June_2026-1.pdf
+BATCH|ECE Course Structure with Syllabus, 2024-25 onwards (updated June 2026). Total Program Credit 186 (24+22+22+23+23+23+27+22) - matches. Electives from the common ECE/CSE elective list.
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MAC101|Mathematics - I (Linear Algebra)|4|T
+S1|PHC101|Physics-I|4|T
+S1|ECC101|Basic Electrical and Electronics Engineering|3|T
+S1|CSC101|Programming -I (C Language)|3|T
+S1|HUC101|English for Communication|3|T
+S1|HUC102|Humanities - I (Values & Ethics in Profession)|3|T
+S1|CSC111|Programming-I (C Language) Laboratory|2|L
+S1|ECC111|Basic Electrical and Electronics Engineering Laboratory|2|L
+S2|MAC201|Mathematics-II (Probability and Statistics)|4|T
+S2|PHC201|Physics-II|4|T
+S2|ECC201|Digital Logic Design and Circuit|3|T
+S2|CSC201|Data Structures and Algorithms|4|T
+S2|HUC201|Humanities - II (Economics)|3|T
+S2|ECC211|Digital Logic Design and Circuit Laboratory|2|L
+S2|CSC211|Data Structures and Algorithms Laboratory|2|L
+S3|MAC301|Mathematics-III (Calculus & Differential Equations)|4|T
+S3|ECC301|Signals and Systems|4|T
+S3|ECC302|Semiconductor Devices|4|T
+S3|CSC301|Computer Organisation and Architecture|3|T
+S3|HUC301|Humanities – III (Psychology)|3|T
+S3|ECC312|Semiconductor Devices Laboratory|2|L
+S3|CSC311|Computer Organisation and Architecture Laboratory|2|L
+S4|ECC401|Circuit Theory|4|T
+S4|ECC402|Analog Electronic Circuits|4|T
+S4|ECC403|Electromagnetic Engineering|4|T
+S4|ECC404|Statistical Signal Processing|4|T
+S4|HUC401|IPR Law: Concepts and Applications|3|T
+S4|ECC411|Circuit Theory Laboratory|2|L
+S4|ECC412|Analog Electronic Circuits Laboratory|2|L
+S5|ECC501|Communication– I|4|T
+S5|EEC501|Control System Engineering|4|T
+S5|ECC502|Microprocessor and Microcontroller System|3|T
+S5|HUC501|Humanities - IV (Organizational Behaviour)|3|T
+S5|ECC511|Communication - I Laboratory|2|L
+S5|ECC512|Microprocessor and Microcontroller System Laboratory|2|L
+S5|HUC511|Soft Skill Development|2|L
+S5|ECC591|Project - I (A)|3|P
+S6|ECC601|Communication– II|4|T
+S6|ECC602|Digital Signal Processing|3|T
+S6|CSC601|Computer Networks|4|T
+S6|CSC602|Machine Learning|3|T
+S6|ECC611|Communication - II Laboratory|2|L
+S6|ECC612|Digital Signal Processing Laboratory|2|L
+S6|CSC611|Computer Networks Laboratory|2|L
+S6|ECC691|Project - I (B)|3|P
+S7|ECC701|VLSI Engineering|3|T
+S7|ECC702|RF and Microwave Engineering|4|T
+S7|ECE/CSE7XX|Elective - I|3|E
+S7|ECE/CSE7XX|Elective - II|3|E
+S7|ECC711|VLSI Engineering Laboratory|2|L
+S7|ECC712|RF and Microwave Engineering Laboratory|2|L
+S7|ECC791|Project - II (A)|10|P
+S8|ECE/CSE8XX|Elective - III|3|E
+S8|ECE/CSE8XX|Elective - IV|3|E
+S8|ECE/CSE8XX|Elective - V|3|E
+S8|ECC891|Project - II (B)|10|P
+S8|ECC892|Comprehensive Viva|3|P
+POOL|CSE721|Logic & Reasoning
+POOL|CSE722|Data Analytics & Optimization Techniques
+POOL|CSE723|Ad-Hoc and Sensor Networks
+POOL|CSE724|Mobile Computing
+POOL|CSE725|Cyber Law and Security
+POOL|CSE726|Computational Number Theory
+POOL|CSE727|Computational Complexity
+POOL|CSE728|Computer Graphics and Multimedia
+POOL|CSE729|Computational Geometry
+POOL|CSE730|Computer Vision and Image Understanding
+POOL|CSE731|Fuzzy Logic and Applications
+POOL|CSE732|Mathematical Methods
+POOL|CSE733|Neural Networks and Deep Learning
+POOL|CSE734|Data Communications
+POOL|CSE735|Digital Signal Processing
+POOL|ECE721|Optical Communication
+POOL|ECE722|Remote Sensing and GIS
+POOL|ECE723|Modern Radar Systems
+POOL|ECE724|Satellite Communication Systems
+POOL|ECE725|Mixed-Signal and RF Design
+POOL|ECE726|Principle of Nano-electronics and devices
+POOL|ECE727|VLSI Technology
+POOL|ECE728|Embedded System Design
+POOL|ECE729|Fundamentals of RISC-V Processor Architecture and Design
+POOL|ECE730|Antenna Engineering
+POOL|ECE731|Wireless Communications
+POOL|ECE732|Advanced Semiconductor Devices
+POOL|ECE733|Analog IC Design
+POOL|CSE821|Data Mining
+POOL|CSE822|Speech and Natural Language Processing
+POOL|CSE823|Soft Computing
+POOL|CSE824|Big Data Analytics
+POOL|CSE825|Coding Theory
+POOL|CSE826|Distributed Operating Systems
+POOL|CSE827|Distributed Database Management System
+POOL|CSE828|Advanced Computer Architecture
+POOL|CSE829|Fault Tolerant Computing
+POOL|CSE830|Real Time Systems
+POOL|CSE831|Robotics: Machines and Control
+POOL|CSE832|Internet of Things
+POOL|CSE833|Blockchain Technology
+POOL|CSE834|Information Theory and Coding
+POOL|CSE835|Advanced Cryptography
+POOL|CSE836|Digital and Cyber Forensics
+POOL|CSE837|Cyber Physical Systems
+POOL|CSE838|Cloud Computing
+POOL|CSE839|Parallel and Distributed Computing
+POOL|CSE840|Quantum Computing
+POOL|CSE841|Quantum AI
+POOL|CSE842|Graph Theory and Applications
+POOL|CSE843|Operation Research
+POOL|ECE821|Multiple Input Multiple Output System
+POOL|ECE822|Sensors and Instrumentation
+POOL|ECE823|Adaptive Systems and Signal Processing
+POOL|ECE824|Satellite Communication Systems
+POOL|ECE825|Low power circuits and systems
+POOL|ECE826|RF and Microwave Networks
+POOL|ECE827|MEMs and Applications
+POOL|ECE828|Biomedical System Engineering and Automation
+POOL|ECE829|5G and Wireless Technology
+POOL|ECE830|Integrated Nano photonics
+POOL|ECE831|Mobile Communication and Fading
+POOL|ECE832|Fiber Optics, Components and Devices
+POOL|ECE833|Signal Theory
+POOL|ECE834|RF CMOS Circuits
+POOL|ECE835|CAD for VLSI
+POOL|ECE836|Mixed-Signal IC Design
+POOL|ECE837|Nanoelectronics and Nanotechnology
+POOL|ECE838|MEMs and Applications

@@ -1,0 +1,127 @@
+COLLEGE|IIIT Dharwad
+URL|https://iiitdwd.ac.in/docs/Curricula_16May23.pdf
+BATCH|Curricula dated 16 May 2023 (the only B.Tech curricula PDF linked on iiitdwd.ac.in/academics/programmes); credits L-T-P-S-C, C shown. Program credits printed: DSAI 159, CSE 160, ECE 160. *Environmental Studies is a non-graded/online-type course in Sem 7 per document; 1/2-credit online courses are additionally scheduled by HoD (not listed).
+B|DSAI|B.Tech. Data Science and Artificial Intelligence
+S1|DS101|Mathematics for Data Science|4|
+S1|DS102|Finance and Accounting|4|
+S1|CS105|Problem Solving through Programming|5|
+S1|DS104|Data Science and AI Applications|4|
+S1|HS103|Language and Communication|3|
+S2|DS105|Probability and Statistics|4|
+S2|CS102|Data Structure|5|
+S2|EG101|Engineering101|4|
+S2|HS204|Economics|4|
+S2|HS102|Professional Communication|4|
+S3|DS201|Data and Business Analytics|4|
+S3|CS201|Discrete Mathematics|4|
+S3|CS207|Object Oriented Programming|4|
+S3|-|Psychology/Sociology/LifeSkills Basket|3|E
+S3|CS202|Design & Analysis of Algorithms|5|
+S3|HS205|Ethics|3|
+S4|MA202|Linear Algebra|4|
+S4|EC209|Introduction to Systems Thinking|4|
+S4|DS203|Operating Systems and Cloud Computing|4|
+S4|DS204|Software Engineering and Services|4|
+S4|CS310|Database Management Systems|5|
+S4|DS205|Global Business Perspectives|3|
+S5|DS301|Graphs and Social Networks|4|
+S5|DS302|Computer Communication Networks|5|
+S5|DS303|Algorithms and Artificial Intelligence|4|
+S5|CS307|Machine Learning|4|
+S5|DS304|Visualization and App Development|4|
+S6|DS305|Legal Aspects of IT|4|
+S6|DS306|Financial Data Analytics|4|
+S6|DS307|Innovation and Entrepreneurship|4|
+S6|DS308|Data Security and Privacy|4|
+S6|-|Elective 1|4|E
+S6|DS399|Mini Project I|2|P
+S7|DS401|Healthcare Data Analytics|4|
+S7|-|Elective 2|4|E
+S7|-|Elective 3|4|E
+S7|-|Elective 4|4|E
+S7|DS498|Mini Project II|2|P
+S7|HS101|Environmental Studies*|2|
+S8|DS499|Major Project|8|P
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MA101|Calculus|4|
+S1|EG101|Engineering 101|4|
+S1|CS105|Problem Solving Through Programming|5|
+S1|HS204|Economics|4|
+S1|HS103|Language and Communication|3|
+S2|MA103|Mathematics for Computer Science|4|
+S2|CS102|Data Structure|5|
+S2|CS106|Microprocessors & Microcontrollers|4|
+S2|PH105|Physics For IT|4|
+S2|HS102|Professional Communication|4|
+S3|MA201|Probability|4|
+S3|CS201|Discrete Mathematics|4|
+S3|CS207|Object Oriented Programming|4|
+S3|CS208|Computer Architecture|4|
+S3|CS202|Design & Analysis of Algorithms|5|
+S3|-|Psychology/Sociology/LifeSkills Basket|3|E
+S4|MA202|Linear Algebra|4|
+S4|CS206|Theory of Computing|4|
+S4|CS204|Operating Systems|4|
+S4|CS301|Software Engineering|4|
+S4|CS310|Database Management Systems|5|
+S4|HS205|Ethics|3|
+S5|CS309|Statistics for Computer Science|4|
+S5|CS303|Computer Networks|5|
+S5|CS304|Artificial Intelligence|4|
+S5|-|CS Theory Basket Elective|4|E
+S5|-|Elective 1|4|E
+S6|CS307|Machine Learning|4|
+S6|-|Elective 2|4|E
+S6|-|Elective 3|4|E
+S6|-|Elective 4|4|E
+S6|-|Elective 5|4|E
+S6|CS399|Mini Project I|2|P
+S7|-|Elective 6|4|E
+S7|-|Elective 7|4|E
+S7|-|Elective 8|4|E
+S7|-|Elective 9|4|E
+S7|CS498|Mini Project II|2|P
+S7|HS101|Environmental Studies*|2|
+S8|CS499|Major Project|8|P
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MA101|Calculus|4|
+S1|EC102|Digital Design|4|
+S1|CS103|Programming and Data Structures|5|
+S1|PH104|Physics for ECE|4|
+S1|EG102|Basic Circuit Theory|4|
+S2|MA102|Differential Equations|4|
+S2|EC203|Analog Electronics|4|
+S2|EC208|Introduction to Embedded Systems|4|
+S2|EG101|Engineering101|4|
+S2|HS103|Language and Communication|3|
+S3|MA202|Linear Algebra|4|
+S3|EC207|Electromagnetic Theory|4|
+S3|EC206|Linear Integrated Circuits|4|
+S3|EC201|Signals and Systems|4|
+S3|EC202|Microprocessors and Microcontrollers|4|
+S3|HS203|Professional Communication|3|
+S4|MA203|Probability and Random Processes|4|
+S4|EC205|Control Systems|4|
+S4|EC310|Embedded Systems Design|4|
+S4|EC204|Analog and Digital Communication|5|
+S4|HS204|Economics|4|
+S4|HS205|Ethics|3|
+S5|EC306|Digital Signal Processing|4|
+S5|EC301|Introduction to VLSI Design|4|
+S5|-|Psychology/Sociology/Life Skills Basket|3|E
+S5|-|Elective 1|4|E
+S5|-|Elective 2|4|E
+S5|-|Elective 3|4|E
+S6|EC307|Wireless Communication|4|
+S6|-|Elective 4|4|E
+S6|-|Elective 5|4|E
+S6|-|Elective 6|4|E
+S6|-|Elective 7|4|E
+S6|EC399|Mini Project I|2|P
+S7|-|Elective 8|4|E
+S7|-|Elective 9|4|E
+S7|-|Elective 10|4|E
+S7|-|Elective 11|4|E
+S7|EC498|Mini Project II|2|P
+S7|HS101|Environmental Studies*|2|
+S8|EC499|Major Project|8|P

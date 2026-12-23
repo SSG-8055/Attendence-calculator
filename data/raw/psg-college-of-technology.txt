@@ -1,0 +1,1062 @@
+COLLEGE|PSG College of Technology
+BATCH|BE / BTech Courses of Study, 2023 Regulations (minimum 166 credits)
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Computer%20Science%20and%20Engineering%20-%20Courses%20of%20Study.pdf
+B|CSE|Computer Science and Engineering
+S1|23Z101|Calculus and its Applications|4
+S1|23Z102|Basics of Electrical and Electronic Systems|3
+S1|23Z103|Applied Chemistry|3
+S1|23Z104|Computational Thinking|4
+S1|23G105|English Language Proficiency|4
+S1|23Z110|Python Programming Laboratory|2
+S1|23Z111|Basic Science Laboratory|2
+S1|23IP15|Induction Programme|
+S2|23Z201|Transforms and its Applications|4
+S2|23Z202|Sensors for Engineering Applications|4
+S2|23Z203|Digital Design|3
+S2|23Z204|C Programming|3
+S2|23G___|Language Elective|2|E
+S2|23Z211|Engineering Practices|2
+S2|23Z212|C Programming Laboratory|2
+S2|23Z214|Engineering Graphics|1
+S2|23Z215|Activity Point Programme|
+S2|23Q213|Foundations for Problem Solving|0
+S3|23Z301|Linear Algebra|4
+S3|23Z302|Computer Organization and Architecture|4
+S3|23Z303|Data Structures|3
+S3|23Z304|Discrete Structures|4
+S3|23O305|Engineering Economics|4
+S3|23Z310|Object Oriented Programming Laboratory|2
+S3|23Z311|Data Structures Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23Z315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23Z401|Probability, Stochastic Processes and Statistics|4
+S4|23Z402|Database Management Systems|3
+S4|23Z403|Design and Analysis of Algorithms|4
+S4|23Z404|Theory of Computation|4
+S4|23Z405|Software Engineering|4
+S4|23Z410|Database Management Systems Laboratory|2
+S4|23Z411|Application Development Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23Z415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23Z501|Operating Systems|3
+S5|23Z502|Artificial Intelligence|4
+S5|23Z503|Compiler Design|4
+S5|23Z504|Computer Networks|3
+S5|23Z|Professional Elective - 1|3|E
+S5|23Z510|Computer Networks Laboratory|2
+S5|23Z511|System Software Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23Z515|Activity Point Programme|
+S6|23Z601|Machine Learning|3
+S6|23Z602|Graph Theory|4
+S6|23Z603|Embedded Systems|4
+S6|23Z|Professional Elective – 2|3|E
+S6|23Z|Professional Elective - 3|3|E
+S6|23Z610|Machine Learning Laboratory|2
+S6|23Z611|Innovation Practices|1
+S6|23Q614|Enhancing Arithmetic Problem Solving|1
+S6|23Z615|Activity Point Programme|
+S7|23Z701|Parallel and Distributed Systems|3
+S7|23Z702|Cryptography and Network Security|4
+S7|23Z|Professional Elective – 4|3|E
+S7|23Z|Professional Elective – 5|3|E
+S7|23ZO|Open Elective – 1|3|E
+S7|23Z710|Parallel and Distributed Systems Laboratory|2
+S7|23Z720|Project Work - I|2
+S8|23Z|Professional Elective - 6|3|E
+S8|23ZO|Open Elective - 2|3|E
+S8|23Z820|Project Work - II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Computer%20Science%20and%20Engineering%20(AI&ML)%20-%20Courses%20of%20Study.pdf
+B|AIML|Computer Science and Engineering (AI & ML)
+S1|23N101|Calculus and its Applications|4
+S1|23N102|Basics of Electrical and Electronic Systems|3
+S1|23N103|Applied Chemistry|3
+S1|23N104|Computational Thinking|4
+S1|23G105|English Language Proficiency|4
+S1|23N110|Python Programming Laboratory|2
+S1|23N111|Basic Science Laboratory|2
+S1|23N112|Engineering Practices|2
+S1|23IP15|Induction Programme|
+S2|23N201|Transforms and its Applications|4
+S2|23N202|Discrete Mathematics|4
+S2|23N203|Computer Organization and Architecture|3
+S2|23N204|C Programming|3
+S2|23G___|Language Elective|2|E
+S2|23N211|Hardware Programming Laboratory|2
+S2|23N212|C Programming Laboratory|2
+S2|23N214|Engineering Graphics|1
+S2|23N215|Activity Point Programme|
+S2|23Q213|Foundations for Problem Solving|0
+S3|23N301|Linear Algebra|4
+S3|23N302|Probability, Stochastic Processes and Statistics|4
+S3|23N303|Data Structures|3
+S3|23N304|Software Engineering|3
+S3|23O305|Engineering Economics|4
+S3|23N310|Object Oriented Programming Laboratory|2
+S3|23N311|Data Structures Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23N315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23N401|Foundations of Optimization Techniques|4
+S4|23N402|Database Management Systems|3
+S4|23N403|Design and Analysis of Algorithms|4
+S4|23N404|Operating Systems|4
+S4|23N405|Machine Learning -1|3
+S4|23N410|Database Management Systems Laboratory|2
+S4|23N411|Machine Learning Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23N415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23N501|Machine Learning -2|4
+S5|23N502|Artificial Intelligence|4
+S5|23N503|Embedded Systems|4
+S5|23N504|Computer Networks|3
+S5|23N___|Professional Elective - 1|3|E
+S5|23N510|Computer Networks Laboratory|2
+S5|23N511|Application Development Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23N515|Activity Point Programme|
+S6|23N601|Data Privacy and Security|4
+S6|23N602|Parallel and Distributed Systems|4
+S6|23N603|Deep Learning|3
+S6|23N604|Natural Language Processing|3
+S6|23N___|Professional Elective - 2|3|E
+S6|23N610|Deep Learning Laboratory|2
+S6|23N611|Innovation Practices|1
+S6|23Q613|Enhancing Arithmetic Problem Solving|1
+S6|23N615|Activity Point Programme|
+S7|23N701|Big Data and Advanced Database Systems|3
+S7|23N___|Professional Elective – 3|3|E
+S7|23N___|Professional Elective – 4|3|E
+S7|23N___|Professional Elective – 5|3|E
+S7|23NO___|Open Elective – 1|3|E
+S7|23N710|Big Data and Advanced Database Systems Laboratory|2
+S7|23N720|Project Work - I|2
+S8|23N___|Professional Elective - 6|3|E
+S8|23NO___|Open Elective - 2|3|E
+S8|23N820|Project Work - II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Information%20Technology%20-%20Courses%20of%20Study.pdf
+B|IT|Information Technology
+S1|23I101|Calculus and its Applications|4
+S1|23I102|Basics of Electrical and Electronics Systems|4
+S1|23I103|Applied Chemistry|3
+S1|23I104|C Programming|3
+S1|23G105|English Language Proficiency|4
+S1|23I110|C Programming Laboratory|2
+S1|23I111|Engineering Practices|1
+S1|23IP15|Induction Programme|
+S2|23I201|Transforms and its Applications|4
+S2|23I202|Sensors for engineering applications|3
+S2|23I203|Communication Systems|3
+S2|23I204|Digital Logic Design|4
+S2|23I205|Python Programming|4
+S2|23I211|Basic Science Laboratory|2
+S2|23I214|Engineering Graphics|1
+S2|23G___|Language Elective|2|E
+S2|23I215|Activity Point Programme|
+S2|23Q213|Foundations of Problem Solving|0
+S3|23I301|Linear Algebra|4
+S3|23I302|Discrete Mathematics and Automata Theory|4
+S3|23I303|Computer Architecture|4
+S3|23I304|Data Structures|3
+S3|23O305|Engineering Economics|4
+S3|23I310|Data Structures Laboratory|2
+S3|23I311|Java Programming Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23I315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23I401|Probability, Stochastic Processes and Statistics|4
+S4|23I402|D a t a b a s e M a n a g e m e n t Systems|3
+S4|23I403|Operating Systems|4
+S4|23I404|Computer Networks|3
+S4|23I410|Database Management Systems Laboratory|2
+S4|23I411|Computer Networks Laboratory|2
+S4|23I412|Embedded System Design Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23I415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23I501|Design and Analysis of Algorithms|3
+S5|23I502|Software Engineering|4
+S5|23I503|Internet of Things|3
+S5|23I504|Artificial Intelligence|4
+S5|23I___|Professional Elective I|3|E
+S5|23I511|Design and Analysis of Algorithms Laboratory|2
+S5|23I512|Internet of Things Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23I515|Activity Point Programme|
+S6|23I601|Wireless Networks|4
+S6|23I602|Web Technologies|3
+S6|23I603|Analytics and Data Mining|3
+S6|23I___|Professional Elective II|3|E
+S6|-|Open Elective 1|3|E
+S6|23I610|Analytics and Data Mining Laboratory|2
+S6|23I611|Web Technologies Laboratory|2
+S6|23I612|Innovation Practices|1
+S6|23Q614|Enhancing Arithmetic Problem Solving|1
+S6|23I615|Activity Point Programme|
+S7|23I701|Cloud and Edge Computing|4
+S7|23I702|Information Security Principles and Practices|4
+S7|23I___|Professional Elective III|3|E
+S7|23I___|Professional Elective IV|3|E
+S7|-|Open Elective II|3|E
+S7|23I710|Mobile Application Development Laboratory|2
+S7|23I720|Project Work I|2
+S8|23I___|Professional Elective V|3|E
+S8|23I___|Professional Elective VI|3|E
+S8|23I820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Electronics%20and%20Communication%20Engineering%20-%20Courses%20of%20Study.pdf
+B|ECE|Electronics and Communication Engineering
+S1|23L101|Calculus and its Applications|4
+S1|23L102|Electrical Engineering Materials|3
+S1|23L103|Applied Chemistry|4
+S1|23L104|Problem Solving and C Programming|5
+S1|23G105|English Language Proficiency|4
+S1|23L110|Engineering Graphics|2
+S1|23L111|Basic Science Laboratory|2
+S1|23IP15|Induction Programme|0
+S2|23L201|Complex Variables and Transforms|4
+S2|23L202|Sensors for Engineering Applications|4
+S2|23L203|Electron Devices|4
+S2|23L204|Circuit Theory|4
+S2|23L205|Object Oriented Programming with Python|4
+S2|23G___|Language Elective|2|E
+S2|23L211|Devices and Circuits Laboratory|2
+S2|23L215|Activity Point Programme|
+S2|23Q213|Foundations of Problem Solving|0
+S3|23L301|Matrix Theory and Numerical Methods|4
+S3|23L302|Analog Electronics|3
+S3|23L303|Digital Electronics|3
+S3|23L304|Electromagnetic Fields and Waves|4
+S3|23O305|Engineering Economics|4
+S3|23L310|Analog Electronics Laboratory|1
+S3|23L311|Digital Electronics Laboratory|1
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23L315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23L401|Probability and Random Processes|4
+S4|23L402|Linear Integrated Circuits|3
+S4|23L403|Signals and Systems|3
+S4|23L404|Computer Architecture|5
+S4|23L405|Data Structures and Algorithms|5
+S4|23L410|Linear Integrated Circuits Laboratory|1
+S4|23L411|Signals and Systems Laboratory|1
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23L415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23L501|Communication Engineering|3
+S5|23L502|Embedded Systems|3
+S5|23L503|Control Systems|4
+S5|23L504|Computer Networks|5
+S5|23L505|Antennas and Wave Propagation|4
+S5|23L510|Communication Engineering Laboratory|1
+S5|23L511|Embedded Systems Design Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23L515|Activity Point Programme|
+S6|23L601|Digital Signal Processing|3
+S6|23L602|Digital Communication|3
+S6|23L603|VLSI Design|3
+S6|23L___|Professional Elective I|3|E
+S6|23L___|Open Elective I|3|E
+S6|23L610|Digital Signal Processing Laboratory|1
+S6|23L611|VLSI Design Laboratory|2
+S6|23L620|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23L615|Activity Point Programme|
+S7|23L701|RF Passive and Active Circuits|3
+S7|23L___|Professional Elective II|3|E
+S7|23L___|Professional Elective III|3|E
+S7|23L___|Professional Elective IV|3|E
+S7|23LH_|Open Elective II|3|E
+S7|23L711|RF and Microwave Engineering Laboratory|1
+S7|23L712|Digital Communication Engineering Laboratory|1
+S7|23L720|Project Work I|2
+S8|23L__|Professional Elective V|3|E
+S8|23L__|Professional Elective VI|3|E
+S8|23L820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Electrical%20and%20Electronics%20Engineering%20-%20Courses%20of%20Study.pdf
+B|EEE|Electrical and Electronics Engineering
+S1|23E101|Calculus and its Applications|4
+S1|23E102|Electrical Engineering Materials|3
+S1|23E103|Applied Chemistry|3
+S1|23E104|Basics of Mechanical Engineering Practices|4
+S1|23G105|English Language Proficiency|4
+S1|23E110|Basics Sciences Laboratory|2
+S1|23E111|Engineering Graphics|2
+S1|23IP15|Induction Programme|0
+S2|23E201|Complex Variables and Transforms|4
+S2|23E202|Electric Circuits and Networks|4
+S2|23E203|Electromagnetic Theory|4
+S2|23E204|Semiconductor Devices|3
+S2|23E205|Programming in C Language|3
+S2|23G__|Language Elective|2|E
+S2|23E211|Circuits and Devices Laboratory|2
+S2|23Q213|Foundations of Problem Solving|0
+S2|23E215|Activity Point Programme|
+S3|23E301|Matrix Theory and Numerical Methods|4
+S3|23E302|Electronic Circuits|4
+S3|23E303|Measurements and Instrumentation|3
+S3|23E304|DC Machines and Transformers|3
+S3|23O305|Engineering Economics|4
+S3|23E310|DC Machines and Transformers Laboratory|2
+S3|23E311|Electronic Circuits Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23E315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23E401|Probability, Stochastic Processes and Statistics|4
+S4|23E402|Generation, Transmission, and Distribution|3
+S4|23E403|Digital Electronics|4
+S4|23E404|Linear Integrated Circuits|3
+S4|23E405|Induction and Synchronous Machines|4
+S4|23E410|Induction and Synchronous Machines Laboratory|2
+S4|23E411|Digital Electronics and LIC Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23E415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23E501|Control Systems|4
+S5|23E502|Power Electronics and Applications|4
+S5|23E503|Microprocessor and Microcontrollers|3
+S5|23E504|Digital Signal Processing|4
+S5|23E____|Professional Elective I|3|E
+S5|23E510|Power Electronics and Applications Laboratory|2
+S5|23E511|Microprocessor and Microcontrollers Laboratory|2
+S5|23E512|Instrumentation and Control Laboratory|1
+S5|23Q513|Aptitude Skills|1
+S5|23E515|Activity Point Programme|
+S6|23E601|Power System Analysis|4
+S6|23E602|Electric Drives and Control|3
+S6|23E603|Data Structures using C++|4
+S6|23O___|Open Elective I|3|E
+S6|23E___|Professional Elective II|3|E
+S6|23E610|Electric Drives and Control Laboratory|1
+S6|23E620|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23E615|Activity Point Programme|
+S7|23E701|Power System Protection and Switchgear|4
+S7|23E702|Electrical Machine Design|4
+S7|23E____|Professional Elective III|3|E
+S7|23E____|Professional Elective IV|3|E
+S7|23O____|Open Elective II|3|E
+S7|23E710|Power System Laboratory|1
+S7|23E720|Project Work I|2
+S8|23E_____|Professional Elective V|3|E
+S8|23E____|Professional Elective VI|3|E
+S8|23E820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Mechanical%20Engineering%20-%20Courses%20of%20Study.pdf
+B|ME|Mechanical Engineering
+S1|23M101|Calculus and its Applications|4
+S1|23M102|Physics|3
+S1|23M103|Chemistry of Engineering Materials|3
+S1|23M104|Basics of Electrical and Electronics Engineering|3
+S1|23G105|English Language Proficiency|4
+S1|23M110|Basic Sciences Laboratory|2
+S1|23M111|Engineering Graphics|2
+S1|23IP15|Induction Programme|0
+S2|23M201|Complex Variables and Transforms|4
+S2|23M202|Engineering Mechanics|4
+S2|23M203|Manufacturing Processes I|3
+S2|23M204|Fluid Mechanics|4
+S2|23M205|Industrial Metallurgy|3
+S2|23M210|Electrical and Electronics Engineering Laboratory|1
+S2|23M211|Engineering Practices Laboratory|1
+S2|-|Language Elective|2|E
+S2|23M215|Activity Point Programme|
+S2|23Q213|Foundations of Problem Solving|0
+S3|23M301|Computational Mathematics|4
+S3|23M302|Engineering Thermodynamics|4
+S3|23M303|Mechanics of Materials|3
+S3|23M304|Kinematics of Machinery|4
+S3|23O305|Engineering Economics|4
+S3|23M310|Metallurgy and Mechanics of Materials Laboratory|2
+S3|23M311|Manufacturing Processes Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23M315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23M401|Probability and Statistics|3
+S4|23M402|Manufacturing Processes II|3
+S4|23M403|Dynamics of Machinery|4
+S4|23M404|Thermal Engineering I|3
+S4|23M405|Open Elective I|3|E
+S4|23M410|Machine Drawing|2
+S4|23M411|Python Programming Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23M415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23M501|Design of Machine Elements|4
+S5|23M502|Thermal Engineering II|4
+S5|23M503|Operations Research|3
+S5|23M504|Turbomachinery|4
+S5|23M505|Metrology and Instrumentation|3
+S5|23M510|Fluid Mechanics and Machinery Laboratory|2
+S5|23M511|Thermal Engineering Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23M515|Activity Point Programme|
+S6|23M601|Mechanical System Design|4
+S6|23M602|Heat and Mass Transfer|4
+S6|23M603|Design for Manufacture and Assembly|4
+S6|23M|Professional Elective I|3|E
+S6|-|Open Elective II|3|E
+S6|23M610|Heat Transfer Laboratory|2
+S6|23M611|Dynamics and Metrology Laboratory|2
+S6|23M612|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23M615|Activity Point Programme|
+S7|23M701|Finite Element Analysis|3
+S7|23M702|Manufacturing Automation|3
+S7|23M__|Professional Elective II|3|E
+S7|23M__|Professional Elective III|3|E
+S7|23M__|Professional Elective IV|3|E
+S7|23M710|Finite Element Analysis Laboratory|1
+S7|23M711|Manufacturing Automation Laboratory|1
+S7|23M720|Project Work I|2
+S8|23M__|Professional Elective V|3|E
+S8|23M__|Professional Elective VI|3|E
+S8|23M820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Civil%20Engineering%20-%20Courses%20of%20Study.pdf
+B|CE|Civil Engineering
+S1|23C101|Calculus and its Applications|4
+S1|23C102|Physics|3
+S1|23C103|Chemistry of Building Materials I|3
+S1|23C104|Engineering Geology|3
+S1|23G105|English Language Proficiency|4
+S1|23C110|Basic Sciences Laboratory I|2
+S1|23C111|Engineering Graphics|2
+S1|23IP15|Induction Programme|
+S2|23C201|Complex Variables and Transforms|4
+S2|23C202|Engineering Mechanics|4
+S2|23C203|Applied Physics|3
+S2|23C204|Chemistry of Building Materials II|3
+S2|23G___|Language Elective|2|E
+S2|23C210|Engineering Practices|1
+S2|23C211|Basic Sciences Laboratory II|2
+S2|23Q213|Foundations of Problem Solving|
+S2|23C215|Activity Point Programme|
+S3|23C301|Matrix Theory and Numerical Methods|4
+S3|23C302|Mechanics of Solids I|4
+S3|23C303|Construction Materials and Practices|3
+S3|23C304|Surveying|4
+S3|23O305|Engineering Economics|4
+S3|23C310|Strength of Materials Laboratory|1
+S3|23C311|Survey Practice|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23C315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23C401|Mechanics of Solids II|4
+S4|23C402|Hydraulic Engineering|4
+S4|23C403|Basic Structural Steel Design|4
+S4|23C404|Highway and Railway Engineering|3
+S4|23CO___|Open Elective I|3|E
+S4|23C410|C Programming Laboratory|2
+S4|23C411|Concrete Technology & Highway Laboratory|3
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23C415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23C501|Structural Analysis I|4
+S5|23C502|Design of RC Elements|4
+S5|23C503|Mechanics of Soils|4
+S5|23C504|Water Supply Engineering|3
+S5|23CO__|Open Elective II|3|E
+S5|23C510|Soil Mechanics Laboratory|1
+S5|23C511|Hydraulics and Hydraulic Machinery Laboratory|1
+S5|23C512|Industrial Visit|1
+S5|23Q513|Aptitude Skills|1
+S5|23C515|Activity Point Programme|
+S6|23C601|Structural Analysis II|4
+S6|23C602|Construction Project Management|3
+S6|23C603|Waste Water Engineering|4
+S6|23C604|Foundation Engineering|3
+S6|23C605|Design of Steel Structures|4
+S6|23C610|Environmental Engineering Laboratory|2
+S6|23C611|Building Planning and Drafting Laboratory|1
+S6|23C620|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23C615|Activity Point Programme|
+S7|23C701|Estimation and Costing|4
+S7|23C___|Professional Elective I|3|E
+S7|23C___|Professional Elective II|3|E
+S7|23C___|Professional Elective III|3|E
+S7|23C___|Professional Elective IV|3|E
+S7|23C710|Design and Detailing of Structures|2
+S7|23C711|Computer Analysis and Design Laboratory|2
+S7|23C720|Project Work I|2
+S8|23C___|Professional Elective V|3|E
+S8|23C___|Professional Elective VI|3|E
+S8|23C820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Automobile%20Engineering%20-%20Courses%20of%20Study.pdf
+B|AUTO|Automobile Engineering
+S1|23A101|Calculus and its Applications|4
+S1|23A102|Physics|3
+S1|23A103|Applied chemistry|3
+S1|23A104|Engineering Materials and Production process|3
+S1|23G105|English Language Proficiency|4
+S1|23A110|Workshop Technology Laboratory|2
+S1|23A111|Engineering Graphics Laboratory|2
+S1|23IP15|Induction Programme|0
+S2|23A201|Complex Variables and Transforms|4
+S2|23A202|Sensors for Engineering Applications|3
+S2|23A203|Energy Sources and Storage|3
+S2|23A204|Engineering Mechanics|4
+S2|23G_|Language Elective|2|E
+S2|23A211|Basic Sciences Laboratory|2
+S2|23Q213|Foundations of Problem Solving|0
+S2|23A215|Activity Point Programme|
+S3|23A301|Computational Mathematics|4
+S3|23A302|Strength of Materials|4
+S3|23A303|Engineering Thermodynamics|4
+S3|23A304|Automotive Chassis|3
+S3|23O305|Engineering Economics|4
+S3|23A310|Automotive Chassis Laboratory|2
+S3|23A311|Machine Drawing|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23A315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23A401|Theory of Machines|4
+S4|23A402|Automotive Engines|3
+S4|23A403|Basics of Electrical and Electronic engineering|3
+S4|23A404|Machine Design|4
+S4|23A405|Automotive Transmission|3
+S4|23A410|Strength of materials Laboratory|2
+S4|23A411|Basic Electrical and electronics Laboratory|2
+S4|23A412|C programming Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23TC02|Tamils and Technology|1
+S5|23A501|Fluid Mechanics and Heat transfer|4
+S5|23A502|Automotive Electrical and Electronics|3
+S5|23A503|Vehicle System Design I|4
+S5|23A504|Electric and Hybrid Vehicle Technology|4
+S5|23A_|Professional Elective-I|3|E
+S5|23A510|Automotive Electronics Laboratory|2
+S5|23A511|Engine Testing Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|-|Activity Point Programme|
+S6|23A601|Vehicle Dynamics|4
+S6|23A602|Vehicle System Design II|4
+S6|23A603|Finite Element Analysis|4
+S6|23A604|Electric Vehicle Thermal engineering|3
+S6|23A_|Professional Elective-II|3|E
+S6|23A610|Design and Analysis Laboratory|2
+S6|23A611|Modelling and Simulation Laboratory|2
+S6|23A612|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23A615|Activity Point Programme|
+S7|23A701|Automotive Control System|4
+S7|23A_|Professional Elective-III|3|E
+S7|23AO|Open Elective -I|3|E
+S7|23AO|Open Elective-II|3|E
+S7|23A_|Professional Elective-IV|3|E
+S7|23A710|Electric Vehicle Technology Lab|2
+S7|23A720|Project Work-I|2
+S8|23A_|Professional Elective- V|3|E
+S8|23A_|Professional Elective- VI|3|E
+S8|23A820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Production%20Engineering%20-%20Courses%20of%20Study.pdf
+B|PIE|Production Engineering
+S1|23P101|Calculus and its Applications|4
+S1|23P102|Physics|4
+S1|23P103|Chemistry of Engineering Materials|4
+S1|23P104|Engineering Materials and Metallurgy|3
+S1|23G105|English Language Proficiency|4
+S1|23P110|Basic Sciences Laboratory|2
+S1|23P111|Engineering Practices Laboratory|1
+S1|23IP15|Induction Programme|0
+S2|23P201|Complex Variables and Transforms|4
+S2|23P202|Casting Technology|4
+S2|23P203|Engineering Mechanics|4
+S2|23P204|Basics of Electrical and Electronics Engineering|3
+S2|23G___|Language Elective|2|E
+S2|23P210|Engineering Graphics|2
+S2|23P211|Electrical and Electronics Engineering Laboratory|1
+S2|23Q213|Foundations of Problem Solving|0
+S2|23P215|Activity Point Programme|
+S3|23P301|Matrix Theory and Numerical Methods|4
+S3|23P302|Strength of Materials|4
+S3|23P303|Fluid Mechanics and Machinery|4
+S3|23P304|Welding Technology|3
+S3|23O305|Engineering Economics|4
+S3|23P310|Machine Drawing|2
+S3|23P311|Metallurgy and Strength of Materials Laboratory|1
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23P315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23P401|Probability and Statistical Methods|4
+S4|23P402|Thermal Engineering|4
+S4|23P403|Mechanics of Machines|4
+S4|23P404|Design of Machine Elements|4
+S4|23P405|Machining Technology|3
+S4|23P410|Thermal Engineering and Fluid Machinery Laboratory|1
+S4|23P411|Manufacturing Processes Laboratory - I|1
+S4|23P412|Python Programming Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O412|Indian Constitution|0
+S4|23P415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23P501|CNC Machines and Robotics|3
+S5|23P502|Process Planning and Cost Estimation|3
+S5|23P503|Metrology and Quality Control|4
+S5|23P504|Production Tooling|4
+S5|23P505|Fluid Power Automation|4
+S5|23P510|Manufacturing Processes Laboratory - II|2
+S5|23P511|Metrology Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23P515|Activity Point Programme|
+S6|23P601|Quantitative Methods in Management|4
+S6|23P602|Metal Forming Processes|3
+S6|23P603|Design for Manufacture and Assembly|4
+S6|23P____|Professional Elective - 1|3|E
+S6|23PO__|Open Elective - 1|3|E
+S6|23P610|Fluid Power Automation Laboratory|2
+S6|23P611|CAD, CAM, CAE Laboratory|2
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23P615|Activity Point Programme|
+S7|23P701|Production and Operations Management|3
+S7|23P____|Professional Elective - 2|3|E
+S7|23P____|Professional Elective - 3|3|E
+S7|23P____|Professional Elective - 4|3|E
+S7|23PO___|Open Elective - 2|3|E
+S7|23P710|Industrial Engineering Laboratory|2
+S7|23P711|Innovation Practices|1
+S7|23P720|Project Work I|2
+S8|23P___|Professional Elective - 5|3|E
+S8|23P____|Professional Elective - 6|3|E
+S8|23P820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Metallurgical%20Engineering%20-%20Courses%20of%20Study.pdf
+B|MME|Metallurgical Engineering
+S1|23Y101|Calculus and its Applications|4
+S1|23Y102|Physics|3
+S1|23Y103|Chemistry|3
+S1|23Y104|Applied Mechanics|4
+S1|23G105|English Language Proficiency|4
+S1|23Y110|Engineering Practices|2
+S1|23Y111|Engineering Graphics|2
+S1|23IP15|Induction Programme|0
+S2|23Y201|Complex Variables and Transforms|4
+S2|23Y202|Material Science|3
+S2|23Y203|Chemistry of Engineering Materials|3
+S2|23Y204|Basics of Electrical Electronics & Instrumentation|4
+S2|23Y205|Design of Machine elements|3
+S2|23G__|Language Elective|2|E
+S2|23Y210|Electrical Engineering & Instrumentation Laboratory|2
+S2|23Y211|Basic Science Laboratory|2
+S2|23Y215|Activity Point Programme|
+S2|23Q213|Foundations of Problem Solving|0
+S3|23Y301|Matrix Theory and Numerical Methods|4
+S3|23Y302|Thermodynamics in Material Processing|4
+S3|23Y303|Programming in C|3
+S3|23Y304|Elements of Physical Metallurgy|4
+S3|23O305|Engineering Economics|4
+S3|23Y310|C Programming Laboratory|2
+S3|23Y311|Metallography Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23Y315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23Y401|Probability and Statistics|3
+S4|23Y402|Nonferrous Extractive Metallurgy|3
+S4|23Y403|Mechanical Behaviour and Testing of Materials|4
+S4|23Y404|Phase Transformationsand Heat Treatment|4
+S4|23Y405|Fluid Mechanics and Heat Transfer|4
+S4|23Y410|Materials Testing Laboratory|2
+S4|23Y411|CAD, CAE and CAM Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23Y415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23Y501|Iron and Steel Making|4
+S5|23Y502|Metal Casting|3
+S5|23Y503|Metal Joining|4
+S5|23Y504|Powder Metallurgy and Additive Manufacturing|3
+S5|23Y_|Professional Elective -1|3|E
+S5|23Y510|Foundry and Heat Treatment Laboratory|2
+S5|23Y511|Welding and Powder MetallurgyLaboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23Y515|Activity Point Programme|
+S6|23Y601|Metal Forming|4
+S6|23Y602|Materials Characterisation|3
+S6|23Y__|Professional Elective -2|3|E
+S6|23YO|Open Elective -1|3|E
+S6|23Y610|Forming and Materials characterisation Laboratory|2
+S6|23Y611|Metallurgical Computational Laboratory|2
+S6|23Y620|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23Y615|Activity Point Programme|
+S7|23Y701|Nondestructive Evaluation|3
+S7|23Y702|Corrosion and Surface Engineering|3
+S7|23Y__|Professional Elective -3|3|E
+S7|23Y__|Professional Elective -4|3|E
+S7|23YO__|Open Elective -2|3|E
+S7|23Y711|Nondestructive Testing and Surface Engineering Laboratory|2
+S7|23Y712|Metallurgical Data Analysis Laboratory|2
+S7|23Y720|Project Work I|2
+S8|23Y__|Professional Elective -5|3|E
+S8|23Y__|Professional Elective -6|3|E
+S8|23Y820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Robotics%20and%20Automation%20-%20Courses%20of%20Study.pdf
+B|RA|Robotics and Automation
+S1|23R101|Calculus and its Applications|4
+S1|23R102|Physics|3
+S1|23R103|Applied Chemistry|3
+S1|23R104|Engineering Mechanics|4
+S1|23G105|English Language Proficiency|4
+S1|23R110|Engineering Graphics|2
+S1|23R111|Basic Science Laboratory|2
+S1|23IP15|Induction Programme|
+S2|23R201|Complex Variables and Transforms|4
+S2|23R202|Basics of Electronics|4
+S2|23R203|Electrical Circuit Theory|4
+S2|23R204|Strength of Materials|3
+S2|23R205|Manufacturing Technology|3
+S2|23R210|Electrical and Electronics Laboratory|2
+S2|23G___|Language Elective|2|E
+S2|23Q213|Foundations of Problem Solving|0
+S2|23R215|Activity Point Programme|
+S3|23R301|Linear Algebra|4
+S3|23R302|Electrical Machines and Power Systems|3
+S3|23R303|Kinematics and Dynamics of Machinery|4
+S3|23R304|Microprocessors and Microcontrollers|3
+S3|23O305|Engineering Economics|4
+S3|23R310|C Programming Laboratory|2
+S3|23R311|Mechanics and Electrical Machines Laboratory|2
+S3|23R312|Microprocessors and Microcontrollers Laboratory|1
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23R315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23R401|Probability and Statistical Methods|4
+S4|23R402|Control Systems|4
+S4|23R403|Basics of Robotics|4
+S4|23R404|O b j ect Oriented Programming|3
+S4|23R405|Hydraulics and Pneumatics|3
+S4|23R410|P y t h on Programming Laboratory|2
+S4|23R411|Hydraulics and Pneumatics Laboratory|1
+S4|23R412|Digital and Control Systems Laboratory|1
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23R415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23R501|Dynamics and Control of Manipulators|4
+S5|23R502|Design of Mechanical Transmission Systems|4
+S5|23R503|PLC and SCADA|4
+S5|23R504|Data Structures and Algorithms|3
+S5|23R|Professional Elective I|3|E
+S5|23R510|PLC and CAD Laboratory|2
+S5|23R511|Robotics Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23R515|Activity Point Programme|
+S6|23R601|Power Electronics and Drives|3
+S6|23R602|Machine Learning for Robotics|3
+S6|23R603|Autonomous Wheeled Robots|4
+S6|23R604|Sensors and Vision Systems|4
+S6|23R___|Professional Elective II|3|E
+S6|23R610|I n t elligent Robotics Laboratory|2
+S6|23R611|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23R615|Activity Point Programme|
+S7|23R701|CNC Machines|3
+S7|23RO___|Open Elective I|3|E
+S7|23R____|Professional Elective III|3|E
+S7|23R____|Professional Elective IV|3|E
+S7|23R____|Professional Elective V|3|E
+S7|23R710|CNC and Drives Laboratory|2
+S7|23R720|Project Work I|2
+S8|23RO___|Open Elective II|3|E
+S8|23R____|Professional Elective VI|3|E
+S8|23R820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Biomedical%20Engineering%20-%20Courses%20of%20Study.pdf
+B|BME|Biomedical Engineering
+S1|23D101|Calculus and its Applications|4
+S1|23D102|Electromagnetic Fields|4
+S1|23D103|Chemistry|4
+S1|23D104|Engineering for Healthcare|4
+S1|23G105|English Language Proficiency|4
+S1|23D110|Engineering Graphics|2
+S1|23D111|Basic Sciences Laboratory|2
+S1|23IP15|Induction Programme|0
+S2|23D201|Complex Variables and Transforms|4
+S2|23D202|Radiation Physics|3
+S2|23D203|Engineering Mechanics|3
+S2|23D204|Basics of Electrical and Electronics|4
+S2|23D205|Digital Electronics|4
+S2|-|Language Electives|2|E
+S2|23D211|Circuits and Devices Laboratory|1
+S2|23D215|Activity Point Programme|
+S2|23Q213|Foundations of Problem Solving|0
+S3|23D301|Matrix Theory and Numerical Methods|4
+S3|23D302|Telemedicine|3
+S3|23D303|Physio Anatomy|4
+S3|23D304|Sensors and Measurements|3
+S3|23O305|Engineering Economics|4
+S3|23D310|Physio Anatomy Laboratory|2
+S3|23D311|C Programming Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23D315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23D401|Probability and Statistical Methods|4
+S4|23D402|Control Systems|3
+S4|23D403|Linear Systems and Signal Processing|4
+S4|23D404|Biomedical Equipment - I|4
+S4|23D405|Analog Electronics|4
+S4|23D410|Analog and Digital Electronics Laboratory|1
+S4|23D411|Python Programming Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23D415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23D501|Image Processing|3
+S5|23D502|Embedded Systems|3
+S5|23D503|Biomedical Equipment - II|3
+S5|23D504|Cell Biology and Tissue Engineering|3
+S5|23D___|Professional Elective I|3|E
+S5|23D510|Image Processing Laboratory|2
+S5|23D511|Embedded Systems Laboratory|2
+S5|23D512|Biomedical Equipment Laboratory|1
+S5|23Q513|Aptitude Skills|1
+S5|23D515|Activity Point Programme|
+S6|23D601|Biomedical Informatics|4
+S6|23D602|Biomechanics|3
+S6|23D603|Machine Learning|4
+S6|-|Open Elective I|3|E
+S6|23D___|Professional Elective II|3|E
+S6|23D610|Biomechanics Laboratory|2
+S6|23D620|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|23D615|Activity Point Programme|
+S7|23D701|Artificial Organs|4
+S7|23D702|Medical Imaging Systems|4
+S7|23D___|Professional Elective III|3|E
+S7|23D___|Professional Elective IV|3|E
+S7|-|Open Elective II|3|E
+S7|23D710|Device Design Laboratory|2
+S7|23D720|Project Work I|2
+S8|23D___|Professional Elective V|3|E
+S8|23D___|Professional Elective VI|3|E
+S8|23D820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Biotechnology%20-%20Courses%20of%20Study.pdf
+B|BT|Biotechnology
+S1|23B101|Calculus and its Applications|4
+S1|23B102|Physics|3
+S1|23B103|Chemistry|3
+S1|23G105|English Language Proficiency|4
+S1|23B104|Problem Solving and C Programming|4
+S1|23B110|Engineering Graphics|2
+S1|23B111|Physics Laboratory|1
+S1|23IP15|Induction Programme|0
+S2|23B201|Matrix Theory and Numerical Methods|4
+S2|23B202|Applied Physics|3
+S2|23B203|Organic Chemistry|3
+S2|23B204|Material and Energy Balances|4
+S2|-|Language Elective|2|E
+S2|23B210|Material and Energy Balances Laboratory|2
+S2|23B211|Chemistry Laboratory|1
+S2|23B215|Activity Point Programme - 1|
+S2|23Q213|Foundations of Problem Solving|0
+S3|23B301|Biostatistics|4
+S3|23B302|Biochemical Metabolism|4
+S3|23B303|Bioanalytical Techniques|3
+S3|23B304|Chemical and Biochemical Thermodynamics|4
+S3|23O305|Engineering Economics|4
+S3|23B310|Bioanalytical Laboratory|2
+S3|23B311|Python Programming Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23TC01|Heritage of Tamils|1
+S4|23B401|Optimization Techniques|4
+S4|23B402|Principles of Mass, Momentum and Heat transfer|4
+S4|23B403|Applied Microbiology and Kinetics|4
+S4|23B404|Cell and Molecular Biology|4
+S4|23B405|Cell Culture Techniques|3
+S4|23B410|Applied Microbiology Laboratory|2
+S4|23B411|Basic Data Analytics Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23TC02|Tamils and Technology|1
+S5|23B501|Genetic Engineering|4
+S5|23B502|Transport Phenomena in Biological Systems|4
+S5|23B503|Cell Mechanics|3
+S5|23B504|Bioprocess Engineering|4
+S5|23B505|Immunology|4
+S5|23B510|Genetic Engineering Laboratory|2
+S5|23B511|Bioprocess Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23B515|Activity Point Programme|
+S6|23B601|Genomics and Bioinformatics|4
+S6|23B602|Downstream Processing|4
+S6|23B603|IPR, Biosafety and Bioethics|3
+S6|23B|Professional Elective 1|3|E
+S6|23B|Professional Elective 2|3|E
+S6|23B610|Downstream Processing Laboratory|2
+S6|23B620|Innovation Practices|2
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S7|23B701|Bioprocess Design and Economics|4
+S7|23B|Open Elective 1|3|E
+S7|23B|Open Elective 2|3|E
+S7|23B|Professional Elective 3|3|E
+S7|23B|Professional Elective 4|3|E
+S7|23B710|Computational Biology Laboratory|2
+S7|23B720|Project Work I|2
+S8|23B|Professional Elective 5|3|E
+S8|23B|Professional Elective 6|3|E
+S8|23B820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Fashion%20Technology%20-%20Courses%20of%20Study.pdf
+B|FT|Fashion Technology
+S1|23H101|Calculus and its Applications|4
+S1|23H102|Physics|3
+S1|23H103|Chemistry|3
+S1|23H104|Fibres and Yarns for Apparels|4
+S1|23G105|English Language Proficiency|4
+S1|23H111|Engineering Graphics|2
+S1|23H112|Fashion evolution and illustration lab|2
+S1|23IP15|Induction Programme|0
+S2|23H201|Matrix Theory and Numerical Methods|4
+S2|23H202|Materials Science|3
+S2|23H203|Polymer and Fibre Chemistry|2
+S2|23H204|Knitting Technology and design|3
+S2|23H205|Fabric Manufacturing and design|4
+S2|-|Language Elective|2|E
+S2|23H211|Basic Sciences Laboratory|2
+S2|23H215|Activity Point Programme|
+S2|23Q213|Foundations of Problem Solving|0
+S3|23H301|Business Statistics|4
+S3|23H302|Fashion Design Concepts|3
+S3|23H303|Pattern Engineering and Garment Construction I|3
+S3|23H304|Textile Chemical Processing|3
+S3|23O305|Engineering Economics|4
+S3|23H310|Fabric Analysis Laboratory|2
+S3|23H311|Apparel Production Laboratory I|2
+S3|23H312|Textile Chemical Processing Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23H315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23H401|Optimization Techniques|4
+S4|23H402|Colour Science for Fashion|4
+S4|23H403|Mechanics of Apparel Machines|3
+S4|23H404|Textile Finishing and Garment Care|3
+S4|23H405|Pattern Engineering and Garment Construction II|3
+S4|23H410|Apparel Production Laboratory II|2
+S4|23H411|Python Programming Laboratory|2
+S4|23H412|Fabric and Design Simulation Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23H415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23H501|Apparel Quality Evaluation|3
+S5|23H502|Apparel Marketing Management|3
+S5|23H503|Electronics in Apparel Design|3
+S5|23H504|Industrial Engineering|3
+S5|23H-----|Professional Elective I|3|E
+S5|23H510|Fashion forecasting and portfolio development|2
+S5|23H511|Apparel Quality Evaluation Laboratory|2
+S5|23H512|Accessories and Embellishment Laboratory|2
+S5|23Q513|Aptitude Skills|1
+S5|23H515|Activity Point Programme|
+S6|23H601|Apparel Costing|4
+S6|23H602|Operations Planning and Control|4
+S6|23H603|Fabrics for Fashion|3
+S6|23H__|Professional Elective II|3|E
+S6|23H___|Open Elective I|3|E
+S6|23H610|Methods Engineering Laboratory|2
+S6|23H611|Digital pattern design and marker development Laboratory|2
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S7|23H701|Retail Management|3
+S7|23H702|Science of Clothing Comfort|3
+S7|23H__|Professional Elective III|3|E
+S7|23H__|Professional Elective IV|3|E
+S7|-|Open Elective II|3|E
+S7|23H710|Virtual Garmenting Laboratory|2
+S7|23H711|Innovation Practices and Apparel Product Development Laboratory|1
+S7|23H720|Project Work I|2
+S7|23H712|Internship Presentation|
+S8|23H|Professional Elective V|3|E
+S8|23H|Professional Elective VI|3|E
+S8|23H820|Project Work II|4
+URL|https://www.psgtech.edu/placements/regs/BE_Programmes/Textile%20Technology%20-%20Courses%20of%20Study.pdf
+B|TT|Textile Technology
+S1|23T101|Calculus and its Applications|4
+S1|23T102|Physics|3
+S1|23T103|Chemistry|3
+S1|23T104|Basics of Textile Engineering|3
+S1|23G105|English Language Proficiency|4
+S1|23T110|Engineering Practices|1
+S1|23T111|Basic Sciences Laboratory|2
+S1|23IP15|Induction Programme|0
+S2|23T201|Matrix Theory and Numerical Methods|4
+S2|23T202|Material Science|3
+S2|23T203|Polymer and Fibre Chemistry|3
+S2|23T204|Theory of Machines|5
+S2|23T205|Basics of Electrical and ElectronicsEngineering|3
+S2|23G___|Language Elective|2|E
+S2|23T211|Engineering Graphics|2
+S2|23T212|Electrical and Electronics Engineering Laboratory|2
+S2|23T215|Activity Point Programme|
+S2|23Q213|Foundations of Problem Solving|0
+S3|23T301|Probability and Statistical Methods|5
+S3|23T302|Weaving Technology I|3
+S3|23T303|Measurements and Instrumentation|3
+S3|23T304|Spun Yarn Technology I|3
+S3|23O305|Engineering Economics|4
+S3|23T310|Spun Yarn Technology Laboratory I|2
+S3|23T311|Weaving Technology Laboratory|2
+S3|23Q313|Building Communication Skills|1
+S3|23K312|Environmental Science|0
+S3|23T315|Activity Point Programme|
+S3|23TC01|Heritage of Tamils|1
+S4|23T401|Fibre physics|4
+S4|23T402|Spun Yarn Technology II|3
+S4|23T403|Weaving Technology II|3
+S4|23T404|Knitting Technology|3
+S4|23T405|Technology of Nonwoven Fabrics|3
+S4|23T410|Spun Yarn Technology Laboratory II|2
+S4|23T411|Weaving and Knitting Technology Laboratory|2
+S4|23T412|Python Programming Laboratory|2
+S4|23Q413|Problem Solving|1
+S4|23O414|Indian Constitution|0
+S4|23T415|Activity Point Programme|
+S4|23TC02|Tamils and Technology|1
+S5|23T501|Preparation and Dyeing|4
+S5|23T502|Textile Quality Evaluation|3
+S5|23T503|Mechanics of Textile Machinery|4
+S5|23T504|Financial Management in Textile industry|4
+S5|23T___|Open Elective I|3|E
+S5|23T510|Preparation and Dyeing Laboratory|2
+S5|23T511|Textile Quality Evaluation Laboratory|2
+S5|23Q512|Aptitude Skills|1
+S5|23T515|Activity Point Programme|
+S6|23T601|Printing and Finishing|3
+S6|23T602|Garment Manufacturing Technology|3
+S6|23T603|Industrial Engineering|4
+S6|23T___|Open Elective II|3|E
+S6|23T___|Professional Elective I|3|E
+S6|23T610|Printing and Finishing Laboratory|2
+S6|23T611|Garment Manufacturing Laboratory|2
+S6|23T612|Innovation Practices|1
+S6|23Q613|Enhancing Problem Solving Ability with Code|1
+S6|-|Activity Point Programme|
+S7|23T701|Technical Textiles|4
+S7|23T___|Professional Elective II|3|E
+S7|23T___|Professional Elective III|3|E
+S7|23T___|Professional Elective IV|3|E
+S7|23T710|Fabric Structure and product development Laboratory|2
+S7|23T711|Quantitative Techniques Laboratory|2
+S7|23T720|Project Work I|2
+S8|23T___|Professional Elective V|3|E
+S8|23T___|Professional Elective VI|3|E
+S8|23T820|Project Work II|4

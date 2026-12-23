@@ -1,0 +1,201 @@
+COLLEGE|DA-IICT Gandhinagar
+URL|https://www.daiict.ac.in/btech-ict
+BATCH|DAU (formerly DA-IICT) School of Technology - B.Tech (ICT) semester-wise course sequence as published on the official programme page (current curriculum; page also notes "program details under revision for AY 2026-27"). Elective slots carry credit ranges (3-4) in the document, so their credit field is left empty and the range is shown in the name. Rural/summer internship credits are not listed in this table.
+B|ICT|B.Tech Information and Communication Technology
+S1|IC-100|HSS I (Language & Literature)|3|T
+S1|IC-102|Introduction to Programming|3|T
+S1|IC-103|Programming Lab|2|L
+S1|IC-104|Basic Electronic Circuits|4|T
+S1|IC-105|Maths I (Calculus)|4|T
+S1|PC-101|Discrete Mathematics|4|T
+S1|IC-106|Co-curricular - 1|1|P
+S2|IC-107|HSS II (Approaches to Indian Society)|3|T
+S2|IC-108|Data Structures|4|T
+S2|IC-109|Digital Logic (1st half)|2|T
+S2|IC-110|Computer Organization (2nd half)|2|T
+S2|IC-111|Math II (Linear Algebra)|4|T
+S2|IC-112|Language in practice|2|L
+S2|PC-102|Engineering Physics I|4|T
+S2|IC-113|Design Thinking for Engineers|2|T
+S2|IC-114|Co-curricular - 2|1|P
+S3|IC-215|HSS III (Science, Technology & Society)|3|T
+S3|IC-216|Object Oriented Programming|2|T
+S3|IC-217|Math III (Probability & Statistics)|4|T
+S3|PC-203|Design and Analysis of Algorithms|4|T
+S3|PC-204|Engineering Physics II|4|T
+S3|PC-205|Signal and Systems|4|T
+S3|IC-218|Co-curricular - 3|1|P
+S3|IC-219|Exploration Project|1|P
+S4|IC-220|Environmental Studies|3|T
+S4|IC-221|Introduction to Machine Learning|4|T
+S4|PC-206|Database Management System|4|T
+S4|PC-207|Computer Systems Programming|4|T
+S4|PC-208|Introduction to Communication Systems|4|T
+S4|PE-201|Program Elective - 1 (3-4 credits)||E
+S4|IC-222|Co-curricular - 4|1|P
+S5|IC-323|Principles of Economics|3|T
+S5|PC-309|Software Engineering|4|T
+S5|PC-310|Digital Communications|4|T
+S5|PC-311|Embedded Hardware Design|4|T
+S5|PE-302|Program Elective - 2 (3-4 credits)||E
+S6|PC-312|Computer Networks|4|T
+S6|PE-303|Program Elective - 3 (3-4 credits)||E
+S6|PE-304|Program Elective - 4 / Project 1|4|E
+S6|FE-301|HSSE/Free Elective (3-4 credits)||E
+S6|PE-305|Program Elective - 5 (3-4 credits; extra slot, may be taken in Sem 7 as PE-405)||E
+S7|PE-405/9|Program Elective - 5/9 (3-4 credits)||E
+S7|PE-406|Program Elective - 6/Project 2|4|E
+S7|PE-407|Program Elective - 7/Project 3|4|E
+S7|PE-408|Program Elective - 8 (3-4 credits)||E
+S7|FE-402|HSSE/Free Elective (3-4 credits)||E
+S8|IC-424|BTP/ITP|12|P
+URL|https://www.daiict.ac.in/btech-evd
+BATCH|DAU (formerly DA-IICT) - B.Tech Electronics and VLSI Design semester-wise course sequence from official programme page (current curriculum). Rural Internship (2 credits, winter break after Sem III) and Summer Internship (4 credits, after Sem VI) as stated on the page. FE slots are 3/4 credits (left empty).
+B|EVD|B.Tech Electronics and VLSI Design
+S1|IC-100|HSS-I: Language and Literature|3|T
+S1|IC-102|Introduction to Programming|3|T
+S1|IC-103|Programming Lab|2|L
+S1|IC-104|Basic Electronic Circuits|4|T
+S1|IC-105|Maths-I: Calculus|4|T
+S1|ED-101|Engineering Physics|4|T
+S1|IC-106|Co-curricular Activities - 1|1|P
+S2|IC-107|HSS-II: Approaches to Indian Society|3|T
+S2|IC-108|Data Structures|4|T
+S2|IC-109 / IC-110|Digital Logic / Computer Organization|4|T
+S2|IC-111|Maths-II: Linear Algebra|4|T
+S2|IC-112|Language in Practice|2|L
+S2|ED-102|Electromagnetic Theory|4|T
+S2|IC-113|Design Thinking for Engineers|2|T
+S2|IC-114|Co-curricular Activities - 2|1|P
+S3|IC-215|HSS-III: Science, Technology and Society|3|T
+S3|IC-216|Object Oriented Programming|2|T
+S3|IC-217|Maths-III: Probability and Statistics|4|T
+S3|ED-203|Solid State Devices|4|T
+S3|ED-204|Signal Processing and Control Systems|4|T
+S3|ED-205|Electronic Design Lab|4|L
+S3|IC-218|Co-curricular Activities - 3|1|P
+S3|IC-219|Exploration Project|1|P
+S3|-|Rural Internship (winter break after Semester III)|2|P
+S4|IC-220|Environmental Studies|3|T
+S4|IC-221|Introduction to Machine Learning|4|T
+S4|ED-206|Embedded Hardware Design|4|T
+S4|ED-207|Digital IC Design, Tapeout and Lab|5|T
+S4|ED-208|Analog Electronics|4|T
+S4|EVD PE-201|Program Elective - 1|3|E
+S4|IC-222|Co-curricular Activities - 4|1|P
+S5|IC-323|Principles of Economics|3|T
+S5|ED-309|Digital Signal Processing Hardware|4|T
+S5|ED-310|VLSI Design and Lab|4|T
+S5|ED-314|Individual Project - 1|3|P
+S5|EVD PE-302|Program Elective - 2|4|E
+S6|ED-315|VLSI Testing and Validation|4|T
+S6|EVD PE-303|Program Elective - 3|3|E
+S6|EVD PE-304 / EVD PE-305|Individual Project - 2 / Individual Project - 3|6|P
+S6|FE-301|Free or HSS Elective (3/4 credits)||E
+S6|-|Summer Internship (after Semester VI)|4|P
+S7|EVD PE-406|Group Project - 1|4|P
+S7|EVD PE-407|Group Project - 2|4|P
+S7|EVD PE-408|Program Elective - 4|4|E
+S7|EVD PE-409|Program Elective - 5|4|E
+S7|FE-402|Free or HSS Elective (3/4 credits)||E
+S8|IC-424|B.Tech. Project / Internship Training Project (BTP/ITP)|12|P
+URL|https://www.daiict.ac.in/btech-ece-ai
+BATCH|DAU (formerly DA-IICT) - B.Tech Electronics and Communication Engineering - Artificial Intelligence (new programme) semester-wise course allocation from official programme page. Elective slots are 3/4 credits (left empty). The page prints the BTP/ITP credit as "0" (apparent typo), so it is left empty.
+B|ECEAI|B.Tech Electronics and Communication Engineering - Artificial Intelligence
+S1|IC-100|HSS I (Language and Literature)|3|T
+S1|IC-102|Introduction to Programming|3|T
+S1|IC-103|Programming Lab|2|L
+S1|IC-104|Basic Electronics|4|T
+S1|IC-105|Maths I (Calculus)|4|T
+S1|PC-101|Semiconductor Devices|4|T
+S1|IC-106|Co-curricular – 1|1|P
+S2|IC-107|HSS II (Approaches to Indian Society)|3|T
+S2|IC-108|Data structures|4|T
+S2|IC-109 / IC-110|Digital Logic / Computer Organization|4|T
+S2|IC-111|Maths II (Linear Algebra)|4|T
+S2|IC-112|Language in Practice|2|L
+S2|PC-102|Introduction to Engineering Electromagnetics|4|T
+S2|IC-113|Design Thinking for Engineers (Modular)|2|T
+S2|IC-114|Co-curricular – 2|1|P
+S3|IC-215|HSS III (Science, Technology & Society)|3|T
+S3|IC-216|Object-Oriented Programming|2|T
+S3|IC-217|Maths III (Probability & Statistics)|4|T
+S3|PC-203|Signals and Systems|4|T
+S3|PC-204|Transmission Lines and Antennas|4|T
+S3|PC-205|Introduction to Artificial Intelligence|4|T
+S3|IC-218|Co-curricular - 3|1|P
+S3|IC-219|Exploration project|1|P
+S4|IC-220|Environment Studies|3|T
+S4|IC-221|Introduction to Machine Learning|4|T
+S4|PC-206|Convex Optimization|4|T
+S4|PC-207|Communication-I|4|T
+S4|PC-208|Analog Electronics|4|T
+S4|PE-201|Program Elective - 1 (3/4 credits)||E
+S4|IC-222|Co-curricular - 4|1|P
+S5|IC-323|Principles of Economics|3|T
+S5|PC-309|Communication-II|4|T
+S5|PC-310|Control Systems|4|T
+S5|PC-311|Digital Signal Processing|4|T
+S5|PE-302|Program Elective - 2 (3/4 credits)||E
+S6|PC-312|Deep Learning|4|T
+S6|PE-303|Program Elective - 3 (3/4 credits)||E
+S6|PE-304|Program Elective – 4 (3/4 credits) / Project-1 (4 credits)||E
+S6|FE-301|HSSE / Program elective|4|E
+S6|PE-305|Program Elective – 5 (3/4 credits)||E
+S7|PE-405/ PE409|Program Elective – 5 / Program Elective – 9 (3/4 credits)||E
+S7|PE-406|Program Elective – 6 (3/4 credits) / Project-2 (4 credits)||E
+S7|PE-407|Program Elective – 7 (3/4 credits) / Project-3 (4 credits)||E
+S7|PE-408|Program Elective – 8 (3/4 credits)||E
+S7|FE-402|HSSE / Program elective (3/4 credits)||E
+S8|IC-424|BTP/ITP||P
+URL|https://www.daiict.ac.in/btech-mnc
+BATCH|DAU (formerly DA-IICT) - B.Tech Mathematics and Computing semester-wise course sequence from official programme page. Rural Internship 2 credits (after Sem III) and Summer Internship 4 credits (after Sem VI) as stated on the page. Elective slots printed 3-x-x-3/4 are left empty.
+B|MNC|B.Tech Mathematics and Computing
+S1|IC-100|HSS-I: Language and Literature|3|T
+S1|IC-102|Introduction to Programming|3|T
+S1|IC-103|Programming Lab|2|L
+S1|IC-104|Basic Electronics|4|T
+S1|IC-105|Maths-I: Calculus|4|T
+S1|MC-101|Mathematical, Algorithmic, and Computational Thinking|4|T
+S1|IC-106|Co-curricular Activities - 1|1|P
+S2|IC-107|HSS-II: Approaches to Indian Society|3|T
+S2|IC-108|Data Structures|4|T
+S2|IC-109 / IC-110|Digital Logic / Computer Organization|4|T
+S2|IC-111|Maths-II: Linear Algebra|4|T
+S2|IC-112|Language in Practice|2|L
+S2|MC-102|Mathematical Foundations of Computer Science|4|T
+S2|IC-113|Design Thinking for Engineers|2|T
+S2|IC-114|Co-curricular Activities - 2|1|P
+S3|IC-215|HSS-III: Science, Technology, and Society|3|T
+S3|IC-216|Object Oriented Programming|2|T
+S3|IC-217|Maths-III: Probability and Statistics|4|T
+S3|MC-203|Real and Complex Analysis|4|T
+S3|MC-204|Optimization Techniques|4|T
+S3|MC-205|Design and Analysis of Algorithms|4|T
+S3|IC-218|Co-curricular Activities - 3|1|P
+S3|IC-219|Exploration Project|1|P
+S3|-|Rural Internship|2|P
+S4|IC-220|Environmental Studies|3|T
+S4|IC-221|Introduction to Machine Learning|4|T
+S4|MC-206|Differential Equations|4|T
+S4|MC-207|Applied Stochastic Processes|4|T
+S4|MC-208|Software Engineering|4|T
+S4|MnC PE-201|Program Elective - 1 (3/4 credits)||E
+S4|IC-222|Co-curricular Activities - 4|1|P
+S5|IC-323|Principles of Economics|3|T
+S5|MC 309|Numerical and Transform Techniques|4|T
+S5|MC 310|Modelling and Simulation|4|T
+S5|MC 311|Theory of Computation|4|T
+S5|MnC PE-302|Program Elective - 2 (3/4 credits)||E
+S6|MC-312|Computational Algebra and Number Theory|4|T
+S6|MnC PE-303|Program Elective - 3 (3/4 credits)||E
+S6|MnC PE-304|Program Elective - 4|4|E
+S6|FE-301|Free or HSS Elective (3/4 credits)||E
+S6|MnC PE-305|Program Elective - 5 (3/4 credits; may be taken in Sem VII as PE-405)||E
+S6|-|Summer Internship|4|P
+S7|MnC PE-405 / MnC PE-409|Program Elective - 5 / 9 (3/4 credits)||E
+S7|MnC PE-406|Program Elective - 6|4|E
+S7|MnC PE-407|Program Elective - 7|4|E
+S7|MnC PE-408|Program Elective - 8 (3/4 credits)||E
+S7|FE-402|Free or HSS Elective (3/4 credits)||E
+S8|IC-424|BTP / ITP|12|P

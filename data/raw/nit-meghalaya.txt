@@ -1,0 +1,600 @@
+COLLEGE|NIT Meghalaya
+URL|https://www.nitm.ac.in/nitmeghalaya/ckfinder/userfiles/files/CS%20Curriculum%20Structure%20and%20Syllabus-%202024%20(%20as%20per%20NEP%20).pdf
+BATCH|UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onward); first year common (Chemistry/Physics swap by group, shown as printed)
+B|CSE|B.Tech. Computer Science & Engineering
+S1|MA101|Engineering Maths-I (calculus, linear algebra, & statistics)|4
+S1|CB101/PH101|Engineering Chemistry/ Engineering Physics|3
+S1|CB151/PH151|Engineering Chemistry/Engineering Physics Laboratory|1|L
+S1|CB103|Biology for Engineers|2
+S1|ME101|Engineering Mechanics|4
+S1|CS101|Computer & Coding|2
+S1|CS151|Computer & Coding Lab|1|L
+S1|CE101|Engineering Graphics|2|L
+S1|HS151|Communication Skills|2|L
+S2|MA102|Engineering Maths-II|4
+S2|PH101/CB101|Engineering Physics/Engineering Chemistry|3
+S2|PH151/CB151|Engineering Physics/Engineering Chemistry Laboratory|1|L
+S2|CB102|Environmental Science|2
+S2|EE102|Basic Electrical & Electronics Engineering|3
+S2|EE152|Basic Electrical & Electronics Engineering Lab|1|L
+S2|ME152|Workshop Practice|1|L
+S2|HS102|Creativity, Innovation and Entrepreneurship|2
+S2|CS152|Python Programming|2|L
+S2|HS104|Ethics and Morals|2
+S2|VA102|Skill Development & Prototyping|1|L
+
+
+S3|CS201|Data Structures and Algorithms|3|T
+S3|CS203|Digital Logic Design|3|T
+S3|CS205|Discrete Mathematical Structures|3|T
+S3|CS207|Computer Organization|3|T
+S3|-|Open Elective|2|E
+POOL|CS271|Object Oriented Paradigm
+S3|CS213|Web Design Using JavaScript|2|T
+S3|CS251|Data Structures and Algorithms Lab|1|L
+S3|CS253|Digital Logic Design Lab|1|L
+S3|CS255|Computer Organization Lab|1|L
+S3|-|Department Specific Elective|3|E
+POOL|CS209|Computer Graphics
+POOL|CS211|Principles of Programming Languages
+S4|CS202|Software Engineering|3|T
+S4|CS204|Object Oriented Programming and Design|3|T
+S4|CS206|Data Communication|3|T
+S4|CS208|Automata and Formal Languages|3|T
+S4|-|Open Elective|2|E
+POOL|CS272|App Design
+S4|ME218|Indian Health, Wellness and Psychology|2|T
+S4|CS252|Software Engineering Lab|1|L
+S4|CS254|Object Oriented Programming and Design Lab|1|L
+S4|CS256|Data Communication Lab|1|L
+S4|-|Department Specific Elective|3|E
+POOL|CS210|Augmented Reality and Virtual Reality
+POOL|CS212|Artificial Intelligence
+S5|CS301|Operating Systems|3|T
+S5|CS303|Database Management Systems|3|T
+S5|CS305|Computer Networks|3|T
+S5|-|Open Elective|2|E
+POOL|CS371|Advanced Python Programming
+S5|CS381|Internship-1|1|P
+S5|CS357|Seminar and Technical Report Writing|1|P
+S5|CS383|Minor Project-1|2|P
+S5|CS351|Operating Systems Lab|1|L
+S5|CS353|Database Management Systems Lab|1|L
+S5|CS355|Computer Networks Lab|1|L
+S5|-|Department Specific Elective|3|E
+POOL|CS307|Cryptography And Network Security
+POOL|CS309|Internet of Things
+S6|CS302|Design and Analysis of Algorithm|3|T
+S6|CS304|Compiler Design|3|T
+S6|-|Open Elective|2|E
+POOL|CS372|Data Analytics using Python
+S6|HS302|Indian Culture and Civilization|2|T
+S6|CS382|Minor Project-2|2|P
+S6|CS352|Design and Analysis of Algorithm Lab|1|L
+S6|CS354|Compiler Design Lab|1|L
+S6|CS356|Internet Web Technology lab|1|L
+S6|-|Department Specific Elective 1|3|E
+S6|-|Department Specific Elective 2|3|E
+POOL|CS306|Machine Learning
+POOL|CS308|Fuzzy logic and Soft Computing
+POOL|CS310|Natural Language Processing
+S7|-|Open Elective|2|E
+POOL|CS471|Cyber Physical System
+S7|CS481|Internship-2|1|P
+S7|CS483|Major Project-1|4|P
+S7|-|Department Specific Elective (Group-1)|3|E
+POOL|CS401|Distributed Computing System
+POOL|CS407|Real time Systems
+POOL|CS417|High performance computing
+S7|-|Department Specific Elective (Group-2)|3|E
+POOL|CS405|Social Network
+POOL|CS409|Ethical Hacking
+S7|-|Department Specific Elective (Group-3)|3|E
+POOL|CS403|Deep Learning
+POOL|CS411|Computer Vision and Image Processing
+POOL|CS419|Pattern Recognition and applications
+S7|-|Department Specific Elective (Group-4)|3|E
+POOL|CS413|Bandit Algorithm
+POOL|CS415|Blockchain and its applications
+S8|CS482|Major Project-2|11|P
+S8|-|Department Specific Elective (Group-1)|3|E
+POOL|CS404|Design and Implementation of Human Computer Interface
+POOL|CS406|Reinforcement Learning
+S8|-|Department Specific Elective (Group-2)|3|E
+POOL|CS402|Cloud Computing
+POOL|CS408|GPU Architecture and Programming
+POOL|CS410|Cyber Security and privacy
+URL|https://www.nitm.ac.in/nitmeghalaya/ckfinder/userfiles/files/CE_NEP_2024-2025_compressed.pdf
+BATCH|UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onward); first year common (Chemistry/Physics swap by group, shown as printed)
+B|CE|B.Tech. Civil Engineering
+S1|MA101|Engineering Maths-I (calculus, linear algebra, & statistics)|4
+S1|CB101/PH101|Engineering Chemistry/ Engineering Physics|3
+S1|CB151/PH151|Engineering Chemistry/Engineering Physics Laboratory|1|L
+S1|CB103|Biology for Engineers|2
+S1|ME101|Engineering Mechanics|4
+S1|CS101|Computer & Coding|2
+S1|CS151|Computer & Coding Lab|1|L
+S1|CE101|Engineering Graphics|2|L
+S1|HS151|Communication Skills|2|L
+S2|MA102|Engineering Maths-II|4
+S2|PH101/CB101|Engineering Physics/Engineering Chemistry|3
+S2|PH151/CB151|Engineering Physics/Engineering Chemistry Laboratory|1|L
+S2|CB102|Environmental Science|2
+S2|EE102|Basic Electrical & Electronics Engineering|3
+S2|EE152|Basic Electrical & Electronics Engineering Lab|1|L
+S2|ME152|Workshop Practice|1|L
+S2|HS102|Creativity, Innovation and Entrepreneurship|2
+S2|CS152|Python Programming|2|L
+S2|HS104|Ethics and Morals|2
+S2|VA102|Skill Development & Prototyping|1|L
+S3|CE201|Solid Mechanics|3
+S3|CE203|Fluid Mechanics|3
+S3|CE205|Surveying|3
+S3|CE207|Public Health Engineering|3
+S3|-|Department Specific Elective (Choose one from the basket)|3|E
+POOL|CE211|Environmental Impact Assessment
+POOL|CE213|Science and Functional Design of Buildings (NPTEL course)
+POOL|CE215|Study of historical and ancient civil engineering practices
+POOL|CE217|Fundamentals of Sustainability in Engineering projects
+S3|-|Open Elective|2|E
+POOL|CE271|Introduction to Construction
+S3|CE281|Civil Engineering Drawing and Detailing|2
+S3|CE251|Solid Mechanics Lab|1|L
+S3|CE253|Fluid Mechanics Lab|1|L
+S3|CE255|Surveying Lab|1|L
+S3|CE257|Public Health Engineering Lab|1|L
+S4|CE202|Building Materials and Construction|3
+S4|CE204|Structural Analysis|3
+S4|CE206|Geotechnical Engineering|3
+S4|CE208|Hydrology and Water Resources Engineering|3
+S4|-|Department Specific Elective (Choose one from the basket)|3|E
+POOL|CE212|Waste Water Engineering
+POOL|CE214|Green Infrastructures and low impact development
+POOL|CE216|Introduction to life cycle assessment
+POOL|CE218|Accounting and Finance for Civil Engineers (NPTEL course)
+S4|-|Open Elective|2|E
+POOL|CE272|Computational Methods in Engineering
+S4|CE232|Remote sensing and GIS|2
+S4|CE252|Building Materials Lab|1|L
+S4|CE254|Structural Analysis Lab|1|L
+S4|CE256|Geotechnical Engineering Lab|1|L
+S4|CE258|Hydrology and Water Resources Engineering Lab|1|L
+S5|CE301|Transportation Engineering|3
+S5|CE303|Soil Dynamics and Foundation Engineering|3
+S5|CE305|Hydraulics and Hydraulic Structures|3
+S5|-|Department Specific Elective (Choose one from the basket)|3|E
+POOL|CE311|Theory of Structures
+POOL|CE313|Disaster Management (SWAYAM Course)
+POOL|CE315|Modern Indian Architecture
+POOL|CE317|Smart geotechnology
+S5|-|Open Elective|2|E
+POOL|CE371|Waste Management
+S5|CE375|Internship-1|1|P
+S5|CE331|Seminar and Technical Report Writing|1|P
+S5|CE381|Minor Project-1|2|P
+S5|CE351|Transportation Engineering 1 Lab|1|L
+S5|CE353|Soil Dynamics and Foundation Engineering Lab|1|L
+S5|CE355|Hydraulics and Hydraulic Structures Lab|1|L
+S6|CE302|Reinforced Concrete Design|3
+S6|CE304|Design of Steel Structures|3
+S6|-|Department Specific Elective 1 (Choose two from the basket)|3|E
+S6|-|Department Specific Elective 2 (Choose two from the basket)|3|E
+POOL|CE312|Fluid Dynamics and Hydraulic Machines
+POOL|CE314|Construction methods and equipment management (NPTEL course)
+POOL|CE316|Environmental Geotechnics
+POOL|CE318|Industrial Pollution Control Engineering
+POOL|CE322|Intelligent Transport systems
+POOL|CE324|River Engineering (NPTEL course)
+POOL|CE326|Urban planning and design
+POOL|CE328|Introduction to Pavement design
+S6|-|Open Elective|2|E
+POOL|CE372|Introduction to finite element method
+S6|VA302|Indian Knowledge System|2
+S6|CE382|Minor Project-2|2|P
+S6|CE352|Software-based modelling, design, and detailing Lab|1|L
+S6|CE354|Transportation Engineering 2 Lab|1|L
+S7|-|Department Specific Elective 1 (Choose four from the basket)|3|E
+S7|-|Department Specific Elective 2 (Choose four from the basket)|3|E
+S7|-|Department Specific Elective 3 (Choose four from the basket)|3|E
+S7|-|Department Specific Elective 4 (Choose four from the basket)|3|E
+POOL|CE411|Dynamics of Structures (NPTEL Course)
+POOL|CE413|Engineering Geology (NPTEL Course)
+POOL|CE415|Continuum Mechanics (NPTEL Course)
+POOL|CE417|Bridge Engineering (NPTEL Course)
+POOL|CE419|Transportation Engineering II (NPTEL Course)
+POOL|CE421|Design of Masonry Structures (NPTEL Course)
+POOL|CE423|Ground Water Hydrology (NPTEL Course)
+POOL|CE425|Air Pollution and Control (NPTEL Course)
+POOL|CE427|Composite Materials and Structures (NPTEL Course)
+POOL|CE429|Watershed Management (NPTEL course)
+POOL|CE431|Rock Engineering (NPTEL Course)
+POOL|CE433|Probability Methods in Civil Engineering (NPTEL Course)
+POOL|CE435|Construction Planning and Management (NPTEL Course)
+POOL|CE437|Machine Learning for Engineering and Science Application (NPTEL Course)
+POOL|CE441|Infrastructure Planning and Managements (NPTEL Course)
+POOL|CE443|Energy Efficiency, Acoustics and Daylighting in Building (NPTEL course)
+S7|-|Open Elective|2|E
+POOL|CE471|Introduction to Optimization Techniques (NPTEL Course)
+S7|CE475|Internship-2|1|P
+S7|CE481|Major Project-1|4|P
+S8|-|Department Specific Elective (Basket 1)|3|E
+POOL|CE412|Introduction to Earthquake Engineering (NPTEL Course)
+POOL|CE414|Advanced Concrete Technology (NPTEL Course)
+POOL|CE416|Retrofitting and Rehabilitation of Civil Infrastructure (NPTEL Course)
+POOL|CE418|Irrigation and Drainage (NPTEL Course)
+S8|-|Department Specific Elective (Basket 2)|3|E
+POOL|CE422|Scheduling Techniques in Projects (NPTEL Course)
+POOL|CE424|Pre-stressed Concrete Structures (NPTEL Course)
+POOL|CE426|Port and Harbour Structures (NPTEL Course)
+POOL|CE428|Underground Space Technology (NPTEL Course)
+S8|CE482|Major Project-2|11|P
+URL|https://archive.nitm.ac.in/download/EC_Curriculum_NEP2024.pdf
+BATCH|UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onward); first year common (Chemistry/Physics swap by group, shown as printed)
+B|ECE|B.Tech. Electronics & Communication Engineering
+S1|MA101|Engineering Maths-I (calculus, linear algebra, & statistics)|4
+S1|CB101/PH101|Engineering Chemistry/ Engineering Physics|3
+S1|CB151/PH151|Engineering Chemistry/Engineering Physics Laboratory|1|L
+S1|CB103|Biology for Engineers|2
+S1|ME101|Engineering Mechanics|4
+S1|CS101|Computer & Coding|2
+S1|CS151|Computer & Coding Lab|1|L
+S1|CE101|Engineering Graphics|2|L
+S1|HS151|Communication Skills|2|L
+S2|MA102|Engineering Maths-II|4
+S2|PH101/CB101|Engineering Physics/Engineering Chemistry|3
+S2|PH151/CB151|Engineering Physics/Engineering Chemistry Laboratory|1|L
+S2|CB102|Environmental Science|2
+S2|EE102|Basic Electrical & Electronics Engineering|3
+S2|EE152|Basic Electrical & Electronics Engineering Lab|1|L
+S2|ME152|Workshop Practice|1|L
+S2|HS102|Creativity, Innovation and Entrepreneurship|2
+S2|CS152|Python Programming|2|L
+S2|HS104|Ethics and Morals|2
+S2|VA102|Skill Development & Prototyping|1|L
+
+
+S3|EC201|Semiconductor Devices|3|T
+S3|EC203|Digital Logic Design|3|T
+S3|EC205|Network Analysis and Synthesis|3|T
+S3|EC207|Signals and Systems|3|T
+S3|-|Open Elective|2|E
+POOL|EC271|Computer Architecture
+S3|EC291|PCB Fabrication|2|T
+S3|EC253|Digital Logic Design Laboratory|1|L
+S3|EC255|Network Analysis Laboratory|1|L
+S3|EC257|Signals and System Laboratory|1|L
+S3|-|Department Specific Elective|3|E
+POOL|EC211|Probability and Random Processes
+POOL|EC213|Data Structures & Algorithms
+S4|EC200|Electronic Circuits|3|T
+S4|EC202|Electromagnetic Theory|3|T
+S4|EC204|Principles of Communication|3|T
+S4|EC206|Microprocessor and Microcontroller|3|T
+S4|-|Open Elective|2|E
+POOL|EC270|IC packaging
+S4|EC250|Electronics Circuit Laboratory|1|L
+S4|EC254|Principles of Communication Laboratory|1|L
+S4|EC256|Microprocessor and Microcontroller Laboratory|1|L
+S4|DP23X|Entrepreneur Essential and Early Stage Start UP|2|T
+S4|-|Department Specific Elective|3|E
+POOL|EC210|Linear Integrated Circuits
+POOL|EC212|Statistical Detection Theory
+S5|EC301|Digital Communication|3|T
+S5|EC303|Digital Signal Processing|3|T
+S5|EC305|Microwave Engineering|3|T
+S5|-|Open Elective|2|E
+POOL|EC371|Sensors and Applications
+POOL|EC373|Electronics Instrumentation
+S5|EC381|Internship-1|1|P
+S5|EC391|Seminar and Technical Report Writing|1|P
+S5|EC383|Minor Project-1|2|P
+S5|EC351|Digital Communication Laboratory|1|L
+S5|EC353|Digital Signal Processing Laboratory|1|L
+S5|EC355|Microwave Engineering Laboratory|1|L
+S5|-|Department Specific Elective|3|E
+POOL|EC311|Linear Control Systems
+POOL|EC313|Power Electronics
+S6|EC300|Digital and Analog Int. Circuits|3|T
+S6|EC302|Wireless Communication: 5G and Beyond|3|T
+S6|-|Open Elective|2|E
+POOL|EC370|Satellite communication
+POOL|EC372|Cyber Physical System based on 5G communication
+S6|EC380|Minor Project-2|2|P
+S6|EC350|Digital and Analog Int. Circuits Laboratory|1|L
+S6|EC352|Wireless Communication: 5G and Beyond Laboratory|1|L
+S6|EC364/EC366|Microcontroller and Embedded System / MEMS Laboratory|1|L
+S6|VA30X|Indian Knowledge System|2|T
+S6|-|Department Specific Elective 1|3|E
+S6|-|Department Specific Elective 2|3|E
+POOL|EC310|Antenna wave propagation
+POOL|EC312|Digital Image Processing
+POOL|EC314|Embedded System
+POOL|EC316|MEMS
+S7|-|Open Elective|2|E
+POOL|EC471|Introduction to Quantum Computing and Algorithms
+POOL|EC473|CAD for VLSI Design
+S7|EC481|Internship-2|1|P
+S7|EC483|Major Project-1|4|P
+S7|-|Department Specific Elective 1|3|E
+S7|-|Department Specific Elective 2|3|E
+S7|-|Department Specific Elective 3|3|E
+S7|-|Department Specific Elective 4|3|E
+POOL|EC411|Electronic Device Fabrication
+POOL|EC413|An Introduction to Artificial Intelligence
+POOL|EC415|Internet of Thing
+POOL|EC417|VLSI Design
+POOL|EC419|Information Theory and Coding
+POOL|EC421|Biomedical Signal Processing
+POOL|EC423|Optical Communication
+POOL|EC425|Analog VLSI
+S8|EC482|Major Project-1|11|P
+S8|-|Department Specific Elective 1|3|E
+S8|-|Department Specific Elective 2|3|E
+POOL|EC410|Pattern Recognition and Applications
+POOL|EC412|VLSI Signal Processing
+POOL|EC414|VLSI Design Flow: RTL to GDS
+POOL|EC416|Principles and Techniques of Modern Radar Systems
+POOL|EC418|Nanophotonics, Plasmonics and Metamaterials
+POOL|EC420|Deep Learning
+URL|https://archive.nitm.ac.in/nitmeghalaya/ckfinder/userfiles/files/Detailed%20B_Tech%20(EEE)%20Curriculum%20and%20Syllabi%20wef%202024-25%20(in%20view%20of%20NEP%202020).pdf
+BATCH|UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onward); first year common (Chemistry/Physics swap by group, shown as printed)
+B|EE|B.Tech. Electrical & Electronics Engineering
+S1|MA101|Engineering Maths-I (calculus, linear algebra, & statistics)|4
+S1|CB101/PH101|Engineering Chemistry/ Engineering Physics|3
+S1|CB151/PH151|Engineering Chemistry/Engineering Physics Laboratory|1|L
+S1|CB103|Biology for Engineers|2
+S1|ME101|Engineering Mechanics|4
+S1|CS101|Computer & Coding|2
+S1|CS151|Computer & Coding Lab|1|L
+S1|CE101|Engineering Graphics|2|L
+S1|HS151|Communication Skills|2|L
+S2|MA102|Engineering Maths-II|4
+S2|PH101/CB101|Engineering Physics/Engineering Chemistry|3
+S2|PH151/CB151|Engineering Physics/Engineering Chemistry Laboratory|1|L
+S2|CB102|Environmental Science|2
+S2|EE102|Basic Electrical & Electronics Engineering|3
+S2|EE152|Basic Electrical & Electronics Engineering Lab|1|L
+S2|ME152|Workshop Practice|1|L
+S2|HS102|Creativity, Innovation and Entrepreneurship|2
+S2|CS152|Python Programming|2|L
+S2|HS104|Ethics and Morals|2
+S2|VA102|Skill Development & Prototyping|1|L
+
+
+S3|EE201|Electrical Machines-I|3|T
+S3|EE203|Network Analysis|3|T
+S3|EE205|Electrical and Electronic Measurements|3|T
+S3|EE207|Analog Electronic Circuits|3|T
+S3|-|Open Elective|2|E
+POOL|EE271|Renewable Energy Technology
+S3|EE281|Electrical Safety and Standards|2|T
+S3|EE251|Electrical Machines-I Lab|1|L
+S3|EE253|Network Analysis Lab|1|L
+S3|EE255|Electrical and Electronic Measurements Lab|1|L
+S3|-|Department Specific Elective|3|E
+POOL|EE211|Electrical Wiring and Earthing
+POOL|EE213|Electromagnetic Field Theory
+POOL|EE215|Electronic Devices and Circuits
+POOL|EE217|Microprocessor and Interfacing
+POOL|EE219|Database Management System
+S4|EE202|Electrical Machines-II|3|T
+S4|EE204|Power Systems-I|3|T
+S4|EE206|Signals and Systems|3|T
+S4|EE208|Digital Circuit Design|3|T
+S4|-|Open Elective|2|E
+POOL|EE272|Energy Storage Systems
+S4|HS232|Life Skills|2|T
+S4|EE252|Electrical Machines-II Lab|1|L
+S4|EE254|Power Systems-I Lab|1|L
+S4|EE256|Signals & Systems Lab|1|L
+S4|-|Department Specific Elective|3|E
+POOL|EE212|Measurement & Instrumentation
+POOL|EE214|Principles of Communication Systems
+POOL|EE216|Photonic Integrated Circuits
+POOL|EE218|Microcontroller & Embedded Systems
+POOL|EE222|Microelectronics
+POOL|EE224|Fundamentals of Aerospace Engineering
+S5|EE301|Power Systems-II|3|T
+S5|EE303|Power Electronics|3|T
+S5|EE305|Linear Control Systems|3|T
+S5|-|Open Elective|2|E
+POOL|EE371|Fundamentals of Electric Vehicles
+S5|EE375|Internship-1|1|P
+S5|EE331|Seminar and Technical Report Writing|1|P
+S5|EE381|Minor Project-1|2|P
+S5|EE351|Power Systems-II Lab|1|L
+S5|EE353|Power Electronics Lab|1|L
+S5|EE355|Linear Control Systems Lab|1|L
+S5|-|Department Specific Elective|3|E
+POOL|EE311|Restructured Power Systems
+POOL|EE313|Power System Transients
+POOL|EE315|Power Plant Engineering
+POOL|EE317|Digital Signal Processing
+POOL|EE319|Principles of Digital Communications
+POOL|EE321|Sensors & Actuators
+POOL|EE323|Aircraft Control Systems
+S6|EE302|Industrial Drives and Control|3|T
+S6|EE304|Switchgear and Protection|3|T
+S6|-|Open Elective|2|E
+POOL|EE372|Autonomous Drone Technology
+S6|VA302|Indian Knowledge System|2|T
+S6|EE382|Minor Project-2|2|P
+S6|EE352|Industrial Drives and Control Lab|1|L
+S6|EE354|Switchgear and Protection Lab|1|L
+S6|EE358|Advanced Signal Processing Lab|1|L
+S6|-|Department Specific Elective 1|3|E
+S6|-|Department Specific Elective 2|3|E
+POOL|EE312|FACTS Devices
+POOL|EE314|Utilization of Electrical Power
+POOL|EE316|Power Electronics for Electric Propulsion
+POOL|EE318|Advanced Digital Signal Processing
+POOL|EE322|Energy Management and Auditing
+POOL|EE324|Robotics and Control: Theory and Practice
+POOL|EE326|Operation and Planning of Power Distribution Systems
+POOL|EE328|HVAC & HVDC Transmission Systems
+POOL|EE332|Modern Radar Systems
+POOL|EE334|Renewable Energy Technologies and Assessments
+POOL|EE336|Biomedical Instrumentation
+POOL|EE338|Unmanned Aerial Vehicles
+S7|-|Open Elective|2|E
+POOL|EE471|Energy Internet
+S7|EE475|Internship-2|1|P
+S7|EE481|Major Project-1|4|P
+S7|-|Department Specific Elective 1|3|E
+S7|-|Department Specific Elective 2|3|E
+S7|-|Department Specific Elective 3|3|E
+S7|-|Department Specific Elective 4|3|E
+POOL|EE411|Wireless Power Transfer
+POOL|EE413|Vehicular Technology
+POOL|EE415|Electrical Machine Design
+POOL|EE417|Industrial Instrumentation
+POOL|EE419|Digital Control Systems
+POOL|EE421|Modeling of Power Converters
+POOL|EE423|Adaptive Filtering
+POOL|EE425|Principles of Microwave Antennas
+POOL|EE427|Wireless and Cellular Communications
+POOL|EE429|Advanced Control System Design
+POOL|EE431|Microgrids & Control Systems
+POOL|EE433|Advanced Power Electronics
+POOL|EE435|Intelligent Systems and Control
+POOL|EE437|Optimal Control System
+POOL|EE441|Smart Grid Technology
+POOL|EE443|Renewable and Distributed Generation
+POOL|EE445|Special Electrical Machines
+POOL|EE447|Substation Engineering
+POOL|EE449|Flexible UAV Design
+S8|EE482|Major Project-2|11|P
+S8|-|Department Specific Elective 1|3|E
+S8|-|Department Specific Elective 2|3|E
+POOL|EE412|Power System Dynamics
+POOL|EE414|Transactive Energy Systems
+POOL|EE416|Power Quality Measures and Remedies
+POOL|EE418|Modeling and Analysis of Electric Machines
+POOL|EE452|Energy Grid Resilience
+POOL|EE454|Industrial Automation and Control
+POOL|EE422|Advanced Relaying and Protection
+POOL|EE424|Cyber-security of Energy Systems
+POOL|EE426|Digital Image Processing
+POOL|EE428|Internet of Things
+POOL|EE462|Cloud Computing
+POOL|EE464|Artificial Intelligence and Machine Learning
+POOL|EE468|Advanced Robotics
+URL|https://archive.nitm.ac.in/nitmeghalaya/ckfinder/userfiles/files/ME%20Curriculum%20Structure%20and%20syllabus.pdf
+BATCH|UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onward); first year common (Chemistry/Physics swap by group, shown as printed)
+B|ME|B.Tech. Mechanical Engineering
+S1|MA101|Engineering Maths-I (calculus, linear algebra, & statistics)|4
+S1|CB101/PH101|Engineering Chemistry/ Engineering Physics|3
+S1|CB151/PH151|Engineering Chemistry/Engineering Physics Laboratory|1|L
+S1|CB103|Biology for Engineers|2
+S1|ME101|Engineering Mechanics|4
+S1|CS101|Computer & Coding|2
+S1|CS151|Computer & Coding Lab|1|L
+S1|CE101|Engineering Graphics|2|L
+S1|HS151|Communication Skills|2|L
+S2|MA102|Engineering Maths-II|4
+S2|PH101/CB101|Engineering Physics/Engineering Chemistry|3
+S2|PH151/CB151|Engineering Physics/Engineering Chemistry Laboratory|1|L
+S2|CB102|Environmental Science|2
+S2|EE102|Basic Electrical & Electronics Engineering|3
+S2|EE152|Basic Electrical & Electronics Engineering Lab|1|L
+S2|ME152|Workshop Practice|1|L
+S2|HS102|Creativity, Innovation and Entrepreneurship|2
+S2|CS152|Python Programming|2|L
+S2|HS104|Ethics and Morals|2
+S2|VA102|Skill Development & Prototyping|1|L
+
+
+S3|ME201|Strength of Materials|3|T
+S3|ME203|Engineering Thermodynamics|3|T
+S3|ME205|Fluid Mechanics|3|T
+S3|ME207|Engineering Materials|3|T
+S3|ME213|3D Printing Technologies|2|T
+S3|-|Open Elective|2|E
+POOL|ME271|Safety Engineering
+S3|ME251|Material Testing Laboratory|1|L
+S3|ME253|Advanced Workshop Practice|1|L
+S3|ME255|Fluid Mechanics Laboratory|1|L
+S3|ME257|Material Science Laboratory|1|L
+S3|-|Department Specific Elective|3|E
+POOL|ME209|Introduction to Renewable Energy
+POOL|ME211|Welding Technology
+S4|ME202|Kinematics of Machineries|3|T
+S4|ME204|Manufacturing Technology-I|3|T
+S4|ME206|Fluid Machines|3|T
+S4|ME208|Applied Thermodynamics|3|T
+S4|ME218|Indian Health, Wellness and Psychology|2|T
+S4|-|Open Elective|2|E
+POOL|ME272|Product Design and Development
+S4|ME252|Theory of Machine Laboratory|1|L
+S4|ME254|Manufacturing Technology Laboratory|1|L
+S4|ME256|Fluid Machines Laboratory|1|L
+S4|-|Department Specific Elective|3|E
+POOL|ME210|Modelling and Simulation of Mechanical Systems
+POOL|ME212|Metrology & Instrumentation
+POOL|ME214|Numerical Methods in Engineering
+POOL|ME216|Dynamics of Rigid Bodies
+S5|ME301|Manufacturing Technology-II|3|T
+S5|ME303|Machine Design-I|3|T
+S5|ME305|Heat Transfer|3|T
+S5|ME307|Dynamics of Machineries|3|T
+S5|ME351|Seminar and Technical Report Writing|1|P
+S5|-|Open Elective|2|E
+POOL|ME371|Power Plant Engg. and Energy Audit
+S5|ME381|Minor Project-1|2|P
+S5|ME383|Internship-1|1|P
+S5|ME353|Non-Traditional Machining Laboratory|1|L
+S5|ME355|Thermal Engineering Laboratory-1|1|L
+S5|ME357|Machine Design and Drawing|1|L
+S5|-|Department Specific Elective|3|E
+POOL|ME309|Non-Traditional Machining
+POOL|ME311|Energy Conversion Systems
+POOL|ME313|Tribology
+POOL|ME315|Design of Thermal Systems
+S6|ME302|Machine Design-II|3|T
+S6|ME304|Industrial Engineering|3|T
+S6|-|Open Elective|2|E
+POOL|ME372|Industry 4.0 and 6.0 Sigma Engineering
+S6|ME382|Minor Project-2|2|P
+S6|HS302|Indian Culture and Civilization|2|T
+S6|ME352|Automation Laboratory|1|L
+S6|ME354|Advanced Manufacturing Laboratory|1|L
+S6|ME356|Thermal Engineering Laboratory-2|1|L
+S6|-|Department Specific Elective 1|3|E
+S6|-|Department Specific Elective 2|3|E
+POOL|ME306|Power Plant Engineering
+POOL|ME308|CAD-CAM
+POOL|ME310|Robotics
+POOL|ME312|Machine Tool Technology
+POOL|ME314|Aerodynamics
+POOL|ME316|Refrigeration and Air Conditioning
+POOL|ME318|Additive Manufacturing
+POOL|ME320|Structural Health Monitoring
+S7|-|Open Elective|2|E
+POOL|ME471|Hybrid and Electric Vehicles
+POOL|ME473|Optimization Techniques
+POOL|ME475|Electronic Packaging and Manufacturing
+POOL|ME477|Foundation of Computational Fluid Dynamics
+S7|ME481|Major Project-1|4|P
+S7|ME483|Internship-2|1|P
+S7|-|Department Specific Elective 1|3|E
+S7|-|Department Specific Elective 2|3|E
+S7|-|Department Specific Elective 3|3|E
+POOL|ME411|IC Engine
+POOL|ME413|Optimization Techniques
+POOL|ME415|Experimental Stress Analysis
+POOL|ME417|Processing of Advanced Materials
+POOL|ME419|Mechanical Vibrations
+POOL|ME421|Mechanical Micromachining
+POOL|ME423|Wind and Solar Energy
+POOL|ME425|Mechatronics and Control
+POOL|ME427|Fundamentals of Food Process Engineering
+S8|ME482|Major Project-2|11|P
+S8|-|Department Specific Elective 1|3|E
+S8|-|Department Specific Elective 2|3|E
+POOL|ME412|Fracture Mechanics
+POOL|ME414|Heat Exchangers: Fundamentals and Design Analysis
+POOL|ME416|Fundamentals of Artificial Intelligence
+POOL|ME418|Automobile Engineering
+POOL|ME420|Supply Chain and Logistics Management
+POOL|ME422|Industrial Hydraulics and Automation
+POOL|ME424|Farm Machinery

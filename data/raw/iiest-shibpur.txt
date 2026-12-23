@@ -1,7 +1,8 @@
 COLLEGE|IIEST Shibpur
 URL|https://www.iiests.ac.in/ckfinder/userfiles/files/UG%20Course%20Structure%20_Final_21102020.pdf
 BATCH|New UG curriculum 2020 (Senate approved 21.10.2020)
-B|CSE|B.Tech. Computer Science and Technology|https://www.iiests.ac.in/ckfinder/userfiles/files/Syllabus_BTech_CST_345678_Sem_Final_July_2020(1).pdf
+BATCH|New UG curriculum 2020 (2019-20 session onward); semesters 3-8 credits from the CST department "Semester-wise Course Structure, 4-year B.Tech Programme from 2019-20 Session"; first year shown in the Physics-first group order
+B|CSE|B.Tech. Computer Science and Technology|https://www.iiests.ac.in/ckfinder/userfiles/files/NEW_BTechCourseStructure_Final_July_2020(1).pdf
 S1|MA1101|Mathematics - I|4
 S1|PH1101|Physics|4
 S1|EE1101|Basic Electrical Engineering|4
@@ -36,37 +37,36 @@ S4|CS2271|Algorithm Laboratory|2
 S4|CS2272|Computer Architecture And Organization Laboratory|2
 S4|CS2273|Programming Paradigms Laboratory|2
 S4|CS2291|Minor Project (Continued)|2|P
-S5|CS3101|Microprocessor Based Systems||
-S5|CS3102|Database Management Systems||
-S5|CS3103|Computer Architecture And Organization - II||
-S5|CS3104|Graph Algorithms||
-S5|-|Departmental Elective - I||E
-S5|CS3171|Microprocessor Based Systems Laboratory||
-S5|CS3172|Database Management Systems Laboratory||
-S5|-|Departmental Elective - I Laboratory||E
-S6|CS3201|Operating Systems||
-S6|CS3202|Data Communication And Computer Network||
-S6|CS3203|Software Engineering||
-S6|CS3204|Information Security And Cryptography||
-S6|-|Departmental Elective - II||E
-S6|CS3271|Operating Systems Laboratory||
-S6|CS3272|Computer Network Laboratory||
-S6|CS3273|Software Engineering Laboratory||
-S7|CS4101|Compiler Design||
-S7|CS4102|Machine Learning||
-S7|-|Departmental Elective - III||E
-S7|-|Open Elective - I||E
-S7|CS4171|Compiler Design Laboratory||
-S7|CS4172|Machine Learning Laboratory||
-S7|-|B.Tech Project - 1|4|P
-S7|-|Internship From 6th Semester (Evaluation)|2|P
-S8|CS4201|Artificial Intelligence||
-S8|-|Departmental Elective - IV||E
-S8|-|Open Elective - II||E
-S8|CS4271|Artificial Intelligence Laboratory||
-S8|-|B.Tech Project - 2|8|P
-S8|-|Seminar|2|P
-S8|-|Comprehensive Viva|2|P
+S5|CS3101|Microprocessor Based Systems|4
+S5|CS3102|Database Management Systems|3
+S5|CS3103|Computer Architecture and Organization - II|3
+S5|CS3104|Graph Algorithms|3
+S5|-|Departmental Elective - I|3|E
+S5|CS3171|Microprocessor Based Systems Lab|2|L
+S5|CS3172|Database Management Systems Lab|2|L
+S5|CS3181/CS3182/CS3183|Departmental Elective - I Lab|2|L
+S6|CS3201|Operating Systems|3
+S6|CS3202|Data Communication and Computer Network|4
+S6|CS3203|Software Engineering|3
+S6|CS3204|Information Security and Cryptography|4
+S6|-|Departmental Elective - II|3|E
+S6|CS3271|Operating Systems Lab|2|L
+S6|CS3272|Computer Network Lab|2|L
+S6|CS3273|Software Engineering Lab|2|L
+S7|CS4101|Compiler Design|3
+S7|CS4102|Machine Learning|3
+S7|-|Departmental Elective - III|3|E
+S7|-|Open Elective - I (HSS - III)|3|E
+S7|CS4171|Compiler Design Laboratory|2|L
+S7|CS4172|Machine Learning Laboratory|2|L
+S7|CS4173|B. Tech. Project/1|4|P
+S7|CS4192|Internship from 4th/6th Sem (Evaluation) / Group Discussion / Seminar|2|P
+S8|CS4201|Artificial Intelligence|4
+S8|-|Departmental Elective - IV|3|E
+S8|-|Open Elective - II|3|E
+S8|CS4272|B. Tech. Project /2|8|P
+S8|CS4271|Artificial Intelligence Laboratory|2|L
+S8|CS4292|Comprehensive Viva|2|P
 POOL|CS3121|Computer Graphics
 POOL|CS3122|Web Technology
 POOL|CS3123|Soft Computing
@@ -87,7 +87,9 @@ POOL|CS4225|Reconfigurable Computing
 POOL|CS4226|Quantum Computing
 POOL|CS4261|Data Mining
 POOL|CS4262|Soft Computing
-B|ECE|B.Tech. Electronics and Telecommunication Engineering (semesters 1-4 only; later semesters not listed course-wise in the source)
+URL|https://www.iiests.ac.in/ckfinder/userfiles/files/UG%20Course%20Structure%20_Final_21102020.pdf
+BATCH|New UG curriculum 2020 (Senate approved 21.10.2020; 2019-20 session onward); semesters 3-8 from the ETC department course structure July 2020; first year shown in the Physics-first group order
+B|ECE|B.Tech. Electronics and Telecommunication Engineering|https://www.iiests.ac.in/ckfinder/userfiles/files/ETC-UG-CourseSyllabus-July2020.pdf
 S1|MA1101|Mathematics - I|4
 S1|PH1101|Physics|4
 S1|EE1101|Basic Electrical Engineering|4
@@ -122,7 +124,47 @@ S4|ET2271|Analog Electronics Lab|2
 S4|ET2272|Digital Electronics Lab|2
 S4|ET2273|Microelectronics Technology Lab|2
 S4|ET2274|Electronic Instrumentation And Control Lab|2
-B|EE|B.Tech. Electrical Engineering (semesters 1-4 only; later semesters not listed course-wise in the source)
+S5|ET3101|Integrated Circuits and Systems|4
+S5|ET3102|Analog and Digital Communications|4
+S5|ET3103|Transmission Lines and Antennas|4
+S5|ET3104|Microprocessors and Microcontrollers|3
+S5|ET3105|Data Structure and Algorithms|3
+S5|ET3171|Integrated Circuits and Systems Lab|2|L
+S5|ET3172|Analog and Digital Communications Lab|2|L
+S5|ET3173|Transmission Lines and Antennas Lab|2|L
+S5|ET3174|Microprocessors and Microcontrollers Lab|2|L
+S6|ET3201|Digital Signal Processing|3
+S6|ET3202|VLSI and CAD|4
+S6|ET3203|Wireless and Mobile Communications|3
+S6|ET3204|Computer and Communication Networks|4
+S6|ET3205|Computer Organization and Architecture|3
+S6|ET3271|Digital Signal Processing Lab|2|L
+S6|ET3272|VLSI and CAD Lab|2|L
+S6|ET3273|Wireless Communication and Networking Lab|2|L
+S7|ET4101|Digital Image Processing and Computer Vision|3
+S7|ET4102|Microwave and Radar Engineering|3
+S7|ET412*|Dep. Elective-I|3|E
+S7|-|Open Elective (HSS)|3|E
+S7|ET4171|Digital Image Processing and Computer Vision Lab|2|L
+S7|ET4172|Microwave and Radar Engineering Lab|2|L
+S7|ET4191|B. Tech. Project Part I|4|P
+S7|ET4192|Internship (Evaluation)|2|P
+S8|ET4201|Optoelectronics and Optical Communication|3
+S8|ET422*|Dep. Elective-II|3|E
+S8|ET4261|Open Elective-I|3|E
+S8|ET4271|Optoelectronics and Optical Communication lab|2|L
+S8|ET4291|B. Tech. Project Part II|8|P
+S8|ET4292|Seminar|2|P
+S8|ET4293|Comprehensive Viva Voce|2|P
+POOL|ET4121|Adaptive Signal Processing
+POOL|ET4122|Principles of Electromagnetic Compatibility
+POOL|ET4123|IoT and Embedded Systems
+POOL|ET4221|Green Communications
+POOL|ET4222|Sensors and Actuators for Electronic Systems
+POOL|ET4223|Smart Antennas
+POOL|ET4261|Satellite Communication
+BATCH|New UG curriculum 2020 (Senate approved 21.10.2020); ONLY semesters 1-4 are published course-wise in this document; the EE NEP-2020 (AY 2025-26) course-structure PDF linked from the site could not be downloaded, so semesters 5-8 are omitted
+B|EE|B.Tech. Electrical Engineering
 S1|MA1101|Mathematics - I|4
 S1|PH1101|Physics|4
 S1|EE1101|Basic Electrical Engineering|4

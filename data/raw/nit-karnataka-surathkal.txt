@@ -1,135 +1,584 @@
 COLLEGE|NIT Karnataka, Surathkal
-URL|https://civil.l4.nitk.ac.in/sites/default/files/uploads/Course%20Curriculum_B.Tech_._Civil%20Engineering_2022-2023.pdf
-BATCH|UG Curriculum 2022 (2021 admission onwards)
-B|CE|Civil Engineering
-S1|MA110|Engineering Mathematics I|3
+URL|https://www.nitk.ac.in/document/attachments/8305/Btech_Curriculum_2023.pdf
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 161 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 21 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|CHE|B.Tech. Chemical Engineering
+S1|MA110|Engineering Mathematics - I|3
 S1|PH110|Physics|4
-S1|PH111|Physics Lab|1
-S1|EC100|Elements of Electronics and Communication|2
+S1|PH111|Physics Laboratory|1
+S1|EC100|Elements of Electronics and Communication Engineering|2
 S1|EE110|Elements of Electrical Engineering|2
 S1|ME110|Elements of Mechanical Engineering|2
 S1|ME111|Engineering Graphics|3
 S1|SM110|Professional Communication|3
 S1|SM111|Professional Ethics and Human Values|1
-S2|MA111|Engineering Mathematics II|3
 S2|CY110|Chemistry|3
-S2|CY111|Chemistry Lab|2
-S2|CS110|Computer Programming|4
-S2|CS111|Computer Programming Lab|1
+S2|CY111|Chemistry Laboratory|2
+S2|MA111|Engineering Mathematics - II|3
+S2|CS100|Python Programming|3
+S2|CS101|Python Programming Lab|2
+S2|WO110|Engineering Mechanics|3
+S2|CH150|Process Calculations|4
+S2|UC100|Introduction to Design Thinking|2
+S2|CV110|Environmental Studies|1
+S3|CH200|Momentum Transfer|4
+S3|CH201|Particulate Technology|3
+S3|CH202|Chemical Engg. Thermodynamics|4
+S3|CH203|Transport Phenomena|4
+S3|CH204|Computer Simulation Lab|2
+S3|MA207|Numerical Methods|3
+S3|MA211|Laplace and Z Transforms|1
+S4|CH250|Heat Transfer|4
+S4|CH251|Mass Transfer-I|4
+S4|CH252|Chemical Reaction Engg.–I|3
+S4|CY205|Organic Chemistry|3
+S4|CH253|Momentum Transfer Lab|2
+S4|CH254|Particulate Technology Lab|2
+S5|CY255|Technical Analysis Lab|2
+S5|SM300|Engineering Economics|3
+S5|CH300|Chemical Reaction Engineering – II|3
+S5|CH301|Mass Transfer – II|4
+S5|CH302|Process Dynamics & Control|4
+S5|CH303|Heat Transfer Operations Lab|2
+S6|CY300|Instrumental Methods of Analysis|3
+S6|SM302|Principles of Management|3
+S6|CH350|Chemical Process Industries|3
+S6|CH351|Process Design of Chemical Equipment|4
+S6|CH352|Mass Transfer Operations Lab|2
+S6|CH353|Design and Simulation Lab|1
+S6|-|Elective||E
+S7|CH400|Pollution Control and Safety in Process Industries|3
+S7|CH401|Chemical Reaction Engg. & Process Control Lab|2
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|CH449|Major Project I|2
+S7|CH440|Practical Training|1
+S7|CH448|Seminar|1
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|-|Elective||E
+S8|-|Elective||E
+S8|CH499|Major Project II|4
+POOL|CH450|Process Instrumentation
+POOL|CH451|Energy Technology
+POOL|CH452|Petroleum Refining Processes
+POOL|CH453|Biochemical Engineering
+POOL|CH454|Introduction to Molecular Simulations
+POOL|CH455|Energy Conservation & Management
+POOL|CH456|Fuel Cell Engineering
+POOL|CH457|Chemical Project Engineering
+POOL|CH458|Biology for Chemical Engineers
+POOL|CH460|Cornerstone/capstone Project
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 168 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 39 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|CE|B.Tech. Civil Engineering
+S1|MA110|Engineering Mathematics - I|3
+S1|PH110|Physics|4
+S1|PH111|Physics Laboratory|1
+S1|EC100|Elements of Electronics and Communication Engineering|2
+S1|EE110|Elements of Electrical Engineering|2
+S1|ME110|Elements of Mechanical Engineering|2
+S1|ME111|Engineering Graphics|3
+S1|SM110|Professional Communication|3
+S1|SM111|Professional Ethics and Human Values|1
+S2|CY110|Chemistry|3
+S2|CY111|Chemistry Laboratory|2
+S2|MA111|Engineering Mathematics - II|3
+S2|CS100|Python Programming|3
+S2|CS101|Python Programming Lab|2
 S2|WO110|Engineering Mechanics|3
 S2|CV100|Civil Engineering Materials and Construction|4
 S2|CV110|Environmental Studies|1
-S2|ME100|Introduction to Design Thinking|2
+S2|UC100|Introduction to Design Thinking|2
 S3|CV201|Elements of Surveying|3
 S3|CV202|Engineering Geology|3
-S3|CV216|Civil Engineering Materials Lab|2
+S3|CV216|Civil Engineering Materials Lab.|2
+S3|MA207|Numerical Methods|3
 S3|WO200|Mechanics of Materials|3
 S3|WO216|Strength of Materials Lab|2
 S3|WO218|Mechanics of Fluids|3
 S3|WO219|Hydraulics Lab|2
-S3|MA207|Numerical Methods|3
-S3|-|Elective||E
 S4|CV251|Design of RCC Structures|3
 S4|CV252|Soil Mechanics|3
 S4|CV253|Structural Analysis|3
 S4|CV254|Highway and Traffic Engineering|3
-S4|CV265|Surveying Practice|2|L
+S4|CV265|Surveying Practice|2
 S4|CV266|Geology Lab|2
 S4|CV267|Soil Mechanics Lab|2
 S4|WO260|Water Resources Engineering|3
-S5|CV301|Environmental Engineering|3
-S5|CV316|Building Design and Drawing|3|L
 S5|SM302|Principles of Management|3
-S5|-|Elective I||E
-S5|-|Elective II||E
-S5|-|Elective III||E
-S5|-|Elective IV||E
-S5|-|Elective V||E
-S6|CV351|Design of Steel Structures|3
-S6|CV366|Environmental Engineering Lab|2
-S6|CV367|Highway Materials and Concrete Testing Lab|2
+S5|CV301|Environmental Engineering|3
+S5|CV316|Building Design and Drawing|3
+S5|-|Elective||E
+S5|-|Elective||E
+S5|-|Elective||E
+S5|-|Elective||E
+S5|-|Elective||E
 S6|SM300|Engineering Economics|3
-S6|CV390|Seminar|1|P
-S6|-|Elective I||E
-S6|-|Elective II||E
-S6|-|Elective III||E
-S7|CV401|Estimation, Costing and Specifications|3
-S7|CV417|Structural Design and Drawing|3|L
-S7|CV440|Practical Training|1|P
-S7|CV449|Major Project I|2|P
-S7|-|Elective I||E
-S7|-|Elective II||E
-S7|-|Elective III||E
-S7|-|Elective IV||E
-S8|CV499|Major Project II|4|P
-S8|-|Elective I||E
-S8|-|Elective II||E
+S6|CV351|Design of Steel Structures|3
+S6|CV366|Highway Materials and Concrete Testing Lab|2
+S6|CV367|Environmental Engineering Lab|2
+S6|-|Elective||E
+S6|-|Elective||E
+S6|-|Elective||E
+S6|-|Elective||E
+S6|CV390|Seminar|1
+S7|CV401|Estimation Costing and Specifications|3
+S7|CV417|Structural Design and Drawing|3
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|CV449|Major Project - I|2
+S7|CV440|Practical Training|1
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|CV499|Major Project - II|4
+POOL|CV268|Advanced Mining Geology
 POOL|CV321|Applied Soil Engineering
 POOL|CV322|Concrete Technology
 POOL|CV323|Architecture and Town Planning
 POOL|CV324|Analysis of Indeterminate Structures
 POOL|CV325|Structural Masonry and Alternative Building Technologies
 POOL|CV326|Disaster Management and Mitigation
-POOL|CV371|Railways, Tunnels, Harbors and Airports
-POOL|CV372|Design of PSC Structures
-POOL|CV373|Probability Methods in Civil Engineering
-POOL|CV376|Disaster Management with Spatial Methods
+POOL|CV371|Railways, Tunnels, Harbours and Airportsof P.S.C Structures
+POOL|CV373|Probability Methods in Civil
+POOL|CV375|Applied Rock Enginneing
+POOL|CV376|Disaster Management with Spatial
+POOL|CV380|Mini Project I
+POOL|CV381|Mini Project II
 POOL|CV385|Geoinformatics
 POOL|CV386|Rock Mechanics
 POOL|CV387|Applied Geology
 POOL|CV388|Advanced Surveying
 POOL|CV389|Advanced Structural Analysis
-POOL|CV400|Cornerstone, Capstone Project
+POOL|CV400|Cornerstone/capstone Project
 POOL|CV421|Bridge Engineering
-POOL|CV422|Advanced Design of Structures I
-POOL|CV423|Design of Foundation, Earth and Earth Retaining Structures
+POOL|CV422|Advanced Design of Structures - I
+POOL|CV423|Design of Foundations, Earth and Earth
 POOL|CV424|Advanced Environmental Engineering
 POOL|CV425|Computer Aided Design and Applications in Civil Engineering
 POOL|CV426|Solid Waste Management
-POOL|CV427|Structural Dynamics and Wind Engineering
-POOL|CV471|Advanced Design of Structures II
+POOL|CV427|Structural Dynamics and Wind
+POOL|CV471|Advanced Design of Structures - II
 POOL|CV472|Ground Improvement Techniques
 POOL|CV473|FEM Applications in Civil Engineering
 POOL|CV474|Elements of Earthquake Engineering
 POOL|CV475|Oil and Natural Gas Exploration
-POOL|CV477|Seismo Resistant Concrete Structures
+POOL|CV477|Seismoresistant Concrete Structures
 POOL|CV485|Air Pollution and Noise Pollution
 POOL|CV486|Environmental Impact Assessment
-POOL|CV487|Construction Project Management
+POOL|CV487|Construction and Project Management
 POOL|CV488|Ground Water Development and Management
 POOL|CV489|Retrofitting and Rehabilitation of Structures
-POOL|CV490|Non-Destructive Testing and Evaluation for Concrete Structures
+POOL|CV490|Non-destructive testing & evaluation for concrete structures
 POOL|CV491|Bituminous Materials, Mixtures and Pavements
-POOL|AM371|Open Channel Flow and Sediment Transport
-POOL|AM372|Civil Engineering Systems
-POOL|AM400|Geographic Information Systems
-POOL|AM401|Satellite Digital Image Analysis
-POOL|AM402|Introduction to Geospatial Technology and Application
-POOL|AM403|Global Positioning Systems
-POOL|AM421|Design and Drawing of Hydraulic Systems
-POOL|AM422|Fundamentals of Coastal Engineering
-POOL|AM423|Basics of Offshore Engineering
-POOL|AM424|Coastal Erosion and Its Mitigation
-POOL|AM445|Fundamentals of Finite Element Method
-POOL|AM455|Engineering Optimization
-POOL|AM473|Water Resources Excess Management
-POOL|AM474|Computational Methods in Hydrology
-POOL|AM475|Groundwater Engineering
-POOL|AM477|Open Source Virtual Instrumentation
-POOL|AM478|Theory of Isotropic Elasticity
-URL|https://infotech.l1.nitk.ac.in/sites/default/files/2023ITcurriculum.pdf
-BATCH|UG Curriculum 2023
-B|IT|Information Technology
+POOL|WO371|Open Channel Flow and Sediment
+POOL|WO372|Civil Engineering Systems
+POOL|WO380|Mini Project I
+POOL|WO381|Mini Project II
+POOL|WO400|Geographic Information System
+POOL|WO401|Satellite Digital Image Analysis
+POOL|WO402|Introduction to Geospatial Technology
+POOL|WO403|Global Positioning Systems
+POOL|WO421|Design and Drawing of Hydraulic Systems
+POOL|WO422|Fundamentals of Coastal Engineering
+POOL|WO423|Basics of Offshore Engineering
+POOL|WO424|Coastal Erosion and its Mitigation
+POOL|WO445|Fundamentals of Finite Element Method
+POOL|WO455|Engineering Optimization
+POOL|WO473|Water Resources Excess Management
+POOL|WO474|Computational Methods in Hydrology
+POOL|WO475|Ground Water Engineering
+POOL|WO477|Open Source Virtual Instrumentation
+POOL|WO478|Theory of Isotropic Elasticity
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 160 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 34 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|CSE|B.Tech. Computer Science and Engineering
 S1|CY110|Chemistry|3
 S1|CY111|Chemistry Laboratory|2
-S1|MA110|Engineering Mathematics I|3
+S1|MA110|Engineering Mathematics - I|3
+S1|CS110|C Programming|3
+S1|CS111|C Programming Lab|2
+S1|WO110|Engineering Mechanics|3
+S1|CS112|Discrete Mathematical Structures|4
+S1|UC100|Introduction to Design Thinking|2
+S1|CV110|Environmental Studies|1
+S2|MA111|Engineering Mathematics - II|3
+S2|PH110|Physics|4
+S2|PH111|Physics Laboratory|1
+S2|ME110|Elements of Mechanical Engineering|2
+S2|ME111|Engineering Graphics|3
+S2|SM110|Professional Communication|3
+S2|MA208|Probability Theory and Applications|3
+S2|SM111|Professional Ethics &Human Values|1
+S3|SM300|Engineering Economics|3
+S3|CS200|Theory of Computation|4
+S3|CS201|Design of Digital Systems|4
+S3|CS202|Data Structures and Algorithms|4
+S3|CS203|Data Structures and Algorithms Lab|2
+S3|CS204|Design of Digital Systems Lab|2
+S3|MA204|Linear Algebra and Matrices|3
+S4|CS251|Database Systems|4
+S4|CS252|Operating Systems|4
+S4|CS253|Design and Analysis of Algorithms|4
+S4|CS254|Database Systems Lab|2
+S4|CS255|Data Communication|4
+S4|CS256|Computer Organization and Architecture|4
+S4|CS257|Operating Systems Lab|2
+S5|CS301|Computer Networks|4
+S5|CS302|Computer Networks Lab|2
+S5|CS303|Compiler Design|4
+S5|CS304|Compiler Design Lab|2
+S5|CS305|Software Engineering|4
+S5|-|Elective||E
+S6|SM302|Principles of Management|3
+S6|-|Elective||E
+S6|-|Elective||E
+S6|-|Elective||E
+S6|-|Elective||E
+S6|CS398|Seminar|1
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|CS402|Major Project (runs over Sem VII-VIII; 6 credits counted in Sem VIII)||P
+S7|CS399|Practical Training|1
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|CS402|Major Project|6
+POOL|CS300|Mini Project- I
+POOL|CS311|Cryptography and Applications
+POOL|CS312|Machine Learning
+POOL|CS313|Cryptography and Applications Lab
+POOL|CS314|Data Structures for Advanced Applications
+POOL|CS315|Graph Theory
+POOL|CS316|System Programming
+POOL|CS317|Big Data Analytics
+POOL|CS318|Network Management
+POOL|CS319|Microprocessor Systems
+POOL|CS320|Artificial Intelligence
+POOL|CS350|Mini Project – II
+POOL|CS351|Management Information Systems
+POOL|CS352|Soft Computing
+POOL|CS353|Computer Graphics
+POOL|CS354|Object Oriented Programming
+POOL|CS355|Computing with FPGAs
+POOL|CS356|Advanced Data Structures
+POOL|CS357|Digital Image Processing
+POOL|CS358|Digital Systems Testing
+POOL|CS359|Advanced Computer Networks
+POOL|CS360|Modern Formal Methods and Applications
+POOL|CS361|Quantum Computing
+POOL|CS362|Distributed Computing
+POOL|CS363|Cloud Computing
+POOL|CS364|Distributed Operating Systems
+POOL|CS365|Service Oriented Computing
+POOL|CS366|Internet of Things
+POOL|CS367|Foundations of Cyber-Physical Systems
+POOL|CS400|Mini Project – III
+POOL|CS401|Cornerstone/capstone Project
+POOL|CS410|Simulation and Modeling
+POOL|CS411|Software Testing
+POOL|CS412|Cyber-Physical Systems Verification
+POOL|CS413|Reversible Computing
+POOL|CS414|Web Engineering
+POOL|CS415|Computational Cyber-Physical Systems
+POOL|CS416|Data Warehousing and Mining
+POOL|CS417|Parallel Programming
+POOL|CS418|Topics in Information Security
+POOL|CS419|Algorithmic Graph Theory
+POOL|CS420|Autonomous Vehicles
+POOL|CS421|Computational Geometry
+POOL|CS422|Deep Learning
+POOL|CS423|Computer Vision
+POOL|CS424|Speech Processing
+POOL|CS425|Natural Language Processing
+POOL|CS426|Reinforcement Learning
+POOL|CS427|Cloud Security
+POOL|CS428|Cloud Networking
+POOL|CS429|Storage Systems
+POOL|CS430|Next Generation Multi-Cloud Architecture
+POOL|CS431|Digital Systems Verification
+POOL|CS432|Quantum Computer Architecture
+POOL|CS433|Wireless Networks
+POOL|CS434|Mobile Computing
+POOL|CS435|Open Source Networking Technologies
+POOL|CS450|Mini Project – IV
+POOL|CS460|Cyber-Physical Systems and Applications
+POOL|CS461|Trustworthy Cyber-Physical Systems
+POOL|CS462|High Performance Computing Paradigms
+POOL|CS463|Network Security
+POOL|CS464|Heterogeneous Parallel Computing
+POOL|CS465|Distributed Database Systems
+POOL|CS466|Social Network Analysis
+POOL|CS467|Information Storage Management
+POOL|CS468|Applications of Blockchain Technology
+POOL|CS469|Software Based Networks
+POOL|CS470|Database Security
+POOL|CS471|Information Centric Networking
+POOL|CS472|Quantitative Computer Architecture
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 166 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 36 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|EE|B.Tech. Electrical and Electronics Engineering
+S1|CY110|Chemistry|3
+S1|CY111|Chemistry Laboratory|2
+S1|MA110|Engineering Mathematics – I|3
+S1|CS100|Python Programming|3
+S1|CS101|Python Programming Lab|2
+S1|WO110|Engineering Mechanics|3
+S1|EE101|Analysis of Electric Circuits|4
+S1|CV110|Environmental Studies|1
+S1|UC100|Introduction to Design Thinking|2
+S2|MA111|Engineering Mathematics - II|3
+S2|PH110|Physics|4
+S2|PH111|Physics Laboratory|1
+S2|ME110|Elements of Mechanical Engineering|2
+S2|ME111|Engineering Graphics|3
+S2|EE143|Mathematics for Electrical Engineers|4
+S2|SM110|Professional Communication|3
+S2|SM111|Professional Ethics and Human Values|1
+S3|EE207|Electromagnetic Theory|4
+S3|EE213|Induction Motors and Transformers|6
+S3|EE226|Analog Electronic Circuits|6
+S3|EE256|Signals and Systems|6
+S4|EE224|Electrical Measurements and Measuring Instruments|6
+S4|EE258|Synchronous Machines and DC Machines|6
+S4|EE265|Power Transmission and Distribution|4
+S4|EE276|Digital Electronic Circuits|6
+S5|SM300|Engineering Economics|3
+S5|EE326|Linear Control Systems|6
+S5|EE350|Power System Analysis|6
+S5|-|Elective||E
+S5|-|Elective||E
+S6|SM302|Principles of Management|3
+S6|EE308|Power Electronics|6
+S6|-|Elective||E
+S6|-|Elective||E
+S6|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|EE498|Practical Training|1
+S7|EE449|Major Project-I|3
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|EE499|Major Project-II|3
+S8|EE448|Seminar|1
+POOL|EE229|Polyphase Systems and Component – Transformations
+POOL|EE260|Digital Computer Organization and Architecture
+POOL|EE295|Electrical Machine Winding Calculations-I
+POOL|EE296|Electrical Machine Winding Calculations-II
+POOL|EE301|Data Structures and Algorithms
+POOL|EE303|Distribution Systems Control and Automation
+POOL|EE311|Digital System Design
+POOL|EE312|Power System Harmonics
+POOL|EE313|Digital Signal Processing
+POOL|EE319|Neural Networks and Applications
+POOL|EE320|Electrical Safety, Operations, Regulations
+POOL|EE321|Linear and Nonlinear Systems
+POOL|EE324|Electronic Measurements and Instrumentation
+POOL|EE328|Network Synthesis
+POOL|EE329|Traveling Waves on Transmission Systems
+POOL|EE335|Digital System Design Laboratory
+POOL|EE337|Power System Harmonics Laboratory
+POOL|EE343|Statistical Foundation for Electrical Engineers
+POOL|EE347|Design & Development Task in Control
+POOL|EE348|Design & Development Task in Power
+POOL|EE359|Energy Auditing
+POOL|EE360|Microprocessors and Microcontrollers
+POOL|EE362|Operation and control of Power Systems
+POOL|EE363|Advanced Digital Signal Processing
+POOL|EE366|Special Machines and Drives
+POOL|EE369|Embedded System Design
+POOL|EE371|Power Electronics Applications to Power
+POOL|EE373|Electric Power Stations
+POOL|EE374|Electric Energy Systems
+POOL|EE376|Advanced Control Systems
+POOL|EE385|Microprocessors and Microcontrollers
+POOL|EE386|Digital Signal Processing Laboratory
+POOL|EE387|Advanced Digital Signal Processing
+POOL|EE389|Embedded System Design Laboratory
+POOL|EE392|Power System Operation Laboratory
+POOL|EE397|Design & Development Task in Signal
+POOL|EE398|Design & Development Task in Power
+POOL|EE402|HVDC Transmission
+POOL|EE404|Soft Computing and applications
+POOL|EE406|Electromagnetic Compatibility
+POOL|EE408|Solid-State Drives
+POOL|EE410|Power System Protection
+POOL|EE411|Operation of Power Systems Under
+POOL|EE412|Random Signal Processing
+POOL|EE418|Advanced Power Electronics
+POOL|EE420|Power System Dynamics
+POOL|EE422|Principles of Switchgear and Protection
+POOL|EE423|Switchgear and Protection Laboratory
+POOL|EE427|Computer Networks
+POOL|EE428|The ARM Core: Architecture and Programming
+POOL|EE430|Introduction to Robot Dynamics and Control
+POOL|EE432|Introduction to Machine Learning
+POOL|EE439|Advanced Power Electronics Laboratory
+POOL|EE443|Mathematical Morphology & applications to signal processing
+POOL|EE454|Flexible AC Transmission Systems
+POOL|EE456|High-Voltage Engineering
+POOL|EE458|Photovoltaics and Applications
+POOL|EE464|Power Generation and Economics
+POOL|EE466|Utilization of Electrical Energy
+POOL|EE467|Industrial Electrical Systems
+POOL|EE468|Advanced Electric Drives
+POOL|EE469|New and Renewable Energy Systems
+POOL|EE470|Computational Technique for large system
+POOL|EE471|Power System Simulation Laboratory
+POOL|EE472|Insulation and Testing Engineering
+POOL|EE476|Introduction to Nonlinear and Linear
+POOL|EE489|Advanced Electric Drives Laboratory
+POOL|EE491|Insulation and Testing Engineering
+POOL|EE500|System Analysis in Discrete Time
+POOL|EE501|Analysis of Nonlinear Circuits
+POOL|EE502|Cornerstone/capstone Project
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 161 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 39 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|CY110|Chemistry|3
+S1|CY111|Chemistry Laboratory|2
+S1|MA110|Engineering Mathematics – I|3
+S1|CS110|C Programming|3
+S1|CS111|C Programming Lab|2
+S1|WO110|Engineering Mechanics|3
+S1|EC101|Joy of Electronics and Communication|4
+S1|CV110|Environmental Studies|1
+S1|UC100|Introduction to Design Thinking|2
+S2|MA111|Engineering Mathematics – II|3
+S2|PH110|Physics|4
+S2|PH111|Physics Laboratory|1
+S2|ME110|Elements of Mechanical Engineering|2
+S2|ME111|Engineering Graphics|3
+S2|SM110|Professional Communication|3
+S2|EC102|Circuits and Systems|4
+S2|SM111|Professional Ethics & Human Values|1
+S3|EC200|Digital System Design|4
+S3|EC201|Analog Electronics|4
+S3|EC202|Analog and Digital Communication|4
+S3|EC203|Linear Algebra and Probability Theory|4
+S3|EC204|Digital System Design Lab|2
+S3|EC205|Analog Electronics Lab|2
+S3|-|Elective||E
+S4|EC206|Microprocessors|4
+S4|EC207|Electromagnetic Waves and Transmission Lines|4
+S4|EC208|Digital Signal Processing|4
+S4|EC209|Control Systems|4
+S4|EC210|Microprocessors Lab|2
+S4|EC211|Digital Signal Processing Lab|2
+S4|-|Elective||E
+S5|SM300|Engineering Economics|3
+S5|EC300|VLSI Design|4
+S5|EC301|RF Components and Circuits|4
+S5|EC302|VLSI Design Lab|2
+S5|EC303|Communication Lab-I|2
+S5|-|Elective||E
+S5|-|Elective||E
+S5|EC390|Seminar|1
+S6|SM302|Principles of Management|3
+S6|EC304|Communication Lab-II|2
+S6|-|Elective||E
+S6|-|Elective||E
+S6|-|Elective||E
+S6|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|EC498|Major Project (runs over Sem VII-VIII; 6 credits counted in Sem VIII)||P
+S7|EC490|Practical Training|1
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|-|Elective||E
+S8|EC498|Major Project|6
+POOL|EC280|Mini Project in Electrical Circuits and Systems
+POOL|EC281|Mini Project in Digital System Design
+POOL|EC340|Computer Organization and Architecture
+POOL|EC341|Computer Arithmetic
+POOL|EC342|Embedded System Design
+POOL|EC343|FPGA based System Design
+POOL|EC344|Analog Integrated Circuits
+POOL|EC345|Data Structures and Algorithms
+POOL|EC346|Foundations of Machine Learning
+POOL|EC347|Speech and Audio Processing
+POOL|EC348|Image and Video Processing
+POOL|EC349|Applied Number Theory
+POOL|EC350|Numerical Analysis
+POOL|EC351|Satellite Communications
+POOL|EC352|Principles of Modern Radar and Techniques
+POOL|EC353|Modern Electronic Navigation Systems
+POOL|EC354|Communication Networks
+POOL|EC355|Wireless Mobile Communication
+POOL|EC356|Information Theory and Coding
+POOL|EC357|Adhoc and Sensor Networks
+POOL|EC358|Multimedia Communication
+POOL|EC360|Machin Learning for Wireless Communication Systems
+POOL|EC361|Sparse Representations and Compressive Sensing
+POOL|EC362|Deep Reinforcement Learning
+POOL|EC363|Machine Leaarming Applications in Radar Signal Procesing
+POOL|EC380|Mini Project in Communication Systems and Networks
+POOL|EC381|Mini Project in Microprocessor and Embedded System
+POOL|EC382|Mini Project in Analog System Design
+POOL|EC383|Mini Project in VLSI Design
+POOL|EC384|Mini Project in RF Design
+POOL|EC385|Mini Project in Digital Signal
+POOL|EC387|Mini Project in AI and Machine
+POOL|EC440|VLSI CAD
+POOL|EC441|Mixed Signal Design
+POOL|EC442|Advanced Computer Architecture
+POOL|EC443|VLSI Testing and Testability
+POOL|EC444|Synthesis and Optimization of Digital Circuits
+POOL|EC445|Techniques in Low Power VLSI
+POOL|EC446|Submicron Devices
+POOL|EC447|Active Filters
+POOL|EC448|Heterogeneous and Parallel Computing
+POOL|EC449|Algorithms and Architectures for Signal Processing
+POOL|EC450|Analog and Digital Filter Design
+POOL|EC451|Advanced Digital Signal Processing
+POOL|EC452|Real Time Signal Processing
+POOL|EC453|Fourier and Wavelet Signal Processing
+POOL|EC454|Mathematical Algorithms for Signal
+POOL|EC455|Digital Signal Compression
+POOL|EC456|Dynamical Systems, Chaos and Fractals
+POOL|EC458|Stochastic Processes
+POOL|EC459|Optimization and Applications
+POOL|EC460|Neural Networks and Deep Learning
+POOL|EC461|Spread Spectrum Communication
+POOL|EC462|Error Control Coding
+POOL|EC463|Optical Communication Systems and Networks
+POOL|EC464|Radar Signal Processing
+POOL|EC465|Algorithms for Parameter and State
+POOL|EC466|Detection and Estimation Theory
+POOL|EC467|Advanced Topics in Communication
+POOL|EC468|Signal Integrity and EMI/ EMC
+POOL|EC469|Introduction to Photonics
+POOL|EC470|MIMO Communication Systems
+POOL|EC471|RF IC Design
+POOL|EC472|Principles of Modern Radar- Advanced
+POOL|EC473|Electronic Defense Systems
+POOL|EC474|Principles of Modern Sonar Systems
+POOL|EC475|Advanced Electromagnetics
+POOL|EC476|Milimeter Wave Communication
+POOL|EC477|Imaging, Informatics and Computational Physics
+POOL|EC478|Complex Analysis and Applications
+POOL|EC479|Computational Inverse Problems and Applications
+POOL|EC480|Remote Sensing: Principles, Techniques & Applications
+POOL|EC481|Advanced Deep Learning and Applications
+POOL|EC497|Cornerstone/capstone Project
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 161 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 24 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|IT|B.Tech. Information Technology
+S1|CY110|Chemistry|3
+S1|CY111|Chemistry Laboratory|2
+S1|MA110|Engineering Mathematics – I|3
 S1|CS110|C Programming|3
 S1|CS111|C Programming Lab|2
 S1|WO110|Engineering Mechanics|3
 S1|IT110|Digital System Design|4
 S1|CV110|Environmental Studies|1
 S1|UC100|Introduction to Design Thinking|2
-S2|MA111|Engineering Mathematics II|3
+S2|MA111|Engineering Mathematics – II|3
 S2|PH110|Physics|4
 S2|PH111|Physics Laboratory|1
 S2|ME110|Elements of Mechanical Engineering|2
@@ -139,17 +588,17 @@ S2|IT150|Object Oriented Programming|4
 S2|SM111|Professional Ethics and Human Values|1
 S3|IT200|Computer Communication and Networking|4
 S3|IT201|Computer Organization and Architecture|3
-S3|IT202|Data Structures and Algorithms I|3
+S3|IT202|Data Structures and Algorithms-I|3
 S3|IT203|Discrete Mathematics|3
 S3|IT204|Signals and Systems|4
 S3|IT205|Computer Networking Lab|2
-S3|IT206|Data Structures and Algorithms I Lab|2
+S3|IT206|Data Structures and Algorithms-I Lab|2
 S4|IT250|Automata and Compiler Design|4
-S4|IT251|Data Structures and Algorithms II|4
+S4|IT251|Data Structures and Algorithms-II|4
 S4|IT252|Database Systems|4
 S4|IT253|Operating Systems|4
 S4|IT254|Web Technologies and Applications|4
-S4|IT290|Seminar|1|P
+S4|IT290|Seminar|1
 S5|SM300|Engineering Economics|3
 S5|IT300|Design and Analysis of Algorithms|4
 S5|IT301|Parallel Computing|4
@@ -160,15 +609,17 @@ S6|IT350|Data Analytics|4
 S6|IT351|Human Computer Interaction|4
 S6|IT352|Information Assurance and Security|4
 S6|-|Elective||E
-S7|-|Elective I||E
-S7|-|Elective II||E
-S7|-|Elective III||E
-S7|-|Elective IV||E
-S7|IT449|Major Project I|2|P
-S8|-|Elective I||E
-S8|-|Elective II||E
-S8|-|Elective III||E
-S8|IT499|Major Project II|4|P
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|IT449|Major Project-I|2
+S7|IT440|Practical Training|1
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|-|Elective||E
+S8|IT499|Major Project-II|4
 POOL|IT360|Information Systems
 POOL|IT361|Paradigms of Programming
 POOL|IT362|Computer Graphics
@@ -220,15 +671,14 @@ POOL|IT465|Cryptocurrencies and Blockchain Technologies
 POOL|IT466|Fundamentals of 5G
 POOL|IT467|Robotic Process Automation
 POOL|IT468|Quantum Computing
-POOL|IT470|Cornerstone/Capstone Project
+POOL|IT470|Cornerstone/capstone Project
 POOL|IT482|Social Network Analysis
 POOL|IT483|Narrowband Internet of Things
-URL|https://infotech.l1.nitk.ac.in/sites/default/files/2023AIcurriculum.pdf
-BATCH|UG Curriculum 2023
-B|AIDS|Artificial Intelligence
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 161 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 37 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|AIDS|B.Tech. Artificial Intelligence
 S1|CY110|Chemistry|3
 S1|CY111|Chemistry Laboratory|2
-S1|MA110|Engineering Mathematics I|3
+S1|MA110|Engineering Mathematics – I|3
 S1|CS110|C Programming|3
 S1|CS111|C Programming Lab|2
 S1|WO110|Engineering Mechanics|3
@@ -236,10 +686,10 @@ S1|IT111|Fundamentals of Computer Systems|4
 S1|IT112|Computer Systems Lab|1
 S1|CV110|Environmental Studies|1
 S1|UC100|Introduction to Design Thinking|2
-S2|MA111|Engineering Mathematics II|3
+S2|MA111|Engineering Mathematics – II|3
 S2|PH110|Physics|4
 S2|PH111|Physics Laboratory|1
-S2|EC100|Elements of Electronics & Communication Engineering|2
+S2|EC100|Elements of Electronics and Communication Engineering|2
 S2|ME111|Engineering Graphics|3
 S2|SM110|Professional Communication|3
 S2|IT151|Python Programming|3
@@ -249,140 +699,183 @@ S3|IT207|Human Intelligence|3
 S3|IT208|Discrete Mathematics|4
 S3|IT209|Data Structures and Algorithms|4
 S3|IT211|Probability and Statistics|4
-S3|-|Professional Elective I|4
-S3|-|Professional Elective II|4
+S3|-|Elective||E
 S4|IT255|Artificial Intelligence|4
 S4|IT256|Applied Linear Algebra|4
 S4|IT257|Design and Analysis of Algorithms|4
 S4|IT258|Data Science|4
-S4|IT289|Seminar|1|P
-S4|-|Professional Elective III|4
+S4|IT289|Seminar|1
+S4|-|Elective||E
 S5|SM300|Engineering Economics|3
 S5|IT304|Optimization Techniques|4
 S5|IT305|Game Theory|4
 S5|IT306|Parallel and Distributed Problem Solving|4
 S5|IT307|Machine Learning|4
+S5|-|Elective||E
 S6|SM302|Principles of Management|3
 S6|IT353|Deep Learning|4
 S6|IT354|Reinforcement Learning|4
-S6|-|Professional Elective IV|4
-S6|-|Professional Elective V|4
-S7|-|Professional Elective VI|4
-S7|-|Professional Elective VII|4
-S7|-|Professional Elective VIII|4
-S7|IT448|Major Project I|2|P
-S7|IT447|Practical Training|1|P
-S8|-|Professional Elective IX|4
-S8|-|Professional Elective X|4
-S8|IT498|Major Project II|4|P
+S6|-|Elective||E
+S6|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|IT448|Major Project-I|2
+S7|IT447|Practical Training|1
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|IT498|Major Project-II|4
+POOL|IT212|Intelligent Data Management
 POOL|IT213|Database Systems
+POOL|IT259|Data Visualization
+POOL|IT260|Robotics Programming
+POOL|IT308|Brain Computer Interfaces
 POOL|IT355|Autonomous Agents
+POOL|IT356|Natural Language Processing
+POOL|IT357|Computer Vision
+POOL|IT358|Soft Computing
+POOL|IT359|Pattern Recognition
+POOL|IT367|Information Retrieval
+POOL|IT368|Internet of Things
+POOL|IT369|Performance Modeling
+POOL|IT370|Time Series Analysis
 POOL|IT371|Operating Systems
+POOL|IT424|Computational Auditory Perception
+POOL|IT425|Computational Visual Perception
+POOL|IT426|Smart Systems Development
+POOL|IT427|Genetic Algorithms
+POOL|IT428|Industry 4.0
+POOL|IT429|Number Theory and Cryptography
+POOL|IT430|Quantum Cryptography
 POOL|IT431|Distributed Computing
+POOL|IT432|Computational Photography
+POOL|IT433|Blockchain Technology
+POOL|IT434|Digital Forensics
+POOL|IT435|Computational Biology
 POOL|IT436|Cloud Computing
 POOL|IT437|Quantum Computing
+POOL|IT438|Big Data Analytics
+POOL|IT439|Sentiment Analysis
+POOL|IT442|Autonomous Cyber Physical Systems
+POOL|IT443|Stochastic Processes
+POOL|IT445|User Experience Design
+POOL|IT469|AI in Healthcare
+POOL|IT471|Cyber Security
 POOL|IT472|Computer Networks
 POOL|IT473|Cognitive Networks
 POOL|IT474|Formal Languages & Automata Theory
 POOL|IT475|Computer Organisation & Architecture
-POOL|IT477|Digital System Design
-POOL|IT479|Signals and Systems
-POOL|IT308|Brain Computer Interfaces
-POOL|IT356|Natural Language Processing
-POOL|IT357|Computer Vision
-POOL|IT424|Computational Auditory Perception
-POOL|IT425|Computational Visual Perception
-POOL|IT432|Computational Photography
-POOL|IT439|Sentiment Analysis
-POOL|IT445|User Experience Design
 POOL|IT476|Human Centered Computing
-POOL|IT260|Robotics Programming
-POOL|IT358|Soft Computing
-POOL|IT359|Pattern Recognition
-POOL|IT427|Genetic Algorithms
-POOL|IT435|Computational Biology
-POOL|IT443|Stochastic Processes
-POOL|IT469|AI in Healthcare
-POOL|IT212|Intelligent Data Management
-POOL|IT259|Data Visualization
-POOL|IT367|Information Retrieval
-POOL|IT369|Performance Modeling
-POOL|IT370|Time Series Analysis
-POOL|IT438|Big Data Analytics
-POOL|IT480|Social Computing
+POOL|IT477|Digital System Design
 POOL|IT478|Data Mining
-POOL|IT481|Cornerstone/Capstone Project
-POOL|IT368|Internet of Things
-POOL|IT426|Smart Systems Development
-POOL|IT428|Industry 4.0
-POOL|IT429|Number Theory and Cryptography
-POOL|IT430|Quantum Cryptography
-POOL|IT433|Blockchain Technology
-POOL|IT434|Digital Forensics
-POOL|IT442|Autonomous Cyber Physical Systems
-POOL|IT471|Cyber Security
-URL|https://www.nitk.ac.in/document/attachments/8305/Btech_Curriculum_2023.pdf
-BATCH|UG Curriculum 2023 (Suggested Plan of Study); only semesters 1-2 readable in the official document, later semesters not found; one 2-credit course UC100 omitted because its title is not given
-B|CSE|Computer Science and Engineering
-S1|CY110|Chemistry|3
-S1|CY111|Chemistry Laboratory|2
-S1|MA110|Engineering Mathematics - I|3
-S1|CS110|C Programming|3
-S1|CS111|C Programming Lab|2
-S1|WO110|Engineering Mechanics|3
-S1|CV110|Environmental Studies|1
-S1|CS112|Discrete Mathematical Structures|4
-S2|MA111|Engineering Mathematics - II|3
-S2|PH110|Physics|4
-S2|PH111|Physics Laboratory|1
-S2|ME110|Elements of Mechanical Engineering|2
-S2|ME111|Engineering Graphics|3|L
-S2|SM110|Professional Communication|3
-S2|SM111|Professional Ethics and Human Values|1
-S2|MA208|Probability Theory and Applications|3
-B|ECE|Electronics and Communication Engineering
-S1|CY110|Chemistry|3
-S1|CY111|Chemistry Laboratory|2
-S1|MA110|Engineering Mathematics - I|3
-S1|CS110|C Programming|3
-S1|CS111|C Programming Lab|2
-S1|WO110|Engineering Mechanics|3
-S1|CV110|Environmental Studies|1
-S1|EC101|Joy of Electronics and Communication|4
-S2|MA111|Engineering Mathematics - II|3
-S2|PH110|Physics|4
-S2|PH111|Physics Laboratory|1
-S2|ME110|Elements of Mechanical Engineering|2
-S2|ME111|Engineering Graphics|3|L
-S2|SM110|Professional Communication|3
-S2|SM111|Professional Ethics and Human Values|1
-S2|EC102|Circuits and Systems|4
-B|EE|Electrical and Electronics Engineering
+POOL|IT479|Signals and Systems
+POOL|IT480|Social Computing
+POOL|IT481|Cornerstone/capstone Project
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 160 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 30 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|CDS|B.Tech. Computational and Data Science
 S1|CY110|Chemistry|3
 S1|CY111|Chemistry Laboratory|2
 S1|MA110|Engineering Mathematics - I|3
 S1|CS100|Python Programming|3
 S1|CS101|Python Programming Lab|2
 S1|WO110|Engineering Mechanics|3
+S1|MA112|Digital System Design|4
 S1|CV110|Environmental Studies|1
-S1|EE101|Analysis of Electric Circuits|4
+S1|UC100|Introduction to Design Thinking|2
 S2|MA111|Engineering Mathematics - II|3
 S2|PH110|Physics|4
 S2|PH111|Physics Laboratory|1
-S2|ME110|Elements of Mechanical Engineering|2
-S2|ME111|Engineering Graphics|3|L
+S2|EC100|Elements of Electronics and Communication Engineering|2
+S2|ME111|Engineering Graphics|3
 S2|SM110|Professional Communication|3
+S2|MA113|Linear Algebra|4
 S2|SM111|Professional Ethics and Human Values|1
-S2|EE143|Mathematics for Electrical Engineers|4
-B|ME|Mechanical Engineering
+S3|MA202|Discrete Mathematical Structures|3
+S3|MA221|Data Structures|3
+S3|MA222|Computational Linear Algebra|3
+S3|MA223|Computer Org & Arch|3
+S3|MA224|DS Lab|2
+S3|MA225|COA Lab|2
+S3|MA303|Integral Transforms and Applications|3
+S4|MA207|Numerical Methods|3
+S4|MA208|Probability Theory and Applications|3
+S4|MA226|Operating Systems|3
+S4|MA227|Database Systems|3
+S4|MA228|Operating Systems Lab|2
+S4|MA229|Database Systems Lab|2
+S4|-|Elective||E
+S5|MA302|Data Analysis, Time Series Analysis And Non-Parametric Methods|3
+S5|MA321|Fundamentals of Data Science|3
+S5|MA322|Design & Analysis of Algorithms|3
+S5|MA323|Statistical Methods Lab|2
+S5|MA324|DAA Lab|2
+S5|-|Elective||E
+S5|MA490|Practical Training|1
+S6|SM300|Engineering Economics|3
+S6|MA325|Machine Learning|3
+S6|MA326|Theory of Finite Automata, Formal Languages and Computation|3
+S6|MA327|Scientific Computing Lab|2
+S6|-|Elective||E
+S6|-|Elective||E
+S6|MA491|Seminar|1
+S7|SM302|Principles of Management|3
+S7|MA406|Statistical Design and Analysis of Experiments|3
+S7|MA421|Financial Mathematics|3
+S7|-|Elective||E
+S7|-|Elective||E
+S7|MA498|Major Project I|2
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|-|Elective||E
+S8|-|Elective||E
+S8|MA499|Major Project II|4
+POOL|MA201|Concrete Mathematics
+POOL|MA206|Number Theory and Cryptography
+POOL|MA401|Computational Fluid Dynamics
+POOL|MA403|Mathematical Modelling
+POOL|MA405|Reliability Theory and Applications
+POOL|MA408|Stochastic Analysis and Applications
+POOL|MA500|Capstone Project
+POOL|MA506|Quadratic Forms and Linear Algebra
+POOL|MA507|Image Processing
+POOL|MA508|Soft Computing
+POOL|MA509|Combinatorial Optimization
+POOL|MA512|Numerical Solutions of Differential Equations
+POOL|MA513|Modern Algebra
+POOL|MA514|Pattern Recognition
+POOL|MA515|Statistical Techniques for Data
+POOL|MA516|Software Engineering
+POOL|MA517|Algorithmic Combinatorics
+POOL|MA518|Selected Topics in Graph Theory
+POOL|MA519|Systems Modelling and Simulation
+POOL|MA520|Selected Topics in Computer
+POOL|MA521|Mobile Computing
+POOL|MA523|Computer Networks
+POOL|MA525|Computational Number Theory
+POOL|MA526|Game Theory
+POOL|MA527|Network Security
+POOL|MA528|Introduction to Parallel Programming
+POOL|MA529|Advanced Data Science
+POOL|MA531|Statistical Quality Control
+POOL|MA532|Big data Analytics
+POOL|MA533|Wavelets in Data Science
+POOL|MA534|Cloud Computing
+POOL|MA535|Distributed Computing Systems
+POOL|MA536|Advanced Database Systems
+POOL|MA537|Optimization Techniques
+POOL|MA538|Artificial Intelligence
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 169 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 21 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII; half the batch takes ME112/ME113, WO217/ME205, ME306+WO317/ME307+ME308, ME451+ME440/ME452+ME490 in swapped order - first-listed order used; ME497 Cornerstone/capstone Project appears to be counted within the 21 elective credits
+B|ME|B.Tech. Mechanical Engineering
 S1|MA110|Engineering Mathematics - I|3
 S1|PH110|Physics|4
 S1|PH111|Physics Laboratory|1
-S1|EC100|Elements of Electronics & Communication Engineering|2
+S1|EC100|Elements of Electronics and Communication Engineering|2
 S1|EE110|Elements of Electrical Engineering|2
-S1|ME111|Engineering Graphics|3|L
+S1|ME111|Engineering Graphics|3
 S1|SM110|Professional Communication|3
-S1|SM111|Professional Ethics and Human Values|1
+S1|SM111|Professional Ethics & Human Values|1
 S1|ME112|Materials Science and Engineering|3
 S2|CY110|Chemistry|3
 S2|CY111|Chemistry Laboratory|2
@@ -391,58 +884,261 @@ S2|CS100|Python Programming|3
 S2|CS101|Python Programming Lab|2
 S2|WO110|Engineering Mechanics|3
 S2|CV110|Environmental Studies|1
+S2|UC100|Introduction to Design Thinking|2
 S2|ME113|Mechanics of Deformable Bodies|3
-B|CHE|Chemical Engineering
+S3|MA207|Numerical Methods|3
+S3|ME201|Basic Engineering Thermodynamics|4
+S3|ME202|Fluid Mechanics and Machinery|4
+S3|ME203|Mechanics of Machinery|4
+S3|ME204|Basic Manufacturing Processes|4
+S3|WO217|Mechanics of Solids Lab|1
+S4|MA208|Probability Theory and Applications|3
+S4|ME251|Applied Thermodynamics|3
+S4|ME252|Analysis and Design of Machine Components|4
+S4|ME253|Computer Aided Engineering|3
+S4|ME254|Manufacturing Technology|3
+S4|ME255|Engineering Drawing|3
+S4|ME205|Workshop Practice|2
+S5|SM302|Principles of Management|3
+S5|ME301|Metrology and Instrumentation|4
+S5|ME302|Heat Transfer|3
+S5|ME303|Design of Mechanical Drives|3
+S5|ME304|Automobile Engineering|3
+S5|ME305|Mechatronic Systems|3
+S5|ME306|Metrology and CAD Lab|2
+S5|WO317|Fluid Mechanics and Machinery Lab|1
+S6|SM300|Engineering Economics|3
+S6|ME351|Energy Engineering|3
+S6|ME352|Machine Dynamics and Vibrations|4
+S6|ME353|Control Engineering|3
+S6|ME354|Operations Research|3
+S6|-|Elective||E
+S6|ME307|Machine Shop - 1|2
+S6|ME308|Mechanical Lab - 1|2
+S7|-|Elective||E
+S7|-|Elective||E
+S7|-|Elective||E
+S7|ME497|Cornerstone/capstone Project|3
+S7|ME498|Major Project - 1|2
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S7|ME451|Mechanical Lab - II|2
+S7|ME440|Practical Training / Internship|1
+S8|-|Elective||E
+S8|-|Elective||E
+S8|-|Elective||E
+S8|ME499|Major Project - 2|3
+S8|ME452|Machine Shop - II|2
+S8|ME490|Seminar|1
+POOL|ME311|Finite Element Method
+POOL|ME312|Theory of Elasticity
+POOL|ME313|Hydraulics and Pneumatic Control
+POOL|ME314|Product Design and Development
+POOL|ME315|Theory of Metal Forming
+POOL|ME316|Welding Technology
+POOL|ME317|Basics of Computational Fluid Dynamics
+POOL|ME318|Principles of Turbomachinery
+POOL|ME319|Mini Project I
+POOL|ME320|Cryogenics
+POOL|ME411|Theory of Fatigue and Analysis
+POOL|ME412|Experimental Stress Analysis
+POOL|ME413|Synthesis of Mechanisms
+POOL|ME414|Microsystem Technology
+POOL|ME415|Automation Systems
+POOL|ME416|Robotics
+POOL|ME417|Non-Destructive Evaluation
+POOL|ME418|Production and Operations Management
+POOL|ME419|Composites Materials
+POOL|ME420|IC Engines
+POOL|ME421|Refrigeration and Air Conditioning
+POOL|ME422|Mechanics of Compressible Flow
+POOL|ME423|Multi Body Dynamics
+POOL|ME424|Vehicle Dynamics
+POOL|ME425|Contemporary Concepts in Product Design
+POOL|ME426|Automotive Electronics
+POOL|ME427|Introduction to Additive Manufacturing
+POOL|ME428|Non-Traditional Machining Processes
+POOL|ME429|Energy Auditing and Management
+POOL|ME430|Gas Turbines and Jet Propulsion
+POOL|ME431|Continuum Mechanics
+POOL|ME432|Analytical Mechanics
+POOL|ME433|Condition Monitoring
+POOL|ME434|Microfluidics
+POOL|ME435|Solar Energy
+POOL|ME436|Engineering Tribology
+POOL|ME437|Thermal Stress Analysis
+POOL|ME438|Injury Biomechanics
+POOL|ME439|Introduction to Flight
+POOL|ME441|Pollution Control and Environmental Management
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 165 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 21 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|MME|B.Tech. Metallurgical and Materials Engineering
+S1|MA110|Engineering Mathematics – I|3
+S1|PH110|Physics|4
+S1|PH111|Physics Laboratory|1
+S1|EC100|Elements of Electronics and Communication Engineering|2
+S1|EE110|Elements of Electrical Engg.|2
+S1|ME110|Elements of Mechanical Engg.|2
+S1|ME111|Engineering Graphics|3
+S1|SM110|Professional Communication|3
+S1|SM111|Professional Ethics & Human Values|1
+S2|CY110|Chemistry|3
+S2|CY111|Chemistry Laboratory|2
+S2|MA111|Engineering Mathematics – II|3
+S2|CS100|Python Programming|3
+S2|CS101|Python Programming Lab|2
+S2|WO110|Engineering Mechanics|3
+S2|MT160|Introduction to Materials Science & Technology|4
+S2|CV110|Environmental Studies|1
+S2|UC100|Introduction to Design Thinking|2
+S3|ME200|Workshop|1
+S3|WO200|Mechanics of Materials|3
+S3|MT200|Testing of Materials|3
+S3|MT201|Metallurgical Thermodynamics & Kinetics|4
+S3|MT202|Physical Metallurgy|4
+S3|MT203|Polymer Science and Technology|3
+S4|MT251|Transport Phenomena|4
+S4|MT252|Phase Diagrams|4
+S4|MT253|Principles of Extractive Metallurgy|4
+S4|MT254|X-ray Diffraction & Electron Microscopy|4
+S4|MT255|Instrumental Methods of Analysis|4
+S4|MT256|Measurements and Control|3
+S5|SM302|Principles of Management|3
+S5|MT300|Production of Iron and Ferro Alloys|3
+S5|MT301|Heat Treatment|4
+S5|MT302|Machine Design|4
+S5|MT303|Electronic Properties of Materials|3
+S5|MT304|Physical Metallurgy Lab|2
+S5|MT305|Extractive Metallurgy Lab|2
+S6|MT350|Production of Steel|3
+S6|MT351|Ceramics and Refractories|3
+S6|MT352|Metallography Lab|2
+S6|MT353|Ceramics and Polymers Lab|2
+S6|MT354|Heat Treatment Lab|2
+S6|-|Elective||E
+S6|-|Elective||E
+S7|MT400|Corrosion Engineering|4
+S7|MT401|Metal Forming|3
+S7|MT403|Phase Transformations|3
+S7|-|Elective||E
+S7|-|Elective||E
+S7|MT442|Major Project – I|1
+S7|MT440|Practical Training|1
+S7|MT441|Seminar|1
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|-|Elective||E
+S8|-|Elective||E
+S8|-|Elective||E
+S8|MT492|Major Project – II|3
+POOL|MT306|Fatigue, Fracture and Creep
+POOL|MT307|Fuels and Furnaces
+POOL|MT355|Powder Metallurgy
+POOL|MT356|Joining of Metals
+POOL|MT357|Aerospace Materials
+POOL|MT402|Foundry Technology
+POOL|MT404|Extraction of Non-Ferrous Metals
+POOL|MT405|Secondary Refining of Steels
+POOL|MT406|Process Plant Materials
+POOL|MT407|Advanced Engineering Materials
+POOL|MT408|Thin Films, Coatings and Applications
+POOL|MT409|Nuclear Materials
+POOL|MT410|Fracture of Engineering Materials
+POOL|MT451|Composite Materials
+POOL|MT452|Advanced Welding Technology
+POOL|MT453|Surface Engineering
+POOL|MT454|Processes
+POOL|MT455|Science & Technology of Nanomaterials
+POOL|MT456|Advanced Microscopic Techniques
+POOL|MT457|Smart Materials and Sensors
+POOL|MT493|Cornerstone/capstone Project
+BATCH|NITK UG Curriculum 2023 (Suggested Plan of Study); programme total 170 credits; per-slot elective credits are not printed (Programme Specific Electives incl. mini projects/MOOCs total 21 credits); UC401 Liberal Arts (10 cr) is earned over Sem I-VII and registered in Sem VII
+B|MIN|B.Tech. Mining Engineering
 S1|MA110|Engineering Mathematics - I|3
 S1|PH110|Physics|4
 S1|PH111|Physics Laboratory|1
-S1|EC100|Elements of Electronics & Communication Engineering|2
-S1|EE110|Elements of Electrical Engineering|2
-S1|ME111|Engineering Graphics|3|L
+S1|EC100|Elements of Electronics and Communication Engineering|2
+S1|EE110|Elements of Electrical Engg|2
+S1|ME110|Elements of Mechanical Engg|2
+S1|ME111|Engineering Graphics|3
 S1|SM110|Professional Communication|3
 S1|SM111|Professional Ethics and Human Values|1
-S1|ME110|Elements of Mechanical Engineering|2
 S2|CY110|Chemistry|3
 S2|CY111|Chemistry Laboratory|2
 S2|MA111|Engineering Mathematics - II|3
 S2|CS100|Python Programming|3
 S2|CS101|Python Programming Lab|2
 S2|WO110|Engineering Mechanics|3
-S2|CV110|Environmental Studies|1
-S2|CH150|Process Calculations|4
-B|MME|Metallurgical and Materials Engineering
-S1|MA110|Engineering Mathematics - I|3
-S1|PH110|Physics|4
-S1|PH111|Physics Laboratory|1
-S1|EC100|Elements of Electronics & Communication Engineering|2
-S1|EE110|Elements of Electrical Engineering|2
-S1|ME111|Engineering Graphics|3|L
-S1|SM110|Professional Communication|3
-S1|SM111|Professional Ethics and Human Values|1
-S1|ME110|Elements of Mechanical Engineering|2
-S2|CY110|Chemistry|3
-S2|CY111|Chemistry Laboratory|2
-S2|MA111|Engineering Mathematics - II|3
-S2|CS100|Python Programming|3
-S2|CS101|Python Programming Lab|2
-S2|WO110|Engineering Mechanics|3
-S2|CV110|Environmental Studies|1
-S2|MT160|Introduction to Material Science & Technology|4
-B|MIN|Mining Engineering
-S1|MA110|Engineering Mathematics - I|3
-S1|PH110|Physics|4
-S1|PH111|Physics Laboratory|1
-S1|EC100|Elements of Electronics & Communication Engineering|2
-S1|EE110|Elements of Electrical Engineering|2
-S1|ME111|Engineering Graphics|3|L
-S1|SM110|Professional Communication|3
-S1|SM111|Professional Ethics and Human Values|1
-S1|ME110|Elements of Mechanical Engineering|2
-S2|CY110|Chemistry|3
-S2|CY111|Chemistry Laboratory|2
-S2|MA111|Engineering Mathematics - II|3
-S2|CS100|Python Programming|3
-S2|CS101|Python Programming Lab|2
-S2|WO110|Engineering Mechanics|3
-S2|CV110|Environmental Studies|1
 S2|MI101|Introduction to Mining Engineering|3
+S2|CV110|Environmental Studies|1
+S2|UC100|Introduction to Design Thinking|2
+S3|CV203|Mining Geology|3
+S3|CV218|Mining Geology Laboratory|2
+S3|MI201|Development of Mineral Deposits|3
+S3|MI202|Mine Surveying|4
+S3|MI203|Mine Surveying Lab|2
+S3|-|Elective||E
+S4|ME200|Workshop|1
+S4|ME211|Thermodynamic & Fluid Mechanics|3
+S4|MI251|Mine Environment & Ventilation Engineering|4
+S4|MI252|Mine Environment and Ventilation Engineering Lab|2
+S4|MI253|Applied Mine Surveying Lab|2
+S4|MI254|Mining Machinery|4
+S4|MI255|Industrial Training in Mines–I|1
+S4|-|Elective||E
+S5|SM302|Principles of Management|3
+S5|MI301|Surface Mining Technology|4
+S5|MI302|Mine Hazards, Rescue and Recovery|4
+S5|MI303|Underground Coal Mining Technology|4
+S5|MI304|Industrial Training in Mines–II|1
+S5|-|Elective||E
+S6|SM300|Engineering Economics|3
+S6|MI351|Underground Metal Mining Technology|4
+S6|MI352|Rock Mechanics|4
+S6|MI353|Rock Mechanics Lab.|2
+S6|MI354|Mine Systems Optimization|4
+S6|MI355|Industrial and Professional Practice|1
+S6|MI356|Industrial Training in Mines–III|1
+S6|-|Elective||E
+S7|MI401|Mineral Processing Technology|4
+S7|MI402|Mineral Processing Technology Lab.|2
+S7|MI403|Rock Fragmentation Engineering|4
+S7|MI404|Mine Design Laboratory|2
+S7|MI405|Strata Mechanics|3
+S7|-|Elective||E
+S7|MI449|Mine Design Project-I|2
+S7|UC401|Liberal Arts courses / co-curricular / extracurricular activities (Category A, B, C)|10
+S8|MI451|Mine Legislation & Safety|4
+S8|MI452|Ore Reserve Estimation and Mine Valuation|3
+S8|-|Elective||E
+S8|-|Elective||E
+S8|MI499|Mine Design Project-II|4
+S8|MI453|Mine Projects Exposure|1
+S8|MI490|Seminar|1
+POOL|MI210|Drilling & Blasting Engineering
+POOL|MI211|Seabed Mining
+POOL|MI260|Applied Mine Surveying
+POOL|MI261|Electrical Machinery in Mines
+POOL|MI310|Noise Pollution & Control Engg.
+POOL|MI311|Rock Reinforcement Engg.
+POOL|MI312|Mine Power Systems
+POOL|MI360|Mine Health and Safety Engg.
+POOL|MI361|Advanced Surface Mining Technology
+POOL|MI362|Production Drilling for Oil Wells
+POOL|MI363|Mechanization and Materials Handling
+POOL|MI410|Advanced U/G Coal Mining Technology
+POOL|MI411|Geostatistics
+POOL|MI412|Applications of IT in Mining Projects
+POOL|MI413|Cornerstone/capstone Project
+POOL|MI460|Coal Washing and Handling
+POOL|MI461|Surface Mine Design
+POOL|MI462|Underground Coal Mine Design
+POOL|MI463|Underground Metal Mine Design
+POOL|MI464|Environmental Management and Sustainable
+POOL|MI471|Reliability Analysis of Engg. Systems
+POOL|MI472|Rock Excavation in Mines and Infrastructure Projects
+POOL|MI473|Stability of Rock Slopes
+POOL|MI474|Tunneling Engineering
+POOL|MI475|Numerical Modeling Techniques
+POOL|MI476|Industrial Engineering & Management
+POOL|MI477|Remote Sensing & Geoinformatics
+POOL|MI478|Safety Engineering
+POOL|MI479|Energy Resources Utilization and Climate Change
+POOL|MI485|Project for Machine Learning Minor

@@ -1,0 +1,578 @@
+COLLEGE|NIT Goa
+BATCH|Academic Handbooks 2025 (nitgoa.ac.in/academics/btechhandbook.html), 2023 regulation structure, total 168 credits; minor-only extra elective slots not listed
+URL|https://www.nitgoa.ac.in/uploads/CSE2025.pdf
+B|CSE|Computer Science and Engineering
+S1|MA100|Matrices and Advanced Calculus|4
+S1|PH100|Engineering Physics|3
+S1|CS100|Computer Programming and Problem Solving|3
+S1|EE100|Basics of Electrical Engineering|2
+S1|ME100|Engineering Mechanics|3
+S1|HU100|Liberal Arts|1
+S1|PH101|Engineering Physics Lab|2|L
+S1|CS101|Computer Programming Lab|1|L
+S1|EE101|Basics of Electrical Engineering Lab|1|L
+S1|ME101|Engineering Drawing|3
+S2|MA150|Differential Equations and Vector Calculus|4
+S2|CY150|Engineering Chemistry|3
+S2|HU150|Professional Communication|4
+S2|EC150|Basics of Electronics Engineering|2
+S2|ME150|Basics of Mechanical and Civil Engineering|3
+S2|HU151|Health & Happiness|2
+S2|CY151|Engineering Chemistry Lab|2|L
+S2|EC151|Basics of Electronics Engineering Lab|1|L
+S2|ME151|Workshop Practices|2|L
+S2|PE150|Physical Education|0
+S3|MA201|Probability, Statistics and Queuing Theory|3
+S3|CS200|Data Structures|4
+S3|CS201|Digital Systems Design|3
+S3|CS202|Discrete Mathematics|4
+S3|CS203|Object Oriented Programming|4
+S3|CS204|Data Structures Lab|2|L
+S3|CS205|Digital Systems Design Lab|2|L
+S3|CS206|Object Oriented Programming Lab|2|L
+S4|IE250|Innovation & Entrepreneurship|1
+S4|CS250|Database Systems|4
+S4|CS251|Software Engineering|3
+S4|CS252|Computer Organization and Architecture|4
+S4|CS253|Theory of Computation|4
+S4|CS254|Microprocessor and Microcontrollers|4
+S4|CS255|Database Systems Lab|2|L
+S4|CS256|Microprocessor and Microcontrollers Lab|2|L
+S5|CS300|Operating Systems|4
+S5|CS301|Introduction to Machine Learning|3
+S5|CS302|Design and Analysis of Algorithms|3
+S5|CS303|Number Theory and Cryptography|3
+S5|CS5XX|Elective I|3|E
+S5|CS304|Operating Systems Lab|2|L
+S5|CS305|Design and Analysis of Algorithms Lab|2|L
+S5|CS306|Seminar|1|P
+S5|HU350|Professional Ethics and Human Values|1
+S6|CS350|Distributed Systems|3
+S6|CS351|Compiler Design|3
+S6|CS352|Computer Networks|4
+S6|CS5XX|Elective II|3|E
+S6|CS353|Compiler Design Lab|2|L
+S6|CS354|Computer Networks Lab|2|L
+S6|HS350|Industrial Economics|3
+S6|ES300|Environmental Studies|1
+S7|CS5XX|Elective III|3|E
+S7|CS5XX|Elective IV|3|E
+S7|CS5XX|Elective V|3|E
+S7|CS5XX|Elective VI|3|E
+S7|CS400|Summer Project/Industrial Training|1|P
+S7|CS401|Comprehensive Examination|1
+S7|CS402|Major Project I|2|P
+S7|IKS350|Indian Knowledge System|3
+S8|CS450|Major Project II|3|P
+S8|CS5XX|Elective VII|3|E
+S8|CS5XX|Elective VIII|3|E
+S8|CS5XX|Elective IX|3|E
+POOL|CS500|Object Oriented Analysis and Design (OOAD)
+POOL|CS501|Advanced Data Structures (ADS)
+POOL|CS502|Advanced Computer Architecture (ACA)
+POOL|CS503|Principles of Programming Languages (PPL)
+POOL|CS504|Systems Programming
+POOL|CS505|Data Warehousing and Data Mining (DWDM)
+POOL|CS506|Advanced Database Systems (ADBS)
+POOL|CS507|E-Commerce (EC)
+POOL|CS508|Advanced Operating Systems (AOS)
+POOL|CS509|Cyber Laws & Intellectual Property Right (CLIPR)
+POOL|CS510|Information Theory (IT)
+POOL|CS511|Optimization Techniques in Computing (OT)
+POOL|CS512|Soft Computing (SC)
+POOL|CS513|Applied Algorithms (AA)
+POOL|CS514|Network Management(NM)
+POOL|CS515|Software Architecture (SA)
+POOL|CS516|Web Engineering (WE)
+POOL|CS517|Software Project Management (SPM)
+POOL|CS518|Advanced Compilers (AC)
+POOL|CS519|Computer Vision (CV)
+POOL|CS520|Artificial Intelligence (AI)
+POOL|CS521|Multimedia & Virtual Reality (MVR)
+POOL|CS522|Protocol Engineering(PE)
+POOL|CS523|Software Testing (ST)
+POOL|CS524|Mobile Communications (MC)
+POOL|CS525|Network Security(NS)
+POOL|CS526|Parallel Algorithms (PA)
+POOL|CS527|Distributed Algorithms (DA)
+POOL|CS528|Computer Security Audit and Assurance (CSAA)
+POOL|CS529|Big Data Analysis (BDA)
+POOL|CS530|Secure Software Engineering (SSE)
+POOL|CS531|Computer Graphics (CG)
+POOL|CS532|Graph Theory (GT)
+POOL|CS533|Distributed Computing Systems (DCS)
+POOL|CS534|Virtualization and Cloud Computing
+POOL|CS535|Internet of Things
+POOL|CS536|High Performance Computing
+POOL|CS537|Cluster and Grid Computing
+POOL|CS538|Quantum Computing
+POOL|CS539|Advanced topics in IoT
+POOL|CS540|Modern Cryptography
+POOL|CS541|Cryptocurrency and Blockchain Technology
+POOL|CS542|Penetration Testing
+POOL|CS543|Cyber Crime Investigation and Digital Forensics
+POOL|CS544|Malware Analysis and Mitigation
+POOL|CS545|Design and Analysis of Security Protocols
+POOL|CS546|Privacy Preserving Data Publishing
+POOL|CS547|Secure Multi-Party Computation
+POOL|CS548|Public Key Infrastructure and Trust Management
+POOL|CS549|Security Analytics
+POOL|CS550|Deep Learning
+URL|https://www.nitgoa.ac.in/uploads/ECE2025.pdf
+B|ECE|Electronics and Communication Engineering
+S1|MA100|Matrices and Advanced Calculus|4
+S1|PH100|Engineering Physics|3
+S1|CS100|Computer Programming and Problem Solving|3
+S1|EE100|Basics of Electrical Engineering|2
+S1|ME100|Engineering Mechanics|3
+S1|HU100|Liberal Arts|1
+S1|PH101|Engineering Physics Lab|2|L
+S1|CS101|Computer Programming Lab|1|L
+S1|EE101|Basics of Electrical Engineering Lab|1|L
+S1|ME101|Engineering Drawing|3
+S2|MA150|Differential Equations and Vector Calculus|4
+S2|CY150|Engineering Chemistry|3
+S2|HU150|Professional Communication|4
+S2|EC150|Basics of Electronics Engineering|2
+S2|ME150|Basics of Mechanical and Civil Engineering|3
+S2|HU151|Health & Happiness|2
+S2|CY151|Engineering Chemistry Lab|2|L
+S2|EC151|Basics of Electronics Engineering Lab|1|L
+S2|ME151|Workshop Practices|2|L
+S2|PE150|Physical Education|0
+S3|MA202|Mathematical Methods for Communication Engineering|3
+S3|EC200|Electromagnetic Theory|4
+S3|EC201|Network Theory and Synthesis|4
+S3|EC202|Digital System Design|3
+S3|EC203|Signals & Systems|3
+S3|EC204|Digital System Design Laboratory|2|L
+S3|EC205|Signals & Systems Laboratory|2|L
+S4|IE250|Innovation & Entrepreneurship|1
+S4|EC250|Numerical Methods for ECE|4
+S4|EC251|Analog Electronics|3
+S4|EC252|Principle of Communication Systems|4
+S4|EC253|Sensor Technologies|3
+S4|EC254|Semiconductor Devices|4
+S4|EC255|Analog Electronics Laboratory|2|L
+S4|EC256|Communication Systems Laboratory|2|L
+S5|HU350|Professional Ethics and Human Values|1
+S5|EC300|Control System|4
+S5|EC301|Digital Signal Processing|3
+S5|EC302|Microprocessor and Microcontroller|3
+S5|EC303|Linear Integrated Circuits|3
+S5|ECXXX|Elective I|3|E
+S5|EC304|Digital Signal Processing Laboratory|2|L
+S5|EC305|Microprocessor and Microcontroller Laboratory|2|L
+S5|EC306|Linear Integrated Circuits Laboratory|2|L
+S6|ES300|Environmental Studies|1
+S6|HS350|Industrial Economics|3
+S6|EC350|Digital Communication|3
+S6|EC351|Antenna and RF Engineering|4
+S6|EC352|VLSI Circuit Design|3
+S6|ECXXX|Elective II|3|E
+S6|EC353|Digital Communication Laboratory|2|L
+S6|EC354|Antenna and RF Engineering Laboratory|2|L
+S6|EC355|VLSI Circuit Design Laboratory|2|L
+S6|EC356|Seminar|1|P
+S7|ECXXX|Elective (IKS)|3|E
+S7|ECXXX|Elective III|3|E
+S7|ECXXX|Elective IV|3|E
+S7|ECXXX|Elective V|3|E
+S7|ECXXX|Elective VI|3|E
+S7|EC400|Major Project I|2|P
+S7|EC401|Summer Project/Industrial Training|1|P
+S7|EC402|Comprehensive Examination|1
+S8|ECXXX|Elective VII|3|E
+S8|ECXXX|Elective VIII|3|E
+S8|ECXXX|Elective IX|3|E
+S8|EC450|Major Project II|3|P
+POOL|EC500|Advanced Digital Signal Processing
+POOL|EC501|Biomedical Signal Processing
+POOL|EC502|Adaptive Signal Processing
+POOL|EC503|Statistical Signal Processing
+POOL|EC504|Digital Image Processing
+POOL|EC505|Computer Vision
+POOL|EC506|Information Theory and Coding
+POOL|EC507|Satellite Communication
+POOL|EC508|Fiber Optical Communication
+POOL|EC509|Spread Spectrum Techniques
+POOL|EC510|Wireless Communication
+POOL|EC511|Wireless and Mobile Communication
+POOL|EC512|Remote Sensing Systems
+POOL|EC513|Radar and Navigation System
+POOL|EC514|Modern Radar System
+POOL|EC515|Microwave Devices and Circuits
+POOL|EC516|Power Electronics
+POOL|EC517|VLSI Testing and Testability
+POOL|EC518|Low-Power VLSI
+POOL|EC519|Active Filter Design
+POOL|EC520|Digital System Design using FPGA
+POOL|EC521|Advanced Analog IC Design
+POOL|EC522|Electromagnetic Interference and
+POOL|EC523|Computer Architecture and Organization
+POOL|EC524|Array Signal Processing
+POOL|EC525|Communication Networks and Switching
+POOL|EC526|Computational Electromagnetics
+POOL|EC591|Selected Topics in Communication
+POOL|EC592|Selected Topics in Signal Processing
+POOL|EC593|Selected Topics in VLSI
+POOL|EC594|Selected Topics in Electronics
+POOL|EC595|Selected Topics in Microelectronics
+URL|https://www.nitgoa.ac.in/uploads/EEE2025.pdf
+B|EE|Electrical and Electronics Engineering
+S1|MA100|Matrices and Advanced Calculus|4
+S1|PH100|Engineering Physics|3
+S1|CS100|Computer Programming and Problem Solving|3
+S1|EE100|Basics of Electrical Engineering|2
+S1|ME100|Engineering Mechanics|3
+S1|HU100|Liberal Arts|1
+S1|PH101|Engineering Physics Lab|2|L
+S1|CS101|Computer Programming Lab|1|L
+S1|EE101|Basics of Electrical Engineering Lab|1|L
+S1|ME101|Engineering Drawing|3
+S2|MA150|Differential Equations and Vector Calculus|4
+S2|CY150|Engineering Chemistry|3
+S2|HU150|Professional Communication|4
+S2|EC150|Basics of Electronics Engineering|2
+S2|ME150|Basics of Mechanical and Civil Engineering|3
+S2|HU151|Health & Happiness|2
+S2|CY151|Engineering Chemistry Lab|2|L
+S2|EC151|Basics of Electronics Engineering Lab|1|L
+S2|ME151|Workshop Practices|2|L
+S2|PE150|Physical Education|0
+S3|MA203|Probability, Statistics and Complex Analysis|3
+S3|EE200|Circuit Theory|4
+S3|EE201|Electromagnetic Fields|3
+S3|EE202|Analog and Integrated Circuits|3
+S3|EE203|Electrical and Electronics Measurements|3
+S3|EE204|Simulation Lab|2|L
+S3|EE205|Electrical and Electronics Measurements Lab|2|L
+S3|EE206|Tinkering Lab - I|2|L
+S4|IE250|Innovation & Entrepreneurship|1
+S4|EE250|Signals and Systems|3
+S4|EE251|Electrical Machines - I|3
+S4|EE252|Digital Systems|3
+S4|EE253|Control Systems|4
+S4|EE254|Computational Methods|3
+S4|EE255|Electrical Machines - I Lab|2|L
+S4|EE256|Analog and Digital Circuit Lab|2|L
+S4|EE257|Control System Lab|2|L
+S5|ES300|Environmental Studies|1
+S5|EE300|Power Electronics|3
+S5|EE301|Electrical Machines - II|3
+S5|EE302|Power Systems - I|4
+S5|EE303|Microprocessor and Microcontroller|3
+S5|YY5XX|Elective I|3|E
+S5|EE304|Electrical Machine Lab - II|2|L
+S5|EE305|Microprocessor Lab|2|L
+S5|EE306|Tinkering Lab - II|1|L
+S5|EE307|Seminar|1|P
+S6|HU350|Professional Ethics and Human Values|1
+S6|EE350|Electrical System Design|3
+S6|EE351|Electrical Drives|3
+S6|EE352|Power Systems - II|4
+S6|YY5XX|Elective II (IKS)|3|E
+S6|YY5XX|Elective III|3|E
+S6|EE353|Power Electronic and Drives Lab|2|L
+S6|EE354|Power System Lab|2|L
+S6|EE355|Electrical and Electronic Design Lab|2|L
+S7|EE400|Major Project - I|2|P
+S7|EE401|Summer Project / Industrial Training|1|P
+S7|EE402|Comprehensive Examination|1
+S7|HS350|Industrial Economics|3
+S7|-|Elective IV|3|E
+S7|-|Elective V|3|E
+S7|-|Elective VI|3|E
+S7|-|Elective VII|3|E
+S8|EE450|Major Project - II|3|P
+S8|-|Elective VIII|3|E
+S8|-|Elective IX|3|E
+S8|-|Elective X|3|E
+POOL|EE500|Selected Topics in Electrical Engineering
+POOL|EE501|Electrical Safety: Standards and Protocols
+POOL|EE502|Electricity Markets
+POOL|EE503|Energy Auditing
+POOL|EE504|Utilization of Electrical Energy & Illumination
+POOL|EE505|Building Management Systems
+POOL|EE510|Power System Protection
+POOL|EE511|Advanced Power System Protection
+POOL|EE512|Power System Operation and Control
+POOL|EE513|Power Quality
+POOL|EE514|Smart Electric Grids
+POOL|EE515|Microgrid Operation and Control
+POOL|EE516|HVDC and FACTS
+POOL|EE517|Power Distribution Systems
+POOL|EE518|High Voltage Engineering
+POOL|EE520|Advanced Power Electronics
+POOL|EE521|Power Electronic Converters for Renewable Energy
+POOL|EE522|Advanced Electric Drives
+POOL|EE523|Electrical Machine Design
+POOL|EE524|Special Electric Machines
+POOL|EE530|Renewable Energy Systems
+POOL|EE531|Electric Vehicles
+POOL|EE532|Autonomous Vehicles and Drones
+POOL|EE533|Robotics and Automation
+POOL|EE534|Energy Storage Systems
+POOL|EE540|Advanced Control System
+POOL|EE541|Embedded Systems Design
+POOL|EE542|Embedded Control System
+POOL|EE543|Digital Signal Processing
+POOL|EE544|Digital Image Processing
+POOL|EE545|FPGA based Digital Design
+POOL|EE550|Applied Linear Algebra for Electrical Engineers
+POOL|EE551|Intelligent Systems in Electrical Engineering
+POOL|EE552|Optimization Techniques for Electrical Engineering
+POOL|EE553|Soft Computing
+POOL|EE554|Internet of Things (IoT) in Electrical Engineering
+POOL|EE555|IoT, IoV, IoD and IIoT Applications in Electrical Engineering
+POOL|EE556|Cyber Physical Systems
+POOL|EE557|Cyber Security in Electrical Grids
+POOL|EE558|AI and ML Applications in Electrical Engineering
+POOL|EE559|Evolutionary Computation for Electrical Engineering
+POOL|EE560|VLSI Technology
+POOL|EE561|Multimedia Systems
+POOL|EE562|Reliability Engineering
+URL|https://www.nitgoa.ac.in/uploads/CVE2025.pdf
+B|CE|Civil Engineering
+S1|MA100|Matrices and Advanced Calculus|4
+S1|PH100|Engineering Physics|3
+S1|CS100|Computer Programming and Problem Solving|3
+S1|EE100|Basics of Electrical Engineering|2
+S1|ME100|Engineering Mechanics|3
+S1|HU100|Liberal Arts|1
+S1|PH101|Engineering Physics Lab|2|L
+S1|CS101|Computer Programming Lab|1|L
+S1|EE101|Basics of Electrical Engineering Lab|1|L
+S1|ME101|Engineering Drawing|3
+S2|MA150|Differential Equations and Vector Calculus|4
+S2|CY150|Engineering Chemistry|3
+S2|HU150|Professional Communication|4
+S2|EC150|Basics of Electronics Engineering|2
+S2|ME150|Basics of Mechanical and Civil Engineering|3
+S2|HU151|Health & Happiness|2
+S2|CY151|Engineering Chemistry Lab|2|L
+S2|EC151|Basics of Electronics Engineering Lab|1|L
+S2|ME151|Workshop Practices|2|L
+S2|PE150|Physical Education|0
+S3|MA200|Advanced Differential Equations and Complex Analysis|3
+S3|CV200|Mechanics of Solids|3
+S3|CV201|Mechanics of Fluids|3
+S3|CV202|Surveying|3
+S3|CV203|Engineering Geology|3
+S3|CV204|Building and Construction Materials|3
+S3|CV205|Material Testing Laboratory|2|L
+S3|CC206|Fluid Mechanics Laboratory|2|L
+S3|CV207|Surveying Laboratory|2|L
+S4|IE250|Innovation and Entrepreneurship|1
+S4|CV250|Computational Methods in Civil Engineering|3
+S4|CV251|Structural Analysis|4
+S4|CV252|Geotechnical Engineering|3
+S4|CV253|Environmental Engineering|3
+S4|CV254|Highway Engineering|3
+S4|CV255|Concrete Technology Laboratory|2|L
+S4|CV256|Building Design and Drafting Studio|2|L
+S5|ES300|Environmental Studies|1
+S5|CV301|Design of Reinforced Concrete Structures|4
+S5|CV302|Advanced Structural Analysis|4
+S5|CV5XX|Elective I|3|E
+S5|CV303|Foundation Engineering|3
+S5|CV304|Waste Water Engineering|3
+S5|CV300|Seminar|1|P
+S5|CV305|Transportation Engineering Laboratory|2|L
+S5|CV306|Geotechnical Engineering Laboratory|2|L
+S6|HU300|Human Values and Professional Ethics|1
+S6|CV350|Estimation, Costing and Specification|4
+S6|CV351|Design of Steel Structures|4
+S6|CV352|Engineering Hydrology and Irrigation Systems|4
+S6|CV5XX|Elective II|3|E
+S6|CV353|Structural Design Studio|2|L
+S6|CV354|Environmental Engineering Laboratory|2|L
+S6|IKXXX|OE-IKS|3|E
+S7|HS300|Industrial Economics|3
+S7|CV401|Summer Project/Industrial Training|1|P
+S7|CV402|Major Project-I|2|P
+S7|CV400|Comprehensive Examination|1
+S7|CV5XX|Elective III|3|E
+S7|CV5XX|Elective IV|3|E
+S7|CV5XX|Elective V|3|E
+S7|CV5XX|Elective VI|3|E
+S8|CV550|Major Project-II|3|P
+S8|CV5XX|Elective VII|3|E
+S8|CV5XX|Elective VIII|3|E
+S8|CV5XX|Elective IX|3|E
+POOL|CV550|Major project-II
+POOL|CV501|Railway, Airport and Harbour Engineering
+POOL|CV502|Advanced Surveying
+POOL|CV503|Irrigation and Hydraulic Structures
+POOL|CV504|Prestressed concrete Structures
+POOL|CV505|Road Safety and Management
+POOL|CV506|Earth retaining structures
+POOL|CV507|Construction Planning and Management
+POOL|CV508|Concrete Composite Materials
+POOL|CV509|Solid waste management
+POOL|CV510|Groundwater hydrology
+POOL|CV511|Hazardous waste management
+POOL|CV512|Advanced Highway Engineering
+POOL|CV513|Geotechnical Investigation of Construction Projects
+POOL|CV514|Advanced RCC structures
+POOL|CV515|Engineering optimization
+POOL|CV516|Ocean Engineering
+POOL|CV517|Structural Stability
+POOL|CV518|Remote Sensing and GIS
+POOL|CV519|Non Destructive Testing and Evaluation
+POOL|CV520|Finite Element Method
+POOL|CV521|Pavement Design
+POOL|CV522|Advanced Foundation Engineering
+POOL|CV523|Environmental pollution and Control
+POOL|CV524|Quality and Safety in Construction
+POOL|CV525|Structural Dynamics
+POOL|CV526|River Engineering
+POOL|CV527|Design of Concrete Bridges
+POOL|CV528|Geo-environmental Engineering
+POOL|CV529|Occupational health and Safety Act
+POOL|CV530|Non-Conventional and Renewable Energy
+POOL|CV531|Water Distribution Systems
+POOL|CV532|Smart Materials and Structures
+POOL|CV533|City and Urban Planning
+POOL|CV534|Pavement Evaluation and Management
+POOL|CV535|Irrigation Structures and Hydropower Engineering
+POOL|CV536|Industrial Waste Treatment
+POOL|CV537|Ground Improvement Techniques
+POOL|CV538|Repair and Rehabilitation of Structures
+POOL|CV539|Computational Fluid Dynamics
+POOL|CV540|Soil Dynamics and Design of Machine Foundations
+POOL|CV541|Advanced Steel Structures
+POOL|CV542|Structural Health Monitoring
+POOL|CV543|Reinforced Earth and Geosynthetics
+POOL|CV544|Urban Stormwater Management
+POOL|CV545|Traffic Engineering
+POOL|CV546|Disaster management and Mitigation
+POOL|CV548|Air and noise pollution control
+POOL|CV549|Earthquake resistant structures
+POOL|CV551|Rock Mechanics and Engineering
+POOL|CV552|Forensic Structural Engineering
+POOL|CV553|Wind Resistant Designs
+POOL|CV554|Tunnel and Underground Structures
+POOL|CV555|Offshore structures
+POOL|CV556|Numerical Modelling in Geotechnical Engineering
+POOL|CV557|Hydro climatology
+POOL|CV558|Green Building Design
+POOL|CV547|Environmental Impact Assessment of
+URL|https://www.nitgoa.ac.in/uploads/Mechanical2025.pdf
+B|ME|Mechanical Engineering
+S1|MA100|Matrices and Advanced Calculus|4
+S1|PH100|Engineering Physics|3
+S1|CS100|Computer Programming and Problem Solving|3
+S1|EE100|Basics of Electrical Engineering|2
+S1|ME100|Engineering Mechanics|3
+S1|HU100|Liberal Arts|1
+S1|PH101|Engineering Physics Lab|2|L
+S1|CS101|Computer Programming Lab|1|L
+S1|EE101|Basics of Electrical Engineering Lab|1|L
+S1|ME101|Engineering Drawing|3
+S2|MA150|Differential Equations and Vector Calculus|4
+S2|CY150|Engineering Chemistry|3
+S2|HU150|Professional Communication|4
+S2|EC150|Basics of Electronics Engineering|2
+S2|ME150|Basics of Mechanical and Civil Engineering|3
+S2|HU151|Health & Happiness|2
+S2|CY151|Engineering Chemistry Lab|2|L
+S2|EC151|Basics of Electronics Engineering Lab|1|L
+S2|ME151|Workshop Practices|2|L
+S2|PE150|Physical Education|0
+S3|MA200|Advanced Differential Equations and Complex Analysis|3
+S3|ME200|Mechanics of Solids|3
+S3|ME201|Materials and Metallurgical Engineering|3
+S3|ME202|Fluid Mechanics|4
+S3|ME203|Mechanics of Machinery|4
+S3|ME204|Engineering Thermodynamics|3
+S3|ME205|Design Lab-1|2|L
+S3|ME206|Machine Drawing and Computer Graphics|2|L
+S4|IE250|Innovation & Entrepreneurship|1
+S4|ME250|Computational Methods in Engineering|3
+S4|ME251|Design of Machine Elements - I|3
+S4|ME252|Manufacturing Technology - I|4
+S4|ME253|Machine Dynamics and Vibrations|3
+S4|ME254|Applied Thermodynamics|3
+S4|ME255|Thermal Lab - I|2|L
+S4|ME256|Machine Shop - I|2|L
+S4|ME257|Design Lab - II|2|L
+S5|ES300|Environmental Studies|1
+S5|ME300|Seminar|1|P
+S5|ME5XX|Elective 1|3|E
+S5|ME301|Turbomachines|3
+S5|ME302|Manufacturing Technology - II|3
+S5|ME303|Heat Transfer|4
+S5|ME304|Design of Machine Elements - II|4
+S5|ME305|Machine Shop - II|2|L
+S5|ME306|Thermal Lab - II|2|L
+S6|HU350|Professional Ethics and Human Values|1
+S6|IK350|Indian Knowledge System|3
+S6|ME350|Metrology|3
+S6|ME351|Computer Aided Engineering|4
+S6|ME352|Industrial Engineering|3
+S6|ME5XX|Elective 2|3|E
+S6|ME353|Computer Aided Engineering (CAE) Lab|2|L
+S6|ME354|Metrology Lab|2|L
+S7|ME400|Summer Project/Industrial Training|1|P
+S7|ME401|Comprehensive Examination|1
+S7|ME402|Major Project-I|2|P
+S7|HS350|Industrial Economics|3
+S7|ME5XX|Elective 3|3|E
+S7|ME5XX|Elective 4|3|E
+S7|ME5XX|Elective 5|3|E
+S7|ME5XX|Elective 6|3|E
+S8|ME450|Major Project-II|3|P
+S8|ME5XX|Elective 7|3|E
+S8|ME5XX|Elective 8|3|E
+S8|ME5XX|Elective 9|3|E
+POOL|ME500|Automatic Control
+POOL|ME501|Advanced Mechanics of Solids
+POOL|ME502|Agricultural Machinery
+POOL|ME503|Biomechanics
+POOL|ME504|Continuum Mechanics
+POOL|ME505|Dynamics of Mechanical Systems
+POOL|ME506|Fatigue in Design
+POOL|ME507|Fracture Mechanics
+POOL|ME508|Machinery Fault Diagnosis
+POOL|ME509|Synthesis of Mechanisms
+POOL|ME510|Tribology
+POOL|ME511|Automation Technologies
+POOL|ME512|Composite Materials
+POOL|ME513|Design for Manufacturing and Assembly
+POOL|ME514|Ergonomics
+POOL|ME515|Introduction to Additive Manufacturing
+POOL|ME516|Industrial Robotics
+POOL|ME517|Mechatronics
+POOL|ME518|Micro-Nano Manufacturing Processes
+POOL|ME519|Non-Destructive Testing
+POOL|ME520|Non-Traditional Manufacturing Processes
+POOL|ME521|Production and Operation Management
+POOL|ME522|Tool Design
+POOL|ME523|Aerodynamics
+POOL|ME524|Automobile Engineering
+POOL|ME525|Power Plant Engineering
+POOL|ME526|Solar Energy Utilization
+POOL|ME527|Waste to Energy Conversion Systems
+POOL|ME528|Experimental Methods in Fluid Flow and Heat Transfer
+POOL|ME529|Advanced Thermodynamics
+POOL|ME530|Gas Dynamics and Jet Propulsion
+POOL|ME531|Internal Combustion Engines
+POOL|ME532|Introduction to Turbulent Flows
+POOL|ME533|Heating Ventilation and Air Conditioning
+POOL|ME534|Refrigeration and Air-Conditioning
+POOL|ME535|Computational Fluid Dynamics
+POOL|ME536|Finite Element Methods
+POOL|ME500OE|Microelectromechanical Systems
+POOL|ME501OE|Artificial Intelligence in Engineering
+POOL|ME502OE|Computer Integrated Manufacturing
+POOL|ME503OE|Industrial Safety
+POOL|ME504OE|Lean Manufacturing
+POOL|ME505OE|Product Design for Engineers
+POOL|ME506OE|Quality Control and Reliability
+POOL|ME507OE|Supply Chain Management
+POOL|ME508OE|Value Engineering
+POOL|ME509OE|Engineering Optimization
+POOL|ME510OE|Alternate Fuels and Automotive Emission Control
+POOL|ME511OE|Energy Auditing and Management
+POOL|ME512OE|Renewable Energy Systems

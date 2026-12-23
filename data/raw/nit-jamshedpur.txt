@@ -1,7 +1,117 @@
 COLLEGE|NIT Jamshedpur
-URL|https://nitjsr.ac.in/backend/uploads/curriculum/CSE%20Curriculum%20and%20Syllabus.pdf
-BATCH|CSE curriculum and syllabus (batch year not stated); semesters 1-2 not in document
+URL|https://www.nitjsr.ac.in/backend/uploads/curriculum/B.Tech_ECE_NITJsr_Curriculum%202018%20Batch%20onwards.pdf
+BATCH|B.Tech.(Hons.) course structure, ECE dept (Dept. of ECE NIT Jamshedpur, June 2019), 2018 batch onwards; printed grand total 190 credits; S1-S2 is the common first-year scheme (Group I: CE, EE, ECE, CSE; physics cycle in S1, chemistry cycle in S2), first-year credits as printed in this document; Yoga/NSS/NCC/Life Skills carries no credit
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|PH1101|Engineering Physics|4
+S1|MA1101|Engineering Mathematics-I|4
+S1|EE1101|Basic Electrical and Electronics Engineering|4
+S1|CE1101|Environment and Ecology|3
+S1|MM1101|Material Science|3
+S1|ME1103|Engineering Graphics|3
+S1|PH1102|Physics Laboratory|2
+S1|EE1102|Basic Electrical & Electronics Laboratory|2
+S2|CH1201|Engineering Chemistry|4
+S2|MA1201|Engineering Mathematics-II|4
+S2|ME1201|Engineering Mechanics|4
+S2|HS1201|English for Communication|4
+S2|CS1201|Computer Programming|3
+S2|ME1202|Engineering Mechanics Laboratory|2
+S2|CH1202|Engineering Chemistry Laboratory|2
+S2|MF1201|Workshop Practices|2
+S3|MA1301|Engineering Mathematics-III|4
+S3|EC1301|Signals and Systems|3
+S3|EC1302|Electromagnetic Engineering|4
+S3|EC1303|Network and Systems|3
+S3|EC1304|Solid State Electronics|4
+S3|EC1306|Data Structures and Program Design|4
+S3|EC1305|Solid State Electronics Lab|2
+S3|EC1307|Data Structures and Program Design Lab|2
+S4|EC1401|Digital Circuits & Systems|4
+S4|EC1403|Antennas and Wave Propagation|4
+S4|EC1404|Analog Communication|4
+S4|EC1406|Analog Electronics|4
+S4|EC1408|Control Systems|3
+S4|EC1402|Digital Circuits & Systems Lab|2
+S4|EC1405|Analog Communication Lab|2
+S4|EC1407|Analog Electronics Lab|2
+S5|EC1501|VLSI Design|4
+S5|EC1503|Digital Communication|4
+S5|EC1505|Electronic Measurements and Instrumentation|3
+S5|EC1506|Microprocessor & Microcontroller|4
+S5|HS1501|Intellectual Property Right|3
+S5|EC1502|VLSI Design Lab|2
+S5|EC1504|Digital Communication Lab|2
+S5|EC1507|Microprocessor & Microcontroller Lab|2
+S6|EC1601|Digital Signal Processing|4
+S6|EC1603|Industrial Electronics & Drives|4
+S6|EC1604|RF & Microwave Engineering|4
+S6|EC1606|Embedded Systems|4
+S6|EC16XX|Elective-1|3|E
+S6|HS1601|Soft Skills|3
+S6|EC1602|Digital Signal Processing Lab|2
+S6|EC1605|RF & Microwave Engineering Lab|2
+S7|EC1701|Mobile & Wireless Communications|4
+S7|EC17XX|Elective-2|3|E
+S7|EC17XX|Elective-3|3|E
+S7|HS1701|Principles of Management|3
+S7|EC1702|Industrial Training Viva-Voce|2
+S7|EC1703|Minor Project|4
+S8|EC1801|Optical Communications|4
+S8|EC18XX|Open Elective|3|E
+S8|EC18XX|Elective-4|3|E
+S8|EC1802|Comprehensive Viva Voce|2
+S8|EC1803|Major Project|8
+S1|-|Yoga/NSS/NCC/Life Skills||P
+S2|-|Yoga/NSS/NCC/Life Skills||P
+POOL|EC1607|Elective-1: VLSI Technology
+POOL|EC1608|Elective-1: Information Theory and Coding
+POOL|EC1609|Elective-1: Advanced Logic Design
+POOL|EC1610|Elective-1: Image Processing
+POOL|EC1611|Elective-1: Mobile Communication
+POOL|EC1612|Elective-1: Artificial Intelligence
+POOL|EC1704|Elective-2 and 3: CMOS VLSI Design
+POOL|EC1705|Elective-2 and 3: Low Power VLSI Design
+POOL|EC1706|Elective-2 and 3: FPGA Design
+POOL|EC1707|Elective-2 and 3: Software for Embedded Systems
+POOL|EC1708|Elective-2 and 3: Real Time Operating Systems
+POOL|EC1709|Elective-2 and 3: Wireless Sensor Networks
+POOL|EC1710|Elective-2 and 3: Soft Computing
+POOL|EC17111|Elective-2 and 3: Broadband Networks
+POOL|EC1712|Elective-2 and 3: Electronic Design automation Tools
+POOL|EC1713|Elective-2 and 3: Modern Radar Systems
+POOL|EC1804|Elective-4: Satellite Communications
+POOL|EC1805|Elective-4: Network Planning & Management
+POOL|EC1806|Elective-4: Biomedical Instrumentation
+POOL|EC1807|Elective-4: Network Security
+POOL|EC1808|Elective-4: Applied Photonics
+POOL|EC1809|Elective-4: Adaptive Signal Processing
+POOL|EC1810|Elective-4: Statistical Signal Processing
+POOL|HS1828|Open Elective: Linguistic Languages (German/French/Sanskrit)
+POOL|CE1829|Open Elective: Professional Ethics for Engineering
+POOL|CE1830|Open Elective: Disaster Management, Mitigation and Preparedness Program
+POOL|ME1831|Open Elective: Energy
+POOL|HS1801|Open Elective: Entrepreneurship
+URL|https://www.nitjsr.ac.in/backend/uploads/curriculum/CSE%20Curriculum%20and%20Syllabus.pdf
+BATCH|CSE curriculum and syllabus (S3-S8) from the CSE curriculum PDF on the NIT Jamshedpur curriculum page (batch year not stated; same 2018-scheme series); S1-S2 = common first-year scheme (Group I: CE, EE, ECE, CSE) as printed with credits in the ECE department document (2018 batch onwards) because the CSE PDF has no S1-S2
 B|CSE|B.Tech. Computer Science and Engineering
+S1|PH1101|Engineering Physics|4
+S1|MA1101|Engineering Mathematics-I|4
+S1|EE1101|Basic Electrical and Electronics Engineering|4
+S1|CE1101|Environment and Ecology|3
+S1|MM1101|Material Science|3
+S1|ME1103|Engineering Graphics|3
+S1|PH1102|Physics Laboratory|2
+S1|EE1102|Basic Electrical & Electronics Laboratory|2
+S2|CH1201|Engineering Chemistry|4
+S2|MA1201|Engineering Mathematics-II|4
+S2|ME1201|Engineering Mechanics|4
+S2|HS1201|English for Communication|4
+S2|CS1201|Computer Programming|3
+S2|ME1202|Engineering Mechanics Laboratory|2
+S2|CH1202|Engineering Chemistry Laboratory|2
+S2|MF1201|Workshop Practices|2
+S1|-|Yoga/NSS/NCC/Life Skills||P
+S2|-|Yoga/NSS/NCC/Life Skills||P
 S3|HS1301|Introduction to Soft Skills|3
 S3|MA1301|Engineering Mathematics - III|3
 S3|CS1301|Digital System Design|4
@@ -15,36 +125,458 @@ S4|CS1402|Theory of Computation|4
 S4|CS1403|Microprocessors and Microcontroller|4
 S4|CS1404|Operating System|4
 S4|CS1405|Computer Organization and Architecture|4
-S4|CS1406|Database Management System Lab|2
-S4|CS1407|Microprocessors and Microcontroller Lab|2
+S4|CS1406|Database Management System Lab.|2
+S4|CS1407|Microprocessors and Microcontroller Lab.|2
 S4|CS1408|Operating System Lab|2
 S5|CS1501|Computer Graphics|4
 S5|CS1502|Computer Networks|4
 S5|CS1503|Soft Computing|4
 S5|CS1504|Software Engineering|3
-S5|CS1505|Professional Elective - I|3
+S5|CS1505|Professional Elective - I|3|E
 S5|CS1506|Computer Graphics Lab|2
 S5|CS1507|Soft Computing Lab|2
 S5|CS1508|Software Engineering Lab|2
-S5|CS1509|Term Paper (Project)|2|P
+S5|CS1509|Term Paper(Project)|2
 S6|CS1601|Object Oriented System Design|4
 S6|CS1602|High Performance Computing|4
 S6|CS1603|Compiler Design|4
-S6|CS1604|Professional Elective - II|3
-S6|CS1605|Open Elective - I|4
+S6|CS1604|Professional Elective - II|3|E
+S6|CS1605|Open Elective - I|4|E
 S6|CS1606|Compiler Design Lab|2
-S6|CS1607|Minor Project|2|P
-S6|CS1608|Industrial Training|2|P
+S6|CS1607|Minor Project|2
+S6|CS1608|Industrial Training|2
 S7|HS1701|Organizational Behaviour and Industrial Psychology|3
 S7|HS1702|Industrial Economics|3
 S7|CS1701|Artificial Intelligence|4
-S7|CS1702|Professional Elective - III|3
-S7|CS1703|Open Elective - II|4
-S7|CS1704|Comprehensive Viva and Seminar|2|P
-S7|CS1705|Open Elective - II Lab|2|L
-S7|CS1706|Major Project - I|4|P
+S7|CS1702|Professional Elective - III|3|E
+S7|CS1703|Open Elective - II|4|E
+S7|CS1704|Comprehensive Viva and Seminar|2
+S7|CS1705|Open Elective - II Lab|2|E
+S7|CS1706|Major Project- I|4
 S8|CS1801|Management Information System|3
-S8|CS1802|Professional Elective - IV|4
-S8|CS1803|Open Elective - III|4
-S8|CS1804|Open Elective - III Lab|2|L
-S8|CS1805|Major Project - II|11|P
+S8|CS1802|Professional Elective - IV|4|E
+S8|CS1803|Open Elective - III|4|E
+S8|CS1804|Open Elective - III Lab|2|E
+S8|CS1805|Major Project- II|11
+POOL|CS5051|Elective 1 (Professional Elective I): Data Mining & Data Ware Housing
+POOL|CS5052|Elective 1 (Professional Elective I): Principle of Programming Language
+POOL|CS5053|Elective 1 (Professional Elective I): System Software
+POOL|CS5054|Elective 1 (Professional Elective I): Advance Microprocessor System
+POOL|CS5055|Elective 1 (Professional Elective I): Graph Theory
+POOL|CS5056|Elective 1 (Professional Elective I): Special Topics in CS-I
+POOL|CS5057|Elective 1 (Professional Elective I): Wireless Sensor Network
+POOL|CS5058|Elective 1 (Professional Elective I): Data Science
+POOL|CS5059|Elective 1 (Professional Elective I): Advanced Computer Architecture
+POOL|CS5060|Elective 1 (Professional Elective I): Wireless Communication
+POOL|CS5061|Elective 1 (Professional Elective I): Digital Signal Processing
+POOL|CS5062|Elective 1 (Professional Elective I): Cryptographic Foundations
+POOL|CS6041|Elective 2 (Professional Elective II): Software Testing
+POOL|CS6042|Elective 2 (Professional Elective II): Software Architecture
+POOL|CS6043|Elective 2 (Professional Elective II): Software Project Management
+POOL|CS6044|Elective 2 (Professional Elective II): Modelling & Simulation
+POOL|CS6045|Elective 2 (Professional Elective II): Multimedia Applications
+POOL|CS6046|Elective 2 (Professional Elective II): E- Commerce
+POOL|CS6047|Elective 2 (Professional Elective II): Special Topics in CS-II
+POOL|CS6048|Elective 2 (Professional Elective II): Image Processing
+POOL|CS7041|Elective 3 (Professional Elective III): Mobile Computing
+POOL|CS7042|Elective 3 (Professional Elective III): Internet Technology
+POOL|CS7043|Elective 3 (Professional Elective III): Web Technology
+POOL|CS7044|Elective 3 (Professional Elective III): Ethical Hacking
+POOL|CS7045|Elective 3 (Professional Elective III): Cryptography & Network Security
+POOL|CS7046|Elective 3 (Professional Elective III): Information Theory & Coding
+POOL|CS7047|Elective 3 (Professional Elective III): Fundamentals of Reliability Engineering
+POOL|CS7048|Elective 3 (Professional Elective III): Distributed Operating Systems
+POOL|CS7049|Elective 3 (Professional Elective III): Special Topics in CS-III
+POOL|CS7050|Elective 3 (Professional Elective III): Pattern Recognition
+POOL|CS7051|Elective 3 (Professional Elective III): Optimization Techniques
+POOL|CS7052|Elective 3 (Professional Elective III): Network Security
+POOL|CS7053|Elective 3 (Professional Elective III): Biometric Security
+POOL|CS7054|Elective 3 (Professional Elective III): Bioinformatics
+POOL|CS8031|Elective 4 (Professional Elective IV): Real-Time Systems
+POOL|CS8032|Elective 4 (Professional Elective IV): Grid Computing
+POOL|CS8033|Elective 4 (Professional Elective IV): Nano Technology
+POOL|CS8034|Elective 4 (Professional Elective IV): Pattern Recognition
+POOL|CS8035|Elective 4 (Professional Elective IV): Computer Vision
+POOL|CS8036|Elective 4 (Professional Elective IV): Fault Tolerant Systems
+POOL|CS8037|Elective 4 (Professional Elective IV): Special Topics in CS-IV
+POOL|CS8038|Elective 4 (Professional Elective IV): Machine Learning
+POOL|CSO1|Open Elective: VLSI System Design
+POOL|CSO2|Open Elective: Digital Signal Processing
+POOL|CSO3|Open Elective: Digital Image Processing
+POOL|CSO4|Open Elective: Values and ethics of profession
+POOL|CSO5|Open Elective: Wireless Communications
+POOL|CSO6|Open Elective: Robotics
+POOL|CSO7|Open Elective: Embedded & Control Systems
+POOL|CSO8|Open Elective: CAD/CAM
+POOL|CSO9|Open Elective: Environmental Engineering
+POOL|CSO10|Open Elective: Internet of Things
+POOL|CSO11|Open Elective: Ad-hoc and Wireless Networks
+POOL|CSO12|Open Elective: Intrusion Detection Systems
+POOL|CSO13|Open Elective: Information Theory and Coding
+POOL|CSO14|Open Elective: Distributed Computing
+POOL|CSO15|Open Elective: Cluster and Grid Computing
+POOL|CSO16|Open Elective: Cloud Computing
+POOL|CSO17|Open Elective: Natural Language Processing
+URL|https://www.nitjsr.ac.in/backend/uploads/curriculum/Final%20UG_BOS%20Civil%20_%202018.pdf
+BATCH|B.Tech.(Hons.) Curricula and Syllabi 2018 (NIT Jamshedpur, 8/6/2018; Civil, S3-S8); S1-S2 = common first-year scheme (Group I: CE, EE, ECE, CSE) as printed with credits in the ECE department document (2018 batch onwards) because the Civil PDF has no S1-S2
+B|CE|B.Tech. Civil Engineering
+S1|PH1101|Engineering Physics|4
+S1|MA1101|Engineering Mathematics-I|4
+S1|EE1101|Basic Electrical and Electronics Engineering|4
+S1|CE1101|Environment and Ecology|3
+S1|MM1101|Material Science|3
+S1|ME1103|Engineering Graphics|3
+S1|PH1102|Physics Laboratory|2
+S1|EE1102|Basic Electrical & Electronics Laboratory|2
+S2|CH1201|Engineering Chemistry|4
+S2|MA1201|Engineering Mathematics-II|4
+S2|ME1201|Engineering Mechanics|4
+S2|HS1201|English for Communication|4
+S2|CS1201|Computer Programming|3
+S2|ME1202|Engineering Mechanics Laboratory|2
+S2|CH1202|Engineering Chemistry Laboratory|2
+S2|MF1201|Workshop Practices|2
+S1|-|Yoga/NSS/NCC/Life Skills||P
+S2|-|Yoga/NSS/NCC/Life Skills||P
+S3|CE1301|Engineering Mathematics-III|4
+S3|CE1302|Survey-I|3
+S3|CE1303|Strength of Materials|4
+S3|CE1304|Building Materials and Construction|3
+S3|CE1305|Engineering Geology & Seismology|3
+S3|CE1306|Fluid Mechanics-I|3
+S3|CE1307|Building Materials Lab|1
+S3|CE1308|Building Planning and Drawing|1
+S3|CE1309|Engineering Geology Lab|1
+S3|CE1310|Strength of Materials Lab|1
+S4|CE1401|Concrete Technology|3
+S4|CE1402|Survey-II|3
+S4|CE1403|Structural Analysis-I|4
+S4|CE1404|Fluid Mechanics-II|4
+S4|CE1405|Geotechnical Engineering-I|4
+S4|CE1406|Design of Concrete Structures-I|4
+S4|CE1407|Concrete Lab|1
+S4|CE1408|Survey Field Work|1
+S4|CE1409|Fluid Mechanics Lab|1
+S5|CE1501|Structural Analysis – II|4
+S5|CE1502|Geotechnical Engineering – II|4
+S5|CE1503|Water Resources Engineering|4
+S5|CE1504|Design of Steel Structures|4
+S5|CE1505|Environmental Engineering-I|4
+S5|CE1506|Geotechnical Engineering – I Lab|1
+S5|CE1507|Detailing of structures|1
+S5|CE1508|Environmental Engineering Lab|1
+S6|CE1601|Design of Concrete Structure-II|4
+S6|CE1602|Transportation Engineering-I|4
+S6|CE1603|Environmental Engineering-II|4
+S6|CE1604|Estimating & Costing & Valuation|3
+S6|CE16XX|Professional Elective-I|3|E
+S6|CE1605|Geotechnical Engineering – II Lab|1
+S6|CE1606|CAD LAB.|1
+S6|CE1607|Transportation Engineering Lab|1
+S7|CE1701|Structural Dynamics and Earthquake|4
+S7|CE1702|Irrigation Engineering|4
+S7|CE1703|Transportation Engineering-II|3
+S7|OE17XX|Open Elective-I|4|E
+S7|CE17XX|Professional Elective - II|3|E
+S7|CE1704|Projects & Industrial Training|4
+S7|CE1705|Computational Method in Civil|1
+S8|CE1801|Prestress Concrete Design|3
+S8|CE1802|Civil Construction, Planning and|3
+S8|OE18XX|Open Elective - II|4|E
+S8|CE18XX|Professional Elective – III|3|E
+S8|CE18XX|Professional Elective – IV|3|E
+S8|CE1803|Projects and Seminar|5
+POOL|CE1608|Professional Elective I: Ground Improvement Techniques
+POOL|CE1609|Professional Elective I: Advanced Foundation Design
+POOL|CE1610|Professional Elective I: Earth Pressures and Retaining Structures
+POOL|CE1611|Professional Elective I: Soil Dynamics and Machine Foundation
+POOL|CE1612|Professional Elective I: Traffic Safety and Assessment
+POOL|CE1613|Professional Elective I: Transportation System and Planning
+POOL|CE1706|Professional Elective II: Water Supply Systems
+POOL|CE1707|Professional Elective II: Remote Sensing and GIS Applications for Land and Water Resources
+POOL|CE1708|Professional Elective II: Hydraulic Structures & Hydro power Engineering
+POOL|CE1709|Professional Elective II: Environmental Impact Assessment
+POOL|CE1710|Professional Elective II: Computational Intelligence for Hydro Systems
+POOL|CE1711|Professional Elective II: Embakment Dam Engineering
+POOL|CE1804|Professional Elective III: Bridge Engineering
+POOL|CE1805|Professional Elective III: Theory of Elasticity
+POOL|CE1806|Professional Elective III: Finite Element Method
+POOL|CE1807|Professional Elective III: Construction Safety and Fire Engineering
+POOL|CE1808|Professional Elective III: Advanced Concrete Design
+POOL|CE1809|Professional Elective III: Offshore Structures
+POOL|CE1810|Professional Elective IV: Port and Harbour Engineering
+POOL|CE1811|Professional Elective IV: Disaster Management
+POOL|CE1812|Professional Elective IV: High Rise Structures
+POOL|CE1813|Professional Elective IV: Solid Waste Management
+POOL|CE1814|Professional Elective IV: Environmental Pollution and Control
+POOL|CE1815|Professional Elective IV: Traffic Engineering
+POOL|CE1816|Professional Elective IV: Rock Engineering
+POOL|CE1712|Open Elective I: Planning for Sustainable Development
+POOL|CE1713|Open Elective I: Project Management
+POOL|CE1817|Open Elective II: Rural Technology & Community Development
+URL|https://www.nitjsr.ac.in/backend/uploads/curriculum/MED_Revised_syllabus_26-8-19.pdf
+BATCH|Course structure for B.Tech (Hons) Mechanical Engineering effective for 2018 batch onwards (Dept. of Mechanical Engineering, NIT Jamshedpur; printed total 198 credits); S1 = chemistry cycle / S2 = physics cycle (Group II: ME, MFG, MME)
+B|ME|B.Tech. Mechanical Engineering
+S1|CH1101|Chemistry|4
+S1|MA1101|Mathematics-I|4
+S1|ME1101|Engineering Mechanics|4
+S1|HS1101|English for Communication|4
+S1|CS1101|Computer Programming|3
+S1|ME1102|Engineering Mechanics Laboratory|2
+S1|CH1102|Chemistry Laboratory|2
+S1|MF1101|Workshop Practice|2
+S2|PH1201|Physics|4
+S2|MA1202|Mathematics-II|4
+S2|EE1201|Basic Electrical and Electronics Engineering|4
+S2|CE1201|Environment and Ecology|3
+S2|MM1201|Material Science|3
+S2|PH1202|Physics Laboratory|2
+S2|EE1202|Basic Electrical & Electronics Laboratory|2
+S2|ME1203|Engineering Graphics|3
+S3|MA1303|Mathematics-III|4
+S3|ME1304|Mechanics of Solids|4
+S3|MF1302|Manufacturing Process-I|4
+S3|ME1305|Thermodynamics|4
+S3|ME1306|Kinematics of Machinery|4
+S3|ME1307|Mechanics of Solids Laboratory|2
+S3|MF1303|Manufacturing Process-I Laboratory|2
+S3|ME1308|Thermodynamics Laboratory|2
+S4|MA1404|Numerical Methods and Computational Techniques|4
+S4|ME1409|Dynamics of Machinery|4
+S4|ME1410|Steam Power System|4
+S4|ME1411|Fluid Mechanics|4
+S4|HS1402|Introduction to soft skill|3
+S4|ME1412|Machine Drawing Lab|2
+S4|ME1413|Dynamics of Machinery Laboratory|2
+S4|ME1414|Fluid Mechanics Laboratory|2
+S5|ME1515|Heat and Mass Transfer|4
+S5|ME1516|Vibration and Control|4
+S5|MF1504|Manufacturing Process-II|4
+S5|HS1503|Industrial Economics|3
+S5|ME1517|Design of Machine Elements|4
+S5|ME1518|Heat and Mass Transfer Laboratory|2
+S5|ME1519|Measurement Laboratory|3
+S5|ME1520|Design and Drawing Laboratory|2
+S6|ME1621|Fluid Machinery|4
+S6|ME1622|Refrigeration and Air conditioning|4
+S6|ME1623|Mechanical System Design|4
+S6|ME1624|Internal Combustion Engine & Gas Turbine|4
+S6|MF1605|Industrial Management|3
+S6|ME1625|Fluid Machinery Laboratory|2
+S6|ME1626|Applied Thermodynamics Laboratory|2
+S6|ME1627|Mechanical System Design Laboratory|2
+S7|ME1728|Computational Mechanics|4
+S7|ME1729|Computer Aided Design and Manufacturing|4
+S7|-|Professional Elective-I|4|E
+S7|-|Professional Elective-II|4|E
+S7|-|Open Elective-I|3|E
+S7|ME1730|Computational Mechanics Laboratory|2
+S7|ME1731|CAD & CAM Laboratory|2
+S7|ME1732|Minor Project|2
+S8|-|Professional Elective-III|4|E
+S8|-|Professional Elective-IV|4|E
+S8|-|Open Elective-II|3|E
+S8|ME1833|Major Project|10
+S2|-|Yoga/NSS/NCC/Life Skills||P
+POOL|ME1734|Professional Elective: Turbomachinery
+POOL|ME1735|Professional Elective: Heat Exchanger Design
+POOL|ME1736|Professional Elective: Robotics and its Applications
+POOL|ME1737|Professional Elective: Finite Element Method
+POOL|ME1738|Professional Elective: Advanced Thermodynamics
+POOL|ME1739|Professional Elective: Tribology
+POOL|ME1740|Professional Elective: Supply Chain Management
+POOL|ME1741|Professional Elective: Fuels, Combustion and Pollution
+POOL|ME1742|Professional Elective: Total Productive Maintenance and Value Engineering
+POOL|ME1743|Professional Elective: Advanced Energy Conversion systems
+POOL|ME1844|Professional Elective: Machinery Fault Diagnosis and Signal Processing
+POOL|ME1845|Professional Elective: Gas Dynamics and Propulsion
+POOL|ME1846|Professional Elective: Nuclear Power and Safety
+POOL|ME1847|Professional Elective: Polymers and Composites
+POOL|ME1848|Professional Elective: Operation Research
+POOL|ME1849|Professional Elective: Automobile Engineering
+POOL|ME1850|Professional Elective: Power Plant Engineering
+POOL|ME1851|Professional Elective: Mechatronics
+POOL|ME1852|Professional Elective: Instrumentation & Control
+POOL|CE1701|Open Elective: Environmental Engineering and Management
+POOL|HS1704|Open Elective: Organizational Behavior and Industrial Psychology
+POOL|HS1705|Open Elective: Management Information System
+POOL|ME1753|Open Elective: Rural Entrepreneurship Development
+POOL|ME1754|Open Elective: Professional Ethics
+POOL|CE1702|Open Elective: Continuum Mechanics
+POOL|EC1801|Open Elective: Soft Computing
+POOL|EE1802|Open Elective: Artificial Neural Networks
+POOL|EE1803|Open Elective: Intelligent control
+POOL|ME1855|Open Elective: Green Technologies
+POOL|ME1856|Open Elective: Ancient Indian Science and Technology
+POOL|PH1802|Open Elective: Engineering Applications of Lasers
+POOL|ME1857|Open Elective: Renewable Energy System
+URL|https://www.nitjsr.ac.in/backend/uploads/curriculum/BOS%20for%20B.Tech%20(Hons.)%20in%20Prod.%20&%20Ind.%20Engg._new.pdf
+BATCH|Course structure for B.Tech.(Hons) Production & Industrial Engineering, Dept. of Manufacturing Engineering, NIT Jamshedpur (batch year not stated; printed total 199 credits); S1 = chemistry cycle / S2 = physics cycle
+B|PIE|B.Tech. Production and Industrial Engineering
+S1|CH11XX|Engineering Chemistry|4
+S1|MA1101|Engineering Mathematics-I|4
+S1|ME1101|Engineering Mechanics|4
+S1|HS1101|English for Communication|4
+S1|CS1101|Computer Programming|3
+S1|ME1102|Engineering Mechanics Laboratory|2
+S1|CH1102|Engineering Chemistry Laboratory|2
+S1|PI1101|Workshop Practice|2
+S2|PH1201|Engineering Physics|4
+S2|MA1202|Engineering Mathematics-II|4
+S2|EE1201|Basic Electrical and Electronics Engineering|4
+S2|CE1201|Environment and Ecology|3
+S2|MM1201|Material Science|3
+S2|PH1202|Engineering Physics Laboratory|2
+S2|EE1202|Basic Electrical & Electronics Laboratory|2
+S2|ME1203|Engineering Graphics|3
+S3|MA1301|Engineering Mathematics-III|3
+S3|HS1302|Introduction to Soft Skills|3
+S3|ME1304|Engineering Thermodynamics|4
+S3|PI1302|Quality Assurance and Reliability|4
+S3|ME1305|Mechanics of Solids|4
+S3|ME1306|Fluid Mechanics and Machinery|4
+S3|ME1307|Fluid Mechanics and Machinery Laboratory|2
+S3|ME1308|Mechanics of Solids Laboratory|2
+S4|PR401|Metrology|3
+S4|PR402|Numerical Methods and Applications|4
+S4|PR403|Manufacturing Processes-I|4
+S4|PR404|Theory of Machines|4
+S4|PR405|Production Management-I|3
+S4|PR406|Industrial Economics and Accountancy|4
+S4|PR407|Metrology Laboratory|2
+S4|PR408|Casting, Welding & Forming Laboratory|2
+S5|PR501|CAD/CAM|4
+S5|PR502|Machine Design|4
+S5|PR503|Manufacturing Process-II|4
+S5|PR504|Production Management-II|3
+S5|PR505|Design of Production Tooling|4
+S5|PR506|Additive Manufacturing|3
+S5|PR507|Machining Laboratory|2
+S5|PR508|Machine Design Laboratory|2
+S6|PR601|Design for Manufacturing & Assembly|3
+S6|PR602|Metal Forming|3
+S6|PR603|Operation Research|4
+S6|PR604|Non-traditional Manufacturing Processes|4
+S6|PR605|Total Quality Management|4
+S6|PR606|Professional Elective-I|3|E
+S6|PR607|Non-traditional Manufacturing Processes Laboratory|2
+S6|PR608|CAD/CAM Laboratory|2
+S7|PR701|Automation and Robotics|4
+S7|PR702|Supply Chain Management|3
+S7|PR703|Professional Elective-II|3|E
+S7|PR704|Professional Elective-III|3|E
+S7|PR705|Open Elective-I (Any professional elective subject from other branches)|3|E
+S7|PR706|Flexible Manufacturing Systems Laboratory|2
+S7|PR707|Minor Project|4
+S7|PR708|Industrial Training|2
+S8|PR801|Work Study Design & Ergonomics|4
+S8|PR802|Professional Elective-IV|3|E
+S8|PR803|Open Elective-II (Any professional elective subject from other branches)|3|E
+S8|PR804|Major Project|8
+S8|PR805|Industrial Engineering and Ergonomics Laboratory|2
+S8|PR806|Comprehensive Viva|2
+S2|-|Yoga/NSS/NCC/Life Skills||P
+POOL|-|Professional Elective I (PR606): Digital Manufacturing
+POOL|-|Professional Elective I (PR606): Finite Element Methods
+POOL|-|Professional Elective I (PR606): Surface Engineering
+POOL|-|Professional Elective I (PR606): Production Planning and Control
+POOL|-|Professional Elective I (PR606): Concurrent Engineering
+POOL|-|Professional Elective I (PR606): Reliability Engineering
+POOL|-|Professional Elective I (PR606): IC Engines and Gas Turbines
+POOL|-|Professional Elective II (PR703): Precision Engineering
+POOL|-|Professional Elective II (PR703): Lean Manufacturing
+POOL|-|Professional Elective II (PR703): Organizational Behavior and Industrial Psychology
+POOL|-|Professional Elective II (PR703): Production Design and Process Planning
+POOL|-|Professional Elective III (PR704): Theory of Abrasive Machining
+POOL|-|Professional Elective III (PR704): Product Design and Development
+POOL|-|Professional Elective III (PR704): Project Management
+POOL|-|Professional Elective III (PR704): Advanced Welding Processes
+POOL|-|Professional Elective IV: Manufacturing of Composite Materials
+POOL|-|Professional Elective IV: Energy Conservation and Management
+POOL|-|Professional Elective IV: Tribology
+POOL|-|Professional Elective IV: Quantity Production Methods
+POOL|-|Professional Elective IV: Entrepreneurship Management
+POOL|-|Professional Elective IV: Knowledge Management
+POOL|-|Professional Elective IV: Human Resource Management
+POOL|-|Professional Elective IV: Industrial Relation and Safety
+URL|https://www.nitjsr.ac.in/backend/uploads/curriculum/B.TechMME.pdf
+BATCH|Course structure of B.Tech.(Hons.) in Metallurgical & Materials Engineering, NIT Jamshedpur (batch year not stated; printed total 204 credits); S1 = chemistry cycle / S2 = physics cycle
+B|MME|B.Tech. Metallurgical and Materials Engineering
+S1|CH1101|Chemistry|4
+S1|MA1101|Mathematics-I|4
+S1|ME1101|Engineering Mechanics|4
+S1|HS1101|English for Communication|4
+S1|CS1101|Computer Programming|3
+S1|ME1102|Engineering Mechanics Laboratory|2
+S1|CH1102|Chemistry Laboratory|2
+S1|MF1101|Workshop Practice|2
+S2|PH1201|Physics|4
+S2|MA1202|Mathematics-II|4
+S2|EE1201|Basic Electrical and Electronics Engineering|4
+S2|CE1201|Environment and Ecology|3
+S2|MM1201|Material Science|3
+S2|PH1202|Physics Laboratory|2
+S2|EE1202|Basic Electrical & Electronics Laboratory|2
+S2|ME1203|Engineering Graphics|3
+S3|MA1301|Mathematics-III|4
+S3|MM1302|Principles of Physical Metallurgy|4
+S3|MM1303|Thermodynamics and Kinetics of Materials|4
+S3|HS1301|Introduction to soft skills|3
+S3|MM1305|Transport Phenomena in Materials Processing|4
+S3|MM1306|Numerical Methods in Materials Processing|3
+S3|MM1307|Physical Metallurgy and Metallography Lab|2
+S3|MM1308|Numerical Methods and Thermodynamics Lab|2
+S4|MM1401|Deformation Behavior of Materials|4
+S4|MM1402|Phase Transformations and Heat Treatment of Materials|4
+S4|MM1403|Principles of Extractive Metallurgy|4
+S4|MM1404|Physics of Materials|4
+S4|MM1405|Materials Characterization|4
+S4|MM1406|Mechanical Testing and Working of Materials Lab|2
+S4|MM1407|Extractive Metallurgy Lab|2
+S4|MM1408|Materials Characterization Lab|2
+S5|MM1501|Extractive Metallurgy of Non-Ferrous Metals|4
+S5|MM1502|Manufacturing Process in Metallurgy – Casting, Solidification and Joining|4
+S5|MM1503|Deformation Processing and Forming Technology|4
+S5|MM1504|Powder Metallurgy and Ceramics|4
+S5|MM1505|Iron Making|4
+S5|MM1506|Powder Metallurgy Lab|2
+S5|MM1507|Manufacturing Process in Metallurgy Lab|2
+S5|MM1508|Seminar/Minor Project Presentation|2
+S6|MM1601|Surface Engineering|4
+S6|MM1602|Materials Selection and Design|3
+S6|MM1603|X-ray Diffraction and Electron Microscopy|4
+S6|MM1604|Steel Making|4
+S6|MM16XX|Professional Elective - I|3|E
+S6|HS1601|Intellectual Property Rights|3
+S6|MM1607|Heat Treatment Lab|2
+S6|MM1608|Seminar Presentation|2
+S7|MM1701|Environmental Degradation of Materials and its Protection|4
+S7|MM1702|Advanced Engineering Materials|4
+S7|MM1703|Creep, Fatigue and Fracture|3
+S7|MM17XX|Professional Elective II|3|E
+S7|HS17XX|Open Elective I|3|E
+S7|MM1706|Design Lab|2
+S7|MM1707|Industrial Training and Tour|2
+S7|MM1708|Project|4
+S8|MM1801|Non-Destructive Testing|4
+S8|MM1802|Entrepreneurship and Professional Ethics|3
+S8|MM18XX|Professional Elective III|3|E
+S8|MM1804|Organizational Behavior and Industrial Psychology|3
+S8|MM1805|Project|10
+S8|MM1806|Comprehensive Viva|3
+S2|-|Yoga/NSS/NCC/Life Skills||P
+POOL|MM1609|Professional Elective I: Non-Equilibrium Processing of Materials
+POOL|MM1610|Professional Elective I: Materials for High Temperature Applications
+POOL|MM1611|Professional Elective I: Materials for Automotive Applications
+POOL|MM1612|Professional Elective I: Materials for Strategic Applications
+POOL|MM1704|Professional Elective II: Nanomaterials: Processing and Properties
+POOL|MM1705|Professional Elective II: Materials for Biomedical Applications
+POOL|MM1709|Professional Elective II: Energy Management in Metallurgical Industries
+POOL|MM1710|Professional Elective II: Tool and Alloy Steels
+POOL|MM1711|Professional Elective II: Continuous Casting of Steel
+POOL|MM1712|Professional Elective II: Electrical and Magnetic Materials
+POOL|HS1701|Open Elective I: Principles of Management
+POOL|HS1702|Open Elective I: Total Quality Management
+POOL|MM1807|Professional Elective III: Pollution Control and Waste Management in Iron and Steel Industries
+POOL|MM1808|Professional Elective III: Process Modelling
+POOL|MM1809|Professional Elective III: Nuclear Metallurgy

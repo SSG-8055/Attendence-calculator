@@ -1,111 +1,424 @@
 COLLEGE|NIT Silchar
-URL|https://www.nits.ac.in/storage/StudentCorner/studentcorner_68c293b09a772.pdf
-BATCH|Course structure w.e.f. AY 2025-26; document covers semesters 1-2 only; EAA slot is a basket choice
-B|CSE|B.Tech. Computer Science & Engineering
-S1|MA-11001|Mathematics - I|3
-S1|PH-11001|Physics|3
-S1|CS-11001|Programming and Data Structures|3
-S1|HS-11001|English for Technical Communication|3
-S1|CS11002|Data Science|3
-S1|CE-12001|Computer Aided Drawing & Graphics|2|L
-S1|PH-12001|Physics Laboratory|1
-S1|-|Extra Academic Activity (EAA Basket)|1
-S2|MA 11003|Mathematics - II|3
-S2|CY-11002|Chemistry|3
-S2|ME-11001|Engineering Mechanics|3
-S2|CS11003|Discrete Structure|3
-S2|EE-11001|Electrical & Electronics Science|3
-S2|EE12001|Electrical & Electronics Science Lab|1
-S2|ME-12002|Workshop Practice|1|L
-S2|CY12002|Chemistry Laboratory|1
-S2|-|Extra Academic Activity (EAA Basket)|1
-B|ECE|B.Tech. Electronics & Communication Engineering
-S1|MA-11001|Mathematics - I|3
-S1|CY-11001|Chemistry|3
-S1|ME-11001|Engineering Mechanics|3
-S1|EC11002|Semiconductor Devices and Applications|3
-S1|EC-11001|Electrical and Electronic Technology|3
-S1|EC-12001|Electrical and Electronic Technology Lab|1
-S1|ME-12001|Workshop Practice|1|L
-S1|CY-12001|Chemistry Laboratory|1
-S1|-|Extra Academic Activity (EAA Basket)|1
-S2|MA-11002|Mathematics - II|3
-S2|PH-11002|Physics|3
-S2|CS-11001|Programming and Data Structures|3
-S2|HS-11001|English for Technical Communication|3
-S2|EC11003|Fundamentals of Analog and Digital Circuit|3
-S2|CE-12001|Computer Aided Drawing & Graphics|2|L
-S2|PH-12001|Physics Laboratory|1
-S2|-|Extra Academic Activity (EAA Basket)|1
-B|EE|B.Tech. Electrical Engineering
-S1|MA-11001|Mathematics - I|3
-S1|CY-11001|Chemistry|3
-S1|ME-11001|Engineering Mechanics|3
-S1|EE11002|Fundamentals of Electrical Engineering and Practices|3
-S1|EC-11001|Electrical and Electronic Technology|3
-S1|EC-12001|Electrical and Electronic Technology Lab|1
-S1|ME-12001|Workshop Practice|1|L
-S1|CY-12001|Chemistry Laboratory|1
-S1|-|Extra Academic Activity (EAA Basket)|1
-S2|MA-11002|Mathematics - II|3
-S2|PH-11002|Physics|3
-S2|CS-11001|Programming and Data Structures|3
-S2|HS-11001|English for Technical Communication|3
-S2|EE11003|Electrical Measurement and Measuring Instruments|3
-S2|CE-12001|Computer Aided Drawing & Graphics|2|L
-S2|PH-12001|Physics Laboratory|1
-S2|-|Extra Academic Activity (EAA Basket)|1
-B|ME|B.Tech. Mechanical Engineering
-S1|MA-11001|Mathematics - I|3
-S1|PH-11001|Physics|3
-S1|CS-11001|Programming and Data Structures|3
-S1|HS-11001|English for Technical Communication|3
-S1|ME11002|Fundamentals of Mechanical Engineering|3
-S1|CE-12001|Computer Aided Drawing & Graphics|2|L
-S1|PH-12001|Physics Laboratory|1
-S1|-|Extra Academic Activity (EAA Basket)|1
-S2|MA 11003|Mathematics - II|3
-S2|CY-11002|Chemistry|3
-S2|ME-11001|Engineering Mechanics|3
-S2|ME11003|Engineering Thermodynamics|3
-S2|EE-11001|Electrical & Electronics Science|3
-S2|EE12001|Electrical & Electronics Science Lab|1
-S2|ME-12002|Workshop Practice|1|L
-S2|CY12002|Chemistry Laboratory|1
-S2|-|Extra Academic Activity (EAA Basket)|1
+URL|https://www.nits.ac.in/storage/files/final-course-structure-ug2025entrybatch-onwrads-22-06-2026.pdf
+BATCH|B.Tech. Course Structure for UG 2025 entry batch onwards (final, after Senate; document dated 22-06-2026); 170 credits (19+19+25+25+25+25+24+8); Sem VIII shown for Category-I students (not opting for Job/Research Internship) - Category-II take MOOC (3) + Job/Research Internship (3) + Grand Viva (2); PD/PB slot course lists not given in document
 B|CE|B.Tech. Civil Engineering
-S1|MA-11001|Mathematics - I|3
-S1|PH-11001|Physics|3
-S1|CS-11001|Programming and Data Structures|3
-S1|HS-11001|English for Technical Communication|3
-S1|CE11002|Building Materials and Construction|3
-S1|CE-12001|Computer Aided Drawing & Graphics|2|L
-S1|PH-12001|Physics Laboratory|1
-S1|-|Extra Academic Activity (EAA Basket)|1
-S2|MA 11003|Mathematics - II|3
-S2|CY-11002|Chemistry|3
-S2|ME-11001|Engineering Mechanics|3
-S2|CE11003|Engineering Survey|3
-S2|EE-11001|Electrical & Electronics Science|3
-S2|EE12001|Electrical & Electronics Science Lab|1
-S2|ME-12002|Workshop Practice|1|L
-S2|CY12002|Chemistry Laboratory|1
-S2|-|Extra Academic Activity (EAA Basket)|1
+S1|MA11001|Algebra and Calculus|3
+S1|PH11001|Wave Mechanics and Optics|3
+S1|CS11001|Programming and Data Structure|3
+S1|HS11001|English for Technical Communication|3
+S1|CE11001|Building Materials & Construction|3
+S1|CE12001|Computer Aided Drawing & Graphics|2
+S1|PH12001|Physics Lab|1
+S1|-|EAA Course|1|E
+S2|MA11002|Numerical and Mathematical Methods for Differential Equations|3
+S2|CY11002|Engineering Chemistry|3
+S2|ME11002|Engineering Mechanics|3
+S2|EE11002|Electrical & Electronics Science|3
+S2|CE11002|Engineering Survey|3
+S2|ME12002|Workshop Practice|1
+S2|EE12002|Electrical & Electronics Science Lab|1
+S2|CY12002|Chemistry Lab|1
+S2|-|EAA Courses|1|E
+S3|MA21001|Applied Mathematical Analysis and Statistics|3
+S3|HS21001|Engineering Economics|3
+S3|CE21003|Fluid Mechanics|3
+S3|CE21005|Concrete Technology|3
+S3|CE21007|Highway Engineering|3
+S3|CE21009|Strength of Materials|3
+S3|CE22001|Functional Planning of Building|2
+S3|CE22003|Material Testing Lab|1.5
+S3|CE22005|Fluid Mechanics Lab|1.5
+S3|CE22007|Computer Programming Lab|1.5
+S3|-|EAA Courses|0.5|E
+S4|CE21002|Environmental Science|2
+S4|CE21004|Structural Analysis-I|3
+S4|CE21006|Design of Structures-I|4
+S4|CE21008|Geotechnical Engineering-I|3
+S4|CE21010|Water Supply Engineering|3
+S4|CE21012|Hydraulic Engineering|3
+S4|CE22002|Field Surveying|2
+S4|CE22004|Highway Engineering Lab|1.5
+S4|CE25002 / CE26002|Basic Internship / Mini Project (either/or)|2|P
+S4|CE25004|Grand Viva Level - 1|1
+S4|-|EAA Courses|0.5|E
+S5|MS31001|Start-Up and IPR|2
+S5|CE31001|Structural Analysis-II|4
+S5|CE31003|Design of Structures-II|4
+S5|CE31005|Geotechnical Engineering-II|3
+S5|CE31007|Estimation & Costing|3
+S5|-|Professional Depth Course -1|3|E
+S5|CE32001|Concrete Testing Lab|1.5
+S5|CE32003|Computational Structural Engineering Lab|1.5
+S5|CE32005|Environmental Engineering Lab|1.5
+S5|CE32007|Geotechnical Engineering Lab-I|1.5
+S6|MS31002|Business Management|3
+S6|CE31002|Railway & Airport Engineering|3
+S6|CE31004|Water Resources Engineering|4
+S6|-|Professional Depth Course -2|3|E
+S6|-|Professional Depth Course -3|3|E
+S6|-|Professional Breadth Course -1|3|E
+S6|CE32002|Water Resources Engineering Lab|1.5
+S6|CE32004|Computational Geotechnical Engineering Lab|1.5
+S6|CE32006|Traffic Engineering Lab|1.5
+S6|CE32008|Geotechnical Engineering Lab-II|1.5
+S7|CE41001|Sanitation Engineering|3
+S7|-|Professional Depth Course -4|3|E
+S7|-|Professional Depth Course -5|3|E
+S7|-|Professional Breadth Course -2|3|E
+S7|CE42001|Computational Water Resources Engineering Lab|2
+S7|CE45001|Summer/Winter Internship|1
+S7|CE45003|Major Project|9
+S8|-|Professional Breadth Course -3|3|E
+S8|-|Professional Breadth Course -4 (or CE46002 Capstone Project, 3 credits)|3|E
+S8|CE45004|Grand Viva Level – 2|2
+B|CSE|B.Tech. Computer Science & Engineering
+S1|MA11001|Algebra and Calculus|3
+S1|PH11001|Wave Mechanics and Optics|3
+S1|CS11001|Programming and Data Structure|3
+S1|HS11001|English for Technical Communication|3
+S1|CS11003|Foundation of Data Science|3
+S1|CE12001|Computer Aided Drawing & Graphics|2
+S1|PH12001|Physics Lab|1
+S1|-|EAA Course|1|E
+S2|MA11002|Numerical and Mathematical Methods for Differential Equations|3
+S2|CY11002|Engineering Chemistry|3
+S2|ME11002|Engineering Mechanics|3
+S2|EE11002|Electrical & Electronics Science|3
+S2|CS11004|Discrete Structure|3
+S2|ME12002|Workshop Practice|1
+S2|EE12002|Electrical & Electronics Science Lab|1
+S2|CY12002|Chemistry Lab|1
+S2|-|EAA Courses|1|E
+S3|MA21001|Applied Mathematical Analysis and Statistics|3
+S3|HS21001|Engineering Economics|3
+S3|CS21001|Data Structures and Algorithms|4
+S3|CS21003|Digital Logic and Microprocessor|4
+S3|CS21005|Object-Oriented Programming|3
+S3|CS21007|Introduction to Data Communication|3
+S3|CS22001|Data Structures and Algorithms Lab|1.5
+S3|CS22003|Digital Logic and Microprocessor Lab|1.5
+S3|CS22005|Computational Tools and Programming Lab|1.5
+S3|-|EAA Courses|0.5|E
+S4|CE21002|Environmental Science|2
+S4|CS21002|Computer Architecture and Organisation|3
+S4|CS21004|Design and Analysis of Algorithms|4
+S4|CS21006|Database Management System|3
+S4|CS21008|Artificial Intelligence|3
+S4|CS22002|Design and Analysis of Algorithms Lab|1.5
+S4|CS22004|Database Management System Lab|1.5
+S4|CS22006|Artificial Intelligence Lab|1.5
+S4|CS22008|Applied Probability Theory Lab|1
+S4|CS22010|Web Application Development Lab|1
+S4|CS25002 / CS26002|Basic Internship / Mini Project (either/or)|2|P
+S4|CS25004|Grand Viva Level - 1|1
+S4|-|EAA Courses|0.5|E
+S5|MS31001|Start-Up and IPR|2
+S5|CS31001|Computer Network|4
+S5|CS31003|Operating System|3
+S5|CS31005|Formal Language Automata Theory|4
+S5|CS31007|Software Engineering|3
+S5|-|Professional Depth Course -1|3|E
+S5|CS32001|Computer Network Lab|2
+S5|CS32003|Operating System Lab|2
+S5|CS32005|Multimedia Tools & Application Lab|2
+S6|MS31002|Business Management|3
+S6|CS31002|Compiler Design|4
+S6|CS31004|Machine Learning|3
+S6|-|Professional Depth Course -2|3|E
+S6|-|Professional Depth Course -3|3|E
+S6|-|Professional Breadth Course -1|3|E
+S6|CS32002|Compiler Design Lab|2
+S6|CS32004|Machine Learning Lab|2
+S6|CS32006|Object-Oriented Design and Analysis Lab|2
+S7|CS41001|Computer Graphics|3
+S7|-|Professional Depth Course -4|3|E
+S7|-|Professional Depth Course -5|3|E
+S7|-|Professional Breadth Course -2|3|E
+S7|CS42001|Computer Graphics Lab|2
+S7|CS45001|Summer/Winter Internship|1
+S7|CS46001|Major Project|9
+S8|-|Professional Breadth Course -3|3|E
+S8|-|Professional Breadth Course -4 (or CS46002 Capstone Project, 3 credits)|3|E
+S8|CS45004|Grand Viva Level – 2|2
+B|EE|B.Tech. Electrical Engineering
+S1|MA11001|Algebra and Calculus|3
+S1|CY11001|Applied Chemistry|3
+S1|ME11001|Engineering Mechanics|3
+S1|EC11001|Electrical and Electronics Technology|3
+S1|EE11001|Fundamentals of Electrical Engineering & Practices|3
+S1|ME12001|Workshop Practice|1
+S1|EC12001|Electrical and Electronics Technology Lab|1
+S1|CY12001|Chemistry Lab|1
+S1|-|EAA Course|1|E
+S2|MA11004|Differential Equations and Mathematical Methods|3
+S2|PH11002|Wave Mechanics and Solid State Physics|3
+S2|CS11002|Programming and Data Structure|3
+S2|HS11002|English for Technical Communication|3
+S2|EE11004|Electrical Measurement & Measuring Instruments|3
+S2|CE12002|Computer Aided Drawing & Graphics|2
+S2|PH12002|Physics Lab|1
+S2|-|EAA Courses|1|E
+S3|MA21003|Mathematical Analysis and Probability Theory|3
+S3|CE21001|Environmental Science|2
+S3|EE21001|Circuit Theory|4
+S3|EE21003|Electrical Machines-I|4
+S3|EE21005|Signals & Systems|3
+S3|EE21007|Analog & Digital Electronics|4
+S3|EE22001|Programming & Simulation Lab|1.5
+S3|EE22003|Measuring Instruments Lab|1
+S3|EE22005|Circuit Lab|1
+S3|EE22007|Analog & Digital Electronics Lab|1
+S3|-|EAA Courses|0.5|E
+S4|HS21002|Engineering Economics|3
+S4|EE21002|Classical Control Systems|4
+S4|EE21004|Electrical Machines-II|4
+S4|EE21006|Power Systems-I|4
+S4|EE21008|Microprocessor & Embedded Systems|3
+S4|EE22002|Power Electronic Devices & Fabrication Lab|1.5
+S4|EE22004|Electrical Machines-I Lab|1
+S4|EE22006|Microprocessor & Embedded Systems Lab|1
+S4|EE25002 / EE26002|Basic Internship / Mini Project (either/or)|2|P
+S4|EE25004|Grand Viva Level - 1|1
+S4|-|EAA Courses|0.5|E
+S5|MS31001|Business Management|3
+S5|EE31001|Power Electronics|4
+S5|EE31003|Power Systems-II|4
+S5|EE31005|Modern Control Systems|4
+S5|EE31007|Digital Signal Processing|3
+S5|-|Professional Depth Course -1|3|E
+S5|EE32001|Electrical Machines-II Lab|1.5
+S5|EE32003|Control Systems Lab|1.5
+S5|EE32005|Power Converters Lab|1
+S6|MS31002|Start-Up and IPR|2
+S6|EE31002|Industrial Drives|4
+S6|EE31004|Switchgear & Protection|4
+S6|-|Professional Depth Course -2|3|E
+S6|-|Professional Depth Course -3|3|E
+S6|-|Professional Breadth Course -1|3|E
+S6|EE32002|Industrial Drives Lab|1.5
+S6|EE32004|Power Systems Lab|1.5
+S6|EE32006|Signal & Image Processing lab|1.5
+S6|EE32008|Technical Skills Lab|1.5
+S7|EE41001|Analog & Digital Communication|3
+S7|-|Professional Depth Course -4|3|E
+S7|-|Professional Depth Course -5|3|E
+S7|-|Professional Breadth Course -2|3|E
+S7|EE42001|Electrical System Design lab|1
+S7|EE42003|High Voltage Lab|1
+S7|EE45001|Summer/Winter Internship|1
+S7|EE46001|Major Project|9
+S8|-|Professional Breadth Course -3|3|E
+S8|-|Professional Breadth Course -4 (or EE46002 Capstone Project, 3 credits)|3|E
+S8|EE45004|Grand Viva Level – 2|2
+B|ECE|B.Tech. Electronics & Communication Engineering
+S1|MA11001|Algebra and Calculus|3
+S1|CY11001|Applied Chemistry|3
+S1|ME11001|Engineering Mechanics|3
+S1|EC11001|Electrical and Electronics Technology|3
+S1|EC11002|Semiconductor Devices and Applications|3
+S1|ME12001|Workshop Practice|1
+S1|EC12001|Electrical and Electronics Technology Lab|1
+S1|CY12001|Chemistry Lab|1
+S1|-|EAA Course|1|E
+S2|MA11004|Differential Equations and Mathematical Methods|3
+S2|PH11002|Wave Mechanics and Solid State Physics|3
+S2|CS11002|Programming and Data Structure|3
+S2|HS11002|English for Technical Communication|3
+S2|EC11004|Fundamentals of Analog and Digital Circuits|3
+S2|CE12002|Computer Aided Drawing & Graphics|2
+S2|PH12002|Physics Lab|1
+S2|-|EAA Courses|1|E
+S3|MA21003|Mathematical Analysis and Probability Theory|3
+S3|CE21001|Environmental Science|2
+S3|EC21001|Digital System Design|3
+S3|EC21003|Electronic Materials and Devices|3
+S3|EC21005|Signals & Systems|3
+S3|EC21007|Analog Integrated Circuit Design|4
+S3|EC22001|Analog Integrated Circuit Design Lab|2.5
+S3|EC22003|Digital System Design Lab|2
+S3|EC22005|Signals & Systems Lab|2
+S3|-|EAA Courses|0.5|E
+S4|HS21002|Engineering Economics|3
+S4|EC21002|Electromagnetic Theory and Wave Propagation|3
+S4|EC21004|Microprocessor and Micro-controller|3
+S4|EC21006|Communication Engineering|3
+S4|EC21008|Control Systems|3
+S4|EC22002|Microprocessor and Micro-controller Lab|2.5
+S4|EC22004|Control Systems Lab|2
+S4|EC22006|Communication Engineering Lab|2
+S4|EC25002 / EC26002|Basic Internship / Mini Project (either/or)|2|P
+S4|EC25004|Grand Viva Level - 1|1
+S4|-|EAA Courses|0.5|E
+S5|MS31001|Business Management|3
+S5|EC31001|Advanced Communication Engineering|3
+S5|EC31003|Probability Theory and Random Process|4
+S5|EC31005|VLSI Design|3
+S5|EC31007|Digital Signal Processing|3
+S5|-|Professional Depth Course -1|3|E
+S5|EC32001|Digital Signal Processing Lab|2
+S5|EC32003|Advanced Communication Engineering Lab|2
+S5|EC32005|VLSI Design Lab|2
+S6|MS31002|Start-Up and IPR|2
+S6|EC31002|Data Communication Networks|2
+S6|EC31004|Embedded System and IOT|3
+S6|EC31006|VLSI Technology|3
+S6|-|Professional Depth Course -2|3|E
+S6|-|Professional Depth Course -3|3|E
+S6|-|Professional Breadth Course -1|3|E
+S6|EC32002|Electronic Design Lab|3
+S6|EC32004|Embedded System & IOT Lab|3
+S7|EC41001|Optical Communication and Networks|3
+S7|-|Professional Depth Course -4|3|E
+S7|-|Professional Depth Course -5|3|E
+S7|-|Professional Breadth Course -2|3|E
+S7|EC42001|Optical Communication and Networks Lab|2
+S7|EC45001|Summer/Winter Internship|1
+S7|EC46001|Major Project|9
+S8|-|Professional Breadth Course -3|3|E
+S8|-|Professional Breadth Course -4 (or EC46002 Capstone Project, 3 credits)|3|E
+S8|EC45004|Grand Viva Level – 2|2
 B|EIE|B.Tech. Electronics & Instrumentation Engineering
-S1|MA-11001|Mathematics - I|3
-S1|CY-11001|Chemistry|3
-S1|ME-11001|Engineering Mechanics|3
-S1|EI11001|Measurement I|3
-S1|EC-11001|Electrical and Electronic Technology|3
-S1|EC-12001|Electrical and Electronic Technology Lab|1
-S1|ME-12001|Workshop Practice|1|L
-S1|CY-12001|Chemistry Laboratory|1
-S1|-|Extra Academic Activity (EAA Basket)|1
-S2|MA-11002|Mathematics - II|3
-S2|PH-11002|Physics|3
-S2|CS-11001|Programming and Data Structures|3
-S2|HS-11001|English for Technical Communication|3
-S2|EI11002|Measurement II|3
-S2|CE-12001|Computer Aided Drawing & Graphics|2|L
-S2|PH-12001|Physics Laboratory|1
-S2|-|Extra Academic Activity (EAA Basket)|1
+S1|MA11001|Algebra and Calculus|3
+S1|CY11001|Applied Chemistry|3
+S1|ME11001|Engineering Mechanics|3
+S1|EC11001|Electrical and Electronics Technology|3
+S1|EI11001|Measurement-I|3
+S1|ME12001|Workshop Practice|1
+S1|EC12001|Electrical and Electronics Technology Lab|1
+S1|CY12001|Chemistry Lab|1
+S1|-|EAA Course|1|E
+S2|MA11004|Differential Equations and Mathematical Methods|3
+S2|PH11002|Wave Mechanics and Solid State Physics|3
+S2|CS11002|Programming and Data Structure|3
+S2|HS11002|English for Technical Communication|3
+S2|EI11002|Measurement-II|3
+S2|CE12002|Computer Aided Drawing & Graphics|2
+S2|PH12002|Physics Lab|1
+S2|-|EAA Courses|1|E
+S3|MA21003|Mathematical Analysis and Probability Theory|3
+S3|CE21001|Environmental Science|2
+S3|EI21001|Analog Electronics|3
+S3|EI21003|Digital Electronics|3
+S3|EI21005|Sensors & Transducers|3
+S3|EI21007|Signals & Systems|3
+S3|EI22001|Measurement Lab|1.5
+S3|EI22003|Analog Electronics Lab|1.5
+S3|EI22005|Digital Electronics Lab|1.5
+S3|EI22007|Sensors & Transducers Lab|1.5
+S3|EI22009|Computational & Simulation Lab|1.5
+S3|-|EAA Courses|0.5|E
+S4|HS21002|Engineering Economics|3
+S4|EI21002|Circuits & Networks|3
+S4|EI21004|Control Systems|3
+S4|EI21006|Microprocessors & Microcontrollers|3
+S4|EI21008|Industrial Instrumentation|3
+S4|EI22002|Circuits & Networks Lab|1.5
+S4|EI22004|Control Systems Lab|1.5
+S4|EI22006|Microprocessors & Microcontrollers Lab|1.5
+S4|EI22008|Instrumentation Lab|1.5
+S4|EI22010|Design Thinking Lab|0.5
+S4|EI25002 / EI26002|Basic Internship / Mini Project (either/or)|2|P
+S4|EI25004|Grand Viva Level - 1|1
+S4|-|EAA Courses|0.5|E
+S5|MS31001|Business Management|3
+S5|EI31001|Power Electronics & Drives|4
+S5|EI31003|Communication & Telemetry|4
+S5|EI31005|Process Control & Automation|4
+S5|EI31007|Advanced Instrumentation|3
+S5|-|Professional Depth Course -1|3|E
+S5|EI32001|Power Electronics Lab|1.5
+S5|EI32003|Communication & Telemetry Lab|1
+S5|EI32005|Process Control & Automation Lab|1.5
+S6|MS31002|Start-Up and IPR|2
+S6|EI31002|Digital Signal Processing|3
+S6|EI31004|State-Space Modelling and Control Design|3
+S6|-|Professional Depth Course -2|3|E
+S6|-|Professional Depth Course -3|3|E
+S6|-|Professional Breadth Course -1|3|E
+S6|EI32002|Virtual Instrumentation Lab|2
+S6|EI32004|Materials Science Lab|2
+S6|EI32006|Digital Logic Design with Verilog|2.5
+S6|EI32008|Digital Signal Processing Lab|1.5
+S7|EI41001|Biomedical Instrumentation|2
+S7|EI41003|Industrial Safety & Engineering Reliability|2
+S7|-|Professional Depth Course -4|3|E
+S7|-|Professional Depth Course -5|3|E
+S7|-|Professional Breadth Course -2|3|E
+S7|EI42001|Biomedical Instrumentation Lab|1
+S7|EI45001|Summer/Winter Internship|1
+S7|EI46001|Major Project|9
+S8|-|Professional Breadth Course -3|3|E
+S8|-|Professional Breadth Course -4 (or EI46002 Capstone Project, 3 credits)|3|E
+S8|EI45004|Grand Viva Level – 2|2
+B|ME|B.Tech. Mechanical Engineering
+S1|MA11001|Algebra and Calculus|3
+S1|PH11001|Wave Mechanics and Optics|3
+S1|CS11001|Programming and Data Structure|3
+S1|HS11001|English for Technical Communication|3
+S1|ME11003|Fundamentals of Mechanical Engineering|3
+S1|CE12001|Computer Aided Drawing & Graphics|2
+S1|PH12001|Physics Lab|1
+S1|-|EAA Course|1|E
+S2|MA11002|Numerical and Mathematical Methods for Differential Equations|3
+S2|CY11002|Engineering Chemistry|3
+S2|ME11002|Engineering Mechanics|3
+S2|EE11002|Electrical & Electronics Science|3
+S2|ME11004|Engineering Thermodynamics|3
+S2|ME12002|Workshop Practice|1
+S2|EE12002|Electrical & Electronics Science Lab|1
+S2|CY12002|Chemistry Lab|1
+S2|-|EAA Courses|1|E
+S3|MA21001|Applied Mathematical Analysis and Statistics|3
+S3|HS21001|Engineering Economics|3
+S3|ME21001|Engineering Materials|3
+S3|ME21003|Mechanics of Solids|3
+S3|ME21005|Fluid Mechanics|3
+S3|ME21007|Applied Thermal Engineering|4
+S3|ME22001|Thermo-Fluid Lab-I|1.5
+S3|ME22003|Machine Drawing Lab|1.5
+S3|ME22005|Soft Skill Development|1
+S3|ME22007|Do It Yourself Lab|1.5
+S3|-|EAA Courses|0.5|E
+S4|CE21002|Environmental Science|2
+S4|ME21002|Mechanisms and Machines|4
+S4|ME21004|Mechatronics|3
+S4|ME21006|Casting and Joining Processes|3
+S4|ME21008|Forming Technology|2
+S4|ME21010|Applied Fluid Mechanics & Machineries|3
+S4|ME22002|Dynamics of Machines and Control Lab|1.5
+S4|ME22004|Material Testing Lab|1
+S4|ME22006|Manufacturing Lab|1
+S4|ME22008|Thermo-Fluid Lab-II|1
+S4|ME25002 / ME26002|Basic Internship / Mini Project (either/or)|2|P
+S4|ME25004|Grand Viva Level - 1|1
+S4|-|EAA Courses|0.5|E
+S5|MS31001|Start-Up and IPR|2
+S5|ME31001|Machining Technology|3
+S5|ME31003|Heat Transfer|4
+S5|ME31005|Design of Machine Elements|4
+S5|ME31007|Robotics and Automation|4
+S5|-|Professional Depth Course -1|3|E
+S5|ME32001|Industrial Lecture Series-I|1
+S5|ME32003|Machining Lab|1.5
+S5|ME32005|Mechatronics Lab|1
+S5|ME32007|Heat Transfer Lab|1.5
+S6|MS31002|Business Management|3
+S6|ME31002|Smart Manufacturing Systems|4
+S6|ME31004|Design and Analysis of Mechanical Systems|4
+S6|-|Professional Depth Course -2|3|E
+S6|-|Professional Depth Course -3|3|E
+S6|-|Professional Breadth Course -1|3|E
+S6|ME32002|Industrial Lecture Series-II|1
+S6|ME32004|Design Lab|1.5
+S6|ME32006|Simulation Lab|1.5
+S6|ME32008|Robotics and Automation Lab|1
+S7|ME41001|Industrial Engineering and Operations Research|4
+S7|-|Professional Depth Course -4|3|E
+S7|-|Professional Depth Course -5|3|E
+S7|-|Professional Breadth Course -2|3|E
+S7|ME42001|Operations Research and Management Lab|1
+S7|ME45001|Summer/Winter Internship|1
+S7|ME46001|Major Project|9
+S8|-|Professional Breadth Course -3|3|E
+S8|-|Professional Breadth Course -4 (or ME46002 Capstone Project, 3 credits)|3|E
+S8|ME45004|Grand Viva Level – 2|2

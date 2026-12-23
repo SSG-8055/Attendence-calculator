@@ -1,0 +1,282 @@
+COLLEGE|Jamia Millia Islamia (Faculty of Engg.)
+URL|https://jmi.ac.in/upload/programme/cs_fet_me_btech_mechanical_2025september4.pdf
+BATCH|B.Tech. (Mechanical Engineering) Course Structure and Syllabus, effective from Session 2024-2025 (version posted Sept 2025). Total 163 credits. Semester I-II common to all branches. In VII sem the scheme prints 3 credits against MEL-701 and none against MEL-702/703 (semester total 20 matches as printed)
+B|ME|B.Tech. Mechanical Engineering
+S1|AST-101|Communication Skills|2|T
+S1|ASB-101|Engineering Physics I|3|T
+S1|ASB-102|Engineering Chemistry|3|T
+S1|ASB-103|Engineering Mathematics I|3|T
+S1|EES-101|Basics of Electrical Engineering|3|T
+S1|CSS-101|Fundamentals of Computing|3|T
+S1|ASM-101|Environmental Science|2|T
+S1|ASL-101|Language Laboratory|1|L
+S1|ASL-102|Engineering Physics Laboratory I|1|L
+S1|ASL-103|Engineering Chemistry Laboratory|1|L
+S1|MEL-104|Engineering Graphics & Design|2|L
+S2|ASB-201|Engineering Physics II|3|T
+S2|ASB-202|Engineering Mathematics II|3|T
+S2|ASB-203|Biology for Engineers|3|T
+S2|ECS-201|Basics of Electronics & Communication Engineering|3|T
+S2|MES-201|Basics of Mechanical Engineering|3|T
+S2|CES-201|Basics of Civil Engineering|3|T
+S2|ASM-201|Constitution of India (Audit)|0|T
+S2|ASL-201|Engineering Physics Laboratory II|1|L
+S2|MEL-201|Workshop Practice|2|L
+S2|MEL-202|Engineering Mechanics Laboratory|1|L
+S2|MEL-201|Design Thinking & Idea Lab|1|L
+S3|ASM-301|Universal Human Values|3|T
+S3|ASB-301|Engineering Mathematics III|3|T
+S3|MEC-301|Mechanics of Solids|3|T
+S3|MEC-302|Fluid Mechanics|3|T
+S3|MEC-303|Manufacturing Processes|3|T
+S3|MEC-304|Material Science|3|T
+S3|ASM-302|Essence of Indian Traditional Knowledge (Audit)|0|T
+S3|MEL-301|Mechanics of Solids Laboratory|1|L
+S3|MEL-302|Fluid Mechanics Laboratory|1|L
+S3|MEL-303|Manufacturing Processes Laboratory|1|L
+S3|MEL-304|Material Science Laboratory|1|L
+S4|MEC-401|CAD and FEM|3|T
+S4|MEC-402|Production Engineering-I|3|T
+S4|MEC-403|Heat and Mass Transfer|3|T
+S4|AST-401|Operations Research (OEC I)|3|T
+S4|AST-402|Economics (OEC II)|3|T
+S4|MEL-401|CAD, FEM and Computer aided Machine Drawing Laboratory|1|L
+S4|MEL-402|Production Engineering Laboratory|1|L
+S4|MEL-403|Heat & Mass Transfer Laboratory|1|L
+S4|ASL-401|Numeric and Scientific Computing Lab.|2|L
+S5|MEC-501|Advanced Fluid Mechanics & Control Engg.|3|T
+S5|MEC-502|Applied Thermodynamics|3|T
+S5|MEC-503|Theory of Mechanisms and Machines|3|T
+S5|MEC-504|Design of Mechanical Components|3|T
+S5|MEC-505|Production Engineering-II|3|T
+S5|MEE-501|Mechatronics|3|T
+S5|MEL-501|Instrumentation, Measurement & Control Laboratory|1|L
+S5|MEL-502|Theory of Mechanisms and Machines Laboratory|1|L
+S5|MEL-503|Design of Mechanical Components Practice Laboratory|1|L
+S5|MEL-504|Mechatronics Laboratory|1|L
+S6|MEC-601|Fluid Machines|3|T
+S6|MEC-602|Refrigeration and Air conditioning|3|T
+S6|MEC-603|Design of Mechanical System|3|T
+S6|MEC-604|Computer Aided Manufacturing|3|T
+S6|MEE-601|Electro-Mechanical Energy Conversion|3|T
+S6|MEL-601|Fluid Machines Laboratory|1|L
+S6|MEL-602|Refrigeration and Air Conditioning Lab|1|L
+S6|MEL-603|Design of Mechanical Systems Practice Laboratory|1|L
+S6|MEL-604|Computer Aided Manufacturing Lab|1|L
+S6|MEP-601|Seminar (Literature Review)|1|P
+S7|MEE-701|Industrial Engineering|3|T
+S7|MEE-702|I. C. Engines|3|T
+S7|MEE-703|Machinery Dynamics & Vibration|3|T
+S7|MEO-701|Elective (THERMAL & FLUID)|3|E
+S7|MEL-701|Industrial Engineering Laboratory|3|L
+S7|MEL-702|Heat Engines & Solar Energy Laboratory||L
+S7|MEL-703|Machinery Dynamics & Vibration Laboratory||L
+S7|MEP-701|Summer Internship|2|P
+S7|MEP-702|Project|3|P
+S8|MEO-801|Elective (Machine Design)|3|E
+S8|MEO-801|Elective (Production & Industrial)|3|E
+S8|MEP-801|Project|6|P
+URL|https://jmi.ac.in/upload/programme/cs_fet_ece_btech_NEP_2023-24.pdf
+BATCH|B.Tech. ECE Course Structure as per NEP 2020 guidelines, with effect from session 2023-24. Grand total 163 credits (matches)
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|AST-101|Communication Skills|2|T
+S1|ASB-101|Engineering Physics I|3|T
+S1|ASB-102|Engineering Chemistry|3|T
+S1|ASB-103|Engineering Mathematics I|3|T
+S1|EES-101|Basics of Electrical Engineering|3|T
+S1|CSS-101|Fundamentals of Computing|3|T
+S1|ASL-101|Language Laboratory|1|L
+S1|ASL-102|Engineering Physics Laboratory I|1|L
+S1|ASL-103|Engineering Chemistry Laboratory|1|L
+S1|MEL-104|Engineering Graphics & Design|2|L
+S1|ECL-101|Design Thinking & Idea Lab|1|L
+S2|ASB-201|Engineering Physics II|3|T
+S2|ASB-202|Engineering Mathematics II|3|T
+S2|ASB-203|Biology for Engineers|3|T
+S2|ECS-201|Basics of Electronics & Communication Engineering|3|T
+S2|MES-201|Basics of Mechanical Engineering|3|T
+S2|CES-201|Basics of Civil Engineering|3|T
+S2|ASM-201|Constitution of India (Audit)|0|T
+S2|ASL-201|Engineering Physics Laboratory II|1|L
+S2|MEL-201|Workshop Practice|2|L
+S2|MEL-202|Engineering Mechanics Laboratory|1|L
+S3|ASM-301|Universal Human Values|3|T
+S3|ASB-301|Engineering Mathematics III|3|T
+S3|ECC-301|Electronic Devices and Circuits-I|3|T
+S3|ECC-302|Circuit Analysis and Synthesis|3|T
+S3|ECC-303|Logic Design|3|T
+S3|ECC-304|Signals and Systems|3|T
+S3|ASM-302|Essence of Indian Traditional Knowledge (Audit)|0|T
+S3|ECL-301|Electronic Devices and Circuits-I Lab|1|L
+S3|ECL-302|Circuit Analysis and Synthesis Lab|1|L
+S3|ECL-303|Logic Design Lab|1|L
+S3|ECL-304|Electronics Workshop|1|L
+S4|ASM-401|Environmental Science|2|T
+S4|ECC-401|Electronic Devices and Circuits-II|3|T
+S4|ECC-402|Computer Architecture|3|T
+S4|ECC-403|Analog Communication|3|T
+S4|AST-401|Operations Research (OEC I)|3|T
+S4|AST-402|Economics (OEC II)|3|T
+S4|ECL-401|Electronic Devices and Circuits-II Lab|1|L
+S4|ECL-402|Computer Architecture Lab|1|L
+S4|ECL-403|Analog Communication Lab|1|L
+S4|ASL-401|Numeric and Scientific Computing Lab.|2|L
+S5|ECC-501|Active Filters and Signal Processing|3|T
+S5|ECC-502|Digital Communication|3|T
+S5|ECC-503|Microprocessors and Applications|3|T
+S5|ECC-504|Electromagnetic Field Theory|3|T
+S5|ECC-505|Instrumentation and Control Systems|3|T
+S5|ECE-50x|Program Elective (PEC)|3|E
+POOL|ECE-501|Antenna and Wave Propagation
+POOL|ECE-502|Bio-medical Electronics
+POOL|ECE-503|High Speed Electronics
+S5|ECL-501|Active Filters and Signal Processing Lab|1|L
+S5|ECL-502|Digital Communication Lab|1|L
+S5|ECL-503|Microprocessors and Applications Lab|1|L
+S5|ECL-504|Instrumentation and Control Systems Lab|1|L
+S6|ECC-601|VLSI Design|3|T
+S6|ECC-602|DSP|3|T
+S6|ECC-603|Microwave Engineering|3|T
+S6|ECC-604|DCCN|3|T
+S6|ECE-60x|Program Elective (PEC)|3|E
+POOL|ECE-601|DSD
+POOL|ECE-602|Adaptive Signal Processing
+POOL|ECE-603|DCS
+S6|ECL-601|VLSI Design Lab|1|L
+S6|ECL-602|DSP Lab|1|L
+S6|ECL-603|Microwave Engineering Lab|1|L
+S6|ECL-604|DCCN Lab|1|L
+S6|ECP-601|Seminar (Literature Review)|1|P
+S7|ECE-70x|Program Elective (PEC) 1|3|E
+POOL|ECE-701|Embedded Systems
+POOL|ECE-702|Digital Image Processing
+POOL|ECE-703|Organic Electronics
+S7|ECE-70x|Program Elective (PEC) 2|3|E
+POOL|ECE-704|Information Theory and Coding
+POOL|ECE-705|High Speed Communication Networks
+POOL|ECE-706|MIMO Wireless Communication
+S7|ECE-70x|Program Elective (PEC) 3|3|E
+POOL|ECE-707|Optical Fiber Communication
+POOL|ECE-708|Fuzzy Logic and Neural Networks
+POOL|ECE-709|Wireless Sensor Networks
+S7|ECE-71x|Program Elective (PEC) 4|3|E
+POOL|ECE-710|Mobile Communication
+POOL|ECE-711|Radar Systems
+POOL|ECE-712|Satellite Communication
+S7|ECO-70x|Open Elective (OEC)|3|E
+POOL|ECO-701|Internet of Things (IoT)
+POOL|ECO-702|Probability and Stochastic Process
+POOL|ECO-703|Digital System Design
+S7|ECP-701|Summer Internship|2|P
+S7|ECP-702|Project|3|P
+S8|ECO-80x|Open Elective (OEC) 1|3|E
+POOL|ECO-801|Introduction to MEMS and NEMS
+POOL|ECO-802|Nano-electronics Devices
+POOL|ECO-803|Device Modeling and Circuit Simulation
+S8|ECO-80x|Open Elective (OEC) 2|3|E
+POOL|ECO-804|Wireless Communication
+POOL|ECO-805|Information Theory for Cyber Security
+POOL|ECO-806|Introduction to AI and ML
+S8|ECP-801|Project|6|P
+URL|https://jmi.ac.in/upload/programme/cs_fet_ee_btech_2023-24.pdf
+BATCH|B.Tech. Electrical Engineering curriculum & syllabus as per NEP-2020 (file labelled 2023-24; revised after Feb 2024 workshop). Total 163 credits (matches)
+B|EE|B.Tech. Electrical Engineering
+S1|AST-101|Communication Skills|2|T
+S1|ASB-101|Engineering Physics I|3|T
+S1|ASB-102|Engineering Chemistry|3|T
+S1|ASB-103|Engineering Mathematics I|3|T
+S1|EES-101|Basics of Electrical Engineering|3|T
+S1|CSS-101|Fundamentals of Computing|3|T
+S1|ASL-101|Language Laboratory|1|L
+S1|ASL-102|Engineering Physics Laboratory I|1|L
+S1|ASL-103|Engineering Chemistry Laboratory|1|L
+S1|MEL-104|Engineering Graphics & Design|2|L
+S1|ASL-104|Design Thinking & Idea Lab|1|L
+S2|ASB-201|Engineering Physics II|3|T
+S2|ASB-202|Engineering Mathematics II|3|T
+S2|ASB-203|Biology for Engineers|3|T
+S2|ECS-201|Basics of Electronics & Communication Engineering|3|T
+S2|MES-201|Basics of Mechanical Engineering|3|T
+S2|CES-201|Basics of Civil Engineering|3|T
+S2|ASM-201|Mandatory Course: Constitution of India (Audit)|0|T
+S2|ASL-201|Engineering Physics Laboratory II|1|L
+S2|MEL-201|Workshop Practice|2|L
+S2|MEL-202|Engineering Mechanics Laboratory|1|L
+S3|EEC-301|Electronics Devices and Circuits|3|T
+S3|EEC-302|Network Analysis|3|T
+S3|EEC-303|Signals and Systems|3|T
+S3|EEC-304|Transformer and Induction Machine|3|T
+S3|ASB-301|Engineering Mathematics-III (Probability and Statistics)|3|T
+S3|ASM-301|Mandatory Course: Universal Human Values|3|T
+S3|ASM-302|Mandatory Course: Essence of Indian Traditional Knowledge (Audit)|0|T
+S3|EEL-301|Electronics Devices and Circuits Lab.|1|L
+S3|EEL-302|Network Analysis Lab.|1|L
+S3|EEL-303|Signals and System Lab|1|L
+S3|EEL-304|Transformer and Induction Machine Lab.|1|L
+S4|EEC-401|DC and Synchronous Machines|3|T
+S4|EEC-402|Digital Electronics|3|T
+S4|EEC-403|Power Electronics|3|T
+S4|ASM-401|Mandatory Course: Environmental Science|2|T
+S4|AST-401|Open Elective-I: Operations Research|3|T
+S4|AST-402|Open Elective-II: Engineering Economics|3|T
+S4|EEL-401|DC and Synchronous Machine Lab.|1|L
+S4|EEL-402|Digital Electronics Lab|1|L
+S4|EEL-403|Power Electronics Lab.|1|L
+S4|ASL-401|Numeric and Scientific Computing Lab.|2|L
+S5|EEC-501|Control Systems|3|T
+S5|EEC-502|Switchgear and Protection|3|T
+S5|EEC-503|Electrical Measurement|3|T
+S5|EEC-504|Programming Languages|3|T
+S5|EEC-505|Fundamentals of Power Systems|3|T
+S5|EEE-50x|Professional Elective courses-I|3|E
+POOL|EEE-501|Communication Systems
+POOL|EEE-502|Programmable logic controller
+POOL|EEE-503|Electromagnetic Field Theory
+POOL|EEE-504|Utilization of Electrical Energy
+POOL|EEE-505|Data Structures and Algorithms
+POOL|EEE-508|Computer Architecture
+POOL|EEE-510|Digital Signal Processing
+POOL|EEE-511|Introduction to Robotics
+S5|EEL-501|Control Systems Lab.|1|L
+S5|EEL-502|Switchgear and Protection Lab.|1|L
+S5|EEL-504|Programming Languages lab|1|L
+S5|EEL-505|Power Systems Communication Lab|1|L
+S6|EEC-601|Advanced Control System|3|T
+S6|EEC-602|Electrical and Electronics Instrumentation|3|T
+S6|EEC-603|Power Systems Analysis|3|T
+S6|EEC-604|SCADA and Smart Grid Technologies|3|T
+S6|EEE-60x|Professional Elective courses-II|3|E
+POOL|EEE-601|Microprocessor and Microcontroller
+POOL|EEE-602|HVDC Transmission
+POOL|EEE-603|Electrical Power Generation
+POOL|EEE-604|Robotics and Artificial Intelligence
+S6|EEL-602|Electrical Measurement & Instrumentation Lab.|1|L
+S6|EEL-603|Power Systems Analysis (MATLAB Based)|1|L
+S6|EEL-604|SCADA and Smart Grid Technologies Lab|1|L
+S6|EEL-605|Microprocessor and Microcontroller Lab.|1|L
+S6|EEP-601|Seminar (Literature Review)|1|P
+S7|EEE-70x|Professional Electives courses-III|3|E
+POOL|EEE-701|Power System Operation and Control
+POOL|EEE-702|Embedded Systems
+S7|EEE-70x|Professional Electives courses –IV|3|E
+POOL|EEE-703|Data Communications and Computer Networks
+POOL|EEE-704|Advanced Protective Relays
+S7|EEE-70x|Professional Electives courses –V|3|E
+POOL|EEE-705|Electric drives
+POOL|EEE-706|VLSI Design
+S7|EEE-70x|Professional Electives courses –VI|3|E
+POOL|EE-707|Bio-Medical Instrumentation
+POOL|EEE-708|Electrical Machine Design
+S7|EEO-70x|Open Elective-III|3|E
+POOL|EEO-701|Advance Power Electronics
+POOL|EEO-705|Cyber Physical Systems
+S7|EEP-701|Summer Internship|2|P
+S7|EEP-702|Minor Project|3|P
+S8|EEO-80x|Open Elective-IV (SWAYAM/NPTEL/MOOCs)|3|E
+POOL|EEO-801|High Voltage Engineering
+POOL|EEO-802|Grid Protection and Control
+POOL|EEO-803|Mechatronics
+S8|EEO-80x|Open Elective-V (SWAYAM/NPTEL/MOOCs)|3|E
+POOL|EEO-804|Soft Computing
+POOL|EEO-805|Electricity Markets & Regulations
+S8|EEP-801|Major Project|6|P

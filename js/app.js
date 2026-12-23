@@ -231,7 +231,7 @@ function obStepHTML() {
     const off = (OB.college && CUR_INDEX[OB.college.id]) || null;
     const generic = BRANCH_LIST.filter((b) => !off || !off[b.id]);
     body = `<h2>Branch & semester</h2>
-      ${off ? `<p class="lbl">✓ Official subject lists from ${esc(OB.college.name)}</p><div class="branch-grid">${Object.entries(off).map(([id, name]) => `<button class="branch official-b ${OB.branch === id ? "on" : ""}" data-br="${id}" data-bn="${esc(name)}">${esc(name)}</button>`).join("")}</div><p class="lbl">Other branches (standard subject list you can edit)</p>` : ""}
+      ${off ? `<p class="lbl">✓ Official subject lists from ${esc(OB.college.name)}</p><div class="branch-grid">${Object.entries(off).map(([id, name]) => `<button class="branch official-b ${OB.branch === id ? "on" : ""}" data-br="${id}" data-bn="${esc(name)}">${esc(name)}</button>`).join("")}</div><p class="lbl">Other branches (no official list yet, typical subjects you can edit)</p>` : ""}
       <div class="branch-grid">${generic.map((b) => `<button class="branch ${OB.branch === b.id ? "on" : ""}" data-br="${b.id}" data-bn="${esc(b.name)}">${esc(b.name)}</button>`).join("")}</div>
       <div class="row gap">
         <div><label class="lbl">Year</label><div class="seg">${[1, 2, 3, 4].map((y) => `<button class="${OB.year === y ? "on" : ""}" data-year="${y}">${y}${["st", "nd", "rd", "th"][y - 1]}</button>`).join("")}</div></div>
@@ -243,7 +243,7 @@ function obStepHTML() {
     body = `<h2>Your subjects this semester</h2>
       ${OB.source ? `<div class="alert ok">✓ Official course list from <b>${esc(OB.college.name)}</b> (${esc(OB.source.batch || "latest curriculum")}). <a href="${esc(OB.source.url)}" target="_blank" rel="noopener">See source</a>. If your batch follows an older scheme, edit anything that differs.</div>
         <p class="muted">Untick anything you're not taking. For elective slots, pick the course you chose.</p>` :
-      `<p class="muted">We filled in the usual subjects for this branch and semester${OB.college && CUR_INDEX[OB.college.id] ? "" : " (we don't have this college's official list yet)"}. Untick anything you don't have, rename to match your timetable, and add electives or anything missing.</p>`}
+      `<div class="alert">⚠ <b>Not an official list.</b> We couldn't find ${OB.college && CUR_INDEX[OB.college.id] ? "this branch and semester in " + esc(OB.college.name) + "'s official curriculum" : "an official curriculum for " + esc(OB.college?.name || "this college")} yet, so these are typical B.Tech subjects. Check them against your timetable: untick what you don't have, rename to match, and add anything missing.</div>`}
       <div class="pick-list">${OB.picks.map((p, i) => `<div class="pick ${p.on ? "" : "off"}">
         <input type="checkbox" data-pick="${i}" ${p.on ? "checked" : ""} aria-label="include">
         ${p.code ? `<span class="code">${esc(p.code)}</span>` : ""}

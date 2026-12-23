@@ -1,0 +1,136 @@
+COLLEGE|SSN College of Engineering
+URL|https://www.ssn.edu.in/wp-content/uploads/2025/10/ECE_Curriculam-and-Syllabi-R2024.pdf
+BATCH|Regulation 2024 (R-2024, CBCS) B.E. ECE curriculum; total 170 credits. Value-added courses marked $ in the scheme (SDG Experiential Lab I/II, Skills for Industry Readiness I/II) are listed with their printed credits but are not counted in CGPA/170; GPP-only courses (Independent Research/Project Work I/II) omitted
+B|ECE|Electronics and Communication Engineering
+S1|UEN3186|Communicative English (TCP)|3|T
+S1|UMA3176|Algebra and Calculus for Engineers|4|T
+S1|UPH3186|Engineering Physics (TCP)|4|T
+S1|UCY3186|Engineering Chemistry (TCP)|4|T
+S1|UGE3188|Problem Solving and Python Programming (TCP)|3|T
+S1|UGE3176|Engineering Graphics|3|T
+S1|UGA3176|Heritage of Tamils|1|T
+S1|UGEV301|SDG Experiential Laboratory I|1|L
+S2|UMA3276|Calculus of Vectors, Complex Functions and Laplace Transforms|4|T
+S2|UEE3251|Basic Electrical and Instrumentation Engineering|3|T
+S2|UEC3286|Fundamentals of Electronic Devices (TCP)|4|T
+S2|UCY3276|Environmental Science|1|T
+S2|-|Humanities I-Elective|3|E
+S2|UEC3201|Circuits and Network Analysis|4|T
+S2|UGA3276|Tamils and Technology|1|T
+S2|UGE3297|Design Thinking and Engineering Practices Laboratory|1.5|L
+S2|UEC3211|Circuits and Devices Laboratory|1.5|L
+S2|UGEV302|SDG Experiential Laboratory II|1|L
+S3|UMA3362|Probability Theory and Stochastic Processes (TCP)|4|T
+S3|UHS3386|Universal Human Values 2: Understanding Harmony|3|T
+S3|UEC3301|Electronic Circuits|3|T
+S3|UEC3361|Digital System Design (TCP)|4|T
+S3|UEC3302|OOPS and Data Structures|3|T
+S3|UEC3303|Signals and Systems|3|T
+S3|UGE3386|Design Thinking, Innovation and Entrepreneurship|3|P
+S3|UEC3311|Electronic Circuits Lab|1.5|L
+S3|UEC3312|OOPS and Data Structures Lab|1.5|L
+S3|UECV303|Skills for Industry Readiness I|1|P
+S4|UMA3451|Linear Algebra and Optimization|3|T
+S4|UEC34101|Microprocessors, Microcontroller, and Interfacing|3|T
+S4|UGA3476|Indian Constitution|1|T
+S4|UEC3402|Digital Signal Processing|3|T
+S4|UEC3403|Analog Communication Systems|3|T
+S4|UEC3461|Linear Integrated Circuits (TCP)|4|T
+S4|UEC3411|Microprocessors, Microcontroller, and Interfacing Lab|1.5|L
+S4|UEC3412|Digital Signal Processing Laboratory|1.5|L
+S4|UECV304|Skills for Industry Readiness II|1|P
+S5|UEC3501|Digital Communication|3|T
+S5|UEC3502|Electromagnetic Fields|4|T
+S5|UEC3561|Communication Networks (TCP)|4|T
+S5|UEC3503|Principles of VLSI Design|3|T
+S5|UEC3504|Control Systems Engineering|3|T
+S5|-|Open Elective I|3|E
+S5|UEC3511|Analog and Digital Communication Laboratory|1.5|L
+S5|UEC3512|VLSI Design Laboratory|1.5|L
+S6|UEC3601|Wireless Communication|3|T
+S6|UEC3602|Transmission Lines and Waveguides|3|T
+S6|UEC3603|System Design for IoT|3|T
+S6|-|Professional Elective I|3|E
+S6|-|Professional Elective II|3|E
+S6|UEC3611|Wireless Communication Laboratory|1.5|L
+S6|UEC3612|System Design for IoT Laboratory|1.5|L
+S6|UEC3617|Mini Project /GPP|3|P
+S7|UEC3701|High Frequency Communication Systems|3|T
+S7|UEC3702|Microwave and Antenna Engineering|3|T
+S7|-|Professional Elective III|3|E
+S7|-|Professional Elective IV|3|E
+S7|-|Professional Elective V|3|E
+S7|UEC3711|Microwave and Antennas Laboratory|1|L
+S7|UEC3718|Project Work Phase I/GPP|3|P
+S7|UEC3716|Industrial Training /Internship|2|P
+S8|-|Professional Elective VI|3|E
+S8|-|Open Elective II|3|E
+S8|UEC3818|Project Work Phase II/GPP|8|P
+POOL|UEN3286|Psychology and Communication
+POOL|UEN3287|Human Relations and Communication Skills
+POOL|UEN3288|Communication Through Media
+POOL|UEN3289|Technical Writing
+POOL|UHS3286|German Beginner Level
+URL|https://www.ssn.edu.in/wp-content/uploads/2025/02/5001_CSE_R2021.pdf
+BATCH|Regulations 2021 (CBCS) B.E. CSE curriculum (latest CSE scheme found on ssn.edu.in; R2024 CSE document not located); total 163 credits
+B|CSE|Computer Science and Engineering
+S1|UEN2176|Technical English|3|T
+S1|UMA2176|Matrices and Calculus|4|T
+S1|UPH2176|Engineering Physics|3|T
+S1|UCY2176|Engineering Chemistry|3|T
+S1|UGE2176|Problem Solving and Programming in Python|3|T
+S1|UGE2177|Engineering Graphics|3|T
+S1|UGS2197|Physics and Chemistry Lab|1.5|L
+S1|UGE2197|Programming in Python Lab|1.5|L
+S2|UMA2276|Complex Functions and Laplace Transforms|4|T
+S2|UEE2276|Basic Electrical and Electronics Engineering|3|T
+S2|UCS2201|Fundamentals and Practice of Software Development (TCP)|4.5|T
+S2|UCY2276|Environmental Science|0|T
+S2|-|Humanities Elective|3|E
+S2|UCS2202|Foundations of Data Science|3|T
+S2|UGE2297|Design Thinking and Engineering Practices Lab|1.5|L
+S3|UMA2377|Discrete Mathematics|4|T
+S3|UHS2376|Universal Human Values 2: Understanding Harmony|3|T
+S3|UCS2301|Digital Principles and System Design|3|T
+S3|UCS2302|Data Structures|3|T
+S3|UCS2303|Object Oriented Programming|3|T
+S3|UCS2311|Digital Design Lab|1.5|L
+S3|UCS2312|Data Structures Lab|2|L
+S3|UCS2313|Object-Oriented Programming Lab|1.5|L
+S4|UMA2476|Probability and Statistics|4|T
+S4|AHS2476|Indian Constitution|0|T
+S4|UCS2401|Computer Organization and Architecture|3|T
+S4|UCS2402|Operating Systems|3|T
+S4|UCS2403|Design and Analysis of Algorithms (TCP)|4|T
+S4|UCS2404|Database Management Systems|3|T
+S4|UCS2412|Operating Systems Lab|1.5|L
+S4|UCS2411|Database Lab|1.5|L
+S5|UCS2501|Computer Networks|3|T
+S5|UCS2502|Microprocessors, Microcontrollers, and Interfacing|3|T
+S5|UCS2504|Foundations of Artificial Intelligence (TCP)|4|T
+S5|UCS2503|Software Engineering|3|T
+S5|-|Professional Elective I|3|E
+S5|-|Management Elective|3|E
+S5|UCS2511|Networks Lab|1.5|L
+S5|UCS2512|Microprocessors Lab|1.5|L
+S6|UCS2601|Internet Programming|3|T
+S6|UCS2602|Software System Security|3|T
+S6|UCS2604|Principles of Machine Learning|3|T
+S6|UCS2603|Theory of Computation|3|T
+S6|-|Professional Readiness for Innovation, Employability And Entrepreneurship|3|P
+S6|-|Open Elective I|3|E
+S6|UCS2611|Internet Programming Lab|1.5|L
+S6|UCS2612|Machine Learning Lab|1.5|L
+S7|UCS2701|Distributed Systems|3|T
+S7|UCS2703|Software Architecture|3|T
+S7|UCS2702|Compiler Design (TCP)|4|T
+S7|-|Professional Elective II|3|E
+S7|-|Professional Elective III|3|E
+S7|-|Professional Elective IV|3|E
+S7|UCS2718|Project Work Phase I|3|P
+S7|UCS2716|Industrial Training / Internship|2|P
+S8|-|Professional Elective V|3|E
+S8|-|Open Elective II|3|E
+S8|UCS2818|Project Work Phase II|8|P
+POOL|UBA2541|Principles of Management
+POOL|UBA2542|Total Quality Management

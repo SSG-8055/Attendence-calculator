@@ -1,65 +1,663 @@
 COLLEGE|COEP Technological University, Pune
-URL|https://www.coeptech.ac.in/wp-content/uploads/2024/07/Final-28-June-NEP-FY-Structure_Syllabus.pdf
-BATCH|NEP curriculum: FY 2024-25 structure, SY effective A.Y. 2025-26, TY 2023-24 batch (semesters 7-8 not found)
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/07/Full_NEP_Structure_Admission_Year_2023-24_onwards.pdf
+BATCH|NEP compliant B.Tech CSE structure, admission year 2023-24 onwards (S8 Scheme A shown; Scheme B = MOOC-1 3 + MOOC-2 3 + Industry Internship 5). Total 160 credits.
 B|CSE|Computer Science and Engineering
-S1|-|Engineering Physics|3
-S1|-|Linear Algebra|3
-S1|-|Biology For Engineers|2
-S1|-|Basic Electrical & Electronics Engineering|3
-S1|-|Problem Solving Using Procedural Programming|4
-S1|-|Computer Lab|2
-S1|-|Indian Knowledge System (IKS)|2
-S1|-|Liberal Learning - 1||
-S2|-|Probability And Statistics|3
-S2|-|Quantum Physics|3
-S2|-|Digital Logic Design|4
-S2|-|Engineering Graphics And Design|3
-S2|-|Discrete Structures|2
-S2|-|Web Design|2
-S2|-|Communication Skills|2
-S2|-|Liberal Learning - 2||
+S1|PH-23001|Engineering Physics|3
+S1|MA-23002|Linear Algebra|3
+S1|AS-23001|Biology for Engineers|2
+S1|EE-23001|Basics of Electrical and Electronics Engineering|3
+S1|CTS-24002|Problem Solving using Procedural Programming|4
+S1|CTS-24001|Computer Lab|2|L
+S1|HS-23002|Indian Knowledge System|2
+S1|-|Liberal Learning-1|1
+S2|MA-23005|Probability and Statistics|3
+S2|PH-23002|Quantum Physics|3
+S2|CTS-24003|Digital Logic Design|4
+S2|ME-23001|Engineering Drawing and Graphics|3
+S2|CTS-24004|Discrete Structures|2
+S2|CTS-24005|Web Design|2
+S2|HS-23001|Communication Skills|2
+S2|-|Liberal Learning-2|1
 S3|CTS-24008|Microprocessors|4
-S3|CTS-24007|Principles Of Programming Languages|3
-S3|CTS-24006|Data Structures And Algorithms|4
-S3|-|Open Elective - 1|2|E
-S3|-|Indian Language|2
-S3|AS-24002|Environment Studies|1
+S3|CTS-24007|Principles of Programming Languages|3
+S3|CTS-24006|Data Structures and Algorithms|4
+S3|-|Open Elective-1|2|E
+S3|-|Indian language|2
+S3|AS-24002|Environment studies|1
 S3|HS-24001|Entrepreneurship|2
 S3|AS-24004|Community Engagement Activity (CEA)/Field Project|2|P
-S4|CTS-24010|Object Oriented Programming And Design|4
+S4|CTS-24010|Object Oriented Programming and Design|4
 S4|CTS-24009|Computer Organization|3
-S4|CTS-24011|Theory Of Computation|3
-S4|CTS-24012|Constitution Of India And Universal Human Values|1
+S4|CTS-24011|Theory of Computation|3
+S4|CTS-24012|Constitution of India and Universal Human Values|1
 S4|HS-25005|Economics|2
-S4|-|Open Elective - 2|2|E
-S4|CTS-25006|Development Tools Laboratory|1
-S4|-|Multidisciplinary Minor - 1|3|E
-S4|-|Design Thinking|1
+S4|-|Open Elective-2|2|E
+S4|CTS-25006|Development Tools Laboratory|1|L
+S4|-|Multidisciplinary Minor-1|3|E
+S4|CTS-24013|Design Thinking|1
 S5|CT-25001|Software Engineering|4
 S5|CT-25002|Database Management Systems|4
 S5|CT-25003|Operating Systems|4
-S5|-|Programme Elective - 1|3|E
-S5|-|Open Elective - 3|2|E
+S5|-|Programme Elective-1|3|E
+S5|-|Open Elective-3|2|E
 S5|CT-25004|Internship|1|P
-S5|CT-25005|Project Stage - 1|2|P
-S5|-|Multidisciplinary Minor - 2|4|E
+S5|CT-25005|Project Stage-1|2|P
+S5|-|Multidisciplinary Minor-2|4|E
 S6|CT-25006|Computer Networks|4
-S6|CT-25007|Design And Analysis Of Algorithms|4
+S6|CT-25007|Design and Analysis of Algorithms|4
 S6|CT-25008|Artificial Intelligence|4
-S6|-|Programme Elective - 2|4|E
+S6|-|Programme Elective-2|4|E
 S6|CT-25009|Research Methodology|2
-S6|CT-25010|Project Stage - 2|2|P
-S6|-|Multidisciplinary Minor - 3|4|E
-S6|-|Design Thinking|1
-POOL|OE-01|Data Analytics
-POOL|OE-02|Fundamentals Of Operating Systems
-POOL|OE-02|Fundamentals Of Algorithms
-POOL|-|Remote Sensing
-POOL|-|Advanced Data Structures
-POOL|-|Parallel Computing
-POOL|-|Mobile And Ad-Hoc Networks
-POOL|-|System Administration
-POOL|-|Data Visualization
-POOL|-|Blockchain Technologies
-POOL|-|Data Science
-POOL|-|Advanced System Programming
+S6|CT-25010|Project Stage-2|2|P
+S6|-|Multidisciplinary Minor-3|4|E
+S7|-|Compiler Construction|4
+S7|-|Cryptography and Network Security|4
+S7|-|Programme Elective-3|4|E
+S7|-|Internship|1|P
+S7|-|Project Stage-3|5|P
+S7|-|Multidisciplinary Minor-4|3|E
+S8|-|Programme Elective-4|3|E
+S8|-|Programme Elective-5|3|E
+S8|-|In-house Internship|5|P
+POOL|-|PEC-1 (Sem 5): Cloud Computing / Mobile and Ad-hoc Networks / Data Visualization / Advanced Data Structures
+POOL|-|PEC-2 (Sem 6): Advanced System Programming / Parallel Computer Architecture and Programming / Block Chain Technologies / Remote Sensing / Machine Learning / Functional Programming
+POOL|-|PEC-3 (Sem 7): System Administration / GPU Computing / Internet of Things / Geographical Information Systems / Deep Learning / Parallel Algorithms / Advanced Database Management Systems
+POOL|-|PEC-4 (Sem 8): Multicore Technology / Storage and Virtualization / Distributed Systems / Natural Language Processing / Graphics and Multimedia
+POOL|-|PEC-5 (Sem 8): Embedded Systems / Computer Forensics and Data Recovery / Cyber Security / Generative AI / Software Design Patterns
+POOL|-|S8 Scheme B: MOOC-1 (3) / MOOC-2 (3) / Industry Internship (5)
+
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/07/BTech-Mechanical-Structure.pdf
+BATCH|S1-S2: common F.Y. B.Tech structure effective A.Y. 2025-26 (basket/collection system; 1-credit Applied Science shown in S1, may be taken in S2); S3-S8: Mechanical Engineering curriculum structure effective A.Y. 2026-27. Env. Studies credit inferred from printed S3 total 19.
+B|ME|Mechanical Engineering
+S1|-|Mathematics I|1.5
+S1|-|Mathematics II|1.5
+S1|-|Applied Sciences I|1.5
+S1|-|Applied Sciences II|1.5
+S1|-|Applied Sciences III (1-credit basket; taken in Sem I or II)|1|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Vocational and Skill Enhancement Course (basket)|2|E
+S1|-|Ability Enhancement Course (basket)|1|E
+S1|-|Co-curricular Activities / Liberal Learning Course|1
+S2|-|Mathematics III|1.5
+S2|-|Mathematics IV|1.5
+S2|-|Applied Sciences III|1.5
+S2|-|Applied Sciences IV|1.5
+S2|-|Engineering Sciences (basket)|3|E
+S2|-|Program Core Course (branch specific)|4
+S2|-|Vocational and Skill Enhancement Course (basket)|2|E
+S2|-|Ability Enhancement Course (basket)|1|E
+S2|-|Indian Knowledge System (Domain Specific)|2
+S2|-|Co-curricular Activities / Liberal Learning Course|1
+S3|ME-24001|Engineering Thermodynamics|4
+S3|ME-24002|Solid Mechanics|2
+S3|ME-24003|Machine Drawing & Geometric Modeling|2
+S3|ME-24004|Manufacturing Technology|3
+S3|-|Open Elective-I|2|E
+S3|-|Design Thinking|1
+S3|-|Environmental Studies|1
+S3|HS-24004|Principles of Economics|2
+S3|AS-24004|Community Engagement Activity/ Field Project|2|P
+S4|ME-24006|Fluid Mechanics|4
+S4|ME-24007|Design of Machine Elements|3
+S4|ME-24008|Kinematics of Machines|4
+S4|-|Open Elective-II|2|E
+S4|-|Multidisciplinary Minor-01|3|E
+S4|ME-24009|Numerical Methods and Programming Language|2
+S4|-|Indian Language: Sanskrit/Pali|2
+S4|HS-24001|Entrepreneurship|1
+S4|-|Constitution of India and Universal Human Values|1
+S5|ME-25001|Heat Transfer|4
+S5|ME-25002|Dynamics of Machine|4
+S5|ME-25003|Metrology & Measurement|3
+S5|-|Program Elective Course-I|3|E
+S5|-|Multidisciplinary Minor II|4|E
+S5|-|Open Elective III|2|E
+S5|-|Internship 1|1|P
+S5|-|Project-I|2|P
+S6|-|Mechanical System Design|4
+S6|-|Computer Aided Design and Manufacturing|4
+S6|-|Fluid Machinery|4
+S6|-|Program Elective Course-II|4|E
+S6|-|Multidisciplinary Minor III|4|E
+S6|-|Project-II|2|P
+S7|-|Energy Conversion|2
+S7|-|Refrigeration and Air Conditioning|3
+S7|-|Vibration and Acoustics|3
+S7|-|Program Elective Course-III|3|E
+S7|-|Internship 2|1|P
+S7|-|Research Methodology and IPR|2
+S7|-|Multidisciplinary Minor IV|3|E
+S7|-|Project-III|5|P
+S8|-|Program Elective Course-IV (MOOCs/Online Courses)|3|E
+S8|-|Program Specific Elective-V|3|E
+S8|-|Program Specific Elective-VI|3|E
+S8|-|Internship 3|3|P
+POOL|-|PEC-I: Finite Element Methods / Experimental Stress Analysis / Innovative Design and Optimization / Fluid Dynamics / Modern IC Engines / Steam and Gas Turbine / Advanced Manufacturing Technology / Operations Research / Design of Polymer composites / Fundamentals of Green Hydrogen Technology / Machine Learning / Renewable Energy Resources
+POOL|-|PEC-III: Advanced CAD/CAM / Mechanics of Composite Materials / Condition Monitoring / Automatic control systems / Advanced Computational Fluid Dynamics / Design of Thermal Systems / Mathematical Modelling & Analysis Thermal System / Industrial Engineering / Reverse Engineering / Production and Operations Management / AI and ML for Mech. Engineers / Hybrid and Electric Vehicles / Aerospace Engineering / Design of Defense Equipment / Automotive control systems
+
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/02/UG_CURRICULUM-ELECTRICAL.pdf
+BATCH|S1-S2: common F.Y. B.Tech structure effective A.Y. 2025-26 (basket system); S3-S8: Electrical Engg UG curriculum (S.Y. effective 2024-25, T.Y. 2025-26, Final Year 2026-27) - FY and SY schemes belong to different admission years.
+B|EE|Electrical Engineering
+S1|-|Mathematics I|1.5
+S1|-|Mathematics II|1.5
+S1|-|Applied Sciences I|1.5
+S1|-|Applied Sciences II|1.5
+S1|-|Applied Sciences III (1-credit basket; taken in Sem I or II)|1|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Vocational and Skill Enhancement Course (basket)|2|E
+S1|-|Ability Enhancement Course (basket)|1|E
+S1|-|Co-curricular Activities / Liberal Learning Course|1
+S2|-|Mathematics III|1.5
+S2|-|Mathematics IV|1.5
+S2|-|Applied Sciences III|1.5
+S2|-|Applied Sciences IV|1.5
+S2|-|Engineering Sciences (basket)|3|E
+S2|-|Program Core Course (branch specific)|4
+S2|-|Vocational and Skill Enhancement Course (basket)|2|E
+S2|-|Ability Enhancement Course (basket)|1|E
+S2|-|Indian Knowledge System (Domain Specific)|2
+S2|-|Co-curricular Activities / Liberal Learning Course|1
+S3|EE-24001|Signals and Systems|3
+S3|EE-24002|Electric Circuit Analysis|3
+S3|EE-24003|Analog and Digital Electronics|4
+S3|-|Open Elective - I|2|E
+S3|HS-24003|Indian language|2
+S3|AS-24001|Environmental Studies|1
+S3|AS-24004|Community Engagement Activity (CEA)/Field Project|2|P
+S3|HS-24001|Entrepreneurship|2
+S3|HS-24002|Design Thinking and Idea|1
+S4|EE-24004|Microcontrollers and Applications|4
+S4|EE-24005|Electromagnetic Fields|2
+S4|EE-24006|Electrical Machines|4
+S4|EE-24007|Numerical Methods and Computer Programming|2
+S4|AS-24003|Constitution of India|1
+S4|-|Open Elective - II|2|E
+S4|-|Electrical Design and Estimation|2
+S4|-|Multidisciplinary Minor - I (Clean and Green Energy Technology)|3|E
+S5|EE-25001|Digital Signal Processing|3
+S5|EE-25002|Synchronous Machines|4
+S5|EE-25003|Power System Analysis|4
+S5|-|Program Specific Elective I|3|E
+S5|-|Open Elective - III|2|E
+S5|EE-25004|Internship|1|P
+S5|EE-25005|Project Stage I|2|P
+S5|-|MDM II (Energy Resources, Economics and Environment)|4|E
+S6|-|Power Electronics|4
+S6|-|Control Systems|4
+S6|-|Power System Operation and Control|3
+S6|-|Digital Protection and Switchgear|4
+S6|-|Program Specific Elective II|3|E
+S6|-|Project Stage II|2|P
+S6|-|Multidisciplinary Minor - III (Energy Audit and Management)|4|E
+S7|PCC-17|Electric Drives|3
+S7|PCC-14|Control System Design|4
+S7|PEC-03|Program Specific Elective III|3|E
+S7|RM|Research Methodology|2
+S7|OJT-02|Internship|1|P
+S7|VSEC-03|Project Stage III|5|P
+S7|MDM-04|Multidisciplinary Minor - IV (Multidisciplinary Project)|3|E
+S8|OJT-03|Internship|3|P
+S8|PEC-04|Program Specific Elective IV (MOOC-I)|3|E
+S8|PEC-05|Program Specific Elective V (MOOC-II)|3|E
+S8|PEC-06|Program Specific Elective VI (MOOC-III)|3|E
+POOL|-|PEC-1: Energy Storage Systems / Electrical Machine Design / Utilization of Electrical Energy / Mathematical Modelling of Dynamic Systems / Energy Economics / Battery Pack Design and BMS (BEST)
+POOL|-|PEC-2: Motor Control for Electric Mobility / Analysis of Electric Machinery / High Voltage Engineering / Distributed Generation / EV Charger Development and Testing
+POOL|-|PEC-3: Converters for Electric Vehicles / Condition Monitoring of Electrical Machines / Smart Grid Technologies / Intelligent Control / Wind and Solar Energy / Vehicle Dynamics and Testing
+POOL|-|PEC-4/5/6: MOOC Courses offered by NPTEL/SWAYAM
+
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/07/Final-Structure_26-27_for-MIS-2.pdf
+BATCH|S1-S2: common F.Y. B.Tech structure effective A.Y. 2025-26 (basket system); S3-S8: E&TC NEP structure document "Final-Structure_26-27" (S.Y./T.Y./Final Year B.Tech structure effective 2026-27). Sem sums: S3 20, S4 21, S5 24, S6 24, S7 20, S8 12; total 160 with S1-S2 = 39
+B|ECE|Electronics and Telecommunication Engineering
+S1|-|Mathematics I|1.5
+S1|-|Mathematics II|1.5
+S1|-|Applied Sciences I|1.5
+S1|-|Applied Sciences II|1.5
+S1|-|Applied Sciences III (1-credit basket; taken in Sem I or II)|1|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Vocational and Skill Enhancement Course (basket)|2|E
+S1|-|Ability Enhancement Course (basket)|1|E
+S1|-|Co-curricular Activities / Liberal Learning Course|1
+S2|-|Mathematics III|1.5
+S2|-|Mathematics IV|1.5
+S2|-|Applied Sciences III|1.5
+S2|-|Applied Sciences IV|1.5
+S2|-|Engineering Sciences (basket)|3|E
+S2|-|Program Core Course (branch specific)|4
+S2|-|Vocational and Skill Enhancement Course (basket)|2|E
+S2|-|Ability Enhancement Course (basket)|1|E
+S2|-|Indian Knowledge System (Domain Specific)|2
+S2|-|Co-curricular Activities / Liberal Learning Course|1
+S3|PCC-02|Analog and Digital Communication|4
+S3|PCC-03|Electronic Devices and Circuits|4
+S3|PCC-04|Digital System Design|4
+S3|OEC-01|Microcontrollers & Interfacing (Open Elective)|2|E
+S3|HSMC-01|Indian Language|2
+S3|VEC-01|Constitution of India|1
+S3|CEA-01|Community Engagement Activity (CEA)/Field Project|2|P
+S3|HSMC-02|Entrepreneurship|1
+S4|PCC-05|Electromagnetic Waves and Antenna|2
+S4|PCC-06|Linear Integrated Circuits|4
+S4|PCC-07|Microcontroller and Applications|4
+S4|PCC-08|Control Systems|2
+S4|VEC-02|Environmental Studies|1
+S4|OEC-02|Principles of Electronic Communication (Open Elective)|2|E
+S4|MDM-01|Multidisciplinary Minor|3|E
+S4|HSMC-03|Design Thinking|1
+S4|-|Economics|2
+S5|PCC-09|Digital Signal Processing|3
+S5|PCC-10|RTL Design and FPGA Implementation|4
+S5|PCC-11|Embedded system design|3
+S5|PEC-01|Program Specific Elective-I|4|E
+S5|OEC-03|IoT & Edge Computing (Open Elective)|2|E
+S5|-|Internship|1|P
+S5|Project-01|Mini Project|3|P
+S5|MDM-02|Multidisciplinary Minor|4|E
+S6|PEC-02|Program Specific Elective-II|4|E
+S6|PCC-13|Mobile Communication and Networks|3
+S6|PCC-14|Data Communication and Networking|3
+S6|PCC-15|Digital IC design|4
+S6|Project-02|Minor Project|6|P
+S6|MDM-03|Multidisciplinary Minor|4|E
+S7|PCC-16|Mobile Communication and Networks|3
+S7|PCC-17|Next Generation Computer Architecture|3
+S7|PEC-03|Program Specific Elective III|3|E
+S7|RM|Research Methodology|2
+S7|-|Internship|1|P
+S7|Project|Project Stage-III|5|P
+S7|MDM-04|Multidisciplinary Minor|3|E
+S8|PEC-06|MOOC/EMS Vertical Course|3|E
+S8|PEC-07|MOOC/EMS Vertical Course|3|E
+S8|PEC-08|MOOC/EMS Vertical Course|3|E
+S8|Project-03|Internship cum Capstone project|3|P
+POOL|-|PEC-01 (Sem V): Digital Image Processing and Applications / Information Theory and Coding / Analog & Mixed Signal IC Design / Automotive Electronics / Introduction to Engineering Measurements and Safety AND PCB Design-I
+POOL|-|PEC-02 (Sem VI): Fiber Optic Communication / Power Electronic Devices / Verification using SV / RTOS using QnX / IoT / PCB Design-II
+POOL|-|PEC-03 (Sem VII): ASIC Physical Design / Digital Audio Processing / Microwave Theory and Techniques
+POOL|-|PEC-06/07/08 (Sem VIII): MOOC (NPTEL) or EMS vertical courses (PCB Design / SMT Assembly Line / Electronic Product Compliance / Project)
+
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/07/Curriculum-for-S.Y-B.Tech-Civil-AY-2026-27.pdf
+BATCH|S1-S2: common F.Y. B.Tech structure effective A.Y. 2025-26 (basket system); S3-S8: Civil Engineering NEP curriculum effective A.Y. 2026-27 (SY, TY and Final Year documents). S7 Elective IV credit (3) not printed in its row; derived from printed S7 total 24 and PEC total 12 credits / 4 courses.
+B|CE|Civil Engineering
+S1|-|Mathematics I|1.5
+S1|-|Mathematics II|1.5
+S1|-|Applied Sciences I|1.5
+S1|-|Applied Sciences II|1.5
+S1|-|Applied Sciences III (1-credit basket; taken in Sem I or II)|1|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Vocational and Skill Enhancement Course (basket)|2|E
+S1|-|Ability Enhancement Course (basket)|1|E
+S1|-|Co-curricular Activities / Liberal Learning Course|1
+S2|-|Mathematics III|1.5
+S2|-|Mathematics IV|1.5
+S2|-|Applied Sciences III|1.5
+S2|-|Applied Sciences IV|1.5
+S2|-|Engineering Sciences (basket)|3|E
+S2|-|Program Core Course (branch specific)|4
+S2|-|Vocational and Skill Enhancement Course (basket)|2|E
+S2|-|Ability Enhancement Course (basket)|1|E
+S2|-|Indian Knowledge System (Domain Specific)|2
+S2|-|Co-curricular Activities / Liberal Learning Course|1
+S3|CE-24002|Fluid Mechanics|4
+S3|CE-24001|Strength of Materials|4
+S3|CE-24003|Building Construction and Design|4
+S3|-|Engineering Geology|3
+S3|OEC-24020|Open Elective-I (International Standards)|2|E
+S3|HS-24005|Design Thinking|1
+S3|AS-24001|Environmental Studies|1
+S3|AS-24004|Community Engagement Activity (CEA)/Field Project|2|P
+S3|HS-24004|Principles of Economics|2
+S4|CE-24005|Geotechnical Foundation Engineering|4
+S4|CE-24006|Concrete Technology|4
+S4|CE-24007|Structural Mechanics|3
+S4|AS-25001|Constitution of India|1
+S4|OEC-24017|Open Elective-II (Sustainable Finance)|2|E
+S4|HS-24003|Indian language|2
+S4|CE-24008|Plumbing Practices|2
+S4|-|Multidisciplinary Minor-I|3|E
+S4|HS-24001|Entrepreneurship|2
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/07/Curriculum-of-Third-Year-B.-Tech.-Civil-AY-2026-27.pdf
+S5|CE-25001|Design of Steel Structures|4
+S5|CE-25002|Transportation Engineering|4
+S5|CE-25003|Engineering Geology|3
+S5|CE-25004|Internship - I|1|P
+S5|CE-25005|Project - I|2|P
+S5|-|PEC-I|3|E
+S5|OEC-25002|Open Elective-I (Environmental Pollution)|2|E
+S5|CE(MDM)-25001|Multidisciplinary Minor-II (Green Building)|4|E
+S6|CE-25006|Construction Management|3
+S6|CE-25007|Design of Reinforced Concrete Structures|4
+S6|CE-25008|Hydrology and Water Resources Engineering|3
+S6|CE-25009|Sustainable Construction Practices|1
+S6|CE-25010|Project - II|2|P
+S6|CE(MDM)-25002|Multidisciplinary Minor-II|4|E
+S6|-|PEC-II|3|E
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/08/Final-Year-B.Tech-Civil-2026-27-Syllabus.pdf
+S7|-|Quantity Surveying and Valuation|3
+S7|-|Environmental Engineering|4
+S7|-|Elective III|3|E
+S7|-|Elective IV|3|E
+S7|-|Multidisciplinary Minor-IV|3|E
+S7|-|Research Methodology|2
+S7|-|Internship-II|1|P
+S7|-|Project-III|5|P
+S8|-|Elective V (MOOC-I, 12 weeks)|3|E
+S8|-|Elective VI (MOOC-II, 12 weeks)|3|E
+S8|-|Internship-III|3|P
+POOL|CE(PE)-25001|PEC-I: Matrix Analysis of Structures
+POOL|CE(PE)-25002|PEC-I: Advanced Geotechnical Engineering
+POOL|CE(PE)-25004|PEC-I: Advanced Surveying
+POOL|CE(PE)-25005|PEC-II: Green Building Practice
+POOL|CE(PE)-25006|PEC-II: Computational Methods in Civil Engineering
+POOL|-|PEC-II: Watershed Management
+
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/06/Syllabus-structure-SYTY-Final-Year-Btech.pdf
+BATCH|S1-S2: common F.Y. B.Tech structure effective A.Y. 2025-26 (basket system); S3-S8: Instrumentation and Control Engg NEP structure for SY/TY/Final Year (uploaded June 2026 on dept curriculum page; effective year not printed)
+B|IN|Instrumentation and Control Engineering
+S1|-|Mathematics I|1.5
+S1|-|Mathematics II|1.5
+S1|-|Applied Sciences I|1.5
+S1|-|Applied Sciences II|1.5
+S1|-|Applied Sciences III (1-credit basket; taken in Sem I or II)|1|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Vocational and Skill Enhancement Course (basket)|2|E
+S1|-|Ability Enhancement Course (basket)|1|E
+S1|-|Co-curricular Activities / Liberal Learning Course|1
+S2|-|Mathematics III|1.5
+S2|-|Mathematics IV|1.5
+S2|-|Applied Sciences III|1.5
+S2|-|Applied Sciences IV|1.5
+S2|-|Engineering Sciences (basket)|3|E
+S2|-|Program Core Course (branch specific)|4
+S2|-|Vocational and Skill Enhancement Course (basket)|2|E
+S2|-|Ability Enhancement Course (basket)|1|E
+S2|-|Indian Knowledge System (Domain Specific)|2
+S2|-|Co-curricular Activities / Liberal Learning Course|1
+S3|PCC-03|Sensors and Transducers|4
+S3|PCC-04|Analog Electronics|4
+S3|PCC-05|Signals and Systems|2
+S3|OE-01|Sensors and Actuators (Open Elective)|2|E
+S3|ES-07|Numerical Methods|2
+S3|HSMC-03|Indian language|2
+S3|HSMC-05|Constitution of India|1
+S3|CEA-01|Community Engagement Activity (CEA)/Field Project|2|P
+S3|HSMC-05|Entrepreneurship|1
+S4|PCC-05|Microcontrollers and Applications|4
+S4|PCC-06|Automatic Control System|4
+S4|PCC-07|Digital Electronics|4
+S4|OE-02|Feedback control system (Open Elective)|2|E
+S4|HSMC-03|Economics|2
+S4|HSMC-04|Environmental Studies|1
+S4|HSMC-05|Design Thinking|1
+S4|MDM-01|Multidisciplinary Minor|3|E
+S5|PCC-08|Digital Signal Processing|4
+S5|PCC-09|Control System Design|4
+S5|PCC-10|Process Loop Components|3
+S5|PEC-01|Program Elective Course-1|3|E
+S5|OE-03|Industrial Automation (Open Elective)|2|E
+S5|OJT-1|Internship|1|P
+S5|-|Project stage 1|2|P
+S5|MDM-02|Multidisciplinary Minor|4|E
+S6|PCC-11|Power Electronics and Drives|3
+S6|PCC-12|Analytical Instrumentation|3
+S6|PCC-13|Industrial Automation|4
+S6|PCC-14|Instrument System and Design|3
+S6|PEC-02|Program Elective Course-2|3|E
+S6|VSEC-02|Cornerstone Project-II (Project stage 2)|2|P
+S6|MDM-04|Multidisciplinary Minor|4|E
+S7|PCC-15|Process Control|4
+S7|PCC-16|Project Engineering and Management|4
+S7|PEC-03|Program Elective Course-3|3|E
+S7|PEC-04|Program Elective Course-4|3|E
+S7|RM|Research Methodology|2
+S7|OJT-02|Internship|1|P
+S7|VSEC-03|Project stage 3|5|P
+S7|MDM-05|Multidisciplinary Minor|3|E
+S8|PEC-05|MOOCs|3|E
+S8|PEC-06|MOOCs|3|E
+S8|OJT-03/VSEC-03|Internship|3|P
+POOL|-|PEC-1: Process Plant Operations / Statistics & Data Analytics / Anatomy and Physiology / Robotics and Automation
+POOL|-|PEC-2: Nonlinear control / Introduction to AIML / Medical Devices / Internet of Things
+POOL|-|PEC-3: Building Automation / Biomedical Signal Processing / Industrial Cyber Security / Sliding mode control
+POOL|-|PEC-4: Batch Process Control / Medical Image Processing / Industry xx / Applications of ML
+
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/08/SY_MMT_III-and-IV-Sem-26-27-1.pdf
+BATCH|S1-S2: common F.Y. B.Tech structure effective A.Y. 2025-26 (basket system); S3-S4 SY 2026-27, S5-S6 TY 2026-27, S7-S8 Final Year effective 2026-27 (Metallurgy and Materials Technology)
+B|MME|Metallurgy and Materials Technology
+S1|-|Mathematics I|1.5
+S1|-|Mathematics II|1.5
+S1|-|Applied Sciences I|1.5
+S1|-|Applied Sciences II|1.5
+S1|-|Applied Sciences III (1-credit basket; taken in Sem I or II)|1|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Engineering Sciences (basket)|3|E
+S1|-|Vocational and Skill Enhancement Course (basket)|2|E
+S1|-|Ability Enhancement Course (basket)|1|E
+S1|-|Co-curricular Activities / Liberal Learning Course|1
+S2|-|Mathematics III|1.5
+S2|-|Mathematics IV|1.5
+S2|-|Applied Sciences III|1.5
+S2|-|Applied Sciences IV|1.5
+S2|-|Engineering Sciences (basket)|3|E
+S2|-|Program Core Course (branch specific)|4
+S2|-|Vocational and Skill Enhancement Course (basket)|2|E
+S2|-|Ability Enhancement Course (basket)|1|E
+S2|-|Indian Knowledge System (Domain Specific)|2
+S2|-|Co-curricular Activities / Liberal Learning Course|1
+S3|MT-24001|Principles of Physical Metallurgy|4
+S3|MT-24002|Materials Thermodynamics and Kinetics|4
+S3|MT-24003|Furnace Technology|2
+S3|MT-24004|Materials Testing Lab|1|L
+S3|OEC-24005|Device Materials (Open Elective)|2|E
+S3|HS-24004|Principles of Economics|2
+S3|-|Design Thinking|1
+S3|-|Environmental Studies|1
+S3|AS-24004|Social Summer Intern. or Field Project|2|P
+S4|MT-24005|Fundamentals of Metal Working|4
+S4|MT-24006|Non-Ferrous Metallurgy Laboratory|1|L
+S4|MT-24007|Extractive Metallurgy|2
+S4|MT-24008|Modern Chemical Analysis of Materials Laboratory|1|L
+S4|MT-24009|Polymers and Composites|4
+S4|OEC-24012|Manufacturing of Electronic Devices (Open Elective)|2|E
+S4|-|MDM-I: Urban Mining & E-Resource Recovery|3|E
+S4|MT-24010|Engineering Design and Fabrication Project|2|P
+S4|-|Constitution of India|1
+S4|-|Entrepreneurship|2
+S4|-|Languages|2
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/06/TY_MMT_V-and-VI_Sem-26-27.pdf
+S5|-|Heat Treatment Technology|4
+S5|-|Materials Characterization|4
+S5|-|Structural Metallurgy|2
+S5|-|Department Elective-I|4|E
+S5|-|Materials and Processes for e-Mobility (Open Elective)|2|E
+S5|-|MDM-II: Agro Waste Management|4|E
+S5|-|Internship|1|P
+S5|-|Project stage I|2|P
+S6|-|Transport Phenomena|3
+S6|-|Iron and Steel Making|3
+S6|-|Foundry Technology|4
+S6|-|Materials Software Tool Lab|1|L
+S6|-|Department Elective-II|4|E
+S6|-|MDM: Plastic Waste Management|4|E
+S6|-|Project Stage II|2|P
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/06/NEP-compliant-Structure-for-Final-Year-B.Tech_.-in-Metallurgy-and-Material-Technology-Effective-From-2026-27.pdf
+S7|-|Corrosion Engineering|3
+S7|-|Fatigue, Creep and Fracture Mechanics|3
+S7|-|Ceramics and Glasses|2
+S7|-|Departmental Elective-III|3|E
+S7|-|MDM-IV: Harvesting Energy from Waste|3|E
+S7|-|Research Methodology|2
+S7|-|Project Stage-III|5|P
+S7|-|Internship|1|P
+S8|-|Departmental Elective-IV|3|E
+S8|-|Departmental Elective-V|3|E
+S8|-|Departmental Elective-VI|3|E
+S8|-|Internship / Industry Preplacement|3|P
+POOL|-|DE-I: Powder Metallurgy / Surface Processing of Materials / Energy Materials / Semiconductor Devices
+POOL|-|DE-II: Material Joining / Non-Destructive Testing & Chemical Characterization / Advanced Composite Materials / EV Materials
+POOL|-|DE-III: Advanced Electrochemical Processes / Surface Treatment Technology / Nanomaterials & Nanotechnology / Quantum Materials for Electronics and Energy Applications
+POOL|-|DE-IV: Advanced Manufacturing Processes / Tribology of Materials / Bio Materials / Advanced Materials for semiconductors and Batteries
+POOL|-|DE-V: Mechanical Behaviour of Materials / Smart Materials / Light Metals and Alloy / Electronic and Magnetic Materials
+POOL|-|DE-VI: Sustainable Processes / Crystallographic Texture in Materials / High Entropy Alloys / Design & Selection of Materials
+
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/04/NEP-compliant-Structure-and-Syllabus-S.Y.-B.Tech-Manufacturing-Science-and-Engineering-w.e.f.-A.Y.-2024-25.pdf
+BATCH|NEP compliant B.Tech Manufacturing Science and Engineering, 2023-24 admitted batch: FY w.e.f. 2023-24, SY w.e.f. 2024-25, TY w.e.f. 2025-26, Final Year (S7-S8) proposed from 2026-27. Sum = 159; the final-year doc's credit distribution table says S4 = 23 / total 160 while the SY doc prints S4 total 22.
+B|MANU|Manufacturing Science and Engineering
+S1|-|Matrix Algebra Univariate Calculus and Probability|3
+S1|-|Engineering Physics|3
+S1|-|Basics of Electrical & Electronics Engineering|3
+S1|-|Engineering Drawing and Graphics|3
+S1|-|Engineering Mechanics|4
+S1|-|Communication Skills|2
+S1|-|Liberal Learning Course|1
+S1|-|Manufacturing Practices and Fab Lab - I|1|L
+S2|-|Engineering Chemistry|3
+S2|-|Ordinary Differential Equations and Multivariate Calculus|3
+S2|-|Biology for Engineers|2
+S2|-|Systems in Mechanical Engineering|3
+S2|-|Programming for Problem solving|2
+S2|-|Design Thinking and Idea Lab|1|L
+S2|-|Materials Science|2
+S2|-|Manufacturing Practices and Fab Lab - II|1|L
+S2|-|Indian Knowledge System|2
+S2|-|Office Automation|1
+S3|MFG-24003|Strength of Material|2
+S3|MFG-24004|Theory of Machines|3
+S3|MFG-24001|Manufacturing Processes|4
+S3|MFG-24002|Product & Systems Graphics|1
+S3|-|Open Elective-I|2|E
+S3|HS-24003|Indian language: Sanskrit / Pali|2
+S3|AS-24003|Constitution of India & Universal Human Values|1
+S3|HS-24004|Principles of Economics|2
+S3|AS-24004|Field Project|2|P
+S4|MFG-24005|Engineering Thermodynamics and Heat Transfer|3
+S4|MFG-24006|Fluid Power|3
+S4|MFG-24007|Design of Machine Elements|2
+S4|MFG-24008|Machining Science and Technology|4
+S4|-|Open Elective-II|2|E
+S4|-|Multidisciplinary Minor-I|3|E
+S4|MFG-24009|CNC Programming & Machining|2|L
+S4|HS-24001|Entrepreneurship|2
+S4|AS-24001|Environmental Studies|1
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/04/NEP-compliant-Structure-and-Syllabus-T.Y.-B.Tech-Manufacturing-Science-and-Engineering-w.e.f.-A.Y.-2025-26.pdf
+S5|MFG-25001|Metrology & Quality Control|3
+S5|MFG-25002|Process Planning & Tool Design|3
+S5|MFG-25003|Industrial Engineering and Management|2
+S5|MFG-25004|Kinematics and Dynamics of Machines|3
+S5|MFG(PE)-25001-05|Department Elective-I|4|E
+S5|OEC25007|Open Elective-III|2|E
+S5|-|Multidisciplinary Minor-III|4|E
+S5|MFG-25005|Project stage-I|2|P
+S5|MFG-25006|Internship-II|1|P
+S6|MFG-25007|Advances in CAD/CAM/CIM|4
+S6|MFG-25008|Operations Research|3
+S6|MFG-25009|Manufacturing Automation|4
+S6|MFG(PE)-25006-10|Department Elective-II|4|E
+S6|-|Multidisciplinary Minor|4|E
+S6|MFG-25010|Smart Mfg. and Simulation Laboratory|1|L
+S6|MFG-25011|Project stage-II|2|P
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/07/Final-B-Tech-MSE-Curriculum-Structure-and-Syllabus_-WEF-2026-27.pdf
+S7|PCC-08|Robotics and Intelligent Manufacturing|2
+S7|PCC-09|Advanced Manufacturing Technology|2
+S7|PCC-10|Machine Tool and Manufacturing System|2
+S7|PEC-01|Department Elective-III|3|E
+S7|MDM-01|Multidisciplinary Minor|3|E
+S7|RM|Research Methodology|2
+S7|-|Project Stage-III|5|P
+S7|-|Internship-III|1|P
+S8|-|Department Elective-IV (MOOCS)|3|E
+S8|-|Department Elective-V (MOOCS)|3|E
+S8|-|Department Elective-VI (MOOCS)|3|E
+S8|-|Internship-III/On Campus Project|3|P
+POOL|-|DE-I: Product Design and Development / Tribology in Design & Manufacturing / Mechatronics / Metal Forming Technology / Additive manufacturing
+POOL|-|DE-II: Design For Manufacturing and Assembly / Micro & Nano manufacturing / Advanced Joining Techniques / AI for Manufacturing / Fundamentals of Quantitative Techniques in Project Management
+POOL|-|DE-III: Supply Chain and Logistics Management / Micro Electromechanical Systems / Manufacturing control system / Reliability Engineering / Total Quality Management
+POOL|-|DE-IV: Product Communication and Interface Design / Production and Operations Management / Design of Precision Machines / Facility Planning and Design / Advanced Operation Research and Optimisation
+POOL|-|DE-V: Agile Project management / Selection of Materials & Process for Product Design / Production Planning and Control / MRP & ERP
+POOL|-|DE-VI: Biomedical Device Design / Inventory management / Business Environment and Corporate Strategy / Vibration and Acoustics / Concurrent engineering and product life cycle Management
+POOL|-|Open Elective-III: Operation Research / Reliability Engineering
+
+URL|https://www.coeptech.ac.in/wp-content/uploads/2026/07/NEP-compliant-B.Tech_.-Robotics-AI-Engineering-complete-Curriculum-Structure-w.e.f.-AY-2026-27-14-July-2026.pdf
+BATCH|NEP compliant B.Tech (Robotics & AI) complete curriculum structure (document posted July 2026; cover text says with effect from A.Y. 2023-24). Total 160 credits.
+B|RAI|Robotics and Artificial Intelligence
+S1|MRAIBSC101|Matrix Algebra, Calculus and Probability|3
+S1|MRAIBSC102|Engineering Physics|3
+S1|MRAIESC103|Basic Electrical & Electronics Engineering|3
+S1|MRAIESC104|Engineering Drawing and Graphics|3
+S1|MRAIESC105|Engineering Mechanics|4
+S1|MRAIAEC106|Communication Skill|2
+S1|-|Liberal Learning Course-I|1
+S1|-|Manufacturing Practices/ Fab Lab - I|1|L
+S2|MRAIBSC201|Engineering Chemistry|3
+S2|MRAIBSC202|Ordinary Differential Equations and Multivariate Calculus|3
+S2|MRAIBSC203|Biology for Engineers|2
+S2|MRAIESC204|Systems in Mechanical Engineering|3
+S2|MRAIESC205|Programming for Problem Solving|2
+S2|MRAIESC206|Design Thinking and Idea Lab|1|L
+S2|MRAIPCC207|Material Science|2
+S2|MRAIVSEC208|Manufacturing Practices/ Fab Lab - II|1|L
+S2|MRAIIKS209|Indian Knowledge System|2
+S2|MRAICCA210|Co-curricular/Office Automation/Extracurricular Activity|1
+S2|MRAICEA211|Social Summer Internship (after Sem II, exam in Sem III)|0|P
+S3|MRAIPCC301|Basics of Robotics & AI|4
+S3|MRAIPCC302|Sensors for Industrial Robotics|3
+S3|MRAIPCC303|Industrial Robot Programming|3
+S3|MRAIOE304|Open Elective - I|2|E
+S3|MRAIAEC305|Indian language Sanskrit/Pali|2
+S3|MRAIVEC306|Constitution of India and Universal Human Values|1
+S3|MRAIHSMC307|Principles of Economics|2
+S3|MRAICEA308|Community Engagement Activity/ Field Project|2|P
+S4|MRAIPCC401|Analog & Digital Electronics|3
+S4|MRAIPCC402|Control Systems|3
+S4|MRAIPCC403|Drives for Robot Systems|3
+S4|MRAIPCC404|Standards & Ethics for Robot Applications|2
+S4|MRAIOE405|Open Elective-II|2|E
+S4|MRAIMDM406|Multidisciplinary Minor -I|3|E
+S4|MRAIVSEC407|Numerical Methods & Programming Language|2
+S4|MRAIHSMC408|Principles of Entrepreneurship|2
+S4|MRAIVEC409|Environmental Studies|1
+S5|MRAIPCC501|Artificial Intelligence & Machine Learning|4
+S5|MRAIPCC502|Robot Manipulators & Automation|3
+S5|MRAIPEC503|Programme Elective Course -I|3|E
+S5|MRAIPEC504|Programme Elective Course -II|3|E
+S5|MRAIMDM505|Multidisciplinary Minor - II|4|E
+S5|MRAIRM506|Open Elective - III|2|E
+S5|MRAIELC507|Internship-I|1|P
+S5|MRAIELC508|Project-I|2|P
+S6|MRAIPCC601|Kinematics & Dynamics|4
+S6|MRAIPCC602-L|Robot Simulations|2|L
+S6|MRAIPCC603|Microcontrollers & It's Applications|4
+S6|MRAIPCC604|Robot Safety & Maintenance|2
+S6|MRAIPCC605|Data Science|3
+S6|MRAIPCC606|Seminar on recent advances in R & AI|1|P
+S6|MRAIVSEC607-L|Arial Robotics Lab|1|L
+S6|MRAIMDM608|Multidisciplinary Minor - III|3|E
+S6|MRAIELC609|Project-II|2|P
+S7|MRAIPEC701|Programme Elective Course -III|3|E
+S7|MRAIPEC702|Programme Elective Course -IV|3|E
+S7|MRAIPCC703|ROS & SLAM|1|L
+S7|MRAIPCC704|Robot operating System|3
+S7|MRAIRM709|Research Methodology & IPR|2
+S7|MRAIMDM705|Multidisciplinary Minor-IV|3|E
+S7|MRAIELC707|Internship-II|1|P
+S7|MRAIELC708|Project-III|6|P
+S8|MRAIPEC801|Programme Elective Course -V / MOOCS|3|E
+S8|MRAIPEC802|Programme Elective Course -VI / MOOCS|3|E
+S8|MRAIPEC803|Programme Elective Course -VII / MOOCS|3|E
+S8|MRAIELC804|Internship - III|5|P
+POOL|-|PEC-I: Mobile and Micro Robotics / Data Analytics / Intelligent Manufacturing / Dynamic Control Systems
+POOL|-|PEC-II: Autonomous Robotics and Telecherics / Deep Learning / Mechatronics System Design / Robot Control Systems
+POOL|-|PEC-III: Advanced Robotics Programming / Advanced Artificial Intelligence / Micro electromechanical Systems / Advanced Control System
+POOL|-|PEC-IV: Biomedical Robotics / Augmented Reality and Virtual Reality / Advanced Mechatronics / Robot Dynamics and Control
+POOL|-|PEC-V: Agricultural Robotics / AI based Agriculture / Mechatronics for Agriculture / Agricultural Plant & Device Control
+POOL|-|PEC-VI: Medical Robotics Technology / AI for Medical Applications / Mechatronics for Medical Applications / Control for Biomedical Instrumentation systems
+POOL|-|PEC-VII: Defence Robotics Technology / AI for Defence / Mechatronics for Defence Applications / Control for Defence Systems

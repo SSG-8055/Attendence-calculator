@@ -1,0 +1,58 @@
+# Removed from the app until an official curriculum is found. Re-add to js/data/colleges.js with its raw file.
+IIIT | IIITDM Kurnool | Andhra Pradesh
+IIIT | IIIT Pune | Maharashtra
+IIIT | IIIT Nagpur | Maharashtra
+IIIT | IIIT Ranchi | Jharkhand
+IIIT | IIIT Manipur | Manipur
+IIIT | IIIT Tiruchirappalli | Tamil Nadu
+IIIT | IIIT Bhagalpur | Bihar
+IIIT | IIIT Bhopal | Madhya Pradesh
+IIIT | IIIT Surat | Gujarat
+IIIT | IIIT Agartala | Tripura
+IIIT | IIIT Raichur | Karnataka
+IIIT | IIIT Bhubaneswar | Odisha
+IIIT | IIIT Naya Raipur | Chhattisgarh
+GFTI | SLIET Longowal | Punjab
+GFTI | NIAMT (formerly NIFFT) Ranchi | Jharkhand
+GFTI | Assam University, Silchar | Assam
+GFTI | Tezpur University | Assam
+GFTI | Mizoram University | Mizoram
+GFTI | Gurukula Kangri Vishwavidyalaya | Uttarakhand
+GFTI | J.K. Institute of Applied Physics & Technology, Allahabad | Uttar Pradesh
+GFTI | NERIST Itanagar | Arunachal Pradesh
+Top State / Private | Institute of Chemical Technology (ICT) Mumbai | Maharashtra
+Top State / Private | Netaji Subhas University of Technology (NSUT) | Delhi
+Top State / Private | IGDTUW Delhi | Delhi
+Top State / Private | RV College of Engineering | Karnataka
+Top State / Private | PES University | Karnataka
+Top State / Private | MS Ramaiah Institute of Technology | Karnataka
+Top State / Private | University Visvesvaraya College of Engineering (UVCE) | Karnataka
+Top State / Private | Madan Mohan Malaviya University of Technology | Uttar Pradesh
+Top State / Private | Aligarh Muslim University (ZHCET) | Uttar Pradesh
+Top State / Private | Osmania University College of Engineering | Telangana
+Top State / Private | JNTU Hyderabad (UCEH) | Telangana
+Top State / Private | Andhra University College of Engineering | Andhra Pradesh
+Top State / Private | College of Engineering Trivandrum (CET) | Kerala
+Top State / Private | LD College of Engineering | Gujarat
+Top State / Private | VIT Vellore | Tamil Nadu
+Top State / Private | VIT-AP Amaravati | Andhra Pradesh
+Top State / Private | VIT Bhopal | Madhya Pradesh
+Top State / Private | VIT Chennai | Tamil Nadu
+Top State / Private | KIIT Bhubaneswar | Odisha
+Top State / Private | Ashoka University (B.Tech CS) | Haryana
+Top State / Private | Plaksha University | Punjab
+Top State / Private | Lovely Professional University (LPU) | Punjab
+Top State / Private | Chandigarh University | Punjab
+Top State / Private | Chitkara University | Punjab
+Top State / Private | Kalinga / Siksha 'O' Anusandhan (ITER) | Odisha
+Top State / Private | NMIMS MPSTME Mumbai | Maharashtra
+Top State / Private | DJ Sanghvi College of Engineering | Maharashtra
+Top State / Private | Sardar Patel Institute of Technology (SPIT) | Maharashtra
+Top State / Private | MIT World Peace University, Pune | Maharashtra
+Top State / Private | Symbiosis Institute of Technology | Maharashtra
+Top State / Private | Bennett University | Uttar Pradesh
+Top State / Private | Amity University, Noida | Uttar Pradesh
+Top State / Private | Christ University (School of Engg.) | Karnataka
+Top State / Private | Dayananda Sagar College of Engineering | Karnataka
+Top State / Private | CVR / CBIT Hyderabad | Telangana
+Top State / Private | Vasavi College of Engineering | Telangana

@@ -1,0 +1,440 @@
+COLLEGE|NIT Manipur
+URL|https://nitmanipur.ac.in/
+BATCH|CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards. EE: 2022 B.Tech syllabus, which covers semesters III-VIII only and uses a different credit scale (a 3-hour theory course = 6 credits, about 32-39 per semester). Optional diploma-exit minor projects are not counted.
+B|CSE|Computer Science and Engineering|https://nitmanipur.ac.in/UP_FILES_29-07-2026_B-Tech-NEP-Course-Structure-2024-onwards_CSE55.pdf
+S1|CH1101|Engineering Chemistry|4
+S1|ME1101|Engineering Mechanics|4
+S1|ME1102|Engineering Drawing|3
+S1|MA1101|Engineering Mathematics-I|3
+S1|PH1101|Engineering Physics-I|4
+S1|HS1101|Communication Skills|3
+S1|IC1191|Induction Programme|0
+S1|IC1192|Extra Academic Activity-I|0
+S2|CS1201|Introduction to Computing|5
+S2|EE1201|Basic Electrical Engineering|4
+S2|MA1201|Engineering Mathematics-II|3
+S2|EC1201|Basic Electronics Circuits|4
+S2|CE1201|Environmental Engineering|3
+S2|ME1201|Engineering Workshop|3|L
+S2|IC1291|Extra Academic Activity-II|0
+S3|MA2301|Engineering Mathematics III|3
+S3|CS2301|Data Structures|4.5
+S3|CS2302|Discrete Structures|3
+S3|CS2303|Digital Logic Design|4.5
+S3|HS2301|Managerial Economics & Financial Accounting|3
+S3|CS2304|Programming in Python|4
+S3|SA2391|NCC/NSO|0
+S4|CS2401|Formal Languages and Automata Theory|4
+S4|CS2402|Design and Analysis of Algorithms|4.5
+S4|CS2403|Computer Organization and Architecture|4
+S4|MA2401|Probability and Random Processes|3
+S4|CS2404|Object Oriented Programming|4.5
+S4|SA2491|NCC/NSO|0
+S5|MA3501|Optimization Techniques|3
+S5|CS3501|Software Engineering|3
+S5|CS3502|Operating Systems|4.5
+S5|CS3503|Compiler Design|4.5
+S5|CS3504|Data Communication|3
+S5|-|Department Elective - I|3|E
+S6|CS3601|Database Management Systems|4.5
+S6|CS3602|Computer Networks|4.5
+S6|CS3603|Artificial Intelligence|3
+S6|-|Department Elective - II|3|E
+S6|-|Department Elective - III|3|E
+S6|CS3639|Minor Project|2|P
+S7|CS4701|Computer Graphics|4.5
+S7|CS4702|Machine Learning|4.5
+S7|-|Department Elective - IV|3|E
+S7|-|Open Elective Course - I|3|E
+S7|CS4739|Project - I|4|P
+S7|CS4738|Internship|2|P
+S8|-|Departmental Elective - V|3|E
+S8|-|Open Elective course - II|3|E
+S8|CS4835|Seminar|1
+S8|CS4839|Project - II|6|P
+POOL|CS3571|Digital Image Processing
+POOL|CS3572|Computational geometry
+POOL|CS3573|Computational Systems Biology
+POOL|CS3574|Multimedia systems
+POOL|CS3575|Logic in computer science
+POOL|CS3671|Human computer interaction
+POOL|CS3672|Algorithmic Game Theory
+POOL|CS3673|Graph Theory
+POOL|CS3674|Pattern recognition
+POOL|CS3675|Learning with Kernels
+POOL|CS3676|Advanced Computer Architecture
+POOL|CS3677|Formal methods for system verification
+POOL|CS3678|Distributed systems
+POOL|CS3679|Computation number theory & cryptography
+POOL|CS3681|Wireless sensor networks
+POOL|CS3682|Parallel Algorithms
+POOL|CS3683|Functional & logic programming
+POOL|CS3684|Semantics for programming languages
+POOL|CS3685|Steganography
+POOL|CS3686|Data Mining
+POOL|CS3687|Optimization methods
+POOL|CS3688|Information transmission & security
+POOL|CS4771|Speech Processing
+POOL|CS4772|Information Storage and Retrieval
+POOL|CS4773|Natural Language Processing
+POOL|CS4774|Principles of Robotics
+POOL|CS4775|Internet of Things
+POOL|CS4776|Digital Watermarking
+POOL|CS4777|Big Data
+POOL|CS4778|Intelligent Systems And Interfaces
+POOL|CS4779|Web development technologies
+POOL|CS4781|Advanced operating systems
+POOL|CS4782|Computer and Network Security
+POOL|CS4700|Ethical Hacking
+POOL|CS4752|The Joy of Computing using Python
+POOL|CS4753|Machine Learning
+POOL|CS4852|Artificial Intelligence
+B|ECE|Electronics and Communication Engineering|https://nitmanipur.ac.in/UP_FILES_09-09-2025_NEP-ECE-BTech-syllabus-2024_ECE77.pdf
+S1|CH1101|Engineering Chemistry|4
+S1|ME1101|Engineering Mechanics|4
+S1|ME1102|Engineering Drawing|3
+S1|MA1101|Engineering Mathematics-I|3
+S1|PH1101|Engineering Physics-I|4
+S1|HS1101|Professional Communication Skills|3
+S1|IC1191|Induction Programme|0
+S1|IC1192|Extra Academic Activity-I|0
+S2|CS1201|Introduction to Computing|5
+S2|EE1201|Basic Electrical Engineering|4
+S2|MA1201|Engineering Mathematics-II|3
+S2|EC1201|Basic Electronic Circuits|4
+S2|CE1201|Environmental Engineering|3
+S2|ME1201|Engineering Workshop|3|L
+S2|IC1291|Extra Academic Activity-II|0
+S3|MA2301|Engineering Mathematics III|3
+S3|EC2301|Signals & Systems|4
+S3|EC2302|Analog Communication|4
+S3|EC2303|Analog Electronic Circuits|4
+S3|EC2304|Electronics and Electrical Measurement & Instrumentation|4
+S3|EE2331|Network Analysis and Synthesis|4
+S4|MA2401|Probability and Random Processes|3
+S4|EC2401|Digital Electronics|4
+S4|EC2402|Digital Communication|4
+S4|EC2403|Introduction to Semiconductor Devices|4
+S4|EC2404|Digital Signal Processing|4
+S4|EE2431|Control Systems|4
+S5|EC3501|Introduction to Microprocessors|4
+S5|EC3502|Electromagnetic Theory|3
+S5|EC3503|Artificial Neural Network & Its Applications|4
+S5|EC3504|IC Applications|4
+S5|EE3531|Industrial Electronics|3
+S5|-|Departmental Elective-I|3|E
+S6|HS3601|Managerial Economics and Financial Accounting|3
+S6|EC3601|VLSI Design|4
+S6|EC3602|Computer Networks|4
+S6|EC3603|Antenna and Wave Propagation|4
+S6|-|Departmental Elective-II|3|E
+S7|EC4701|RF and Microwave Engineering|4
+S7|EC4702|Introduction to Photonics|3
+S7|-|Departmental Elective-III|3|E
+S7|EC4738|Internship/Summer Course|2|P
+S7|-|Open Elective III|3|E
+S7|EC4739|Project work-I|4|P
+S8|-|Departmental Elective-IV|3|E
+S8|-|Open Elective-IV|3|E
+S8|EC4835|Seminar|1
+S8|EC4839|Project Work-II|6|P
+POOL|EC3571|Optical Fiber Communication
+POOL|EC3572|Information Theory and Coding
+POOL|EC3573|Semiconductor Device Modelling
+POOL|EC3574|Wireless and Adhoc Networks
+POOL|EC3671|Advanced Microprocessor
+POOL|EC3672|Computer Organization and Architecture
+POOL|EC3673|Satellite Communication
+POOL|EC3674|Introduction to Artificial Intelligence and Machine learning
+POOL|EC3675|VHDL and Verilog
+POOL|EC4771|Digital Image Processing
+POOL|EC4772|Internet of Things
+POOL|EC4773|Digital IC Design
+POOL|EC4774|Embedded System
+POOL|EC4775|Low Power VLSI
+POOL|EC4871|FPGA Based Physical Design
+POOL|EC4872|Low Power Devices and System
+POOL|EC4873|Semiconductor IC Technology
+POOL|EC4874|Radar Engineering
+POOL|EC4875|Optimization Techniques
+POOL|EC4750|Swayam NPTEL/ MOOCs courses
+POOL|EC4751|Introduction to Nano Science and Nano Technology
+POOL|EC4752|Microelectronics and VLSI Technology
+POOL|EC4753|Modern Communication Technologies
+POOL|EC4754|Nano-Fabrication Techniques
+POOL|EC4755|Wireless Sensor Networks
+POOL|EC4756|RF Integrated Circuits
+POOL|EC4757|Green Technologies
+POOL|EC4758|Data Communication and Networking
+POOL|EC4759|Electronic Materials and their Applications
+POOL|EC4850|Swayam NPTEL/ MOOCs courses
+POOL|EC4851|Advanced Semiconductor Devices
+POOL|EC4852|Image and Video Processing
+POOL|EC4853|MEMS
+POOL|EC4854|5G Communications and MIMO
+POOL|EC4855|VLSI Physical Design
+POOL|EC4856|Machine Learning and Pattern Recognition
+POOL|EC4857|Biophotonics
+POOL|EC4858|Hardware Description Languague
+B|EE|Electrical Engineering|https://nitmanipur.ac.in/ELECTRICAL%20ENGINEERING/V2_B.Tech_Syllabus_2022.pdf
+S3|EE201|Network Analysis|6
+S3|EE203|Semiconductor Devices and Circuits|6
+S3|EE205|Analog Circuits|6
+S3|MA201|Mathematics –III|6
+S3|HS201|Engineering Economics and Accountancy|4
+S3|EE231|Network Analysis Laboratory|3|L
+S3|EE233|Semiconductor Devices and Circuits Laboratory|3|L
+S3|EE235|Analog Circuits Laboratory|3|L
+S4|EE202|Digital Electronics and Computer Architecture|6
+S4|EE204|Electrical Machines –I|6
+S4|EE206|Measurement and Instrumentation|6
+S4|EE208|Signals and Systems|6
+S4|MA204|Numerical Methods|6
+S4|EE232|Digital Electronics Laboratory|3|L
+S4|EE234|Electrical Machines-I Laboratory|3|L
+S4|EE236|Measurement and Instrumentation Laboratory|3|L
+S5|EE301|Power Electronics|6
+S5|EE303|Electrical Machines-II|6
+S5|EE305|Transmission and Distribution|6
+S5|EE307|Control System|6
+S5|EE309|Electromagnetic Field Theory|6
+S5|EE331|Power Electronics Laboratory|3|L
+S5|EE333|Electrical Machines-II Laboratory|3|L
+S5|MA331|Numerical Methods Laboratory|3|L
+S6|EE302|Microprocessor and Applications|6
+S6|EE304|Power System Protection|6
+S6|EE306|Advance Control System|6
+S6|EE308|Renewable Energy Resources|6
+S6|EE310|Communication System|6
+S6|EE332|Microprocessor Laboratory|3|L
+S6|EE334|Power System Laboratory|3|L
+S6|EE336|Control System Laboratory|3|L
+S7|EE401|High Voltage Engineering|6
+S7|EE403|Power System Analysis|6
+S7|-|Department Elective-I|6|E
+S7|-|Department Elective-II|6|E
+S7|EE431|Renewable Energy Laboratory|3|L
+S7|EE421|Project - I|6|P
+S8|EE402|Power System Operation and Control|6
+S8|-|Department Elective-III|6|E
+S8|-|Open Elective/ Department Elective-IV|6|E
+S8|HS404|Professional Ethics|6
+S8|EE422|Project - II|8|P
+POOL|EE453|Power Station Engineering
+POOL|EE455|Electrical Engineering Materials
+POOL|EE457|Ehv Ac Transmission
+POOL|EE459|Neural Network, Fuzzy Logic And Evolutionary Algorithm
+POOL|EE461|Discrete And Non-Linear Control Theory
+POOL|EE463|Illumination Engineering
+POOL|EE465|Introduction To Digital Signal Processing
+POOL|EE467|Utilization Of Electric Power
+POOL|EE469|Electric Traction And Drives
+POOL|EE471|Numerical Relays
+POOL|EE473|Advanced Power Electronics
+POOL|EE475|Hvdc Transmission
+POOL|EE477|Computer Methods In Power Systems
+POOL|EE479|Power Quality
+POOL|EE481|Distribution Systems Planning & Automation
+POOL|EE452|Surge And Lightning Protection And Safety Devices
+POOL|EE454|Smart Grid
+POOL|EE456|Power Market Reforms
+POOL|EE458|Solar And Wind Power
+POOL|EE460|Electric And Hybrid Vehicles
+POOL|EE462|Modern Control System
+POOL|EE464|Solid State Drives
+POOL|EE466|Digital Control System
+POOL|EE468|Energy Harvesting Techniques
+POOL|EE470|Sensors And Transducers
+POOL|EE472|Energy Storage Sysytems
+POOL|EE474|Soft Computing Techniques
+POOL|EE476|Bio-Medical Instrumentation Engineering
+B|ME|Mechanical Engineering|https://nitmanipur.ac.in/UP_FILES_06-02-2026_Final-Curriculum-Syllabus-ME-Department-2024-Onwards_ME99.pdf
+S1|CH1101|Engineering Chemistry|4
+S1|ME1101|Engineering Mechanics|4
+S1|ME1149|Engineering Drawing|3
+S1|MA1101|Engineering Mathematics-I|3
+S1|PH1101|Engineering Physics|4
+S1|HS1101|Professional Communication Skills|3
+S1|IC1191|Induction Programme|0
+S1|IC1192|Extra Academic Activity-I|0
+S2|CS1201|Introduction to Computing|5
+S2|EE1201|Basic Electrical Engineering|4
+S2|MA1201|Engineering Mathematics-II|3
+S2|EC1201|Basic Electronic Circuits|4
+S2|CE1201|Environmental Sustainability|3
+S2|ME1249|Engineering Workshop|3|L
+S2|IC1291|Extra Academic Activity-II|0
+S3|MA2301|Engineering Mathematics-III|3
+S3|ME2301|Materials Engineering|3
+S3|ME2302|Engineering Thermodynamics|3
+S3|ME2303|Mechanics of Deformable Bodies|5
+S3|ME2304|Fluid Mechanics|5
+S3|ME2305|Machine Drawing|3
+S4|MA2402|Numerical Methods|3
+S4|ME2401|Applied Thermodynamics|4
+S4|ME2402|Manufacturing Technology I|4
+S4|ME2403|Fluid Machinery|4
+S4|ME2404|Kinematics of Machinery|3
+S4|ME2405|Mechanical Measurements|4
+S5|ME3501|Heat and Mass Transfer|5
+S5|ME3502|Manufacturing Technology II|4
+S5|ME3503|Dynamics of Machinery|4
+S5|ME3504|Mechanical Vibrations|4
+S5|-|Department Elective I|3|E
+S6|HS3601|Managerial Economics and Financial Accounting|3
+S6|ME3601|Design of Machine Elements|3
+S6|ME3602|Mechatronics and Robotics|5
+S6|ME3603|Automobile Engineering|4
+S6|ME3604|Refrigeration and Air Conditioning|3
+S6|-|Departmental Elective II|3|E
+S7|ME4701|Industrial Engineering and Management|3
+S7|ME4702|CAD/CAM|4
+S7|-|Departmental Elective III|3|E
+S7|-|Open Elective I|3|E
+S7|ME4738|Summer Internship/Industrial Training/Research Work|3|P
+S7|ME4739|Project Work-I|4|P
+S8|-|Departmental Elective-IV|3|E
+S8|-|Open Elective-II|3|E
+S8|ME4835|Seminar|1
+S8|ME4839|Project Work-II|6|P
+POOL|ME3571|AI and ML in Mechanical Engineering
+POOL|ME3572|Introduction to Two Phase Flow
+POOL|ME3573|Introduction to Turbulent Flow
+POOL|ME3574|Advanced Solid Mechanics
+POOL|ME3575|Non-Destructive Testing
+POOL|ME3576|Elements of Plastic Technology
+POOL|ME3577|Acoustics
+POOL|ME3578|Tribology
+POOL|ME3579|NPTEL/SWAYAM/MOOCS
+POOL|ME3671|Theory of Microfluidics
+POOL|ME3672|Material Handling
+POOL|ME3673|Introduction to Combustion Engineering
+POOL|ME3674|Energy Conservation and Waste Heat Recovery
+POOL|ME3675|Composite Materials
+POOL|ME3676|Introduction to FEM
+POOL|ME3677|Multi-body Dynamics
+POOL|ME3678|Introduction to Power Plant Engineering
+POOL|ME3679|Advanced Manufacturing
+POOL|ME3680|NPTEL/SWAYAM/MOOCS
+POOL|ME4771|Solar Energy Conversion Technology
+POOL|ME4772|Cryogenics Engineering
+POOL|ME4773|Experimental Methods in Mechanical Engineering
+POOL|ME4774|Design of Transmission Elements
+POOL|ME4775|Advanced Finite Element Methods
+POOL|ME4776|Introduction to Mechanical Micro- Machining
+POOL|ME4777|Introduction to Computational Fluid Dynamics
+POOL|ME4778|Additive Manufacturing
+POOL|ME4779|NPTEL/SWAYAM/MOOCS
+POOL|ME4871|Failure Analysis and Design
+POOL|ME4872|Convective Heat Transfer
+POOL|ME4873|Introduction to Solidification Processing
+POOL|ME4874|Renewable Energy Engineering
+POOL|ME4875|Non-Traditional Machining
+POOL|ME4876|Green Manufacturing
+POOL|ME4877|Reliability analysis and Materials Management
+POOL|ME4878|Product innovation and Start-up Strategies
+POOL|ME4879|Project Management
+POOL|ME4880|NPTEL/SWAYAM/MOOCS
+POOL|ME4750|Sustainable Engineering
+POOL|ME4751|Optimization in Engineering
+POOL|ME4752|Elements of Product Design
+POOL|ME4753|Introduction to Medical Devices and its Design
+POOL|ME4754|Automation and Control
+POOL|ME4755|Intellectual Property Rights (IPR)
+POOL|ME4756|Operations Research
+POOL|ME4757|Smart Materials
+POOL|ME4758|Electric Vehicle Control Systems
+POOL|ME4759|NPTEL/SWAYAM/MOOCS
+POOL|ME4850|Energy Storage Technologies
+POOL|ME4851|Total Quality Management
+POOL|ME4852|Computer Aided Geometric Design
+POOL|ME4853|Introduction to Micro Electro Mechanical Systems
+POOL|ME4854|Supply Chain Management
+POOL|ME4855|Introduction to Design Thinking
+POOL|ME4856|Industry 4.0
+POOL|ME4857|Energy Audit and Energy Management
+POOL|ME4858|NPTEL/SWAYAM/MOOCS
+B|CE|Civil Engineering|https://nitmanipur.ac.in/Civil-Curriculum-2024-new.pdf
+S1|CH1101|Engineering Chemistry|4
+S1|ME1101|Engineering Mechanics|4
+S1|ME1149|Engineering Drawing|3
+S1|MA1101|Engineering Mathematics-I|3
+S1|PH1101|Engineering Physics-I|4
+S1|HS1101|Professional Communication Skills|3
+S1|IC1191|Induction Programme|0
+S1|IC1192|Extra Academic Activity-I|0
+S2|CS1201|Introduction to Computing|5
+S2|EE1201|Basic Electrical Engineering|4
+S2|MA1201|Engineering Mathematics-II|3
+S2|EC1201|Basic Electronics Circuit|4
+S2|CE1201|Environmental Sustainability|3
+S2|ME1249|Engineering Workshop|3|L
+S2|IC1291|Extra Academic Activity-II|0
+S3|MA2301|Engineering Mathematics III|3
+S3|CE2301|Solid Mechanics|4
+S3|CE2302|Civil Engineering Materials and Geology|4
+S3|CE2303|Engineering Fluid Mechanics|4
+S3|CE2304|Environmental Engineering|4
+S3|CE2341|Civil Engineering Materials Lab|1.5|L
+S3|CE2342|Environmental Engineering Lab|1.5|L
+S3|CE2343|Engineering Fluid Mechanics Laboratory|1.5|L
+S4|MA2402|Numerical Methods|3
+S4|CE2401|Structural Analysis I|4
+S4|CE2402|Surveying|4
+S4|CE2403|Soil Mechanics|4
+S4|CE2404|Hydrology and Water Resources Engineering|4
+S4|CE2441|Surveying Laboratory|1.5|L
+S4|CE2442|Soil Mechanics Lab|1.5|L
+S4|CE2443|Building Drawing and CAD lab.|1.5
+S5|CE3501|Structural Analysis II|4
+S5|CE3502|Water and Wastewater Engineering|4
+S5|CE3503|Foundation Engineering|4
+S5|CE3504|Reinforced Concrete Design|4
+S5|CE3541|Foundation Engineering Laboratory|1.5|L
+S5|-|Department Elective I|3|E
+S6|CE3601|Transportation Engineering|4
+S6|CE3602|Construction Technology and Project Management|4|P
+S6|CE3603|Design of Steel Structures|4
+S6|CE3604|Hydraulics and Hydraulic Structures|4
+S6|CE3641|Transportation Engineering Laboratory|1.5|L
+S6|CE3642|Hydraulics and Hydraulic Structures Lab|1.5|L
+S6|HS3601|Managerial Economics and Financial Accountancy|3
+S7|-|Departmental Elective II|3|E
+S7|CE4701|Remote Sensing and GIS|3
+S7|-|Departmental Elective-III|3|E
+S7|CE4741|Computational Lab.|1.5|L
+S7|CE4791|Project work -I|4|P
+S7|-|Open Elective-I|3|E
+S7|CE4738|Internship/Summer course|3|P
+S8|-|Departmental Elective-IV|3|E
+S8|-|Open Elective-II|3|E
+S8|CE492|Seminar|1
+S8|CE4894|Project Work-II|6|P
+POOL|CE3571|COMPUTER AIDED DESIGN
+POOL|CE3572|MECHANICS OF COMPOSITE MATERIALS
+POOL|CE3573|ADVANCED STRUCTURAL MECHANICS
+POOL|CE3574|PRESTRESSED CONCRETE AND INDUSTRIAL STRUCTURES
+POOL|CE3575|BRIDGE ENGINEERING
+POOL|CE3576|EXPERIMENTAL STRESS ANALYSIS
+POOL|CE3671|PAVEMENT MANAGEMENT SYSTEMS
+POOL|CE3672|INFORMATION TECHNOLOGY IN CONSTRUCTION ENGINEERING
+POOL|CE3673|DESIGN OF FOUNDATIONS AND RETAINING STRUCTURES
+POOL|CE3674|GROUND IMPROVEMENT AND GROUND ENGINEERING
+POOL|CE3675|QUANTITATIVE METHODS IN CONSTRUCTION MANAGEMENT
+POOL|CE3676|HYDRAULIC MACHINES
+POOL|CE4771|GROUNDWATER HYDROLOGY AND MANAGEMENT
+POOL|CE4772|RAILWAY & AIRPORT ENGINEERING
+POOL|CE4773|AIR POLLUTION AND INDUSTRIAL WASTE MANAGEMENT
+POOL|CE4774|PAVEMENT DESIGN
+POOL|CE4775|DYNAMICS OF STRUCTURES
+POOL|CE4776|ENVIRONMENTAL MANAGEMENT
+POOL|CE4871|SOLID WASTE ENGINEERING
+POOL|CE4872|FINITE ELEMENT METHODS IN ENGINEERING
+POOL|CE4873|HYDROPOWER ENGINEERING
+POOL|CE4874|EARTHQUAKE RESISTANT STRUCTURES
+POOL|CE4875|DISASTER MANAGEMENT
+POOL|CE4876|CLIMATE CHANGE
+POOL|CE4751|Design Thinking in Engineering
+POOL|CE4752|Sustainability Engineering
+POOL|CE4851|Climate Science
+POOL|CE4852|Municipal Solid Waste Management

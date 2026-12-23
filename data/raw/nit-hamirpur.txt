@@ -1,52 +1,954 @@
 COLLEGE|NIT Hamirpur
-URL|https://nith.ac.in/uploads/topics/nep-ece-syllabus17217323301299.pdf
-BATCH|NEP curriculum (2024 document, second year onwards; batch year not stated); semesters 1-2 not listed in document
+URL|https://nith.ac.in/uploads/topics/ece-syllabus-nep-202017230144494617.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
 B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
 S3|EC-211|Digital Electronics and Logic Design|3
 S3|EC-212|Analog Electronics|3
 S3|EC-213|Communication Theory|3
 S3|EC-214|VLSI Technology|3
 S3|EC-215|Network Analysis and Synthesis|2
-S3|MA-203|Engineering Mathematics-III|3
+S3|MA-218|Numerical Analysis and Statistics|3
 S3|EC-216|Digital Electronics and Logic Design Lab|1
 S3|EC-217|Analog Electronics Lab|1
-S3|EC-218|Electronics Workshop|1|L
+S3|EC-218|Electronics Workshop|1
 S4|EC-221|Linear Integrated Circuits|3
 S4|EC-222|Analog Communication Systems|3
 S4|EC-223|Microprocessors and Microcontrollers|3
 S4|EC-224|Electromagnetic Field Theory|4
-S4|-|Discipline Elective-I|3
+S4|EC-241 to EC-243|Discipline Elective I|3|E
 S4|EC-225|Linear Integrated Circuits Lab|1
 S4|EC-226|Analog Communication Lab|1
 S4|EC-227|Microprocessors and Microcontrollers Lab|1
 S4|SA-201|LA/CA (Institute Elective)|1|E
-S5|-|Open Elective|3
 S5|EC-311|Microwave Devices and Systems|3
 S5|EC-312|Digital Communication and Systems|3
 S5|EC-313|Control Systems|3
 S5|EC-314|VLSI Design|3
-S5|-|Discipline Elective-II|3
+S5|EC-301 to EC-304|Open Elective|3|E
+S5|EC-351 to EC-353|Discipline Elective II|3|E
 S5|EC-315|Digital Communication Lab|1
 S5|EC-316|VLSI Design Lab|1
 S6|EC-321|Digital Signal Processing|3
 S6|EC-322|Antenna and Wave Propagation|3
 S6|EC-323|Electronic Measurements and Instrumentation|2
-S6|-|Discipline Elective-III|3
-S6|-|Discipline Elective-IV|3
-S6|-|Stream Core-I|2
+S6|EC-341 to EC-343|Discipline Elective III|3|E
+S6|EC-361 to EC-363|Discipline Elective IV|3|E
+S6|EC-381 to EC-382|Stream Core I|2|E
 S6|HS-321|Engineering Economics and Accountancy|2
 S6|EC-324|Digital Signal Processing Lab|1
 S6|EC-325|Antenna and Microwave Systems Lab|1
 S7|EC-411|Computer Architecture and Organization|3
 S7|EC-412|Wireless Communication|3
 S7|EC-413|Optical Fiber Communication|3
-S7|-|Discipline Elective-V|3
-S7|-|Stream Core-II|2
-S7|-|Stream Core-III|2
+S7|EC-431 to EC-433|Discipline Elective V|3|E
+S7|EC-451 to EC-452|Stream Core II|2|E
+S7|EC-471 to EC-472|Stream Core III|2|E
 S7|EC-414|Optical Fiber Communication Lab|1
 S7|EC-415|Communication Systems and Network Simulation Lab|1
 S7|EC-416|Industrial Training Evaluation|2|P
-S8|-|Stream Elective-I|3
-S8|-|Stream Elective-II|3
+S8|EC-461 to EC-469|Stream Elective I|3|E
+S8|EC-480 to EC-489|Stream Elective II|3|E
 S8|EC-498|General Proficiency|2
 S8|EC-499|UG Project|12|P
+POOL|EC-241|Discipline Elective I: Electronic Device Modeling
+POOL|EC-242|Discipline Elective I: Nano Technology
+POOL|EC-243|Discipline Elective I: Digital Arithmetic
+POOL|EC-301|Open Elective: Microcontroller and Embedded System
+POOL|EC-302|Open Elective: MEMS and Sensor Design
+POOL|EC-303|Open Elective: Communication Systems
+POOL|EC-304|Open Elective: VLSI Design and Techniques
+POOL|EC-341|Discipline Elective III: Data Communication and Computer Networks
+POOL|EC-342|Discipline Elective III: Spread Spectrum and Wideband Communication
+POOL|EC-343|Discipline Elective III: Satellite Communication and Radar
+POOL|EC-351|Discipline Elective II: Switching and Finite Automata Theory
+POOL|EC-352|Discipline Elective II: Data Structures and Algorithms
+POOL|EC-353|Discipline Elective II: Object Oriented Programming
+POOL|EC-361|Discipline Elective IV: Digital Image Processing
+POOL|EC-362|Discipline Elective IV: Speech Processing
+POOL|EC-363|Discipline Elective IV: Estimation and Detection Theory
+POOL|EC-381|Stream Core I: Hardware Description Language
+POOL|EC-382|Stream Core I: Simulation of Communication Systems
+POOL|EC-431|Discipline Elective V: FPGA SoC Design
+POOL|EC-432|Discipline Elective V: Neural Network and Deep Learning
+POOL|EC-433|Discipline Elective V: VLSI Testing
+POOL|EC-451|Stream Core II: Information Theory and Coding
+POOL|EC-452|Stream Core II: Analog IC Design
+POOL|EC-461|Stream Elective I: Applied Linear Algebra for Signal Processing, Data Analytics, and Machine Learning
+POOL|EC-462|Stream Elective I: RF and Microwave Circuit Design
+POOL|EC-463|Stream Elective I: Low Power VLSI Design Techniques
+POOL|EC-464|Stream Elective I: VLSI Interconnects and Packaging
+POOL|EC-465|Stream Elective I: Internet of Things and Applications
+POOL|EC-466|Stream Elective I: Wavelet Transform and Applications
+POOL|EC-467|Stream Elective I: RF Microelectronics
+POOL|EC-468|Stream Elective I: Embedded Networking and Device Driver Programming
+POOL|EC-469|Stream Elective I: VLSI Verification
+POOL|EC-471|Stream Core III: Artificial Intelligence and Machine Learning
+POOL|EC-472|Stream Core III: Embedded Systems
+POOL|EC-480|Stream Elective II: Compound Semiconductors: Properties & Applications
+POOL|EC-481|Stream Elective II: Adaptive Signal Processing
+POOL|EC-482|Stream Elective II: Advanced Antenna and Electromagnetic Metamaterials: Concept and Applications
+POOL|EC-483|Stream Elective II: Nano Electronics: Devices and Materials
+POOL|EC-484|Stream Elective II: Characterization of Semiconductor Materials & Devices
+POOL|EC-485|Stream Elective II: Embedded Hardware Design
+POOL|EC-486|Stream Elective II: Electromagnetic Interference and Compatibility
+POOL|EC-487|Stream Elective II: Nanophotonics and Plasmonics: Concept and Applications
+POOL|EC-488|Stream Elective II: Advanced IC Design
+POOL|EC-489|Stream Elective II: Electronic Packaging
+URL|https://nith.ac.in/uploads/topics/new-nep-cse-syllabus17222307132912.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
+S3|MA-219|Probability and Applied Statistics|3
+S3|CS-212|Discrete Structures|3
+S3|CS-213|Object Oriented Programming|3
+S3|CS-214|Data Structures|3
+S3|CS-215|Computer Graphics|3
+S3|EC-219|Digital Electronics|2
+S3|CS-217|Object Oriented Programming Lab|1
+S3|CS-218|Data Structures Lab|1
+S3|CS-219|Computational Tools and Workshop|1
+S4|CS-221|Microprocessor and Interfacing|3
+S4|CS-222|Operating Systems|3
+S4|CS-223|Computer Organization and Architecture|3
+S4|CS-224|Theory of Computation|4
+S4|CS-241 to CS-243|Discipline Elective I|3|E
+S4|CS-225|Microprocessor and Interfacing Lab|1
+S4|CS-226|Operating Systems Lab|1
+S4|CS-227|Computer Organization and Architecture Lab|1
+S4|SA-201|LA/CA (NSS/NCC/Prayas etc)|1|E
+S5|CS-311|Analysis and Design of Algorithm|3
+S5|CS-312|Compiler Design|3
+S5|CS-313|Computer Networks|3
+S5|CS-314|Artificial Intelligence|3
+S5|CS-301 to CS-303|Open Elective|3|E
+S5|CS-351 to CS-353|Discipline Elective II|3|E
+S5|CS-315|Compiler Design Lab|1
+S5|CS-316|Computer Networks Lab|1
+S6|CS-321|Digital Image Processing|3
+S6|CS-322|Database Management Systems|3
+S6|CS-323|Software Engineering|2
+S6|CS-341 to CS-343|Discipline Elective III|3|E
+S6|CS-361 to CS-363|Discipline Elective IV|3|E
+S6|CS-381 to CS-382|Stream Core I|2|E
+S6|HS-321|Engineering Economics and Accountancy|2
+S6|CS-324|Digital Image Processing Lab|1
+S6|CS-325|Database Management Systems Lab|1
+S7|CS-411|Advance Computer Architecture|3
+S7|CS-412|Information Security and Privacy|3
+S7|CS-413|Data Warehousing and Data Mining|3
+S7|CS-431 to CS-433|Discipline Elective V|3|E
+S7|CS-451 to CS-452|Stream Core II|2|E
+S7|CS-471 to CS-472|Stream Core III|2|E
+S7|CS-414|Information Security and Privacy Lab|1
+S7|CS-415|Data Warehousing and Data Mining Lab|1
+S7|CS-416|Summer Training|2|P
+S8|CS-461 to CS-464|Free Elective / Stream Elective I / Institute Elective|3|E
+S8|CS-481 to CS-484|Free Elective / Stream Elective II / Institute Elective|3|E
+S8|CS-498|General Proficiency|2
+S8|CS-499|UG Project|12|P
+POOL|CS-241|Discipline Elective I: Data Communication
+POOL|CS-242|Discipline Elective I: Optimization Techniques
+POOL|CS-243|Discipline Elective I: Simulation & Modelling
+POOL|CS-301|Open Elective: Data Structures
+POOL|CS-302|Open Elective: Computer Networks
+POOL|CS-303|Open Elective: Artificial Intelligence
+POOL|CS-341|Discipline Elective III: Game Theory
+POOL|CS-342|Discipline Elective III: Computer Vision
+POOL|CS-343|Discipline Elective III: Natural Language Processing
+POOL|CS-351|Discipline Elective II: Advance Operating System
+POOL|CS-352|Discipline Elective II: Graph Theory
+POOL|CS-353|Discipline Elective II: Information Retrieval
+POOL|CS-361|Discipline Elective IV: Cloud Computing
+POOL|CS-362|Discipline Elective IV: Statistical Computing
+POOL|CS-363|Discipline Elective IV: Neural Network
+POOL|CS-381|Stream Core I: Distributed Systems
+POOL|CS-382|Stream Core I: Machine Learning
+POOL|CS-431|Discipline Elective V: Information Theory and Coding
+POOL|CS-432|Discipline Elective V: Soft Computing
+POOL|CS-433|Discipline Elective V: Big Data Analytics
+POOL|CS-451|Stream Core II: Advance Mobile Communication
+POOL|CS-452|Stream Core II: Deep Learning
+POOL|CS-461|Free Elective / Stream Elective I / Institute Elective: Reinforcement Learning
+POOL|CS-462|Free Elective / Stream Elective I / Institute Elective: Cyber Security
+POOL|CS-463|Free Elective / Stream Elective I / Institute Elective: Quantum Computing
+POOL|CS-464|Free Elective / Stream Elective I / Institute Elective: Networked Wireless System
+POOL|CS-471|Stream Core III: Internet of Things
+POOL|CS-472|Stream Core III: Pattern Recognition
+POOL|CS-481|Free Elective / Stream Elective II / Institute Elective: Blockchain Technology
+POOL|CS-482|Free Elective / Stream Elective II / Institute Elective: Approximation Algorithms
+POOL|CS-483|Free Elective / Stream Elective II / Institute Elective: Parallel Computing
+POOL|CS-484|Free Elective / Stream Elective II / Institute Elective: Topics in Theoretical Computer Science
+URL|https://nith.ac.in/uploads/topics/revised-ced-ug-syllabus17220020869806.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
+B|CE|B.Tech. Civil Engineering
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
+S3|MA-211|Numerical Methods and Computations|3
+S3|CE-211|Determinate Structures|4
+S3|CE-212|Fluid Mechanics|4
+S3|CE-213|Engineering Geology and Rock Mechanics|3
+S3|CE-214|Surveying|3
+S3|CE-215|Fluid Mechanics Lab|1
+S3|CE-216|Surveying Practice|1
+S3|CE-217|Computer-Aided Drafting Lab|1
+S4|CE-221|Indeterminate Structures|4
+S4|CE-222|Water Resource Engineering-I|3
+S4|CE-223|Soil Mechanics|3
+S4|CE-224|Building Materials and Construction|3
+S4|CE-225|Building Materials Lab|1
+S4|CE-226|Structural Analysis Lab|1
+S4|CE-227|Soil Mechanics Lab|1
+S4|CE-241 to CE-244|Discipline Elective I|3|E
+S4|SA-201 to SA-209|LA/CA|1|E
+S5|CE-311|RCC Design|4
+S5|CE-312|Water Supply and Treatment|3
+S5|CE-313|Highway Engineering|3
+S5|CE-314|Highway Engineering Lab|1
+S5|CE-315|Environmental Engineering Lab-I|1
+S5|CE-301 to CE-304|Open Elective|3|E
+S5|CE-351 to CE-354|Discipline Elective II|3|E
+S5|HS-311|HSS|2
+S6|CE-321|Foundation Engineering|4
+S6|CE-322|Wastewater Treatment and Management|3
+S6|CE-323|Water Resource Engineering-II|3
+S6|CE-324|Structural Drawing|1
+S6|CE-325|Environmental Engineering Lab-II|1
+S6|CE-341 to CE-344|Discipline Elective III|3|E
+S6|CE-361 to CE-364|Discipline Elective IV|3|E
+S6|CE-381 to CE-384|Stream Core I|2|E
+S7|CE-411|Steel Structures|3
+S7|CE-412|Traffic Engineering and Transportation Planning|3
+S7|CE-413|Quantity Surveying and Estimating|3
+S7|CE-414|Hydraulics Lab|1
+S7|CE-415|Computational Lab|1
+S7|CE-416|Vocational/Industrial Training|2|P
+S7|CE-431 to CE-435|Discipline Elective V|3|E
+S7|CE-451 to CE-454|Stream Core II|2|E
+S7|CE-471 to CE-474|Stream Core III|2|E
+S8|CE-461 to CE-464|Stream Elective I|3|E
+S8|CE-481 to CE-484|Stream Elective II|3|E
+S8|CE-498|General Proficiency (Holistic Assessment)|2
+S8|CE-499|UG Project/Internship|12|P
+POOL|CE-241|Discipline Elective I: Concrete Technology
+POOL|CE-242|Discipline Elective I: Remote Sensing
+POOL|CE-243|Discipline Elective I: Disaster Management
+POOL|CE-244|Discipline Elective I: Ground Water Engineering
+POOL|CE-301|Open Elective: Building Materials and Construction
+POOL|CE-302|Open Elective: Disaster Management
+POOL|CE-303|Open Elective: Air Pollution Control
+POOL|CE-304|Open Elective: CPM and PERT
+POOL|CE-341|Discipline Elective III: Advanced RCC Structural Design
+POOL|CE-342|Discipline Elective III: Reinforced Earth
+POOL|CE-343|Discipline Elective III: Solid Waste Management
+POOL|CE-344|Discipline Elective III: Watershed Development and Management
+POOL|CE-351|Discipline Elective II: Computational Fluid Dynamics
+POOL|CE-352|Discipline Elective II: Geographic Information System
+POOL|CE-353|Discipline Elective II: Air Pollution Control
+POOL|CE-354|Discipline Elective II: Advanced Soil Mechanics
+POOL|CE-361|Discipline Elective IV: Environmental Geo-technology
+POOL|CE-362|Discipline Elective IV: Earthquake Resistant Design of Structures
+POOL|CE-363|Discipline Elective IV: Railways, Airports, and Waterways
+POOL|CE-364|Discipline Elective IV: River Mechanics and Sediment Transport
+POOL|CE-381|Stream Core I: Probability and Statistics in Transportation Engineering
+POOL|CE-382|Stream Core I: Water Resources System Modelling
+POOL|CE-383|Stream Core I: Matrix Method of Structural Analysis
+POOL|CE-384|Stream Core I: Management of Industrial Waste
+POOL|CE-431|Discipline Elective V: Bridge Engineering
+POOL|CE-432|Discipline Elective V: Design of Hydraulic Structures
+POOL|CE-433|Discipline Elective V: Forensic Geotechnical Engineering
+POOL|CE-434|Discipline Elective V: Optimization Methods
+POOL|CE-435|Discipline Elective V: Advanced Foundation Engineering
+POOL|CE-451|Stream Core II: Elementary Structural Dynamics
+POOL|CE-452|Stream Core II: Probabilistic Methods and Stochastic Hydrology
+POOL|CE-453|Stream Core II: Ground Improvement Techniques
+POOL|CE-454|Stream Core II: Construction Management
+POOL|CE-461|Stream Elective I: Hydro Power Engineering
+POOL|CE-462|Stream Elective I: Advanced Steel Structural Design
+POOL|CE-463|Stream Elective I: Structural Health Monitoring & Retrofitting of Structures
+POOL|CE-464|Stream Elective I: Environmental Impact Assessment
+POOL|CE-471|Stream Core III: Pre-stressed Concrete
+POOL|CE-472|Stream Core III: Geo-synthetics
+POOL|CE-473|Stream Core III: Open Channel Hydraulics
+POOL|CE-474|Stream Core III: Road Safety Engineering
+POOL|CE-481|Stream Elective II: Elementary Finite Element Method
+POOL|CE-482|Stream Elective II: Water Resources Planning & Management
+POOL|CE-483|Stream Elective II: Computation Techniques in Civil Engineering
+POOL|CE-484|Stream Elective II: Geotechnical Earthquake Engineering
+URL|https://nith.ac.in/uploads/topics/nep2020-eed-syllabus17216274133178.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
+B|EE|B.Tech. Electrical Engineering
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
+S3|EE-211|Linear System Analysis and Transforms|3
+S3|EE-212|Network Analysis and Synthesis|4
+S3|EE-213|Applied Electromagnetic Field Theory|3
+S3|EE-214|Measurements and Instrumentation|3
+S3|EE-215|Analog and Digital Electronics|4
+S3|EE-216|Measurements and Instrumentation Lab|1
+S3|EE-217|Analog and Digital Electronics Lab|1
+S3|EE-218|Workshop Practice for Electrical Engineering|1
+S4|EE-221|Transformers and DC Machines|3
+S4|EE-222|Elements of Power System|4
+S4|EE-223|Microprocessors and Microcontrollers|3
+S4|EE-224|Power Electronics|3
+S4|EE-225|Electrical Machines Lab-I|1
+S4|EE-226|Microprocessor and Microcontroller Lab|1
+S4|EE-227|Power Electronics Lab|1
+S4|EE-241 to EE-244|Discipline Elective I|3|E
+S4|SA-201 to SA-209|LA/CA (NSS/NCC/Prayas etc)|1|E
+S5|EE-311|Induction and Synchronous Machines|3
+S5|EE-312|Power System Protection|3
+S5|EE-313|Methods of Signal and System Analysis|3
+S5|EE-314|Linear Control Systems|3
+S5|EE-315|Induction and Synchronous Machines Lab|1
+S5|EE-316|Power System Protection Lab|1
+S5|EE-317|Control Engineering Lab|1
+S5|EE-351 to EE-354|Discipline Elective II|2|E
+S5|EE-301 to EE-307|Open Elective|3|E
+S6|EE-321|Transducers and Signal Conditioning|3
+S6|EE-322|Digital Signal Processing|4
+S6|EE-323|Power System Analysis|3
+S6|EE-324|Transducers and Signal Conditioning Lab|1
+S6|EE-325|Power System Simulation Lab|1
+S6|EE-341 to EE-345|Discipline Elective III|2|E
+S6|EE-361 to EE-364|Discipline Elective IV|2|E
+S6|EE-381 to EE-383|Stream Core I|2|E
+S6|HS-321|HSS Course|2
+S7|EE-411|Communication Systems|3
+S7|EE-412|High Voltage Engineering|3
+S7|EE-413|Modern Control Systems|3
+S7|EE-414|Simulation Lab|1
+S7|EE-415|High Voltage Engineering Lab|1
+S7|EE-431 to EE-435|Discipline Elective V|3|E
+S7|EE-451 to EE-453|Stream Core II|2|E
+S7|EE-471 to EE-473|Stream Core III|2|E
+S7|EE-419|Vocational Training|2|P
+S8|EE-461 to EE-467|Stream Elective I|3|E
+S8|EE-481 to EE-487|Stream Elective II|3|E
+S8|EE-498|Holistic Assessment|2
+S8|EE-499|UG Project|12|P
+POOL|EE-241|Discipline Elective I: Neural Networks and Fuzzy Logic
+POOL|EE-242|Discipline Elective I: Data Structures & Algorithms in Python
+POOL|EE-243|Discipline Elective I: Internet of Things
+POOL|EE-244|Discipline Elective I: Optimization Techniques
+POOL|EE-301|Open Elective: Fundamentals of Control System
+POOL|EE-302|Open Elective: Neural Networks and Fuzzy Logic Systems
+POOL|EE-303|Open Elective: Electrical Machines & Drives
+POOL|EE-304|Open Elective: Sensors & Transducers
+POOL|EE-305|Open Elective: Renewable Energy Sources
+POOL|EE-306|Open Elective: Optimization Methods in Engineering
+POOL|EE-307|Open Elective: Signals & Systems
+POOL|EE-341|Discipline Elective III: Hydropower System Design
+POOL|EE-342|Discipline Elective III: Deregulation of Power System
+POOL|EE-343|Discipline Elective III: Flexible AC Transmission Systems
+POOL|EE-344|Discipline Elective III: Electric Drives & Transportation systems
+POOL|EE-345|Discipline Elective III: Electrical Machine Design
+POOL|EE-351|Discipline Elective II: Utilization of Electrical Energy & Illumination
+POOL|EE-352|Discipline Elective II: Non-Conventional Energy
+POOL|EE-353|Discipline Elective II: Advance Topics in Electrical Insulations
+POOL|EE-354|Discipline Elective II: Energy Auditing and Management
+POOL|EE-361|Discipline Elective IV: Embedded Systems
+POOL|EE-362|Discipline Elective IV: Biomedical Instrumentation
+POOL|EE-363|Discipline Elective IV: Probability Random Variables and Stochastic Processes
+POOL|EE-364|Discipline Elective IV: Reliability Engineering
+POOL|EE-381|Stream Core I: Smart Grid Technologies
+POOL|EE-382|Stream Core I: Industrial Electronics
+POOL|EE-383|Stream Core I: Digital Control Systems
+POOL|EE-431|Discipline Elective V: Transformer Engineering
+POOL|EE-432|Discipline Elective V: Distributed Generation & Microgrid
+POOL|EE-433|Discipline Elective V: Process Modelling and Control
+POOL|EE-434|Discipline Elective V: Image Processing
+POOL|EE-435|Discipline Elective V: Power Quality and Harmonics
+POOL|EE-451|Stream Core II: Power System Dispatch and Control
+POOL|EE-452|Stream Core II: Optimal Control Theory
+POOL|EE-453|Stream Core II: Hybrid Electric Vehicles
+POOL|EE-461|Stream Elective I: Time frequency Analysis and Wavelet Transforms
+POOL|EE-462|Stream Elective I: Distributed System and Grid Integration
+POOL|EE-463|Stream Elective I: Control System Design
+POOL|EE-464|Stream Elective I: Switched Mode Power Supply
+POOL|EE-465|Stream Elective I: Special Electrical Machines
+POOL|EE-466|Stream Elective I: Over Voltages and Transients
+POOL|EE-467|Stream Elective I: Electrical Distribution System Analysis
+POOL|EE-471|Stream Core III: Electrical Safety & Standards
+POOL|EE-472|Stream Core III: Modelling & Analysis of Electrical Machines
+POOL|EE-473|Stream Core III: Robust Control System
+POOL|EE-481|Stream Elective II: Computer Control of Industrial Processes
+POOL|EE-482|Stream Elective II: Bio Signal Processing
+POOL|EE-483|Stream Elective II: Vehicular Power System
+POOL|EE-484|Stream Elective II: Intelligent Robotic Control
+POOL|EE-485|Stream Elective II: Soft computing
+POOL|EE-486|Stream Elective II: System Identification & Parameter Estimation
+POOL|EE-487|Stream Elective II: High Voltage DC Transmission
+URL|https://nith.ac.in/uploads/topics/nep-math-syllabus17217257784370.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
+B|MNC|B.Tech. Mathematics and Computing
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
+S3|MA-211|Numerical Methods and Computations|3
+S3|MA-212|Discrete Mathematics|4
+S3|MA-213|Probability and Stochastic Processes|4
+S3|MA-214|Computer Organization and Architecture|3
+S3|MA-215|Data Structures|3
+S3|MA-216|Data Structures Lab|2
+S3|MA-217|Numerical Computations with MATLAB Lab|1
+S4|MA-221|Linear Algebra and Applications|3
+S4|MA-222|Real and Complex Analysis|4
+S4|MA-223|Object Oriented Programming|3
+S4|MA-224|Applied Statistics and Statistical Inference|3
+S4|MA-225|Applied Statistical Methods Lab|1
+S4|MA-226|Object Oriented Programming Lab|2
+S4|MA-24X|Discipline Elective I|3|E
+S4|SA-20X|LA/CA|1|E
+S5|MA-311|Number Theory and Abstract Algebra|3
+S5|MA-312|Operations Research|3
+S5|MA-313|Computer Networks|3
+S5|MA-314|Database Management Systems|3
+S5|MA-315|Database Management Systems Lab|2
+S5|MA-35X|Discipline Elective II|3|E
+S5|XX-30X|Open Elective|3|E
+S6|MA-321|Analysis and Design of Algorithms|4
+S6|MA-322|Machine Learning|4
+S6|MA-323|Machine Learning Lab|2
+S6|MA-34X|Discipline Elective III|3|E
+S6|MA-36X|Discipline Elective IV|3|E
+S6|MA-381|Internet of Things|2
+S6|HS-321|Engineering Economics and Accountancy|2
+S7|MA-411|Advanced Differential Equations|3
+S7|MA-412|Theory of Computation|3
+S7|MA-413|Operating Systems|3
+S7|MA-414|Operating System Lab|2
+S7|MA-415|Summer Training|2|P
+S7|MA-43X|Discipline Elective V|3|E
+S7|MA-451|Deep Learning|2
+S7|MA-471|Blockchain Technology|2
+S8|MA-498|Holistic Assessment|2
+S8|MA-46X|Stream Elective I|3|E
+S8|MA-48X|Stream Elective II|3|E
+S8|MA-499|UG Project|12|P
+POOL|MA-241|Discipline Elective I: Integral Transform and Applications
+POOL|MA-242|Discipline Elective I: Mathematical Modeling and Simulation
+POOL|MA-243|Discipline Elective I: Mathematical Methods
+POOL|MA-244|Discipline Elective I: Calculus of Variations and Optimal Control
+POOL|MA-341|Discipline Elective III: Soft Computing
+POOL|MA-342|Discipline Elective III: Data Mining
+POOL|MA-343|Discipline Elective III: Cryptography and Network Security
+POOL|MA-344|Discipline Elective III: Compiler Design
+POOL|MA-351|Discipline Elective II: Digital Design
+POOL|MA-352|Discipline Elective II: Computer Graphics
+POOL|MA-353|Discipline Elective II: Digital Image Processing
+POOL|MA-354|Discipline Elective II: Software Engineering
+POOL|MA-361|Discipline Elective IV: Financial Mathematics
+POOL|MA-362|Discipline Elective IV: Optimization Techniques
+POOL|MA-363|Discipline Elective IV: Applied Multivariate Statistical Analysis
+POOL|MA-364|Discipline Elective IV: Time Series Analysis and Forecasting
+POOL|MA-431|Discipline Elective V: Functional Analysis
+POOL|MA-432|Discipline Elective V: Fractional Differential Systems
+POOL|MA-433|Discipline Elective V: Topology
+POOL|MA-434|Discipline Elective V: Measure Theory
+POOL|MA-461|Stream Elective I: Mathematical Biology
+POOL|MA-462|Stream Elective I: Data science
+POOL|MA-463|Stream Elective I: Natural Language Processing
+POOL|MA-481|Stream Elective II: Fractals and Chaos
+POOL|MA-482|Stream Elective II: Statistical Quality Control
+POOL|MA-483|Stream Elective II: Cloud Computing
+URL|https://nith.ac.in/uploads/Permfiles/btech-pps-newsyllabus-nep2020-18-11-2025.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
+B|EP|B.Tech. Engineering Physics
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
+S3|PH-211|Mathematical Physics|3
+S3|PH-212|Quantum Physics|4
+S3|PH-213|Solid State Physics|3
+S3|PH-214|Electromagnetic Theory|4
+S3|PH-215|Data Structure|3
+S3|PH-216|Solid State Physics Lab|1
+S3|PH-217|Electricity and Magnetism Lab|1
+S3|PH-218|Data Structure Lab (Basic Engg Skills)|1
+S4|PH-221|Numerical Analysis and Computational Physics|3
+S4|PH-222|Atomic and Molecular Spectroscopy|4
+S4|PH-223|Classical Mechanics|3
+S4|PH-224|Heat and Thermodynamics|3
+S4|PH-241 to PH-245|Discipline Elective I|3|E
+S4|PH-226|Spectroscopy Lab|1
+S4|PH-227|Thermal Physics Lab|1
+S4|PH-228|Computational Lab-I|1
+S4|SA-201 to SA-209|LA/CA (IE)|1|E
+S5|PH-301 to PH-305|Institute Elective I|3|E
+S5|PH-311|Nuclear and Particle Physics|4
+S5|PH-312|Signals and Systems|4
+S5|PH-313|Statistical Mechanics|4
+S5|PH-351 to PH-353|Discipline Elective II|3|E
+S5|PH-314|Modern Physics Lab-I|1
+S5|PH-315|Computational Lab-II|1
+S6|PH-321|Measurements and Instrumentation|2
+S6|PH-322|Analog and Digital Electronics|3
+S6|PH-323|Lasers and Photonics|3
+S6|PH-341 to PH-343|Discipline Elective III|3|E
+S6|PH-361 to PH-364|Discipline Elective IV|3|E
+S6|PH-381 to PH-385|Stream Core I|2|E
+S6|PH-325|Digital Electronics Lab|1
+S6|PH-326|Lasers and Photonics Lab|1
+S6|HS-321|Institute Core|2
+S7|PH-411|Materials Synthesis and Characterization|3
+S7|PH-412|Physics of Nano systems|3
+S7|PH-413|Semiconductor Optoelectronic Devices|3
+S7|PH-431 to PH-433|Discipline Elective V|3|E
+S7|PH-451 to PH-455|Stream Core II|2|E
+S7|PH-471 to PH-475|Stream Core III|2|E
+S7|PH-415|Measurements and Instrumentation Lab|1
+S7|PH-416|Materials Characterization Lab|1
+S7|PH-417|Summer Training|2|P
+S8|PH-499|UG Project|12|P
+S8|PH-461 to PH-462|Free Elective/Engineering Course/Open Elective Course (SE) I|3|E
+S8|PH-481 to PH-482|Free Elective/Engineering Course/Open Elective Course (SE) II|3|E
+S8|PH-498|General Proficiency|2
+POOL|PH-241|Discipline Elective I: Machine Learning
+POOL|PH-242|Discipline Elective I: High Energy Physics
+POOL|PH-243|Discipline Elective I: Astrophysics
+POOL|PH-244|Discipline Elective I: Cosmology
+POOL|PH-245|Discipline Elective I: Integrated Circuit (IC) Technology
+POOL|PH-301|Institute Elective I: Physics of Semiconductor Devices
+POOL|PH-302|Institute Elective I: Nuclear Science and Engineering
+POOL|PH-303|Institute Elective I: Elements of Solid State Physics
+POOL|PH-304|Institute Elective I: Optoelectronics
+POOL|PH-305|Institute Elective I: Semiconductors Processing Technology
+POOL|PH-341|Discipline Elective III: Artificial Intelligence
+POOL|PH-342|Discipline Elective III: Quantum Electronics
+POOL|PH-343|Discipline Elective III: Microcontroller & Embedded Systems
+POOL|PH-351|Discipline Elective II: Meta Materials
+POOL|PH-352|Discipline Elective II: Photovoltaic Solar Cells
+POOL|PH-353|Discipline Elective II: Advanced Condensed Matter Physics
+POOL|PH-361|Discipline Elective IV: Microprocessor Architecture and Applications
+POOL|PH-362|Discipline Elective IV: Functional Nano-materials
+POOL|PH-363|Discipline Elective IV: Low Dimensional Physics
+POOL|PH-364|Discipline Elective IV: Introduction to Quantum Computing
+POOL|PH-381|Stream Core I: Fundamentals of Semiconductor Devices
+POOL|PH-382|Stream Core I: Basics of Rocket Propulsion
+POOL|PH-383|Stream Core I: Machine Learning in Physics
+POOL|PH-384|Stream Core I: Electromagnetic Wave Propagation
+POOL|PH-385|Stream Core I: Fundamentals of Energy Engineering
+POOL|PH-431|Discipline Elective V: Laser Measurement Technology
+POOL|PH-432|Discipline Elective V: Optical Fiber Communication
+POOL|PH-433|Discipline Elective V: Thin Film Technology
+POOL|PH-451|Stream Core II: Semiconductor Fabrication Techniques
+POOL|PH-452|Stream Core II: Space Dynamics
+POOL|PH-461|Free Elective/Engineering Course/Open Elective Course (SE) I: Introduction to Astronomy
+POOL|PH-462|Free Elective/Engineering Course/Open Elective Course (SE) I: Experimental Techniques for Material Characterization
+POOL|PH-481|Free Elective/Engineering Course/Open Elective Course (SE) II: Introduction to Relativistic Mechanics
+POOL|PH-482|Free Elective/Engineering Course/Open Elective Course (SE) II: Renewable Energy and Storage Devices
+URL|https://nith.ac.in/uploads/topics/med-syllabus-nep2020181126.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
+B|ME|B.Tech. Mechanical Engineering
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
+S3|MA-210|Engineering Mathematics-III|3
+S3|ME-211|Mechanics of Solids|4
+S3|ME-212|Engineering Thermodynamics|4
+S3|ME-213|Manufacturing Processes-I|3
+S3|ME-214|Metrology, Measurement and Control|3
+S3|ME-215|Mechanics of Solids Lab|1
+S3|ME-216|Metrology and Measurement Lab|1
+S3|ME-217|Manufacturing Process-I Lab (Discipline workshop)|1
+S4|ME-221|Kinematics of Machines|3
+S4|ME-222|Fluid Mechanics|4
+S4|ME-223|Manufacturing Processes-II|3
+S4|ME-224|Industrial Engineering|3
+S4|ME-225|Machine Drawing Lab|1
+S4|ME-226|Fluid Mechanics Lab|1
+S4|ME-227|Manufacturing Processes-II Lab|1
+S4|ME-241 to ME-244|Discipline Elective I|3|E
+S4|SA-201|LA/CA (NSS/NCC/Prayas etc)|1|E
+S5|ME-311|Machine Design-I|4
+S5|ME-312|Heat Transfer|3
+S5|ME-313|Dynamics of Machines|3
+S5|ME-314|Kinematics and Dynamics Lab|1
+S5|ME-315|Heat Transfer Lab|1
+S5|ME-301 to ME-304|Open Elective|3|E
+S5|ME-351 to ME-353|Discipline Elective II|3|E
+S5|HS-311|HSS Course (Non-Circuital branches)|2
+S6|ME-321|Internal Combustion Engines|3
+S6|ME-322|Machine Design-II|4
+S6|ME-323|Operation Research|3
+S6|ME-324|Internal Combustion Engines Lab|1
+S6|ME-325|Design Lab|1
+S6|ME-341 to ME-343|Discipline Elective III|3|E
+S6|ME-361 to ME-363|Discipline Elective IV|3|E
+S6|ME-381 to ME-384|Stream Core I|2|E
+S7|ME-411|Computer Aided Manufacturing|3
+S7|ME-412|Refrigeration and Air Conditioning|3
+S7|ME-413|Computer Aided Design|3
+S7|ME-414|Refrigeration and Air Conditioning Lab|1
+S7|ME-415|CAD/CAM Lab|1
+S7|ME-419|Vocational Training|2|P
+S7|ME-431 to ME-438|Discipline Elective V|3|E
+S7|ME-451 to ME-453|Stream Core II|2|E
+S7|ME-471 to ME-473|Stream Core III|2|E
+S8|ME-461 to ME-463|Stream Elective I|3|E
+S8|ME-481 to ME-483|Stream Elective II|3|E
+S8|ME-498|Holistic Assessment|2
+S8|ME-499|UG Project|12|P
+POOL|ME-241|Discipline Elective I: Advanced Machining Processes
+POOL|ME-242|Discipline Elective I: Thermal Engineering
+POOL|ME-243|Discipline Elective I: Material Science & Metallurgy
+POOL|ME-244|Discipline Elective I: Fundamentals of Acoustics
+POOL|ME-301|Open Elective: Introduction to Product Development
+POOL|ME-302|Open Elective: Introduction to Robotics
+POOL|ME-303|Open Elective: Total Quality Management
+POOL|ME-304|Open Elective: Renewable Source of Energy
+POOL|ME-341|Discipline Elective III: Logistic & Supply Chain
+POOL|ME-342|Discipline Elective III: Composite Materials
+POOL|ME-343|Discipline Elective III: Principle of Combustion
+POOL|ME-351|Discipline Elective II: Finite Elements in Engineering
+POOL|ME-352|Discipline Elective II: Product Design & Development
+POOL|ME-353|Discipline Elective II: Turbomachines
+POOL|ME-361|Discipline Elective IV: Design of Experiments
+POOL|ME-362|Discipline Elective IV: Industrial Tribology
+POOL|ME-363|Discipline Elective IV: Gas Turbines
+POOL|ME-381|Stream Core I: Additive Manufacturing
+POOL|ME-382|Stream Core I: Computational Fluid Dynamics
+POOL|ME-383|Stream Core I: Advanced Mechanics of Solids
+POOL|ME-384|Stream Core I: Vibration & Noise Control
+POOL|ME-431|Discipline Elective V: Design of Heat Exchanger
+POOL|ME-432|Discipline Elective V: Mechanics of Composite Materials
+POOL|ME-433|Discipline Elective V: Automobile Engineering
+POOL|ME-434|Discipline Elective V: Industrial Robotics
+POOL|ME-435|Discipline Elective V: Optimization Methods in Engineering
+POOL|ME-436|Discipline Elective V: Solar Energy Utilization
+POOL|ME-437|Discipline Elective V: Exergy Analysis of Thermal Systems
+POOL|ME-438|Discipline Elective V: Electric and Hybrid Vehicle
+POOL|ME-451|Stream Core II: Smart Manufacturing
+POOL|ME-452|Stream Core II: Condition Monitoring & Diagnosis
+POOL|ME-453|Stream Core II: Compressible Flow
+POOL|ME-461|Stream Elective I: Material Selection in Engineering Design
+POOL|ME-462|Stream Elective I: Mechatronics
+POOL|ME-463|Stream Elective I: Power Plant Engineering
+POOL|ME-471|Stream Core III: Total Quality Management
+POOL|ME-472|Stream Core III: Bearing & Lubrication
+POOL|ME-473|Stream Core III: Propulsion Systems
+POOL|ME-481|Stream Elective II: Design of Eletro-Mechanical Systems
+POOL|ME-482|Stream Elective II: Industrial Automation
+POOL|ME-483|Stream Elective II: Energy Conservation and Management
+URL|https://nith.ac.in/uploads/topics/nep-2020-chemical-syllabus17217349427501.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
+B|CHE|B.Tech. Chemical Engineering
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
+S3|CH-211|Numerical Methods in Chemical Engineering|3
+S3|CH-212|Fluid Mechanics|4
+S3|CH-213|Chemical Engineering Thermodynamics-I|3
+S3|CH-214|Chemical Process Calculations|4
+S3|CH-215|Mechanical Operation|3
+S3|CH-216|Fluid Mechanics Lab|1
+S3|CH-217|Mechanical Operation Lab|1
+S3|CH-218|Computational Lab|1
+S4|CH-221|Heat Transfer|4
+S4|CH-222|Chemical Engineering Thermodynamics-II|3
+S4|CH-223|Process Equipment Design-I|3
+S4|CH-224|Chemical Technology|3
+S4|CH-225|Heat Transfer Lab|1
+S4|CH-226|Thermodynamics Lab|1
+S4|CH-227|Chemical Technology Lab|1
+S4|CH-241 to CH-244|Discipline Elective I|3|E
+S4|SA-201 to SA-209|LA/CA (NSS/NCC/Prayas etc)|1|E
+S5|CH-311|Mass Transfer-I|3
+S5|CH-312|Chemical Reaction Engineering-I|4
+S5|CH-313|Process Dynamics and Control|3
+S5|CH-314|Chemical Reaction Engineering Lab|1
+S5|CH-315|Process Dynamics and Control Lab|1
+S5|CH-351 to CH-354|Discipline Elective II|3|E
+S5|CH-301 to CH-303|Open Elective|3|E
+S5|HS-311|HSS Course (Non circuital branches)|2
+S6|CH-321|Mass Transfer-II|4
+S6|CH-322|Chemical Reaction Engineering-II|3
+S6|CH-323|Transport Phenomena|3
+S6|CH-324|Mass Transfer Lab|1
+S6|CH-325|Energy Technology Lab|1
+S6|CH-341 to CH-345|Discipline Elective III|3|E
+S6|CH-361 to CH-365|Discipline Elective IV|3|E
+S6|CH-381|Stream Core I|2|E
+S7|CH-411|Process Plant Design and Economics|3
+S7|CH-412|Process Equipment Design-II|3
+S7|CH-413|Process Modeling and Simulation|3
+S7|CH-414|Process Simulation Lab|1
+S7|CH-415|Industrial Pollution Abatement Lab|1
+S7|CH-431 to CH-436|Discipline Elective V|3|E
+S7|CH-451|Stream Core II|2|E
+S7|CH-471|Stream Core III|2|E
+S7|-|Vocational Training|2|P
+S8|CH-461 to CH-464|Stream Elective I|3|E
+S8|CH-481 to CH-484|Stream Elective II|3|E
+S8|CH-498|Holistic Assessment|2
+S8|CH-499|UG Project|12|P
+POOL|CH-241|Discipline Elective I: Solid Waste Management
+POOL|CH-242|Discipline Elective I: Process Instrumentation
+POOL|CH-243|Discipline Elective I: Industrial Safety and Hazard Management
+POOL|CH-244|Discipline Elective I: Energy Resources and Utilization
+POOL|CH-301|Open Elective: Industrial Safety and Hazard Management
+POOL|CH-302|Open Elective: Water and Wastewater Treatment Technologies
+POOL|CH-303|Open Elective: Energy Resources and Utilization
+POOL|CH-341|Discipline Elective III: Advance Process Control
+POOL|CH-342|Discipline Elective III: Soft Computing Methods in Chemical Engineering
+POOL|CH-343|Discipline Elective III: Fertilizer Technology
+POOL|CH-344|Discipline Elective III: Reservoir Engineering
+POOL|CH-345|Discipline Elective III: Biochemical Engineering
+POOL|CH-351|Discipline Elective II: Thermodynamics of Phase and Chemical Equilibria
+POOL|CH-352|Discipline Elective II: Fuel Cells and Hydrogen Energy
+POOL|CH-353|Discipline Elective II: Food Science and Engineering
+POOL|CH-354|Discipline Elective II: Fluidization Technology
+POOL|CH-361|Discipline Elective IV: Colloid and Interface Science
+POOL|CH-362|Discipline Elective IV: Principles of Non-Newtonian Fluid Mechanics
+POOL|CH-363|Discipline Elective IV: Nanomaterials and Nanofabrication
+POOL|CH-364|Discipline Elective IV: Introduction to Molecular Simulation
+POOL|CH-365|Discipline Elective IV: Computational Fluid Dynamics
+POOL|CH-431|Discipline Elective V: Optimization of Chemical Processes
+POOL|CH-432|Discipline Elective V: Polymer Science and Engineering
+POOL|CH-433|Discipline Elective V: Biomass Valorization Technologies
+POOL|CH-434|Discipline Elective V: Introduction to Statistical Thermodynamics
+POOL|CH-435|Discipline Elective V: Novel Separation Processes
+POOL|CH-436|Discipline Elective V: Petrochemical Technology
+POOL|CH-461|Stream Elective I: Process Intensification
+POOL|CH-462|Stream Elective I: Chemical Reactor Analysis and Design
+POOL|CH-463|Stream Elective I: Water and Wastewater Treatment Technologies
+POOL|CH-464|Stream Elective I: Advance Transport Phenomena
+POOL|CH-481|Stream Elective II: Bioprocess Engineering
+POOL|CH-482|Stream Elective II: Analytical and Characterization Techniques
+POOL|CH-483|Stream Elective II: Introduction to Plastic Materials
+POOL|CH-484|Stream Elective II: Multiphase Flow
+URL|https://nith.ac.in/uploads/topics/btech-syllabus-material-sci17256273573953.pdf
+BATCH|NEP-2020 curriculum: S1-S2 = common First Year Teaching Scheme w.e.f. AY 2023-24 (half of the batch takes S1/S2 courses in swapped order); S3-S8 = department curriculum (Second Year onwards, current revision on nith.ac.in); total 160 credits; the first-year scheme is at https://nith.ac.in/uploads/topics/btech-first-year-curriculum-nep-202016910359689198.pdf
+B|MME|B.Tech. Materials Science and Engineering
+S1|MA-111|Linear Algebra and Calculus|3
+S1|PH-101|Engineering Physics|3
+S1|CS-111|Introduction to Computer and C Programming|3
+S1|ME-101|Basics of Mechanical Engineering|3
+S1|HS-101|Communication Skills|2
+S1|HS-103|Human Values and Ethical Mindfulness|2
+S1|PH-102|Physics Lab|1
+S1|HS-102|Communication Skills Lab|1
+S1|ME-102|Engineering Workshop Practice|2
+S2|MA-121|Differential Equations|3
+S2|CY-101|Engineering Chemistry|3
+S2|CS-121|Introduction to Python and Data Structures|3
+S2|EE-101|Basic Electrical Engineering|2
+S2|EC-101|Basic Electronics Engineering|2
+S2|EN-101|Energy Environment and Life Science|2
+S2|MB-101|Entrepreneurship and Marketing Dynamics|1
+S2|CY-102|Engineering Chemistry Lab|1
+S2|EE-102|Electrical and Electronics Engineering Lab|1
+S2|CE-101|Engineering Graphics|2
+S3|MA-211|Numerical Methods and Computations|3
+S3|MS-211|Transport Phenomena|4
+S3|MS-212|Materials Thermodynamics and Kinetics|4
+S3|MS-213|Introduction to Materials Science|3
+S3|MS-214|Mechanical Behavior of Materials|3
+S3|MS-215|Transport Phenomena Lab|1
+S3|MS-216|Materials Science and Mechanical Testing Lab|1
+S3|MS-217|Metallographic Practices|1
+S4|MS-221|Composite Materials|3
+S4|MS-222|Phase Transformation|3
+S4|MS-223|Materials Processing Techniques|4
+S4|MS-224|Heat Treatment|3
+S4|MS-225|Material Processing Lab|1
+S4|MS-226|Heat Treatment Lab|1
+S4|MS-227|Composite Lab|1
+S4|MS-241 to MS-243|Discipline Elective I|3|E
+S4|SA-201 to SA-209|LA/CA (NSS/NCC/Prayas etc)|1|E
+S5|MS-311|Iron and Steel Making|4
+S5|MS-312|Metal Working Science and Technology|3
+S5|MS-313|Characterization of Material|3
+S5|MS-314|Metal Working Lab|1
+S5|MS-315|Material Characterization Lab|1
+S5|MS-331 to MS-333|Discipline Elective II|3|E
+S5|MS-301 to MS-304|Open Elective|3|E
+S5|HS-311|HSS Course (Non Circuital Branches)|2
+S6|MS-321|Computational Materials Science|3
+S6|MS-322|Polymer Science and Technology|3
+S6|MS-323|Non-Ferrous Extractive Metallurgy|4
+S6|MS-324|Nano Materials Lab|1
+S6|MS-325|Non-Destructive Testing and Computational Material Science Lab|1
+S6|MS-341 to MS-343|Discipline Elective III|3|E
+S6|MS-361 to MS-363|Discipline Elective IV|3|E
+S6|MS-381 to MS-382|Stream Core I|2|E
+S7|MS-411|Ceramic Science and Engineering|3
+S7|MS-412|Tribology of Materials|3
+S7|MS-413|Thin Film Technology|3
+S7|MS-414|Ceramic Materials Lab|1
+S7|MS-415|Tribology Lab|1
+S7|MS-416|Summer Training|2|P
+S7|MS-451 to MS-453|Discipline Elective V|3|E
+S7|MS-471 to MS-472|Stream Core II|2|E
+S7|MS-491 to MS-492|Stream Core III|2|E
+S8|MS-498|General Proficiency|2
+S8|MS-499|UG Project|12|P
+S8|MS-461 to MS-463|Stream Elective I|3|E
+S8|MS-481 to MS-483|Stream Elective II|3|E
+POOL|MS-241|Discipline Elective I: Electronics, Magnetic and Optical Properties of Materials
+POOL|MS-242|Discipline Elective I: Biomaterials
+POOL|MS-243|Discipline Elective I: Mechanics of Solids
+POOL|MS-301|Open Elective: Nano-Materials and Applications
+POOL|MS-302|Open Elective: Materials for Renewable Energy
+POOL|MS-303|Open Elective: Materials Characterization
+POOL|MS-304|Open Elective: Electronic and Optical Properties of Materials
+POOL|MS-331|Discipline Elective II: Corrosion Science and Engineering
+POOL|MS-332|Discipline Elective II: Magnetic Materials for Industry
+POOL|MS-333|Discipline Elective II: Energy Storage Devices and Fuel Cells
+POOL|MS-341|Discipline Elective III: Nanomaterials and Applications
+POOL|MS-342|Discipline Elective III: Materials Selection and Design
+POOL|MS-343|Discipline Elective III: Surface Science and Engineering
+POOL|MS-361|Discipline Elective IV: Failure Analysis of Materials
+POOL|MS-362|Discipline Elective IV: Fuels Refractory and Furnaces
+POOL|MS-363|Discipline Elective IV: Semiconductor Technology
+POOL|MS-381|Stream Core I: Non-Destructive Testing of Materials
+POOL|MS-382|Stream Core I: Joining of Materials
+POOL|MS-451|Discipline Elective V: Smart Materials
+POOL|MS-452|Discipline Elective V: Electronic Ceramics
+POOL|MS-453|Discipline Elective V: Nanodevices
+POOL|MS-461|Stream Elective I: Advanced Functional Oxide Materials
+POOL|MS-462|Stream Elective I: Advanced Materials Processing Technologies
+POOL|MS-463|Stream Elective I: X-ray Techniques
+POOL|MS-471|Stream Core II: Powder Metallurgy
+POOL|MS-472|Stream Core II: Phase Diagrams
+POOL|MS-481|Stream Elective II: High Temperature Materials
+POOL|MS-482|Stream Elective II: Laser Materials Processing
+POOL|MS-483|Stream Elective II: Spectroscopy
+POOL|MS-491|Stream Core III: Light Metal & Alloys
+POOL|MS-492|Stream Core III: Structure of Materials

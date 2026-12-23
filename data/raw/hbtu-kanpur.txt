@@ -1,0 +1,862 @@
+COLLEGE|Harcourt Butler Technical University (HBTU)
+URL|https://hbtu.ac.in/wp-content/uploads/2024/11/Revised-B.Tech_.-SEMESTER-WISE-COURSE-STRUCTURE-ALL-ENGINEERING-BRANCHES.pdf
+BATCH|Revised semester-wise course structure (document header: effective from session 2017-18 for new entrants; revised version posted Nov 2024 - latest scheme on hbtu.ac.in). Credits as L-T-P totals; MC (mandatory non-credit) courses listed with 0 credits; total programme credits 172
+B|CE|B.Tech. Civil Engineering
+S1|BPH 101|Physics|4
+S1|BMA 101|Maths -I|4
+S1|EEE 101|Electrical Engg.|4
+S1|EME 101|Engg. Mechanics|3
+S1|HHS 103|Professional Communication|3
+S1|HHS 101|English Language & Composition|2
+S2|BCY 102|Engg. Chemistry|4
+S2|BMA 102|Maths-II|4
+S2|EET 102|Electronics & Instrumentation Engg.|3
+S2|ECE 102|Engg. Graphics|3
+S2|ECS 102|Computer Concept & C Programming|4
+S2|EWS 102|Workshop Practice|2
+S2|ECE 104|Environment and Ecology (Mandatory Course, non-credit)|0
+S3|BMA 201|Maths-III|4
+S3|EME 201|Strength of Material|5
+S3|ECE 201|Building Material & Construction|4
+S3|ECE-203|Surveying-I|4
+S3|ECE-205|Engineering Geology|2
+S3|HHS 201|Engineering Economics & Management|3
+S3|HHS 205|Indian Constitution (Mandatory Course, non-credit)|0
+S4|BMA 206|CONM|4
+S4|ECE 202|Engineering Fluid Mechanics|5
+S4|ECE-204|Structural Analysis-I|3
+S4|ECE-206|Design of Concrete Structure-I|4
+S4|ECE-208|Surveying-II|3
+S4|HHS-204|Organisational Behaviour|3
+S4|ECS 206|Cyber Security (Mandatory Course, non-credit)|0
+S5|ECE-301|Hydraulics and Hydraulics Machine|4
+S5|ECE-303|Geotech Engg.-I|4
+S5|ECE-305|Structural Analysis-II|5
+S5|ECE-307|Design of Concrete Structure-II|3
+S5|ECE-309|Transportation Engg-I|3
+S5|BMA 341|Operation Research|3
+S6|ECE-302|Design of Steel Structure|4
+S6|ECE-304|Transportation Engineering -II|3
+S6|ECE-306|Engineering Hydrology|3
+S6|ECE-308|Environmental Engineering-I|3
+S6|ECE-310|Geotech. Engineering-II|3
+S6|ECE-312|Irrigation & Hydraulic Design|3
+S6|HHS-342|Entrepreneurship Development|3
+S7|ECE-401|Estimation Construction & Management|2
+S7|ECE-403|Environmental Engineering-II|3
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|3|E
+S7|OEC-I|Open Elective I|3|E
+S7|ECE-461|Industrial Training|2
+S7|ECE-471|Seminar|2
+S7|ECE-497|Project|4
+S8|PEC-III|Programme Elective III|4|E
+S8|PEC-IV|Programme Elective IV|4|E
+S8|OEC-II|Open Elective II|4|E
+S8|ECE 498|Project|10
+POOL|ECE-451|Bridge Engineering (3 credits)
+POOL|ECE-453|Water Quality Modelling (3 credits)
+POOL|ECE-455|Transportation System and Planning (3 credits)
+POOL|ECE-457|Soil Dynamics (3 credits)
+POOL|ECE-459|Structural Fire Engineering (3 credits)
+POOL|ECE-463|Advanced Design of Steel Structures (3 credits)
+POOL|ECE-465|Environmental Management (3 credits)
+POOL|ECE-467|Water Resources Management (3 credits)
+POOL|ECE-469|Structural Dynamics (3 credits)
+POOL|ECE-473|Computer Aided Structural Engineering (3 credits)
+POOL|ECE-475|Pre-Stressed Concrete Design (3 credits)
+POOL|ECE-477|Geo- Environmental and Geo- Hazard Engineering (3 credits)
+POOL|ECE-452|Design of Wastewater Treatment Systems (4 credits)
+POOL|ECE-454|Environmental Pollution Control (4 credits)
+POOL|ECE-456|Traffic Engineering (4 credits)
+POOL|ECE-458|Advanced Foundation Design (4 credits)
+POOL|ECE-460|Advanced Concrete Technology (4 credits)
+POOL|ECE-462|RS and GIS Applications in Civil Engineering (4 credits)
+POOL|ECE-476|Open Channel and River Hydraulics (4 credits)
+POOL|ECE-478|Advanced Hydrology (4 credits)
+POOL|ECE-480|Planning and Management of Building (4 credits)
+POOL|ECE-482|Construction and Contract Management (4 credits)
+POOL|ECE-484|Precast and Modular Construction Practices (4 credits)
+POOL|ECE-486|Earthquake Resistant Design Systems (4 credits)
+B|CSE|B.Tech. Computer Science & Engineering
+S1|BPH-101|Physics|4
+S1|BMA-101|Mathematics-I|4
+S1|EEE-101|Electrical Engineering|4
+S1|EME-101|Engineering Mechanics|3
+S1|HHS-103|Professional Communication|3
+S1|HHS-101|English Language & Composition|2
+S2|BCY-102|Engineering Chemistry|4
+S2|BMA-102|Mathematics-II|4
+S2|EET-102|Electronics & Instrumentation Engineering|3
+S2|ECE-102|Engineering Graphics|3
+S2|ECS-102|Computer Concepts & 'C' Programming|4
+S2|EWS-102|Workshop Practice|2
+S2|ECE-104|Environment & Ecology (Mandatory Course, non-credit)|0
+S3|ECS-201|Data Structure using C|5
+S3|ECS-203|Computer Organisation& Architecture|4
+S3|EET-203|Digital Electronics|5
+S3|BMA-203|Computer Oriented Numerical & Statistical Techniques|5
+S3|HHS-201|Engineering Economics & Management|3
+S3|HHS-205|Indian Constitution (Mandatory Course, non-credit)|0
+S4|ECS-202|Software Engineering|5
+S4|ECS-204|Object Oriented Systems|5
+S4|EIT-202|Web Technology|5
+S4|BMA-204|Discrete Mathematical Structures|4
+S4|HHS-204|Organisational Behaviour|3
+S4|ECS-206|Cyber Security (Mandatory Course, non-credit)|0
+S5|ECS-301|Design & Analysis of Algorithms|5
+S5|ECS-303|Database Management Systems|5
+S5|ECS-305|Theory of Automata & Formal Languages|4
+S5|ECS-307|Principles of Programming Languages|5
+S5|BMA-341|Operation Research|3
+S6|ECS-302|Computer Networks|5
+S6|ECS-304|Operating Systems|5
+S6|ECS-306|Compiler Design|4
+S6|ECS-308|Computer Graphics|5
+S6|HHS-342|Entrepreneurship Development|3
+S7|ECS-401|Artificial Intelligence|4
+S7|PEC-I|Programme Elective I|4|E
+S7|PEC-II|Programme Elective II|3|E
+S7|OEC-I|Open Elective I|3|E
+S7|ECS-471|Seminar|2
+S7|ECS-461|Industrial Training|2
+S7|ECS-497|Project|4
+S8|PEC-III|Programme Elective III|4|E
+S8|PEC-IV|Programme Elective IV|4|E
+S8|OEC-II|Open Elective II|4|E
+S8|ECS-498|Project|10
+POOL|EIT-411|Mobile Application Development (4 credits)
+POOL|ECS-411|Data Warehousing & Data Mining (4 credits)
+POOL|ECS-413|Cloud Computing (4 credits)
+POOL|ECS-415|Advance Computer Architecture (4 credits)
+POOL|ECS-431|Network Security (3 credits)
+POOL|ECS-433|Digital Image Processing (3 credits)
+POOL|ECS-435|Real Time Systems (3 credits)
+POOL|ECS-437|Machine Learning (3 credits)
+POOL|EIT-412|Mobile Computing (4 credits)
+POOL|ECS-412|Embedded Systems (4 credits)
+POOL|ECS-414|Big Data Analytics (4 credits)
+POOL|ECS-416|Distributed Systems (4 credits)
+POOL|EIT-432|Internet of Things (4 credits)
+POOL|ECS-434|Software Project Management (4 credits)
+POOL|ECS-436|Software Quality Engineering (4 credits)
+POOL|ECS-438|Soft Computing (4 credits)
+B|IT|B.Tech. Information Technology
+S1|BPH-101|Physics|4
+S1|BMA-101|Mathematics-I|4
+S1|EEE-101|Electrical Engineering|4
+S1|EME-101|Engineering Mechanics|3
+S1|HHS-103|Professional Communication|3
+S1|HHS-101|English Language & Composition|2
+S2|BCY-102|Engineering Chemistry|4
+S2|BMA-102|Mathematics-II|4
+S2|EET-102|Electronics & Instrumentation Engineering|3
+S2|ECE-102|Engineering Graphics|3
+S2|ECS-102|Computer Concepts & Programming|4
+S2|EWS-102|Workshop Practice|2
+S2|ECE-104|Environment & Ecology (Mandatory Course, non-credit)|0
+S3|ECS-201|Data Structure using C|5
+S3|ECS-203|Computer Organisation& Architecture|4
+S3|EET-203|Digital Electronics|5
+S3|BMA-203|Computer Oriented Numerical & Statistical Techniques|5
+S3|HHS-201|Engineering Economics & Management|3
+S3|HHS-205|Indian Constitution (Mandatory Course, non-credit)|0
+S4|ECS-202|Software Engineering|5
+S4|ECS-204|Object Oriented Systems|5
+S4|ECS-208|Internet & Web Technology|5
+S4|BMA-204|Discrete Mathematical Structures|4
+S4|HHS-204|Organisational Behaviour|3
+S4|ECS-206|Cyber Security (Mandatory Course, non-credit)|0
+S5|ECS-301|Design & Analysis of Algorithms|5
+S5|ECS-303|Database Management Systems|5
+S5|ECS-305|Theory of Automata & Formal Languages|4
+S5|ECS-307|Principles of Programming Languages|5
+S5|BMA-341|Operation Research|3
+S6|ECS-302|Computer Networks|5
+S6|EIT-304|Software Project Management|5
+S6|ECS-306|Compiler Design|4
+S6|ECS-304|Operating Systems|5
+S6|HHS-342|Entrepreneurship Development|3
+S7|EIT-401|Cryptography & Network Security|4
+S7|PEC-I|Programme Elective I|4|E
+S7|PEC-II|Programme Elective II|3|E
+S7|OEC-I|Open Elective I|3|E
+S7|EIT-461|Industrial Training|2
+S7|EIT-471|Seminar|2
+S7|EIT-497|Project|4
+S8|PEC-III|Programme Elective III|4|E
+S8|PEC-IV|Programme Elective IV|4|E
+S8|OCE-II|Open Elective II|4|E
+S8|EIT-498|Project|10
+POOL|EIT-411|Mobile Application Development (4 credits)
+POOL|EIT-413|Information Storage & Retrieval (4 credits)
+POOL|ECS-413|Cloud Computing (4 credits)
+POOL|ECS-411|Data Warehousing & Mining (4 credits)
+POOL|EIT-431|ERP systems (3 credits)
+POOL|ECS-433|Digital Image Processing (3 credits)
+POOL|ECS-435|Real Time Systems (3 credits)
+POOL|ECS-437|Machine Learning (3 credits)
+POOL|EIT-412|Mobile Computing (4 credits)
+POOL|ECS-412|Embedded System (4 credits)
+POOL|ECS-414|Big Data Analytics (4 credits)
+POOL|EIT-414|Virtual Reality (4 credits)
+POOL|ECS-432|Software Testing (4 credits)
+POOL|ECS-436|Software Quality Engineering (4 credits)
+POOL|ECS-438|Soft Computing (4 credits)
+POOL|EIT-432|Internet of Things (4 credits)
+B|EE|B.Tech. Electrical Engineering
+S1|BPH-101|Physics|4
+S1|BMA-101|Maths-I|4
+S1|EEE-101|Electrical Engg.|4
+S1|EME-101|Engg. Mechanics|3
+S1|HHS-103|Professional Communication|3
+S1|HHS-101|English Language and Composition|2
+S2|BCY-102|Engineering Chemistry|4
+S2|BMA-102|Maths-II|4
+S2|EET-102|Electronics & Instrumentation Engg.|3
+S2|ECE-102|Engg. Graphics|3
+S2|ECS-102|Computer Concept & C Programming|4
+S2|EWS-102|Workshop Practice|2
+S2|ECE-104|Environment and Ecology (Mandatory Course, non-credit)|0
+S3|BMA-201|Maths-III|4
+S3|EET-201|SSDC|5
+S3|EET-203|Digital Electronics|5
+S3|EEE-201|BSA|5
+S3|HHS-201|Engineering Economics and Management|3
+S3|HHS-205|Indian Constitution (Mandatory Course, non-credit)|0
+S4|BMA-206|CONM|4
+S4|EEE-206|Electrical Circuit Analysis|5
+S4|EEE-202|Electrical Machines-I|5
+S4|EEE-204|EMMI|5
+S4|HHS-204|Organizational Behaviour|3
+S4|ECS-202|Cyber Security (Mandatory Course, non-credit)|0
+S5|EEE-301|Electrical Machines-II|5
+S5|EEE-303|Control System|5
+S5|EEE-305|Power System-I|4
+S5|EEE-307|Microprocessors|5
+S5|BMA-341|Operation Research|3
+S6|EEE-302|Power System-II|5
+S6|EEE-304|Power Electronics|6
+S6|EEE-306|Power Station Practice|4
+S6|EET-310|Electromagnetic Field Theory|4
+S6|HHS-342|Entrepreneurship Development|3
+S7|EEE-401|Electric Drives|5
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|3|E
+S7|OEC-I|Open Elective I|3|E
+S7|EEE-461|Industrial Training|2
+S7|EEE-471|Seminar|2
+S7|EEE-497|Project|4
+S8|PEC-III|Programme Elective III|4|E
+S8|PEC-IV|Programme Elective IV|4|E
+S8|OEC-II|Open Elective II|4|E
+S8|EEE-498|Project|10
+POOL|EEE-411|Instrumentation and Process Control (3 credits)
+POOL|EEE-413|HVDC Transmission Systems (3 credits)
+POOL|EEE-415|Special Topics in Control Systems (3 credits)
+POOL|EEE-417|Electrical Energy Conservation and Auditing (3 credits)
+POOL|EEE-419|Power System Design (3 credits)
+POOL|EEE-421|Advanced Power Electronics (3 credits)
+POOL|EEE-423|Advanced control System (3 credits)
+POOL|EEE-425|Special Electrical Machines (3 credits)
+POOL|EEE-427|Optimal Control System (3 credits)
+POOL|EEE-429|Power System Protection (3 credits)
+POOL|EEE-431|Electrical Machine Design (3 credits)
+POOL|EEE-433|Real Time Simulation Techniques of Power Electronic Converters (3 credits)
+POOL|EEE-440|Neural Network and Fuzzy System (4 credits)
+POOL|EEE-442|Power System Security and Analysis (4 credits)
+POOL|EEE-444|Applied System Theory (4 credits)
+POOL|EEE-446|Power Quality and FACTS (4 credits)
+POOL|EEE-448|Wind and Solar Energy Systems (4 credits)
+POOL|EEE-450|Modeling and Simulation Electrical Machines (4 credits)
+POOL|EEE-452|Robotics and Automation (4 credits)
+POOL|EEE-454|Power System Dynamics and Control (4 credits)
+POOL|EEE-456|Industrial Instrumentation (4 credits)
+POOL|EEE-458|Electrical and Electronics Engineering Materials (4 credits)
+POOL|EEE-460|Electrical and Hybrid Vehicles (4 credits)
+POOL|EEE-462|Advanced Electric Drives (4 credits)
+B|ECE|B.Tech. Electronics Engineering
+S1|BPH-101|Physics|4
+S1|BMA-101|Mathematics-I|4
+S1|EEE-101|Electrical Engineering|4
+S1|EME-101|Engineering Mechanics|3
+S1|HHS-103|Professional Communication|3
+S1|HHS-101|English Language and Composition|2
+S2|BCY-102|Engineering Chemistry|4
+S2|BMA-102|Mathematics -II|4
+S2|EET-102|Electronics & Instrumentation Engineering|3
+S2|ECE-102|Engineering Graphics|3
+S2|ECS-102|Computer Concept &C Programming|4
+S2|EWS-102|Workshop Practice|2
+S2|ECE-104|Environment and Ecology (Mandatory Course, non-credit)|0
+S3|BMA-201|Mathematics -III|4
+S3|EEE-203|Electrical Circuit Analysis|5
+S3|EET-201|Solid State Devices and Circuits|5
+S3|EET-203|Digital Electronics Engineering|5
+S3|HHS-201|Economics & Management|3
+S3|HHS-205|Indian Constitution (Mandatory Course, non-credit)|0
+S4|BMA-206|CONM|4
+S4|ECS-201|Data Structures using C|5
+S4|EET-202|Electromagnetic Field Theory|4
+S4|EET-204|Signal and Systems|4
+S4|HHS-204|Organizational Behavior|3
+S4|EET-206|EWPCB Lab|2
+S4|ECS-206|Cyber Security (Mandatory Course, non-credit)|0
+S5|IEE-503|Control System|5
+S5|EET-301|Analog Communication|5
+S5|EET-303|Antenna and Wave Propagation|5
+S5|EET-305|Microprocessors|4
+S5|BMA-341|Operation Research|3
+S6|EET-302|Analog Integrated Circuits|5
+S6|EET-304|Digital Communication|5
+S6|EET-306|Advanced Instrumentation|4
+S6|EET-308|VLSI Design|5
+S6|HHS-342|Entrepreneurship Development|3
+S7|EET-401|Digital Signal Processing|5
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|3|E
+S7|OEC-I|Open Elective I|3|E
+S7|EET-461|Industrial Training|2
+S7|EET-471|Seminar|2
+S7|EET-497|Project|4
+S8|PEC-III|Programme Elective III|4|E
+S8|PEC-IV|Programme Elective IV|4|E
+S8|OEC-II|Open Elective II|4|E
+S8|EET-498|Project|10
+POOL|EET-453|Bio Medical processing (3 credits)
+POOL|EET-455|Satellite Communication (3 credits)
+POOL|EET-457|Digital System Design using VHDL (3 credits)
+POOL|EET-459|Computer Networks (3 credits)
+POOL|EET-475|Opto Electronics (3 credits)
+POOL|EET-477|Wireless Communication (3 credits)
+POOL|EET-479|VLSI Technology (3 credits)
+POOL|EET-481|Radar and Microwave Engineering (3 credits)
+POOL|EET-452|AADSP (4 credits)
+POOL|EET-454|Information theory & coding (4 credits)
+POOL|EET-456|Advanced Semiconductor Devices (4 credits)
+POOL|EET-458|RF Systems (4 credits)
+POOL|EET-476|Image Processing (4 credits)
+POOL|EET-478|Optical Fiber Communication (4 credits)
+POOL|EET-480|Embedded Systems (4 credits)
+POOL|EET-482|Data Analytics (4 credits)
+B|ME|B.Tech. Mechanical Engineering
+S1|BPH 101|Physics|4
+S1|BMA 101|Maths -I|4
+S1|EEE 101|Electrical Engg.|4
+S1|EME 101|Engg. Mechanics|3
+S1|HHS 103|Professional Communication|3
+S1|HHS 101|English Language & Composition|2
+S2|BCY 102|Engg. Chemistry|4
+S2|BMA 102|Maths-II|4
+S2|EET 102|Electronics & Instrumentation Engg.|3
+S2|ECE 102|Engg. Graphics|3
+S2|ECS 102|Computer Concept & Programming|4
+S2|EWS 102|Workshop Practice|2
+S2|ECE 104|Environment and Ecology (Mandatory Course, non-credit)|0
+S3|BMA 201|Maths-III|4
+S3|EME 201|Strength of Material|5
+S3|EME 203|Material Science|4
+S3|EME 205|Engineering Thermodynamics|4
+S3|EME 207|Machine Drawing|2
+S3|HHS 201|Engg. Economics & Management|3
+S3|HHS 205|Indian Constitution (Mandatory Course, non-credit)|0
+S4|BMA 206|CONM|4
+S4|ECE 202|Engineering Fluid Mechanics|5
+S4|EME 202|Manufacturing Science-I|5
+S4|EME 206|Applied Thermodynamics|4
+S4|EME 208|Kinematics of Machine|4
+S4|ECS 202|Cyber Security (Mandatory Course, non-credit)|0
+S5|EME 301|Manufacturing Science-II|5
+S5|EME 303|Heat & Mass Transfer|5
+S5|EME 305|Dynamics of Machine|5
+S5|EME 307|Machine Design-I|4
+S5|BMA 341|Operation Research|3
+S6|EME 302|Fluid Machinery|5
+S6|EME 304|Machine Design II|5
+S6|EME 306|Computer Aided Design|5
+S6|EME 310|I C Engine & Energy Conversion|4
+S6|HHS 342|Entrepreneurship Development|3
+S7|EME 401|Refrigeration & Air Conditioning|4
+S7|PEC-I|Programme Elective I|4|E
+S7|PEC-II|Programme Elective II|3|E
+S7|OEC-I|Open Elective I|3|E
+S7|EME-461|Industrial Training|2
+S7|EME-471|Seminar|2
+S7|EME-497|Project|4
+S8|PEC-III|Programme Elective III|4|E
+S8|PEC-IV|Programme Elective IV|4|E
+S8|OEC-II|Open Elective II|4|E
+S8|EME-498|Project|10
+POOL|EME-415|Finite Element Method (4 credits)
+POOL|EME-417|Automobile Engineering (4 credits)
+POOL|EME-419|Measurement & Control (4 credits)
+POOL|EME-421|Computer Aided Manufacturing (4 credits)
+POOL|EME-425|Advance Materials (3 credits)
+POOL|EME-427|Mechanical Vibration (3 credits)
+POOL|EME-429|Power Plant Engineering (3 credits)
+POOL|EME-431|Production Planning & Control (3 credits)
+POOL|EME-433|Non-conventional Energy Resources & Utilization (3 credits)
+POOL|EME-436|Non-Destructive Evaluation (4 credits)
+POOL|EME-438|Non-conventional Manufacturing (4 credits)
+POOL|EME-440|Product Design & Development (4 credits)
+POOL|EME-442|Industrial Engineering (4 credits)
+POOL|EME-444|Fracture Mechanics (4 credits)
+POOL|EME-452|Rapid Prototyping & Rapid Tooling (4 credits)
+POOL|EME-454|Machine Tool Design (4 credits)
+POOL|EME-456|Optimization Methods in Engineering (4 credits)
+POOL|EME-458|Experimental Stress Analysis (4 credits)
+POOL|EME-460|Thermal Turbo Machines (4 credits)
+URL|https://hbtu.ac.in/wp-content/uploads/2024/11/Revised-B.Tech_.-SEMESTER-WISE-COURSE-STRUCTURE-ALL-TECHNOLOGY-BRANCHES.pdf
+BATCH|Revised semester-wise course structure (document header: effective from session 2017-18 for new entrants; revised version posted Nov 2024 - latest scheme on hbtu.ac.in). Credits as L-T-P totals; MC (mandatory non-credit) courses listed with 0 credits; total programme credits 172
+B|BCHE|B.Tech. Biochemical Engineering
+S1|BCY 101|Engineering Chemistry|4
+S1|BMA 101|Mathematics I|4
+S1|EET 101|Electronics & Instrumentation Engineering|3
+S1|ECE 101|Engineering Graphics|3
+S1|ECS 101|Computer Concepts & Programming|4
+S1|EWS 101|Workshop Practice|2
+S1|ECE 103|Environment & Ecology (Mandatory Course, non-credit)|0
+S2|BPH 102|Physics|4
+S2|BMA 102|Mathematics II|4
+S2|EEE 102|Electrical Engineering|4
+S2|EME 102|Engineering Mechanics|3
+S2|HHS 102|English Language & Composition|2
+S2|HHS 104|Professional Communication|3
+S3|BMA 201|Mathematics III|4
+S3|TCH 201|Materials & Energy Balance|4
+S3|TCH 211|Fluid Mechanics and Mechanical Operation|5
+S3|TBE 201|Microbiology|6
+S3|HHS 203|Organisational Behaviour|3
+S3|ECS 201|Cyber Security (Mandatory Course, non-credit)|0
+S4|BCY 202|Modern Analytical Techniques|4
+S4|BMA 202|Computer Oriented Numerical Methods|4
+S4|TCH 212|Heat Transfer Operations|3
+S4|TCH 214|Chemical Engineering Thermodynamics|3
+S4|TBE-202|Biochemistry|5
+S4|HHS 202|Engg. Economics & Management|3
+S4|HHS 206|Indian Constitution (Mandatory Course, non-credit)|0
+S5|TCH 315|Mass Transfer Operations|4
+S5|TCH 317|Chemical Reaction Engineering|4
+S5|TBE 301|Molecular Biology & Genetic Engineering|3
+S5|TBE 303|Bioprocess Engineering|5
+S5|EME 325|Energy Conversion Systems and Devices|3
+S5|HHS 341|Entrepreneurship Development|3
+S6|TCH 316|Instrumentation & Process Control|5
+S6|TBE-302|Down Stream Processing|4
+S6|TBE-304|Fermentation Technology|5
+S6|TBE-306|Environmental Biotechnology|5
+S6|BMA-342|Operation Research|3
+S7|TBE 401|Enzyme Engineering & Technology|4
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|2|E
+S7|PEC-III|Programme Elective III|2|E
+S7|OEC-I|Open Elective I|3|E
+S7|TBE 461|Industrial Training|2
+S7|TBE 471|Seminar|2
+S7|TBE 497|Project|4
+S8|PEC-IV|Programme Elective IV|3|E
+S8|PEC-V|Programme Elective V|3|E
+S8|PEC-VI|Programme Elective VI|3|E
+S8|OEC-II|Open Elective II|3|E
+S8|TBE 498|Project|10
+POOL|TBE 403|Bioreactor Design (3 credits)
+POOL|TBE 405|Bioprocess Modelling and Simulation (3 credits)
+POOL|TBE 407|Plant Cell Biotechnology (2 credits)
+POOL|TBE 409|Bioreaction Engineering (2 credits)
+POOL|TBE 411|Novel Bioproducts (2 credits)
+POOL|TBE 413|Food Biotechnology (2 credits)
+POOL|TCH 422|Process Modeling & Simulation (3 credits)
+POOL|TCH 424|Process Equipment Design (3 credits)
+POOL|TBE 402|IPR & Biosafety Regulation (3 credits)
+POOL|TBE 404|Instrumentation And Control Bioprocesses (3 credits)
+POOL|TBE 406|Bioprocess Equipment Design (3 credits)
+POOL|TBE 408|Biomaterial Science & Engineering (3 credits)
+B|CHE|B.Tech. Chemical Engineering
+S1|BCY-101|Engineering Chemistry|4
+S1|BMA-101|Mathematics-I|4
+S1|EET-101|Electronics & Instrumentation Engineering|3
+S1|ECS-101|Computer Concepts & Programming|4
+S1|ECE-101|Engineering Graphics|3
+S1|EWS-101|Workshop Practice|2
+S1|ECE-103|Environment and Ecology (Mandatory Course, non-credit)|0
+S2|BMA-102|Mathematics-II|4
+S2|BPH-102|Physics|4
+S2|EEE-102|Electrical Engineering|4
+S2|EME-102|Engineering Mechanics|3
+S2|HHS-104|Professional Communication|3
+S2|HHS-102|English Language and Composition|2
+S3|BMA 201|Mathematics III|4
+S3|TCH 201|Material and Energy Balance|4
+S3|TCH 203|Fluid Mechanics|3
+S3|TCH 205|Particle & Fluid Particle Processing|3
+S3|TCH 207|Heat Transfer Operation|3
+S3|TCH 209|Chemical Engg. Lab -I|2
+S3|HHS 203|Organisational Behaviour|3
+S3|ECS 205|Cyber Security (Mandatory Course, non-credit)|0
+S4|BCY 202|Modern Analytical Techniques|4
+S4|BMA 206|Computer Oriented Numerical Methods|4
+S4|TCH-202|Chemical Engineering Thermodynamics-I|3
+S4|TCH 204|Mass Transfer Operation-I|3
+S4|TCH 206|Process Utility|3
+S4|TCH 208|Chemical Engg. Lab-II|2
+S4|HHS 202|Engineering Economics & Management|3
+S4|HHS206|Indian Constitution (Mandatory Course, non-credit)|0
+S5|TCH 301|Chemical Technology-I|3
+S5|TCH 303|Chemical Reaction Engineering-I|4
+S5|TCH 305|Mass Transfer Operation -II|4
+S5|TCH 307|Process Instrumentation|3
+S5|TCH 309|Chemical Engineering Thermodynamics-II|4
+S5|TCH 311|MTO –II Lab|1
+S5|HHS 341|Entrepreneurship Development|3
+S6|TCH 302|Process Control|3
+S6|TCH 304|Chemical Reaction Engineering -II|3
+S6|TCH 306|Computer Aided Equipment Design|3
+S6|TCH 308|Transport Phenomena|3
+S6|TCH 310|Chemical Technology-II|2
+S6|TCH 312|Plant Design and Economics|3
+S6|TCH 314|Reaction Engg. & Instrumentation Control Lab|2
+S6|BMA 342|Operation Research|3
+S7|TCH 401|Process Modeling and Simulation|3
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|3|E
+S7|OEC-I|Open Elective I|3|E
+S7|TCH 403|Design & Simulation Lab|2
+S7|TCH 451|Seminar|2
+S7|TCH 453|Industrial Project|2
+S7|TCH 497|Project|4
+S8|PEC-III|Programme Elective III|4|E
+S8|PEC-IV|Programme Elective IV|4|E
+S8|OEC-II|Open Elective II|4|E
+S8|TCH 498|Project|10
+POOL|TCH-405|Nano Technology (3 credits)
+POOL|TCH-407|Colloids & Interface Science and Engineering (3 credits)
+POOL|TCH-409|Corrosion Science and Engineering (3 credits)
+POOL|TCH-411|Chemical Plant Safety and Risk Assessment (3 credits)
+POOL|TCH-413|Non Conventional Energy (3 credits)
+POOL|TCH-415|Petroleum Refining Engineering (3 credits)
+POOL|TCH-417|Principles of Polymer Engineering (3 credits)
+POOL|TCH-421|Biochemical Conversion Processes (3 credits)
+POOL|TCH-423|Petro Chemical Technology (3 credits)
+POOL|TCH-425|Material Science & Technology (3 credits)
+POOL|TCH-402|Optimization : Theory and Practices (4 credits)
+POOL|TCH-404|Advanced Process Control (4 credits)
+POOL|TCH-406|Mathematical Methods in Chemical Engineering (4 credits)
+POOL|TCH-408|Statistical Design of Experiments (4 credits)
+POOL|TCH-410|Advanced Separation Processes (4 credits)
+POOL|TCH-412|Process Integration (4 credits)
+POOL|TCH-414|CFD (4 credits)
+POOL|TCH-416|Industrial Pollution Control and Waste Management (4 credits)
+POOL|TCH-418|R&D Management (4 credits)
+B|FT|B.Tech. Food Technology
+S1|BCY 101|Engineering Chemistry|4
+S1|BMA 101|Mathematics I|4
+S1|EET 101|Electronics & Instrumentation Engineering|3
+S1|ECE 101|Engineering Graphics|3
+S1|ECS 101|Computer Concepts & Programming|4
+S1|EWS 101|Workshop Practice|2
+S1|ECE 103|Environment & Ecology (Mandatory Course, non-credit)|0
+S2|BPH 102|Physics|4
+S2|BMA 102|Mathematics II|4
+S2|EEE 102|Electrical Engineering|4
+S2|EME 102|Engineering Mechanics|3
+S2|HHS 102|English Language & Composition|2
+S2|HHS 104|Professional Communication|3
+S3|BMA 201|Mathematics III|4
+S3|TCH 201|Materials & Energy Balance|4
+S3|TCH 211|Fluid Mechanics & Mechanical Operation|5
+S3|TFT 201|Introduction to Food Technology|6
+S3|HHS 203|Organisational Behaviour|3
+S3|ECS 205|Cyber Security (Mandatory Course, non-credit)|0
+S4|BCY 202|Modern Analytical Techniques|4
+S4|BMA 202|Computer Oriented Numerical Methods|4
+S4|TCH 212|Heat Transfer Operations|3
+S4|TCH 214|Chemical Engineering Thermodynamics|3
+S4|TFT 202|Food Microbiology|5
+S4|HHS 202|Engg Economics & Management|3
+S4|HHS 206|Indian Constitution (Mandatory Course, non-credit)|0
+S5|TCH 315|Mass Transfer Operations|4
+S5|TCH 317|Chemical Reaction Engineering|4
+S5|TFT 301|Food Biochemistry|3
+S5|TFT 303|Food Chemistry|5
+S5|EME 325|Energy Conversion Systems and Devices|3
+S5|HHS 341|Entrepreneurship Development|3
+S6|TCH 316|Instrumentation & Process Control|5
+S6|TFT 302|Principles of Food preservation|4
+S6|TFT 304|Technology of Cereals, Pulses & Oilseeds|5
+S6|TFT 306|Fruits, Vegetables and Plantation Products|5
+S6|BMA 342|Operation Research|3
+S7|TFT 401|Food Safety and Quality Control|4
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|2|E
+S7|PEC-III|Programme Elective III|2|E
+S7|OEC-I|Open Elective I|3|E
+S7|TFT 461|Industrial Training|2
+S7|TFT 471|Seminar|2
+S7|TFT 497|Project|4
+S8|PEC-IV|Programme Elective IV|3|E
+S8|PEC-V|Programme Elective V|3|E
+S8|PEC-VI|Programme Elective VI|3|E
+S8|OEC-II|Open Elective II|3|E
+S8|TFT 498|Project|10
+POOL|TFT 403|Traditional & Fermented Foods (3 credits)
+POOL|TFT 405|Food Products and Process Development (3 credits)
+POOL|TFT 407|Food Processing Waste Management (2 credits)
+POOL|TFT 409|Quality Management of Frozen Foods (2 credits)
+POOL|TFT 411|Technology of Animal Foods (2 credits)
+POOL|TFT 413|Nutraceutical& Functional Foods (2 credits)
+POOL|TCH 422|Process Modeling & Simulation (3 credits)
+POOL|TCH 424|Process Equipment Design (3 credits)
+POOL|TFT 402|Innovative Techniques in Food Processing (3 credits)
+POOL|TFT 404|Computer Applications in Food Processing (3 credits)
+POOL|TFT 406|Food Packaging & Storage Engineering (3 credits)
+POOL|TFT 408|Rheological and Sensory Analysis of Foods (3 credits)
+B|LT|B.Tech. Leather Technology
+S1|BCY 101|Engineering Chemistry|4
+S1|BMA 101|Mathematics I|4
+S1|EET 101|Electronics & Instrumentation Engineering|3
+S1|ECE 101|Engineering Graphics|3
+S1|ECS 101|Computer Concept & Programming|4
+S1|EWS 101|Workshop Practice|2
+S1|ECE 103|Environment & Ecology (Mandatory Course, non-credit)|0
+S2|BPH 102|Physics|4
+S2|BMA 102|Mathematics II|4
+S2|EEE 102|Electrical Engineering|4
+S2|EME 102|Engineering Mechanics|3
+S2|HHS 102|English Language & Composition|2
+S2|HHS 104|Professional Communication|3
+S3|BMA 201|Mathematics III|4
+S3|TCH 201|Materials & Energy Balance|4
+S3|TCH 211|Fluid Mechanics and Mechanical operation|5
+S3|TLT 201|Leather Microscopy and Bacteriology|6
+S3|HHS 203|Organisational Behavior|3
+S3|ECS 205|Cyber Security (Mandatory Course, non-credit)|0
+S4|BCY 202|Modern Analytical Techniques|4
+S4|BMA 202|Computer Oriented Numerical Methods|4
+S4|TCH 212|Heat Transfer Operation|3
+S4|TCH 214|Chemical Engineering Thermodynamics|3
+S4|TLT 202|Skin Protein and Pre-Tannages|5
+S4|HHS 202|Engg Economics & Management|3
+S4|HHS 206|Indian Constitution (Mandatory Course, non-credit)|0
+S5|TCH 315|Mass Transfer Operation|4
+S5|TCH 317|Chemical Reaction Engineering|4
+S5|TLT 301|Inorganic Tannages|3
+S5|TLT 303|Analysis of Materials of Leather Manufacture|5
+S5|EME 325|Energy Conversion Systems and Devices|3
+S5|HHS 341|Entrepreneurship Development|3
+S6|TCH 316|Instrumentation & Process Control|5
+S6|TLT 302|Post Tanning and Finishing Operation|4
+S6|TLT 304|Processing of Leather-I|5
+S6|TLT 306|Leather Analysis and Quality Control|5
+S6|BMA342|Operation Research|3
+S7|TLT 401|Processing of Leather-II|4
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|2|E
+S7|PEC-III|Programme Elective III|2|E
+S7|OEC-I|Open Elective I|3|E
+S7|TLT 461|Industrial Training|2
+S7|TLT 471|Seminar|2
+S7|TLT 497|Project|4
+S8|PEC-IV|Programme Elective IV|3|E
+S8|PEC-V|Programme Elective V|3|E
+S8|PEC-VI|Programme Elective VI|3|E
+S8|OEC-II|Open Elective II|3|E
+S8|TLT 498|Project|10
+POOL|TLT 403|Leather Auxialaries Technology (3 credits)
+POOL|TLT 405|Leather biotechnology (3 credits)
+POOL|TLT 407|Organic Tannages (2 credits)
+POOL|TLT 409|Animal and Tannery by Products (2 credits)
+POOL|TLT 411|Footwear Technology (2 credits)
+POOL|TLT 413|Footwear materials and Components (2 credits)
+POOL|TCH 422|Process Modeling & Simulation (3 credits)
+POOL|TCH 424|Process Equipment Design (3 credits)
+POOL|TLT 402|Tannery Effluent Treatment (3 credits)
+POOL|TLT 404|Leather Products Technology (3 credits)
+POOL|TLT 406|Leather Trades Engineering (3 credits)
+POOL|TLT 408|Computer Aided Leather Product Design (3 credits)
+B|OT|B.Tech. Oil Technology
+S1|BCY 101|Engineering Chemistry|4
+S1|BMA 101|Mathematics I|4
+S1|EET 101|Electronics & Instrumentation Engineering|3
+S1|ECE 101|Engineering Graphics|3
+S1|ECS 101|Computer Concepts & Programming|4
+S1|EWS 101|Workshop Practice|2
+S1|ECE 103|Environment & Ecology (Mandatory Course, non-credit)|0
+S2|BPH 102|Physics|4
+S2|BMA 102|Mathematics II|4
+S2|EEE 102|Electrical Engineering|4
+S2|EME 102|Engineering Mechanics|3
+S2|HHS 102|English Language & Composition|2
+S2|HHS 104|Professional Communication|3
+S3|BMA 201|Mathematics III|4
+S3|TCH 201|Materials & Energy Balance|4
+S3|TCH 211|Fluid Mechanics and Mechanical Operation|5
+S3|TOT 201|Chemistry of Oils & Allied Products|6
+S3|HHS 203|Organisational Behaviour|3
+S3|ECS 205|Cyber Security (Mandatory Course, non-credit)|0
+S4|BCY 202|Modern Analytical Techniques|4
+S4|BMA 202|Computer Oriented Numerical Methods|4
+S4|TCH 212|Heat Transfer Operations|3
+S4|TCH 214|Chemical Engineering Thermodynamics|3
+S4|TOT 202|Sources, Composition, Characterization of Oils, Fats & Waxes|5
+S4|HHS 202|Engg Economics & Management|3
+S4|HHS 206|Indian Constitution (Mandatory Course, non-credit)|0
+S5|TCH 315|Mass Transfer Operations|4
+S5|TCH 317|Chemical Reaction Engineering|4
+S5|TOT 301|Expression & Extraction Techniques of Oil Bearing Materials|3
+S5|TOT 303|Technology of Soaps & Fat Splitting|5
+S5|EME 325|Energy Conversion Systems and Devices|3
+S5|HHS 341|Entrepreneurship Development|3
+S6|TCH 316|Instrumentation & Process Control|5
+S6|TOT 302|Refining of Oils|4
+S6|TOT 304|Quality Assurance of Oils & Allied Products|5
+S6|TOT 306|Essential Oils & Cosmetics|5
+S6|BMA 342|Operation Research|3
+S7|TOT-401|Hydrogenation & Modification of Oils|4
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|2|E
+S7|PEC-III|Programme Elective III|2|E
+S7|OEC-I|Open Elective I|3|E
+S7|TOT-461|Industrial Training|2
+S7|TOT-471|Seminar|2
+S7|TOT-497|Project|4
+S8|PEC-IV|Programme Elective IV|3|E
+S8|PEC-V|Programme Elective V|3|E
+S8|PEC-VI|Programme Elective VI|3|E
+S8|OEC-II|Open Elective II|3|E
+S8|TOT 498|Project|10
+POOL|TOT 403|Technology of Surfactants & Synthetic Detergents (3 credits)
+POOL|TOT 405|Advance Oil Chemistry & Oleo Chemicals (2 credits)
+POOL|TOT 407|Commerce & process economics, Food safety & environmental aspects of Oil Industry (2 credits)
+POOL|TCH 422|Process Modeling & Simulation (3 credits)
+POOL|TCH 424|Process Equipment Design (3 credits)
+POOL|TOT 402|Bio Technology of Oil seeds & Oils (3 credits)
+POOL|TOT 404|Packaging of Oils, Fats & Allied Industries* (3 credits)
+POOL|TOT 406|Environmental Aspects of Oils & Allied Industries (3 credits)
+POOL|TOT 408|Petroleum Products & Petrochemicals (3 credits)
+POOL|TOT 410|Fuel & Green Lubricant (3 credits)
+B|PT|B.Tech. Paint Technology
+S1|BCY 101|Engineering Chemistry|4
+S1|BMA 101|Mathematics I|4
+S1|EET 101|Electronics Engineering|3
+S1|ECE 101|Engineering Graphics|3
+S1|ECS 101|Computer Concept &Programming|4
+S1|EWS 101|Workshop Practice|2
+S1|ECE 103|Environment & Ecology (Mandatory Course, non-credit)|0
+S2|BPH 102|Physics|4
+S2|BMA 102|Mathematics II|4
+S2|EEE 102|Electrical Engineering|4
+S2|EME 102|Engineering Mechanics|3
+S2|HHS 102|English Language &Composition|2
+S2|HHS 104|Professional Communication|3
+S3|BMA 201|Mathematics III|4
+S3|TCH 201|Materials & Energy Balance|4
+S3|TCH 211|Fluid Mechanics &Mechanical Operations|5
+S3|TPT 201|Introduction to Surface Coatings and their Components|6
+S3|HHS 203|Organizational Behaviour|3
+S3|ECS 205|Cyber Security (Mandatory Course, non-credit)|0
+S4|BCY 202|Modern Analytical Techniques|4
+S4|BMA 202|Computer Oriented Numerical Methods|4
+S4|TCH 212|Heat Transfer Operations|3
+S4|TCH 214|Chemical Engineering Thermodynamics|3
+S4|TPT 202|Technology of Inorganic Pigments and Extenders|5
+S4|HHS 202|Engg Economics & Management|3
+S4|HHS 206|Indian Constitution (Mandatory Course, non-credit)|0
+S5|TCH 315|Mass Transfer Operations|4
+S5|TCH 317|Chemical Reaction Engineering|4
+S5|TPT 301|Technology of Natural Resins, Alkyds and Polyesters|3
+S5|TPT 303|Technology of Synthetic Resins and Polymers|5
+S5|EME 325|Energy Conversion Systems and Devices|3
+S5|HHS 341|Entrepreneurship Development|3
+S6|TCH 316|Instrumentation & Process Control|5
+S6|TPT 302|Technology of Organic, Functional and Effect Pigments|4
+S6|TPT 304|Characterization, Analysis and Evaluation of Coatings|5
+S6|TPT 306|Technology of Formulation and Manufacture of Coatings|5
+S6|BMA 342|Operations Research|3
+S7|TPT 401|Technology of Surface Preparation, Treatments and Coating Applications|4
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|2|E
+S7|PEC-III|Programme Elective III|2|E
+S7|OEC-I|Open Elective I|3|E
+S7|TPT 461|Industrial Training|2
+S7|TPT 471|Seminar|2
+S7|TPT 497|Project|4
+S8|PEC-IV|Programme Elective IV|3|E
+S8|PEC-V|Programme Elective V|3|E
+S8|PEC-VI|Programme Elective VI|3|E
+S8|OEC-II|Open Elective II|3|E
+S8|TPT 498|Project|10
+POOL|TPT 403|Technology of Printing Inks (3 credits)
+POOL|TPT 405|Technology of Industrial and Automotive Coatings (3 credits)
+POOL|TPT 407|Technology of Industrial and Specialty Coatings (2 credits)
+POOL|TPT 409|Technology of Paint Additives (2 credits)
+POOL|TPT 411|Technology of Architectural and Eco-friendly (2 credits)
+POOL|TPT 413|Instrumentation in Coating Industry (2 credits)
+POOL|TCH 422|Process Modeling & Simulation (3 credits)
+POOL|TCH 424|Process Equipment Design (3 credits)
+POOL|TPT 402|Technology Of Packaging And Waste Management (3 credits)
+POOL|TPT 404|High Polymeric Engineering (3 credits)
+POOL|TPT 406|Corrosion Control Technology (3 credits)
+POOL|TPT 408|Nanotechnology in Surface Coatings (3 credits)
+B|PLT|B.Tech. Plastic Technology
+S1|BCY 101|Engineering Chemistry|4
+S1|BMA 101|Mathematics I|4
+S1|EET 101|Electronics & Instrumentation Engineering|3
+S1|ECE 101|Engineering Graphics|3
+S1|ECS 101|Computer Concepts &Programming|4
+S1|EWS 101|Workshop Practice|2
+S1|ECE 103|Environment & Ecology (Mandatory Course, non-credit)|0
+S2|BPH 102|Physics|4
+S2|BMA 102|Mathematics II|4
+S2|EEE 102|Electrical Engineering|4
+S2|EME 102|Engineering Mechanics|3
+S2|HHS 102|English Language & Composition|2
+S2|HHS 104|Professional Communication|3
+S3|BMA 201|Mathematics III|4
+S3|TCH 201|Materials & Energy Balance|4
+S3|TCH 211|Fluid Mechanics and Mechanical Operation|5
+S3|TPL 201|Polymer Chemistry|6
+S3|HHS 203|Organisational Behaviour|3
+S3|ECS 205|Cyber Security (Mandatory Course, non-credit)|0
+S4|BCY 202|Modern Analytical Techniques|4
+S4|BMA 202|Computer Oriented Numerical Methods|4
+S4|TCH 212|Heat Transfer Operations|3
+S4|TCH 214|Chemical Engineering Thermodynamics|3
+S4|TPL 202|Polymerization Engineering I|5
+S4|HHS 202|Engg Economics & Management|3
+S4|HHS 206|Indian Constitution (Mandatory Course, non-credit)|0
+S5|TCH 315|Mass Transfer Operations|4
+S5|TCH 317|Chemical Reaction Engineering|4
+S5|TPL 301|Polymer Processing I|3
+S5|TPL 303|Rheology & Testing of Polymers|5
+S5|EME 325|Energy Conversion Systems and Devices|3
+S5|HHS 341|Entrepreneurship Development|3
+S6|TCH 316|Instrumentation & Process Control|5
+S6|TPL 302|Structure & Property of Polymer|4
+S6|TPL 304|Polymer Processing II|5
+S6|TPL 306|Polymerization Engineering II|5
+S6|BMA 342|Operation Research|3
+S7|TPL 401|Advanced Polymer Materials|4
+S7|PEC-I|Programme Elective I|3|E
+S7|PEC-II|Programme Elective II|2|E
+S7|PEC-III|Programme Elective III|2|E
+S7|OEC-I|Open Elective I|3|E
+S7|TPL 461|Industrial Training|2
+S7|TPL 471|Seminar|2
+S7|TPL 497|Project|4
+S8|PEC-IV|Programme Elective IV|3|E
+S8|PEC-V|Programme Elective V|3|E
+S8|PEC-VI|Programme Elective VI|3|E
+S8|OEC-II|Open Elective II|3|E
+S8|TPL 498|Project|10
+POOL|TPL 403|Plastic Product &Mould Design (3 credits)
+POOL|TPL 405|Polymer Product Technology (3 credits)
+POOL|TPL 407|Technology of Elastomers (2 credits)
+POOL|TPL 409|Technology of Fibers (2 credits)
+POOL|TPL 411|Polymer Composite (2 credits)
+POOL|TPL 413|Polymer Blends & Alloys (2 credits)
+POOL|TCH 422|Process Modeling & Simulation (3 credits)
+POOL|TCH 424|Process Equipment Design (3 credits)
+POOL|TPL 402|Plastic Packaging & waste Management (3 credits)
+POOL|TPL 404|Polymer Coating Technology (3 credits)
+POOL|TPL 406|Polymeric Adhesives & Foams (3 credits)
+POOL|TPL 408|Polymer Nanocomposites (3 credits)

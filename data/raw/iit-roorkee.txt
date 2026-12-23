@@ -1,6 +1,6 @@
 COLLEGE|IIT Roorkee
 URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/CS/Sructure.pdf
-BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document)
+BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document); Open Elective (OEC) and MSC/DHC slots are printed as "3/4" credits (3 or 4 depending on the course chosen) and kept as printed
 B|CSE|B.Tech. Computer Science & Engineering
 S1|HSI-101|Soft Skills|3
 S1|MAI-101|Mathematics-I|4
@@ -14,20 +14,20 @@ S2|ESS-102|Environmental Science and Sustainability|3
 S2|ECE-102|Introduction to Communication System|4
 S2|CSC-102|Data Structures|4
 S3|-|HSS Elective Course-I|3|E
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S3|MSI-101|Fundamentals of Management|3
 S3|MAB-103|Numerical Methods|4
 S3|CSC-201|Computer Organization & Architecture|4
 S3|CSC-203|Design and Analysis of Algorithms|4
 S3|-|Talent Enhancement Course-I|2
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S4|DAI-101|Data Science|4
 S4|CSC-202|Theory of Computation|4
 S4|CSC-204|Operating Systems|4
 S4|CSC-206|Software Engineering|4
 S4|CEE-106|Geospatial Techniques and Programming|4
 S5|-|HSS Elective Course-II|3|E
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S5|CSC-351|Fundamentals of AI/ML|2
 S5|CSC-301|Database Management Systems|4
 S5|CSC-303|Computer Networks|4
@@ -40,16 +40,16 @@ S6|-|Talent Enhancement Course-III|2
 S6|-|Program Elective Course-I|4|E
 S6|-|Program Elective Course-II|4|E
 S6|-|Program Elective Course-III|4|E
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|CSP-400A/CSL|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
 S7|-|Program Elective Course-IV|4|E
 S7|-|Program Elective Course-V|4|E
 S7|-|Program Elective Course-VI|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|CSP-400B/CSL|Project/Entrepreneurship/Project-Based Internship/PEC|6|P
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 POOL|CSL-371|Artificial Intelligence
 POOL|CSL-372|Computer Graphics
 POOL|CSL-373|Probability Theory for Computer Engineers
@@ -104,14 +104,14 @@ S3|ECC-201|Fundamentals of Communication System|4
 S3|ECC-203|Electromagnetics and Radiating Systems|4
 S3|ECC-205|Network Theory|2
 S3|-|HSS Elective Course-I|3|E
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S4|DAI-101|Data Science|4
 S4|PHB-102|Quantum and Statistical Mechanics|4
 S4|EEE-101|Control System Engineering|4
 S4|-|Talent Enhancement Course-I|2
 S4|ECC-202|Digital Communications|3
 S4|ECC-204|Analog Circuits|3
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S5|ECC-351|Fundamentals of AI/ML|2
 S5|ECC-301|Digital Signal Processing|3
 S5|ECC-303|Microwave Engineering|4
@@ -119,7 +119,7 @@ S5|ECC-305|Digital Electronics and Linear IC Lab|2
 S5|ECC-399|Community Outreach|2|P
 S5|-|Talent Enhancement Course-II|2
 S5|-|HSS Elective Course-II|3|E
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S6|-|Program Elective Course-I|3|E
 S6|-|Program Elective Course-II|3|E
 S6|ECC-300|Lab Based Project/Industry Oriented Problem Solving|4|P
@@ -127,17 +127,17 @@ S6|ECC-302|Microwave Laboratory|2
 S6|ECC-304|Communication Systems Lab|2
 S6|ECC-306|Technical Communication|2
 S6|-|Talent Enhancement Course-III|2
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|ECP-400A|BTP/Project/Internship/Entrepreneurship/PEC|4|P
 S7|-|Program Elective Course-III|4|E
 S7|-|Program Elective Course-IV|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|ECP-400B|BTP/Project/Internship/Entrepreneurship/PEC|6|P
 S8|-|Program Elective Course-V|4|E
 S8|-|Program Elective Course-VI|4|E
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 POOL|ECL-343|Fundamentals of Microelectronics
 POOL|ECL-360|Introduction to Information and Communication Theory
 POOL|ECL-347|Introduction to Microwave Semiconductor Device Modelling Techniques
@@ -185,35 +185,35 @@ S3|MAB-103|Numerical Methods|4
 S3|CSE-101|Data Structures and Algorithms|4
 S3|EEC-201|Network Theory|4
 S3|-|HSS Elective Course-I|3|E
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S4|DAI-101|Data Science|4
 S4|EEC-202|Electrical & Electronic Measurements|4
 S4|EEC-204|Control Systems|5
 S4|EEC-206|Electrical Machines|4
 S4|EEC-208|Power Systems-I|4
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S5|EEC-351|Fundamentals of AI/ML|2
 S5|EEC-301|Power Systems-II|4
 S5|EEC-303|Power Electronics|4
 S5|EEC-399|Community Outreach|2|P
 S5|EET-I|Talent Enhancement Course-I|4
 S5|-|HSS Elective Course-II|3|E
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S6|-|Program Elective Course-I|4|E
 S6|-|Program Elective Course-II|4|E
 S6|EEC-300|Engineering Analysis and Design|4|P
 S6|EEC-391|Technical Communication|2
 S6|EET-II|Talent Enhancement Course-II|4
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|-|Program Elective Course-III|4|E
 S7|-|Program Elective Course-IV|4|E
 S7|-|Program Elective Course-V|4|E
 S7|-|Program Elective Course-VI|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|EEP-400/EEL|BTP/Project/Internship/Entrepreneurship/PEC|8|P
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 POOL|EEL-351|Artificial Neural Networks
 POOL|EEL-352|Digital Image Processing
 POOL|EEL-353|Digital Design with VHDL
@@ -246,20 +246,20 @@ S2|ESS-104|Environmental Science and Sustainability|3
 S2|EEE-102|Basic Electrical Engineering|4
 S2|CEE-102|Mechanics of Solids|4
 S2|MIC-102|Engineering Thermodynamics|4
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S3|DAI-101|Data Science|4
 S3|MAB-103|Numerical Methods|4
 S3|MIC-201|Mechanical Engineering Drawing|4
 S3|MIC-203|Manufacturing Technology|4
 S3|MIC-205|Fluid Mechanics|4
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S4|-|HSS Elective Course|3|E
 S4|MSI-101|Fundamentals of Management|3
 S4|MIC-202|Theory of Machines|4
 S4|MIC-204|Energy Conversion|4
 S4|MIC-206|Theory of Production Processes|4
 S4|-|Talent Enhancement Course-I|2
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S5|MIC-351|Fundamentals of AI/ML|2
 S5|MIC-303|Mechanics of Materials|4
 S5|MIC-305|Heat and Mass Transfer|4
@@ -272,17 +272,17 @@ S6|MIC-302|Machine Design|4
 S6|-|Program Elective Course-I|4|E
 S6|-|Program Elective Course-II|4|E
 S6|-|Talent Enhancement Course-III|2
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|MIP-400A/MIL|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
 S7|-|Program Elective Course-III|4|E
 S7|-|Program Elective Course-IV|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II|4|E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|4|E
 S8|MIP-400B/MIL|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
 S8|-|Program Elective Course-V|4|E
 S8|-|Program Elective Course-VI|4|E
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV|4|E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V|4|E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|4|E
 URL|https://civil.iitr.ac.in/assets/PDF/Program%20Structure_B.Tech%20Civil.pdf
 B|CE|B.Tech. Civil Engineering
 S1|HSI-101|Soft Skills|3
@@ -298,21 +298,21 @@ S2|CEC-102|Geospatial Engineering-I|3
 S2|CEC-104|Fluid Mechanics|3
 S2|EQE-101|Solid Mechanics|4
 S3|-|HSS Elective Course-I|3|E
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S3|MSI-101|Fundamentals of Management|3
 S3|CEC-201|Geospatial Engineering-II|5
 S3|CEC-203|Structural Analysis-I|3
 S3|CEC-205|Channel Hydraulics|3
 S3|ESE-101|Geology for Engineers|4
 S4|DAI-101|Data Science|4
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S4|CEC-202|Water Supply Engineering|3
 S4|CEC-204|Structural Analysis-II|3
 S4|CEC-206|Design of Reinforced Concrete Elements|3
 S4|HYE-101|Engineering Hydrology|4
 S4|-|Program Elective Course-I|3|E
 S5|-|HSS Elective Course-II|3|E
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S5|CEC-351|Fundamentals of AI/ML|2
 S5|CEC-301|Soil Mechanics|3
 S5|CEC-303|Waste Water Engineering|3
@@ -326,16 +326,16 @@ S6|CEC-304|Railway Engineering|3
 S6|-|Program Elective Course-II|3|E
 S6|CEC-391|Technical Communication|2
 S6|CET-II|Talent Enhancement Course-II|4
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|CEP-400/CEL|Project/Entrepreneurship/Project-Based Internship/PEC|6|P
 S7|-|Program Elective Course-III|4|E
 S7|-|Program Elective Course-IV|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|-|Program Elective Course-V|4|E
 S8|-|Program Elective Course-VI|4|E
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/CH/Structure_CH.pdf
 B|CHE|B.Tech. Chemical Engineering
 S1|HSI-101|Soft Skills|3
@@ -351,20 +351,20 @@ S2|HSI-102|Indian Knowledge System|2
 S2|MAI-102|Mathematics-II|4
 S2|ESS-103|Environmental Science and Sustainability|3
 S3|-|HSS Elective Course|3|E
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S3|MSI-101|Fundamentals of Management|3
 S3|BSB-102|Biosciences for Engineers|4
 S3|CHC-201|Heat Transfer|4
 S3|CHC-203|Chemical Engineering Thermodynamics|4
 S3|CHC-205|Chemical Engineering Lab-I|2
 S4|DAI-101|Data Science|4
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S4|CSE-101|Data Structure and Algorithm|4
 S4|CHC-202|Chemical Reaction Engineering|4
 S4|CHC-204|Mass Transfer|4
 S4|CHC-206|Chemical Engineering Lab-II|2
 S5|-|HSS Elective Course|3|E
-S5|-|Open Elective Course||E
+S5|-|Open Elective Course|3/4|E
 S5|CHC-351|Fundamentals of AI/ML|2
 S5|CHC-301|Computer Applications in Chemical Engineering|2
 S5|-|Talent Enhancement Course-I|3
@@ -378,17 +378,17 @@ S6|CHC-391|Technical Communication|2
 S6|-|Program Elective-I|3|E
 S6|-|Program Elective-II|3|E
 S6|-|Talent Enhancement Course-II|3
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|-|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
 S7|-|Program Elective-III|4|E
 S7|-|Program Elective-IV|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|-|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
 S8|-|Program Elective-V|4|E
 S8|-|Program Elective-VI|4|E
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 POOL|CHL-323|Transport Phenomena
 POOL|CHL-324|Industrial Pollution Abatement
 POOL|CHL-326|Fluidization Engineering
@@ -430,20 +430,20 @@ S2|ESS-104|Environmental Science and Sustainability|3
 S2|CSE-101|Data Structures and Algorithms|4
 S2|MTC-102|Introduction to Materials Engineering|3
 S2|MTC-104|Metallurgical Thermodynamics and Kinetics|3
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S3|DAI-101|Data Science|4
 S3|ECE-101|Fundamentals of Electronics|4
 S3|MTC-201|Phase Transformation and Heat Treatment|4
 S3|MTC-203|Mechanical Behaviour of Materials|4
 S3|MTC-205|Iron and Steel Making|4
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S4|-|HSS Elective Course|3|E
 S4|MSI-101|Fundamentals of Management|3
 S4|EEE-102|Basic Electrical Engineering|4
 S4|MTC-202|Metal Processing|4
 S4|MTC-204|Characterization Techniques for Materials|4
 S4|MTC-206|Engineering Polymers and Composites|3
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S5|MTC-351|AI/ML in Materials Engineering|2
 S5|MTC-301|Electrical and Electronic Materials|3
 S5|MTC-303|Metal Processing Lab|2
@@ -457,17 +457,17 @@ S6|MTC-302|Corrosion Engineering|3
 S6|MTC-304|Ceramics and Metal Powder Processing|4
 S6|-|Talent Enhancement Course-II|3
 S6|-|Program Elective Course-II|3|E
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|-|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
 S7|-|Program Elective Course-III|4|E
 S7|-|Program Elective Course-IV|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|-|Project/Entrepreneurship/Project-Based Internship/PEC|4|P
 S8|-|Program Elective Course-V|4|E
 S8|-|Program Elective Course-VI|4|E
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 POOL|MTL-311|Fuel, Furnaces and Refractories
 POOL|MTL-312|Mineral Processing
 POOL|MTL-313|Introduction to Nanomaterials
@@ -494,7 +494,7 @@ POOL|MTL-528|Tribology of Engineering Materials
 POOL|MTL-529|Non-Ferrous Extraction
 POOL|MTL-530|Materials Modeling and Simulation
 URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/ME/IN_stucture.pdf
-BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document)
+BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document); Open Elective (OEC) and MSC/DHC slots are printed as "3/4" credits (3 or 4 depending on the course chosen) and kept as printed
 B|PIE|B.Tech. Production & Industrial Engineering
 S1|HSI-101|Soft Skills|3
 S1|MAI-101|Mathematics-I|4
@@ -508,20 +508,20 @@ S2|ESS-104|Environmental Science and Sustainability|3
 S2|EEE-102|Basic Electrical Engineering|4
 S2|CEE-101|Mechanics of Solids|4
 S2|MIC-102|Engineering Thermodynamics|4
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S3|DAI-101|Data Science|4
 S3|MAB-103|Numerical Methods|4
 S3|MIC-201|Mechanical Engineering Drawing|4
 S3|MIC-203|Manufacturing Technology|4
 S3|MIC-205|Fluid Mechanics|4
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S4|-|HSS Elective Course-I|3|E
 S4|MSI-101|Fundamentals of Management|3
 S4|MIC-202|Theory of Machines|4
 S4|MIC-206|Theory of Production Processes|4
 S4|MIC-208|Principles of Industrial Engineering|4
 S4|-|Talent Enhancement Course-I|2
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S5|MIC-351|Fundamentals of AI/ML|2
 S5|MIC-305|Heat and Mass Transfer|4
 S5|MIC-307|Operations Management|4
@@ -534,17 +534,17 @@ S6|MIC-302|Machine Design|4
 S6|-|Program Elective Course-I|4|E
 S6|-|Program Elective Course-II|4|E
 S6|-|Talent Enhancement Course-III|2
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|MIP-400A|Project/Entrepreneurship/Project-based Internship/PEC|4|P
 S7|-|Program Elective Course-III|4|E
 S7|-|Program Elective Course-IV|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|MIP-400B|Project/Entrepreneurship/Project-based Internship/PEC|4|P
 S8|-|Program Elective Course-V|4|E
 S8|-|Program Elective Course-VI|4|E
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 POOL|MIL-320|Automobile Engineering
 POOL|MIL-321|Vibration and Noise
 POOL|MIL-322|Principles of Lubrication Technology
@@ -616,7 +616,7 @@ POOL|MIL-599|Surface Engineering
 POOL|MIL-601|Additive Manufacturing
 POOL|MIL-610|Laser Material Processing
 URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/EPH/EPH_stucture.pdf
-BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document)
+BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document); Open Elective (OEC) and MSC/DHC slots are printed as "3/4" credits (3 or 4 depending on the course chosen) and kept as printed
 B|EP|B.Tech. Engineering Physics
 S1|HSI-101|Soft Skills|3
 S1|MAI-101|Mathematics-I|4
@@ -636,13 +636,13 @@ S3|PHC-203|Thermal & Statistical Physics|3
 S3|PHC-205|Digital Electronics|3
 S3|PHC-207|Physics Lab – II|2|L
 S3|-|HSS Elective Course-I|3|E
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S4|DAI-101|Data Science|4
 S4|ECE-102|Introduction to Communication System|4
 S4|PHC-202|Mathematical Physics|3
 S4|PHC-204|Quantum Mechanics - I|4
 S4|PHC-206|Applied Optics|4
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S5|PHC-351|Fundamentals of AI/ML|2
 S5|PHC-301|Atomic and Molecular Spectroscopy|3
 S5|PHC-303|Signals and Systems|3
@@ -650,7 +650,7 @@ S5|PHC-391|Technical Communication|2
 S5|PHC-399|Community Outreach|2
 S5|-|Talent Enhancement Course-I|2
 S5|-|HSS Elective Course-II|3|E
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S5|-|Program Elective Course-I|3|E
 S6|PHC-300|Engineering Analysis and Design / Lab Based Project / Practical Problems|4|P
 S6|PHC-302|Condensed Matter Physics|3
@@ -659,16 +659,16 @@ S6|PHC-306|Microprocessor and Microcontroller|3
 S6|PHC-308|Quantum Electronics and Devices|3
 S6|-|Talent Enhancement Course-II|4
 S6|-|Program Elective Course-II|3|E
-S6|-|Minor Specialization Course-I||E
+S6|-|Minor Specialization Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|-|Program Elective Course-III|4|E
 S7|-|Program Elective Course-IV|4|E
 S7|-|Program Elective Course-V|4|E
 S7|-|Program Elective Course-VI|4|E
-S7|-|Minor Specialization Course-II||E
-S7|-|Minor Specialization Course-III||E
+S7|-|Minor Specialization Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|-|BTP/Project-Internship/Entrepreneurship/PEC|6|P
-S8|-|Minor Specialization Course-IV||E
-S8|-|Minor Specialization Course-V||E
+S8|-|Minor Specialization Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 POOL|PHC-311|Classical Electrodynamics
 POOL|PHC-313|Classical Mechanics
 POOL|PHC-314|Statistical Mechanics
@@ -708,7 +708,7 @@ POOL|PHL-525|Semiconductor Photonics
 POOL|PHL-526|Advanced Light Sources
 POOL|PHL-527|Superconducting Radio Frequency for Particle Accelerators
 URL|https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/MFS/Structure_BTech_DS_AI.pdf
-BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document)
+BATCH|New UG curriculum (acad.iitr.ac.in UG_New structure; batch year not stated in document); Open Elective (OEC) and MSC/DHC slots are printed as "3/4" credits (3 or 4 depending on the course chosen) and kept as printed
 B|AIDS|B.Tech. Data Science and Artificial Intelligence
 S1|HSI-101|Soft Skills|3
 S1|MAI-101|Mathematics-I|4
@@ -723,7 +723,7 @@ S2|DAC-102|Computer Organization and Architecture|4
 S2|DAC-104|Programming in Python|4
 S2|ECE-103|Digital Electronics|4
 S2|DAC-151|Fundamentals of AI/ML|2
-S3|-|Open Elective Course-I||E
+S3|-|Open Elective Course-I|3/4|E
 S3|MAB-103|Numerical Methods|4
 S3|DAC-201|Discrete Structures|4
 S3|DAC-203|Artificial Intelligence|4
@@ -731,12 +731,12 @@ S3|CSE-101|Data Structure and Algorithm|4
 S3|DAI-101|Data Science|4
 S4|-|HSS Elective Course-I|3|E
 S4|MSI-101|Fundamentals of Management|3
-S4|-|Open Elective Course-II||E
+S4|-|Open Elective Course-II|3/4|E
 S4|DAC-202|Applied Machine Learning|4
 S4|DAC-204|Programming for DS and AI|2
 S4|ECE-102|Introduction to Communication Systems|4
 S4|-|Talent Enhancement Course-I|2
-S5|-|Open Elective Course-III||E
+S5|-|Open Elective Course-III|3/4|E
 S5|DAC-301|Deep Learning|4
 S5|DAC-303|Computer Network|4
 S5|DAC-305|Principle of Databases|4
@@ -749,17 +749,17 @@ S6|DAC-304|AI/ML Lab|2|L
 S6|-|Program Elective Course-I|4|E
 S6|-|Program Elective Course-II|4|E
 S6|-|Talent Enhancement Course-III|2
-S6|-|Minor Specialization Course-I / Departmental Honours Course-I||E
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S7|DAP-400A|Project (BTP-I)/Entrepreneurship/Project-based Internship/PEC|4|P
 S7|-|Program Elective Course-III|4|E
 S7|-|Program Elective Course-IV|4|E
 S7|-|Program Elective Course-V|4|E
 S7|-|Program Elective Course-VI|4|E
-S7|-|Minor Specialization Course-II / Departmental Honours Course-II||E
-S7|-|Minor Specialization Course-III / Departmental Honours Course-III||E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 S8|DAP-400B|Project (BTP-I)/Entrepreneurship/Project-based Internship/PEC|6|P
-S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV||E
-S8|-|Minor Specialization Course-V / Departmental Honours Course-V||E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
 POOL|DAL-301|Causal Inference
 POOL|DAL-302|Information Theory and Cryptography
 POOL|DAL-303|Information Retrieval

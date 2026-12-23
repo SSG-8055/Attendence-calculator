@@ -1,0 +1,355 @@
+COLLEGE|IIIT Lucknow
+URL|https://iiitl.ac.in/wp-content/uploads/2024/10/588e14e1-course_structure_btech_updated.pdf
+BATCH|B.Tech. Course Structure 2022 (updated, from iiitl.ac.in course-structure page); 20 credits per semester, 160 total; no course codes printed
+B|IT|B.Tech. Information Technology
+S1|-|Computational Thinking through Programming|4
+S1|-|Database Management System|4
+S1|-|System Programming & Scripting|4
+S1|-|Web Design & Application Development-I|4
+S1|-|Professional Communication - I|3
+S1|-|Sports - I|1
+S2|-|Data Structures|4
+S2|-|Object Oriented Programming & System Design|4
+S2|-|Computer Organization & Architecture|4
+S2|-|Web Design & Application Development-II|4
+S2|-|Professional Communication - II|3
+S2|-|Sports - II|1
+S3|-|Software Engineering|4
+S3|-|Theory of Automata|3
+S3|-|Data Communications|3
+S3|-|Probability and Statistics for CS|3
+S3|-|Design Analysis and Algorithm|4
+S3|-|Competitive Coding - I|2
+S3|-|Sports - III|1
+S4|-|Compiler Design|3
+S4|-|Mathematics for CS I (Discrete Mathematics)|3
+S4|-|Operating System|4
+S4|-|Computer Networks|4
+S4|-|Advanced Programming Language|4
+S4|-|Competitive Coding - II|2
+S5|-|Foundations of Cryptography|3
+S5|-|Cloud Computing|3
+S5|-|Computer Graphics|4
+S5|-|Soft Computing|4
+S5|-|Elective I|4
+S5|-|Competitive Coding - II|2
+S6|-|Techno-Entrepreneurship|4
+S6|-|Elective II|4
+S6|-|Mini Project-II|6
+S6|-|Industrial Training/Internship|6
+S7|-|Elective III|4
+S7|-|Elective IV|4
+S7|-|Professional Ethics / Advanced Competitive Coding|2
+S7|-|Mini Project-III|10
+S8|-|Major Project|20
+POOL|-|Algorithmic Graph Theory
+POOL|-|Algo Trading
+POOL|-|Artificial Intelligence (AI)
+POOL|-|AI for IoT
+POOL|-|Big Data Analytics
+POOL|-|Blockchain and Cryptocurrency
+POOL|-|Business Analytics
+POOL|-|Complexity Theory
+POOL|-|Computational Algebra and Number Theory
+POOL|-|Computer Music
+POOL|-|Convex Optimization
+POOL|-|Cyber Security
+POOL|-|Data Mining and Warehousing
+POOL|-|Deep Learning
+POOL|-|Digital Business Strategy
+POOL|-|Digital Product Development
+POOL|-|Distributed Systems
+POOL|-|E-Business and Digital Economy
+POOL|-|Game Theory
+POOL|-|Game Development
+POOL|-|Global Business and Economy
+POOL|-|Graph Theory
+POOL|-|Image and Vision Processing
+POOL|-|Information and Coding Theory
+POOL|-|Innovation and Design Thinking
+POOL|-|Intelligent Agents and Planning
+POOL|-|Internet of Things
+POOL|-|Machine Learning
+POOL|-|MongoDB
+POOL|-|Natural Language Processing
+POOL|-|Network Security
+POOL|-|Organizational Behavior
+POOL|-|Reinforcement Learning
+POOL|-|Quantum Computing
+POOL|-|Soft Computing
+POOL|-|Digital Product Development and Innovation
+POOL|-|Economic & Financial Analysis
+POOL|-|Numerical Linear Algebra
+POOL|-|Advanced Computer Algorithm
+POOL|-|Computational Linguistics
+POOL|-|Numerical Methods
+POOL|-|DevOps
+POOL|-|AI for Arts
+POOL|-|Optimization Techniques
+POOL|-|People Management
+POOL|-|Performing Arts
+POOL|-|Creativity
+B|CSE|B.Tech. Computer Science
+S1|-|Computational Thinking through Programming|4
+S1|-|Database Management System|4
+S1|-|System Programming & Scripting|4
+S1|-|Web Design & Application Development-I|4
+S1|-|Professional Communication - I|3
+S1|-|Sports - I|1
+S2|-|Data Structures|4
+S2|-|Object Oriented Programming & System Design|4
+S2|-|Computer Organization & Architecture|4
+S2|-|Web Design & Application Development-II|4
+S2|-|Professional Communication - II|3
+S2|-|Sports - II|1
+S3|-|Software Engineering|4
+S3|-|Theory of Automata|3
+S3|-|Data Communications|3
+S3|-|Probability and Statistics for CS|3
+S3|-|Design Analysis and Algorithm|4
+S3|-|Competitive Coding - I|2
+S3|-|Sports - III|1
+S4|-|Compiler Design|3
+S4|-|Mathematics for CS I (Discrete Mathematics)|3
+S4|-|Operating System|4
+S4|-|Computer Networks|4
+S4|-|Advanced Programming Language|4
+S4|-|Competitive Coding - II|2
+S5|-|Foundations of Cryptography|3
+S5|-|Machine Learning|4
+S5|-|Computer Graphics|4
+S5|-|Elective I|4
+S5|-|Mathematics for CS II (Linear Algebra + Calculus)|3
+S5|-|Competitive Coding - III|2
+S6|-|Techno-Entrepreneurship|4
+S6|-|Elective II|4
+S6|-|Mini Project-II|6
+S6|-|Industrial Training/Internship|6
+S7|-|Elective III|4
+S7|-|Elective IV|4
+S7|-|Professional Ethics / Advanced Competitive Coding|2
+S7|-|Mini Project-III|10
+S8|-|Major Project|20
+POOL|-|Algorithmic Graph Theory
+POOL|-|Algo Trading
+POOL|-|Artificial Intelligence (AI)
+POOL|-|AI for IoT
+POOL|-|Big Data Analytics
+POOL|-|Blockchain and Cryptocurrency
+POOL|-|Business Analytics
+POOL|-|Complexity Theory
+POOL|-|Computational Algebra and Number Theory
+POOL|-|Computer Music
+POOL|-|Convex Optimization
+POOL|-|Cyber Security
+POOL|-|Data Mining and Warehousing
+POOL|-|Deep Learning
+POOL|-|Digital Business Strategy
+POOL|-|Digital Product Development
+POOL|-|Distributed Systems
+POOL|-|E-Business and Digital Economy
+POOL|-|Game Theory
+POOL|-|Game Development
+POOL|-|Global Business and Economy
+POOL|-|Graph Theory
+POOL|-|Image and Vision Processing
+POOL|-|Information and Coding Theory
+POOL|-|Innovation and Design Thinking
+POOL|-|Intelligent Agents and Planning
+POOL|-|Internet of Things
+POOL|-|Machine Learning
+POOL|-|MongoDB
+POOL|-|Natural Language Processing
+POOL|-|Network Security
+POOL|-|Organizational Behavior
+POOL|-|Reinforcement Learning
+POOL|-|Quantum Computing
+POOL|-|Soft Computing
+POOL|-|Digital Product Development and Innovation
+POOL|-|Economic & Financial Analysis
+POOL|-|Numerical Linear Algebra
+POOL|-|Advanced Computer Algorithm
+POOL|-|Computational Linguistics
+POOL|-|Numerical Methods
+POOL|-|DevOps
+POOL|-|AI for Arts
+POOL|-|Optimization Techniques
+POOL|-|People Management
+POOL|-|Performing Arts
+POOL|-|Creativity
+B|CSAI|B.Tech. Computer Science & Artificial Intelligence
+S1|-|Computational Thinking through Programming|4
+S1|-|Database Management System|4
+S1|-|System Programming & Scripting|4
+S1|-|Web Design & Application Development-I|4
+S1|-|Professional Communication - I|3
+S1|-|Sports - I|1
+S2|-|Data Structures|4
+S2|-|Object Oriented Programming & System Design|4
+S2|-|Computer Organization & Architecture|4
+S2|-|Web Design & Application Development-II|4
+S2|-|Professional Communication - II|3
+S2|-|Sports - II|1
+S3|-|Software Engineering|4
+S3|-|Theory of Automata|3
+S3|-|Data Communications|3
+S3|-|Probability and Statistics for CS|3
+S3|-|Design Analysis and Algorithm|4
+S3|-|Competitive Coding - I|2
+S3|-|Sports - III|1
+S4|-|Compiler Design|3
+S4|-|Mathematics for CS I (Discrete Mathematics)|3
+S4|-|Operating System|4
+S4|-|Computer Networks|4
+S4|-|Advanced Programming Language|4
+S4|-|Competitive Coding - II|2
+S5|-|Machine Learning|4
+S5|-|Artificial Intelligence|4
+S5|-|Elective-I|3
+S5|-|Mathematics for CS II (Linear Algebra + Calculus)|3
+S5|-|Computer Graphics|4
+S5|-|Competitive Coding - III|2
+S6|-|Techno-Entrepreneurship|4
+S6|-|Deep Learning|4
+S6|-|Mini Project-II|6
+S6|-|Industrial Training/Internship|6
+S7|-|Elective II|4
+S7|-|Elective III|4
+S7|-|Professional Ethics / Advanced Competitive Coding|2
+S7|-|Mini Project-III|10
+S8|-|Major Project|20
+POOL|-|Algorithmic Graph Theory
+POOL|-|Algo Trading
+POOL|-|Artificial Intelligence (AI)
+POOL|-|AI for IoT
+POOL|-|Big Data Analytics
+POOL|-|Blockchain and Cryptocurrency
+POOL|-|Business Analytics
+POOL|-|Complexity Theory
+POOL|-|Computational Algebra and Number Theory
+POOL|-|Computer Music
+POOL|-|Convex Optimization
+POOL|-|Cyber Security
+POOL|-|Data Mining and Warehousing
+POOL|-|Deep Learning
+POOL|-|Digital Business Strategy
+POOL|-|Digital Product Development
+POOL|-|Distributed Systems
+POOL|-|E-Business and Digital Economy
+POOL|-|Game Theory
+POOL|-|Game Development
+POOL|-|Global Business and Economy
+POOL|-|Graph Theory
+POOL|-|Image and Vision Processing
+POOL|-|Information and Coding Theory
+POOL|-|Innovation and Design Thinking
+POOL|-|Intelligent Agents and Planning
+POOL|-|Internet of Things
+POOL|-|Machine Learning
+POOL|-|MongoDB
+POOL|-|Natural Language Processing
+POOL|-|Network Security
+POOL|-|Organizational Behavior
+POOL|-|Reinforcement Learning
+POOL|-|Quantum Computing
+POOL|-|Soft Computing
+POOL|-|Digital Product Development and Innovation
+POOL|-|Economic & Financial Analysis
+POOL|-|Numerical Linear Algebra
+POOL|-|Advanced Computer Algorithm
+POOL|-|Computational Linguistics
+POOL|-|Numerical Methods
+POOL|-|DevOps
+POOL|-|AI for Arts
+POOL|-|Optimization Techniques
+POOL|-|People Management
+POOL|-|Performing Arts
+POOL|-|Creativity
+B|CSB|B.Tech. Computer Science & Business
+S1|-|Computational Thinking through Programming|4
+S1|-|Database Management System|4
+S1|-|System Programming & Scripting|4
+S1|-|Web Design & Application Development-I|4
+S1|-|Professional Communication - I|3
+S1|-|Sports - I|1
+S2|-|Data Structures|4
+S2|-|Object Oriented Programming & System Design|4
+S2|-|Computer Organization & Architecture|4
+S2|-|Web Design & Application Development-II|4
+S2|-|Professional Communication - II|3
+S2|-|Sports - II|1
+S3|-|Software Engineering|4
+S3|-|Theory of Automata|3
+S3|-|Data Communications|3
+S3|-|Probability and Statistics for CS|3
+S3|-|Design Analysis and Algorithm|4
+S3|-|Competitive Coding - I|2
+S3|-|Sports - III|1
+S4|-|Compiler Design|3
+S4|-|Mathematics for CS I (Discrete Mathematics)|3
+S4|-|Operating System|4
+S4|-|Computer Networks|4
+S4|-|Advanced Programming Language|4
+S4|-|Competitive Coding - II|2
+S5|-|Business Economics|4
+S5|-|Machine Learning|4
+S5|-|Elective I|4
+S5|-|Business Decision Making|3
+S5|-|People Management|3
+S5|-|Competitive Coding - III|2
+S6|-|Techno-Entrepreneurship|4
+S6|-|Elective II|4
+S6|-|Mini Project-II|6
+S6|-|Industrial Training/Internship|6
+S7|-|Elective III|4
+S7|-|Elective IV|4
+S7|-|Professional Ethics / Advanced Competitive Coding|2
+S7|-|Mini Project-III|10
+S8|-|Major Project|20
+POOL|-|Algorithmic Graph Theory
+POOL|-|Algo Trading
+POOL|-|Artificial Intelligence (AI)
+POOL|-|AI for IoT
+POOL|-|Big Data Analytics
+POOL|-|Blockchain and Cryptocurrency
+POOL|-|Business Analytics
+POOL|-|Complexity Theory
+POOL|-|Computational Algebra and Number Theory
+POOL|-|Computer Music
+POOL|-|Convex Optimization
+POOL|-|Cyber Security
+POOL|-|Data Mining and Warehousing
+POOL|-|Deep Learning
+POOL|-|Digital Business Strategy
+POOL|-|Digital Product Development
+POOL|-|Distributed Systems
+POOL|-|E-Business and Digital Economy
+POOL|-|Game Theory
+POOL|-|Game Development
+POOL|-|Global Business and Economy
+POOL|-|Graph Theory
+POOL|-|Image and Vision Processing
+POOL|-|Information and Coding Theory
+POOL|-|Innovation and Design Thinking
+POOL|-|Intelligent Agents and Planning
+POOL|-|Internet of Things
+POOL|-|Machine Learning
+POOL|-|MongoDB
+POOL|-|Natural Language Processing
+POOL|-|Network Security
+POOL|-|Organizational Behavior
+POOL|-|Reinforcement Learning
+POOL|-|Quantum Computing
+POOL|-|Soft Computing
+POOL|-|Digital Product Development and Innovation
+POOL|-|Economic & Financial Analysis
+POOL|-|Numerical Linear Algebra
+POOL|-|Advanced Computer Algorithm
+POOL|-|Computational Linguistics
+POOL|-|Numerical Methods
+POOL|-|DevOps
+POOL|-|AI for Arts
+POOL|-|Optimization Techniques
+POOL|-|People Management
+POOL|-|Performing Arts
+POOL|-|Creativity

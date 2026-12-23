@@ -1,0 +1,181 @@
+COLLEGE|IIIT Allahabad
+BATCH|NEP-2020 based B.Tech curriculum, with effect from July 2026 batch (160 credits)
+URL|https://www.iiita.ac.in/media/247
+B|IT|Information Technology
+S1|AS102|Linear Algebra|4
+S1|IT101|Problem Solving with Programming|5
+S1|EC101|Fundamentals of Electrical & Electronics Engineering|4
+S1|MS101|Technical Communication Skills|2
+S1|-|Value Education Course (Constitution of India / Universal Human Values / Professional Ethics / Art of Living)|1
+S2|AS101|Engineering Physics|4
+S2|IT102|Discrete Mathematical Structures|4
+S2|IT103|Computer Organization and Architecture|4
+S2|IT104|Data Structures and Algorithms|4
+S2|IT105|Web Development|2
+S2|EC107|Principles of Data Communication|3
+S2|MS102|Principles of Management|2
+S2|-|Value Education Course (Constitution of India / Environmental Studies / Professional Ethics / Physical Education (Sports))|1
+S3|AS201|Probability and Statistics|4
+S3|IT201|Object Oriented Methodologies|4
+S3|IT202|Theory of Computation|3
+S3|IT203|Operating System|4
+S3|IT204|Software Engineering|3
+S3|-|Multi-Disciplinary Minor-1|3|E
+S3|MS508|Entrepreneurship Development|2
+S3|-|Community Services (NCC, NSS, Yoga, Unnat Bharat Abhiyaan, Ek Bharat Shreshtha Bharat, NGO, Prayas)|1|P
+S4|IT205|Design and Analysis of Algorithms|4
+S4|IT206|Principles of Programming Language|3
+S4|IT207|Computer Networks|4
+S4|IT208|Computer Graphics and Visualization|4
+S4|IT209|Database Management System|4
+S4|-|Multi-Disciplinary Minor-2|3|E
+S5|IT301|Cyber Security|4
+S5|IT302|Introduction to Machine Learning|4
+S5|IT303|Image and Video Processing|4
+S5|IT304|Artificial Intelligence|3
+S5|IT305|Micro Project|3|P
+S5|-|Multi-Disciplinary Minor-3|3|E
+S5|IT306|Design Thinking and Innovation|2
+S6|IT307|Data Analytics|4
+S6|IT308|Mini Project|4|P
+S6|AS301|Biology for Engineers|2
+S6|-|Elective-1|3|E
+S6|-|Elective-2|3|E
+S6|-|Multi-Disciplinary Minor-4|3|E
+S6|-|Indian/Foreign Language (Regional Language, Sanskrit, German, Japanese, French)|2
+S7|IT401|Minor Project|4|P
+S7|-|Elective-3|3|E
+S7|-|Elective-4|3|E
+S7|-|Open Elective-1|3|E
+S7|-|Indian Knowledge System (History of Indian Civilizations / Kautilya's Arthashastra / Vedic Mathematics / Vedic Corpus / Wisdom from the Ages / Panini's Grammar)|2|E
+S7|IT402|Internship (Summer Semester)|3|P
+S8|IT404|Major Project|6|P
+S8|-|Elective-5|3|E
+S8|-|Open Elective-2|3|E
+URL|https://www.iiita.ac.in/media/248
+B|ITBI|Information Technology - Business Informatics
+S1|AS101|Engineering Physics|4
+S1|IT101|Problem Solving with Programming|5
+S1|EC101|Fundamentals of Electrical & Electronics Engineering|4
+S1|MS101|Technical Communication Skills|2
+S1|-|Value Education Course (Constitution of India / Universal Human Values / Professional Ethics / Art of Living)|1
+S2|AS102|Linear Algebra|4
+S2|IT102|Discrete Mathematical Structures|4
+S2|IT103|Computer Organization and Architecture|4
+S2|IT104|Data Structures and Algorithms|4
+S2|IT105|Web Development|2
+S2|IT106|Business Informatics and FinTech|3
+S2|MS102|Principles of Management|2
+S2|-|Value Education Course (Constitution of India / Environmental Studies / Professional Ethics / Physical Education (Sports))|1
+S3|AS201|Probability and Statistics|4
+S3|IT201|Object Oriented Methodologies|4
+S3|IT203|Operating System|4
+S3|IT204|Software Engineering|3
+S3|IT202|Theory of Computation|3
+S3|-|Multi-Disciplinary Minor-1|3|E
+S3|MS508|Entrepreneurship Development|2
+S3|-|Community Services (NCC, NSS, Yoga, Unnat Bharat Abhiyaan, Ek Bharat Shreshtha Bharat, NGO, Prayas)|1|P
+S4|IT205|Design and Analysis of Algorithms|4
+S4|AS202|Operations Research|4
+S4|IT207|Computer Networks|4
+S4|MS512|Operations Management|3
+S4|IT209|Database Management System|4
+S4|-|Multi-Disciplinary Minor-2|3|E
+S5|IT301|Cyber Security|4
+S5|IT302|Introduction to Machine Learning|4
+S5|MS301|Business Process Management|4
+S5|IT304|Artificial Intelligence|3
+S5|IT305|Micro Project|3|P
+S5|-|Multi-Disciplinary Minor-3|3|E
+S5|IT306|Design Thinking and Innovation|2
+S6|IT307|Data Analytics|4
+S6|IT308|Mini Project|4|P
+S6|AS301|Biology for Engineers|2
+S6|IT309|Process Mining & Analytics|3
+S6|-|Elective-1|3|E
+S6|-|Multi-Disciplinary Minor-4|3|E
+S6|-|Indian/Foreign Language (Regional Language, Sanskrit, German, Japanese, French)|2
+S7|IT401|Minor Project|4|P
+S7|IT403|Big Data Analytics|3
+S7|-|Elective-3|3|E
+S7|-|Open Elective-1|3|E
+S7|-|Indian Knowledge System (History of Indian Civilizations / Kautilya's Arthashastra / Vedic Mathematics / Vedic Corpus / Wisdom from the Ages / Panini's Grammar)|2|E
+S7|IT402|Internship (Summer Semester)|3|P
+S8|IT404|Major Project|6|P
+S8|-|Elective-4|3|E
+S8|-|Open Elective-2|3|E
+POOL|-|International Business Operations
+POOL|-|High Performance Computing
+POOL|-|Time Series Data Analysis
+URL|https://www.iiita.ac.in/media/264
+B|ECE|Electronics and Communication Engineering
+S1|AS101|Engineering Physics|4
+S1|AS102|Linear Algebra|4
+S1|IT101|Problem Solving with Programming|5
+S1|EC101|Fundamentals of Electrical & Electronics Engineering|4
+S1|MS101|Technical Communication Skills|2
+S1|-|Value Education Course (Constitution of India / Universal Human Values / Professional Ethics / Art of Living)|1
+S2|EC102|Electronic Workshop|2|L
+S2|EC103|Digital Logic Design with HDL|3
+S2|EC104|Electronic Devices and Circuits|3
+S2|EC105|Electronic Measurements and Instrumentation|3
+S2|IT104|Data Structures and Algorithms|4
+S2|EC106|Network Synthesis & Analog Filters|3
+S2|MS102|Principles of Management|2
+S2|-|Value Education Course (Constitution of India / Environmental Studies / Professional Ethics / Physical Education (Sports))|1
+S3|EC201|Electromagnetic Field and Waves|3
+S3|EC202|Signal and Systems|4
+S3|EC203|Analog Electronics & Linear ICs|4
+S3|EC204|Microprocessor Interface and Programming|3
+S3|AS301|Biology for Engineers|2
+S3|-|Multi-Disciplinary Minor-1|3|E
+S3|-|Entrepreneurship Development|2
+S3|-|Community Services (NCC, NSS, Yoga, Unnat Bharat Abhiyaan, Ek Bharat Shreshtha Bharat, NGO, Prayas)|1|P
+S4|EC205|Control Systems|4
+S4|EC206|Analog Communication|3
+S4|EC207|CMOS VLSI Design|3
+S4|AS201|Probability and Statistics|4
+S4|EC208|Antenna and Wave Propagation|4
+S4|EC209|Integrated Circuit Technologies|3
+S4|-|Multi-Disciplinary Minor-2|3|E
+S5|EC301|Digital Signal Processing|4
+S5|EC302|Embedded System Design|3
+S5|EC303|Microwave Engineering|4
+S5|EC304|Digital Communication|4
+S5|-|Elective-1|3|E
+S5|-|Multi-Disciplinary Minor-3|3|E
+S5|EC305|Design Thinking and Innovation|2
+S6|EC306|Data Communication & Networking|3
+S6|EC307|Mobile and Wireless Communication|3
+S6|-|Elective-2|3|E
+S6|EC308|Mini Project|4|P
+S6|-|Multi-Disciplinary Minor-4|3|E
+S6|-|Indian/Foreign Language (Regional Language, Sanskrit, German, Japanese, French)|2
+S7|-|Elective-3|3|E
+S7|-|Elective-4|3|E
+S7|-|Open Elective-1|3|E
+S7|-|Indian Knowledge System (History of Indian Civilizations / Kautilya's Arthashastra / Vedic Mathematics / Vedic Corpus / Wisdom from the Ages / Panini's Grammar)|2|E
+S7|EC402|Internship (Summer Semester)|3|P
+S7|EC401|Minor Project|4|P
+S8|EC403|Major Project|8|P
+S8|-|Elective-5|3|E
+S8|-|Open Elective-II|3|E
+POOL|-|Electrical Machines
+POOL|-|Advanced Computer Architectures
+POOL|-|AI & ML Techniques
+POOL|-|Solid State Devices
+POOL|-|Power Electronics
+POOL|-|Testing & Verification
+POOL|-|Optical Communication
+POOL|-|Detection & Estimation Theory
+POOL|-|Physics of Nanoscale Devices
+POOL|-|Electrical Vehicles
+POOL|-|FPGA Architectures
+POOL|-|Image Processing & Image Vision
+POOL|-|Multiple Input-Multiple Output (MIMO)
+POOL|-|Low Power System Design
+POOL|-|Radar & Satellite Communication
+POOL|-|MEMS
+POOL|-|Speech Processing
+POOL|-|Emerging Nanoscale Devices
+POOL|-|6G & THz Communication

@@ -1,0 +1,409 @@
+COLLEGE|IIT Dharwad
+URL|https://www.iitdh.ac.in/btech-curriculum
+BATCH|B.Tech curriculum for the 2024 admitted batch (official per-branch index PDFs on iitdh.ac.in). Credit scale: IIT Dharwad credits as printed (about 6 per 3-0-0 theory course, 3 per lab; roughly 255-269 total minimum credits). Elective semesters 5-8 are given as elective credit blocks in the documents. Semester 1/2 totals printed in some PDFs exclude the 2-credit NSO/NSS course; Design Thinking and Creativity is PP/NP (no credit).
+B|CSE|B.Tech. Computer Science and Engineering|https://www.iitdh.ac.in/sites/default/files/2025-11/Computer%20Science%20and%20Engineering%202024.pdf
+S1|MA108T|Calculus|8
+S1|PH101T|Quantum Physics and Applications|6
+S1|CH 102|Fundamental Concepts and Applications of Chemistry|6
+S1|BB101T|Introduction to Modern biology|6
+S1|PH 113|Hands on Science Laboratory - I|3
+S1|CS101C|Computer Programming|8
+S1|-|Design Thinking and Creativity|
+S1|-|106/ NO 108 NSO/NSS/NCC/NCA|2
+S2|MA 102|Linear Algebra (1st Half)|4
+S2|MA 103|Differential Equations - I (2nd Half)|4
+S2|ME101C|Engineering Graphics Laboratory|5
+S2|EE101T|Introduction to Electrical Systems and Electronics|6
+S2|CS101T|Data Structures and Algorithms|6
+S2|CS101L|Data Structures and Algorithms Laboratory|3
+S2|ME 113|Hands on Engineering Laboratory|3
+S2|PH102T|Electricity and magnetism|6
+S2|106/ NO 108|NSO/NSS/NCC/NCA|2
+S3|CS203T|Design and analysis of algorithms|6
+S3|CS202T|Discrete structures|6
+S3|EE205T|Introduction to Probability (1st Half)|3
+S3|EE 227|Data Analysis (2nd Half)|3
+S3|HS201T|Economics|6
+S3|CS201C|Software Systems Lab|8
+S4|CS201T|Automata theory|8
+S4|CS204T|Artificial intelligence|6
+S4|CS302T|Computer Architecture|6
+S4|EE103T|Digital systems|6
+S4|EE101L|Digital Circuits Laboratory|3
+S4|CS201L|Artificial intelligence lab|3
+S4|CS301L|Computer Architecture lab|3
+S5|CS303T|Operating systems|6
+S5|CS205T|Data Bases and Information Systems|6
+S5|-|Elective I / R&D I#|6
+S5|-|Elective II|6
+S5|-|HSS Elective 1*|6
+S5|CS302L|Operating systems lab|3
+S5|CS202L|Data Bases and Information Systems Laboratory|3
+S6|CS305T|Computer networks|6
+S6|CS304T|Compilers|6
+S6|CS304L|Compilers lab|3
+S6|CS303L|Computer networks lab|3
+S6|-|HSS Elective II*|6
+S6|CE301T|Environmental studies|6
+S6|-|Elective III / R&D I/II#|6
+S7|-|Elective IV|6
+S7|-|Elective V|6
+S7|-|Elective VI|6
+S7|-|Elective VII / BTP#|6
+S8|-|Elective VIII|6
+S8|-|Elective IX|6
+S8|-|Elective X/ BTP#|6
+B|EE|B.Tech. Electrical and Electronics Engineering|https://www.iitdh.ac.in/sites/default/files/2025-11/Electrical%20and%20Electronics%20Engineering-%202024.pdf
+S1|MA 101|Calculus|8
+S1|EE 101|Introduction to Electrical Systems and Electronics|6
+S1|CS 101|Computer Programming|8
+S1|PH 101|Quantum Physics and Applications|6
+S1|HS 106|Design Thinking and Creativity|
+S1|-|NO 106/ NO 108 NSO/NSS/NCC/NCA|2
+S1|EE 104|Formal Communications|2
+S2|MA 102|Linear Algebra (1st Half)|4
+S2|MA 103|Differential Equations - I (2nd Half)|4
+S2|EE 204|Digital Systems|6
+S2|EE 214|Digital Circuits Lab|3
+S2|EE 205|Network Theory|6
+S2|EE 229|Electronic Devices (2nd Half)|3
+S2|ME 111|Engineering Graphics Laboratory|5
+S2|ME 113|Hands on Engineering Laboratory|3
+S2|-|NO 106/ NO 108 NSO/NSS/NCC/NCA|2
+S3|MA106T|Complex Analysis (1st Half)|4
+S3|MA201T|Differential Equations II (2nd Half)|4
+S3|EE205T|Introduction to Probability (1st Half)|3
+S3|EE207T|Data Analysis (2nd Half)|3
+S3|EE204T|Signals and Systems|6
+S3|EE201T|Introduction to Analog Circuits (1st Half)|3
+S3|EE212|Devices and Circuit Lab|3
+S3|HS201T|Economics|6
+S3|PH102T|Electricity and Magnetism|6
+S4|EE208T|Control Systems Engineering|6
+S4|EE203L|Control Systems Engineering Lab|3
+S4|EE209T|Introduction to modern communication systems|6
+S4|EE202T|Introduction to Electrical Machines (1st Half)|3
+S4|EE206T|Introduction to Power Systems (2nd Half)|3
+S4|EE203T|Introduction to Power Electronics (1st Half)|3
+S4|EE202L|Electrical Mechines and Power Electronics Lab|3
+S4|CS101T|Data Structures and Algorithms|6
+S4|CS101L|Data Structures and Algorithms Lab|3
+S5|MA412T|Numerical Analysis|6
+S5|EE301T|Microprocessors and Microcontrollers|6
+S5|EE302L|Microprocessors and Microcontrollers Lab|3
+S5|EE302C|Fundamentals of Digital Signal Processing|6
+S5|-|Electives|18
+S6|CE301T|Environmental Studies|6
+S6|EE 314|Electronics Design Lab|6
+S6|-|Elective Courses|24
+S6|EE301O|Technical Writing|2
+S7|-|Electives|30
+S8|-|Electives|18
+B|ECE|B.Tech. Electronics and Communication Engineering|https://www.iitdh.ac.in/sites/default/files/2025-12/ECE%202024%20INDEX.pdf
+S1|MA 101|Calculus|8
+S1|EE 101|Electronics|6
+S1|CS 101|Computer Programming|8
+S1|PH 101|Quantum Physics and Applications|6
+S1|HS 106|Design Thinking and Creativity|
+S1|CC|NSO/NSS/NCC/NCA|2
+S1|EE 104|Formal Communications|2
+S2|MA 102|Linear Algebra (1st Half)|4
+S2|MA 103|Differential Equations - I (2nd Half)|4
+S2|EE 204|Digital Systems|6
+S2|EE 214|Digital Circuits Lab|3
+S2|EE 205|Network Theory|6
+S2|EE 229|Electronic Devices (2nd Half)|3
+S2|ME 111|Engineering Graphics Laboratory|5
+S2|ME 113|Hands on Engineering Laboratory|3
+S2|CC|NSO/NSS/NCC/NCA|2
+S3|MA106T|Complex Analysis (1st Half)|4
+S3|MA201T|Differential Equations II (2nd Half)|4
+S3|EE205T|Introduction to Probability (1st Half)|3
+S3|EE207T|Data Analysis (2nd Half)|3
+S3|EE204T|Signals and Systems|6
+S3|EE201T|Introduction to Analog Circuits (1st Half)|3
+S3|EE201L|Devices and Circuit Lab|3
+S3|Electricity and Magnetism|6|6
+S3|HS201T|Economics|6
+S4|EE208T|Control Systems Engineering|6
+S4|EE203L|Control Systems Engineering Lab|3
+S4|-|systems|6
+S4|EE202T|Introduction to Electrical Machines (1st Half)|3
+S4|EE206T|Introduction to Power Systems (2nd Half)|3
+S4|EE203T|Introduction to Power Electronics (1st Half)|3
+S4|-|Lab|3
+S4|CS101T|Data Structures and Algorithms|6
+S4|CS101L|Data Structures and Algorithms Lab|3
+S5|MA412T|Numerical Analysis|6
+S5|EE301T|Microprocessors and Microcontrollers|6
+S5|EE302L|Microprocessors and Microcontrollers Lab|3
+S5|EE302C|Fundamentals of Digital Signal Processing|6
+S5|-|Electives|18
+S6|CE301T|Environmental Studies|6
+S6|EE301L|Electronics Design Lab|6
+S6|-|Elective Courses|24
+S6|EE301O|Technical Writing|2
+S7|-|Electives|30
+S8|-|Electives|18
+B|EP|B.Tech. Engineering Physics|https://www.iitdh.ac.in/sites/default/files/2025-11/Engineering%20Physics-2024.pdf
+S1|MA 101|Calculus|8
+S1|PH 101|Quantum Physics and Applications|6
+S1|CH 102|Fundamental Concepts and Applications of Chemistry|6
+S1|BB 103|Introduction to Modern biology|6
+S1|PH 113|Hands on Science Laboratory - I|3
+S1|CS 101|Computer Programming|8
+S1|HS 106|Design Thinking and Creativity|
+S1|NO 108|NSO/NSS/NCC/NCA|2
+S2|CS 201|Data Structure & Algorithms|6
+S2|EE 101|Introduction to Electrical Systems and Electronics|6
+S2|MA 102|Linear Algebra|4
+S2|MA 103|Differential Equations – I|4
+S2|PH 102|Electricity and Magnetism|6
+S2|ME 113|Hands on Engineering Laboratory|3
+S2|ME 111|Engineering Graphics Laboratory|5
+S2|CS 211|Data Structure & Algorithms Lab|3
+S2|NO 108|NSO/NSS/NCC/NCA|2
+S3|PH302T|Classical Mechanics|6
+S3|PH303T|Quantum Mechanics - I|6
+S3|ME206T|Thermodynamics|6
+S3|EE204T|Signals and Systems|6
+S3|EE205T|Introduction to Probability (Pre mid-sem)|3
+S3|EE207T|Data Analysis (Post Mid Sem)|3
+S3|HS201T|Economics|6
+S3|PH201L|Introductory Physics Laboratory|3
+S4|PH305T|Statistical Physics|6
+S4|EE103T|Digital Systems|6
+S4|CS302T|Computer Architecture|6
+S4|EE 229|Electronic Devices (Post Mid Sem)|3
+S4|ME201T|Engineering Mechanics|6
+S4|PH301L|General Physics Laboratory|3
+S4|EE101L|Digital Circuits Laboratory|3
+S4|CS301L|Computer Architecture Lab|3
+S5|PH301T|Electrodynamics|6
+S5|EE201T|Introduction to Analog Circuits (Pre mid Sem)|3
+S5|EE302C|Fundamentals of Digital Signal Processing|6
+S5|ME203T|Fluid Machanics|6
+S5|EE201L|Devices and Circuits Laboratory|3
+S5|PH401L|Advanced Physics Laboratory|3
+S6|PH402T|Condensed Matter Physics|6
+S6|CE301T|Environmental Studies|6
+S6|-|HSS Elective - I|6
+S6|-|Institute Elective – 1 / RnD Project|6
+S6|PH401T|Quantum Mechanics - II|6
+S6|ME207L|Mechanics and Measurement Lab|5
+S6|PH401S|Seminar – 1|3
+S7|-|HSS Elective - II|6
+S7|PH402S|Seminar – 2|3
+S7|-|Institute Elective – 2|6
+S7|-|Institute Elective – 3/ BTP-I|6
+S8|-|Institute Elective – 4|6
+S8|-|Institute Elective – 5|6
+S8|-|Institute Elective – 6/ BTP-II|6
+B|MNC|B.Tech. Mathematics and Computing|https://www.iitdh.ac.in/sites/default/files/2025-11/Mathematics%20and%20Computing%20-%202024.pdf
+S1|MA 101|Calculus|8
+S1|PH 101|Quantum Physics and Applications|6
+S1|CH 102|Fundamental Concepts and Applications of Chemistry|6
+S1|BB 103|Introduction to Modern biology|6
+S1|PH 113|Hands on Science Laboratory - I|3
+S1|CS 101|Computer Programming|8
+S1|HS 106|Design Thinking and Creativity|
+S1|-|106/ NO 108 NSO/NSS/NCC/NCA|2
+S2|MA 102|Linear Algebra (1st Half)|4
+S2|MA 103|Differential Equations - I (2nd Half)|4
+S2|ME 111|Engineering Graphics Laboratory|5
+S2|EE 101|Introduction to Electrical Systems and Electronics|6
+S2|CS 201|Data Structures and Algorithms|6
+S2|CS 211|Data Structures and Algorithms Laboratory|3
+S2|ME 113|Hands on Engineering Laboratory|3
+S2|PH 102|Electricity and magnetism|6
+S2|-|106/ NO 108 NSO/NSS/NCC/NCA|2
+S3|CS203T|Design and analysis of algorithms|6
+S3|CS202T|Discrete structures|6
+S3|EE205T|Introduction to Probability (1st Half)|3
+S3|EE 227|Data Analysis (2nd Half)|3
+S3|HS201T|Economics|6
+S3|CS201C|Software Systems Lab|8
+S3|CS403T|Graph Theory and Combinatorics|6
+S4|CE301T|Environmental studies|6
+S4|CS204T|Artificial intelligence|6
+S4|CS302T|Computer Architecture|6
+S4|CS 214|Artificial intelligence Laboratory|3
+S4|CS301L|Computer Architecture Laboratory|3
+S4|MA302T|Real Analysis|6
+S4|MA402T|Statistics|6
+S5|MA407T|Stochastic Models|6
+S5|MA404T|Introduction to Mathematical Finance I|6
+S5|-|CSE Elective I|6
+S5|-|Mathematics Elective I|6
+S5|-|HSS Elective I|6
+S5|CS407T|Mathematics for Data Science|6
+S6|CS201T|Automata theory|8
+S6|MA303T|Group Theory|6
+S6|MA408T|Introduction to Mathematical Finance 2|6
+S6|CS 315|CSE Elective /Mathematics Elective/R&D project|6
+S6|-|HSS Elective II|6
+S7|-|CSE Elective /Mathematics Elective|6
+S7|-|Institute Elective/BTP|6
+S7|-|Institute Elective|6
+S8|-|CSE Elective /Mathematics Elective|6
+S8|-|Institute Elective/BTP|6
+S8|-|Institute Elective|6
+B|ME|B.Tech. Mechanical Engineering|https://www.iitdh.ac.in/sites/default/files/2025-11/Mechanical%20Engineering%20-2024.pdf
+S1|MA 101|Calculus|8
+S1|PH 101|Quantum Physics and Applications|6
+S1|CH 102|Fundamental Concepts and Applications of Chemistry|6
+S1|BB 103|Introduction to Modern biology|6
+S1|PH 113|Hands on Science Laboratory - I|3
+S1|CS 101|Computer Programming|8
+S1|HS 106|Design Thinking and Creativity|
+S1|NO 108|NSO/NSS/NCC/NCA|2
+S2|MA 102|Linear Algebra (1st Half)|4
+S2|MA 103|Differential Equations - I (2nd Half)|4
+S2|ME 111|Engineering Graphics Laboratory|5
+S2|EE 101|Introduction to Electrical and Electronics Circuits|6
+S2|CS 201|Data Structures and Algorithms|6
+S2|CS 211|Data Structures and Algorithms Laboratory|3
+S2|ME 113|Hands on Engineering Laboratory|3
+S2|ME 201|Engineering Mechanics|6
+S2|NO107/NO105|NSO/NSS/NCC/NCA|2
+S3|ME206T|Thermodynamics|6
+S3|ME208T|Fluid Mechanics|6
+S3|ME205T|Mechanics of Materials|6
+S3|ME204T|Manufacturing Processes - I|6
+S3|ME201C|Machine Drawing and 3D Modelling Laboratory|3
+S3|EE 221|Introduction to Probability (1st Half)|3
+S3|ME201L|Manufacturing processes and Metrology Laboratory|3
+S3|HS201T|Economics|6
+S4|ME207T|Mechanical Measurements|6
+S4|ME202T|Engineering Materials|6
+S4|ME304T|Theory of Machines|6
+S4|ME209T|Heat Transfer|6
+S4|MA204T|Introduction to Numerical Linear Algebra (1st Half)|4
+S4|ME202L|Fluid Mechanics Laboratory|3
+S4|ME208L|Control Systems and Laboratory|6
+S5|ME211T|Manufacturing Processes - II|6
+S5|ME306T|Design of Machine Elements|6
+S5|ME301T|Applied Thermodynamics|6
+S5|ME205L|Heat Transfer Laboratory|3
+S5|ME204L|Solid Mechanics Laboratory|3
+S5|ME203L|Mechanical Measurements Laboratory|3
+S5|EE207T|Data Analysis (2nd Half)|3
+S5|-|Elective 1|6
+S6|CE301T|Environmental Studies|6
+S6|ME301L|Kinematics and Dynamics of Machinery Laboratory|3
+S6|ME206L|Manufacturing processes Laboratory|3
+S6|ME302L|Applied Thermodynamics Laboratory|3
+S6|MA203T|Introduction to Numerical Methods (1st Half)|4
+S6|-|Elective Course from Physics Department|6
+S6|-|Elective 2|6
+S6|-|Elective 3|6
+S7|-|Elective Course 4|6
+S7|-|Elective Course 5|6
+S7|-|Elective Course 6/ BTP|6
+S8|-|Elective Course 7|6
+S8|-|Elective Course 8 / BTP|6
+B|CE|B.Tech. Civil and Infrastructure Engineering|https://www.iitdh.ac.in/sites/default/files/2026-04/Civil%202024%20Batch%20Index.pdf
+S1|MA 101|Calculus|8
+S1|PH101T|Quantum Physics and Applications|6
+S1|CH101T|Fundamental Concepts and Applications of Chemistry|6
+S1|BB101T|Introduction to Modern biology|6
+S1|PH101L|Hands on Science Laboratory - I|3
+S1|CS 101|Computer Programming|8
+S1|HS101T|Design Thinking and Creativity|
+S1|NO107/|NSO/NSS/NCC/NCA|2
+S2|CE101T|Introduction to Civil Engineering|6
+S2|CS101T|Data Structures & Algorithms|6
+S2|CS101L|Data Structures & Algorithms Lab|3
+S2|MS103T|Differential Equations I (2nd Half Semester)|4
+S2|MA203T|Introduction to Numerical Methods (1st Half Semester)|4
+S2|ME201T|Engineering Mechanics|6
+S2|ME101C|Engineering Graphics Lab|5
+S2|ME101L|Hands-on Engineering Lab|3
+S2|-|NO107/ NO105/ NO107/ NO105/ NSO/NSS/NCC/NCA|2
+S3|ME203T|Fluid Mechanics|6
+S3|ME205T|Mechanics of Materials|6
+S3|CE201C|Building and Construction Materials|6
+S3|HS201T|Economics|6
+S3|CE201T|Hydraulics Engineering|6
+S3|CE202C|Building Planning and Drawing|6
+S4|CE202T|Surveying and Geomatics|6
+S4|CE202L|Surveying and Geomatics Laboratory|3
+S4|CE203T|Structural Analysis|6
+S4|ME204L|Solid Mechanics Laboratory|3
+S4|ME202L|Fluid Mechanics Laboratory|3
+S4|CE301T|Environmental Studies|6
+S4|CE204T|Water Resources Engineering|6
+S4|-|Institute Elective-I|6
+S5|CE302T|Design of Concrete Structures|6
+S5|CE303T|Geotechnical Engineering|6
+S5|CE304T|Transportation Engineering|6
+S5|CE302L|Transportation Engineering Laboratory|3
+S5|CE303L|Geotechnical Engineering Laboratory|3
+S5|CE305T|Environmental Engineering|6
+S5|CE304L|Environmental Engineering Laboratory|3
+S5|CE305L|Civil Engineering Software Laboratory|3
+S6|CE306T|Design of Steel Structures|6
+S6|CE301C|Sensors Technologies & Instrumentation in Civil|6
+S6|CE307T|Foundation Engineering|6
+S6|CE308T|Estimation and Costing in Civil Engineering|6
+S6|-|Institute Elective-II|6
+S6|-|HSS Elective-I [from Basket: 1 OR 2] (Professional/Applied|6
+S7|CE309T|Construction Engineering & Management|6
+S7|CE401C|Civil and Infrastructure Engineering Design|3
+S7|CE401P|BTP-I|6
+S7|-|Institute Elective-III|6
+S7|-|HSS Elective-II|6
+S8|CE 402P|BTP-II/Program Elective-II|6
+S8|-|Institute Elective-IV|6
+B|CHE|B.Tech. Chemical and Biochemical Engineering|https://www.iitdh.ac.in/sites/default/files/2026-06/Chemical%20and%20Biochemical%20Engineering-Index.docx%20%202024.pdf
+S1|MA 101|Calculus|9
+S1|PH 101|Quantum Physics and Applications|6
+S1|PH 113|Hands on Science Laboratory – I|3
+S1|CS 101|Computer Programming|9
+S1|HS 106|Design Thinking and Creativity|
+S1|CH101T|Fundamental Concepts & Applications of Chemistry|6
+S1|BB 103|Introduction to Modern Biology|6
+S1|NO 105/107|NSO/NSS|2
+S2|MA102|Linear Algebra (1st Half)|9
+S2|ME 111|Engineering Graphics Lab|6
+S2|ME 113|Hands on Engineering Lab|3
+S2|CL 101|Introduction to Chemical Engineering|6
+S2|BB 201|Biomolecules|6
+S2|CH201T|Organic Chemistry|3
+S2|NO 105/NO 107|NSO/NSS|2
+S3|EE205T|Introduction to Probability|3
+S3|EE207T|Data Analysis|3
+S3|CL205T|Heat Transfer for Chemical Engineers|6
+S3|-|Thermodynamics|6
+S3|CL204T|Fluid Mechanics and Mechanical Operations|6
+S3|ME205T|Mechincs of Materials|6
+S3|BB401T|Basics of Cell Biology and Genetics|6
+S4|CL201L|Chemical Engineering lab-I|3
+S4|CL206T|Materials Science for Chemical Engineers|6
+S4|MA103T|Differential Equation-I|4
+S4|BB403T|Biophysics|3
+S4|CE301T|Environmental Studies|6
+S4|CL201T|Reaction Engineering|6
+S4|CH201T|Organic Chemistry|3
+S4|CL202T|mass Transfer|6
+S5|CL304T|Applications of Mass Transfer|6
+S5|CH308T|Advanced Chemical Reaction Engineering|6
+S5|CH307T|Process Dynamics and Control|6
+S5|CH302T|Process Equipment Design and Economics|6
+S5|CH301L|Chemical Engineering Lab II|3
+S5|HS201T|Economics|6
+S6|CL301T|Introduction to Transport Phenomena|6
+S6|CL301C|Numerical Method in Chemical Engineering|6
+S6|-|Program Elective-I|6
+S6|CL302L|Chemical Engineering lab-III|3
+S6|CS 209|Artificial Intelligence|6
+S6|CS 214|Artificial Intelligence Lab|3
+S7|CL405T|Bio Process Engineering|6
+S7|CL401S|Scientific Presentation|3
+S7|-|Program Elective-II|6
+S7|-|Program Elective-III/BTP-I|6
+S7|-|HSS Elective-I|6
+S8|-|Program Elective-IV|6
+S8|-|Program Elective-V/BTP-II|6
+S8|-|Institute Elective-I|6
+S8|-|HSS Elective-II|6

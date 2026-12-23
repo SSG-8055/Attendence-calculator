@@ -1,0 +1,198 @@
+COLLEGE|IIT Goa
+URL|https://iitgoa.ac.in/wp-content/uploads/Curriculum_CSE_2021_v1-1.pdf
+BATCH|Programme curriculum (2019 intake onward; linked for the latest batch on the IIT Goa curriculum page), institute core 2021. Semester 7/8 show the coursework option; 12 of these credits may instead be BTP or a semester internship. NSO is pass/fail. Printed programme total 132.
+B|CSE|Computer Science and Engineering
+S1|MTH101|Calculus|4
+S1|PH101|Quantum Physics and Application|3
+S1|CS101|Introduction to Computing|4
+S1|CH101|Physical Chemistry|2
+S1|CH102|Inorganic and Organic Chemistry|2
+S1|CH104|Chemistry Lab II|2
+S1|HS101|Foundation Programme in Humanities and Social Sciences|3
+S1|CS100|Introduction to Profession|1
+S2|MTH1021|Basic Linear Algebra|2
+S2|MTH1022|Ordinary Differential Equations|2
+S2|PH102|Electricity and Magnetism|3
+S2|PH103|Physics Lab|2
+S2|EE101|Introduction to Electrical and Electronics Engineering|4
+S2|BIO101|Introductory Biology|3
+S2|ME101|Introduction to Manufacturing|2
+S2|ME102|Engineering Graphics and Introduction to Computer-Aided-Drawing|2
+S2|CS102|Software Tools|3
+S3|CS210|Digital Systems Design|4
+S3|CS220|Data Structures and Algorithms|4
+S3|CS221|Discrete Structures|3
+S3|CS230|Probability and Statistics for Computer Science|3
+S3|-|Open Elective|3
+S4|CS211|Computer Architecture|4
+S4|CS212|Computer Networks|4
+S4|CS222|Algorithm Design|4
+S4|-|Open Elective|3
+S5|CS300|Programming Language Paradigms|4
+S5|CS310|Operating Systems|4
+S5|CS320|Logic in Computer Science|3
+S5|CS330|Artificial Intelligence|4
+S5|-|Open Elective|3
+S6|CS331|Machine Learning|4
+S6|CS321|Theory of Computation|3
+S6|CS311|Compiler Design|4
+S6|-|Program Elective|3
+S7|-|Program Elective|3
+S7|-|Program Elective|3
+S7|-|Open Elective|3
+S7|-|Open Elective|3
+S8|-|Program Elective|3
+S8|-|Program Elective|3
+S8|-|Open Elective|3
+S8|-|Open Elective|3
+URL|https://iitgoa.ac.in/wp-content/uploads/Curriculum_EE_2021_v1-1.pdf
+BATCH|Programme curriculum (2019 intake onward; linked for the latest batch on the IIT Goa curriculum page), institute core 2021. Semester 7 shows the BTP track (a 12-credit semester internship is the alternative). NSO is pass/fail. Printed programme total 140.
+B|EE|Electrical Engineering
+S1|MTH101|Calculus|4
+S1|PH101|Quantum Physics and Application|3
+S1|CS101|Introduction to Computing|4
+S1|CH101|Physical Chemistry|2
+S1|CH102|Inorganic and Organic Chemistry|2
+S1|CH104|Chemistry Lab II|2
+S1|HS101|Foundation Programme in Humanities and Social Sciences|3
+S1|EE100|Introduction to Profession|1
+S2|MTH1021|Basic Linear Algebra|2
+S2|MTH1022|Ordinary Differential Equations|2
+S2|PH102|Electricity and Magnetism|3
+S2|PH103|Physics Lab|2
+S2|EE101|Introduction to Electrical and Electronics Engineering|4
+S2|BIO101|Introductory Biology|3
+S2|ME101|Introduction to Manufacturing|2
+S2|ME102|Engineering Graphics and Introduction to Computer-Aided-Drawing|2
+S2|EE102|Circuit Theory|3
+S3|MTH3151|Complex Analysis|2
+S3|MTH3142|Differential Equations II|2
+S3|EE231|Electronic Devices and Lab|4
+S3|EE232|Digital Circuits and Lab|4
+S3|EE201|Signals and Systems|3
+S3|EE221|Probability and Random Processes|3
+S3|-|Open Elective|3
+S4|EE222|Electromagnetic Waves|3
+S4|EE223|Analog Communication Systems|3
+S4|EE233|Analog Circuits and Lab|4
+S4|EE211|Electrical Machines and Lab|4
+S4|-|Open Elective|3
+S5|EE321|Digital Communication Techniques and Lab|4
+S5|EE301|Control Systems and Lab|4
+S5|EE322|Digital Signal Processing and Lab|4
+S5|EE311|Power Electronics and Lab|4
+S5|-|Open Elective|3
+S6|EE312|Power Systems|3
+S6|EE313|Electric Drives|3
+S6|-|Program Elective|3
+S6|-|Program Elective|3
+S6|-|Open Elective|3
+S7|-|BTP I (or 12-credit Internship)|6
+S7|-|Program Elective|3
+S7|-|Program Elective/Open Elective|3
+S8|-|Program Elective/BTP II|3
+S8|-|Program Elective|3
+S8|-|Program Elective/Open Elective|3
+S8|-|Open Elective|3
+URL|https://iitgoa.ac.in/wp-content/uploads/Curriculum-ME-2019-Onwards.pdf
+BATCH|Programme curriculum (2019 intake onward; linked for the latest batch on the IIT Goa curriculum page), institute core 2021. Semester 7 shows the BTP track (a 12-credit semester internship is the alternative). NSO is pass/fail. Printed programme total 141.
+B|ME|Mechanical Engineering
+S1|MTH101|Calculus|4
+S1|PH101|Quantum Physics and Application|3
+S1|CS101|Introduction to Computing|4
+S1|CH101|Physical Chemistry|2
+S1|CH102|Inorganic and Organic Chemistry|2
+S1|CH104|Chemistry Lab II|2
+S1|HS101|Foundation Programme in Humanities and Social Sciences|3
+S1|ME100|Introduction to Profession|1
+S2|MTH1021|Basic Linear Algebra|2
+S2|MTH1022|Ordinary Differential Equations|2
+S2|PH102|Electricity and Magnetism|3
+S2|PH103|Physics Lab|2
+S2|EE101|Introduction to Electrical and Electronics Engineering|4
+S2|BIO101|Introductory Biology|3
+S2|ME101|Introduction to Manufacturing|2
+S2|ME102|Engineering Graphics and Introduction to Computer-Aided-Drawing|2
+S2|ME110|Statics and Dynamics|3
+S3|ME200|Thermodynamics|3
+S3|ME201|Fluid Mechanics|4
+S3|ME210|Mechanics of Materials|4
+S3|ME211|Solid Mechanics Lab|2
+S3|-|Open Elective|3
+S3|MTH3142|Differential Equations II|2
+S4|ME212|Machine Drawing Lab|2
+S4|ME220|Manufacturing Processes I|3
+S4|ME221|Mechanical Measurements & Metrology|2
+S4|ME222|Engineering Metallurgy|3
+S4|-|Open Elective|3
+S4|MTH213|Numerical Analysis|4
+S5|ME300|Applied Thermodynamics|4
+S5|ME310|Kinematics and Dynamics of Machines|4
+S5|ME320|Manufacturing Processes II|3
+S5|ME321|Manufacturing Processes Lab|2
+S5|-|Open Elective|3
+S5|-|Open Elective|3
+S6|ME301|Heat Transfer|4
+S6|ME311|Machine Design|4
+S6|ME322|Industrial Engineering and Operations Research|3
+S6|ME323|Digital Manufacturing Lab|2
+S6|-|Program Elective|3
+S6|-|Open Elective|3
+S7|ME431|BTP I (or 12-credit Internship ME 430)|6
+S7|-|Program Elective|3
+S7|-|Program Elective/Open Elective|3
+S8|-|Program Elective|3
+S8|-|Program Elective|3
+S8|-|Program Elective/BTP II|3
+S8|-|Program Elective/Open Elective|3
+URL|https://iitgoa.ac.in/wp-content/uploads/Curriculum_MnC_2021_v1.pdf
+BATCH|Programme curriculum (2019 intake onward; linked for the latest batch on the IIT Goa curriculum page), institute core 2021. Semester 7/8 show the coursework option; 12 of these credits may instead be BTP or a semester internship. NSO is pass/fail. Printed programme total 142.
+B|MNC|Mathematics and Computing
+S1|MTH101|Calculus|4
+S1|PH101|Quantum Physics and Application|3
+S1|CS101|Introduction to Computing|4
+S1|CH101|Physical Chemistry|2
+S1|CH102|Inorganic and Organic Chemistry|2
+S1|CH104|Chemistry Lab II|2
+S1|HS101|Foundation Programme in Humanities and Social Sciences|3
+S1|MC100|Introduction to Profession|1
+S2|MTH1021|Basic Linear Algebra|2
+S2|MTH1022|Ordinary Differential Equations|2
+S2|PH102|Electricity and Magnetism|3
+S2|PH103|Physics Lab|2
+S2|EE101|Introduction to Electrical and Electronics Engineering|4
+S2|BIO101|Introductory Biology|3
+S2|ME101|Introduction to Manufacturing|2
+S2|ME102|Engineering Graphics and Introduction to Computer-Aided-Drawing|2
+S2|CS102|Software Tools|3
+S3|MTH211|Real Analysis|4
+S3|MTH221|Discrete Mathematics|4
+S3|MTH222|Linear Algebra and Applications|4
+S3|CS230|Probability and Statistics for Computer Science|3
+S3|CS220|Data Structures and Algorithms|4
+S4|MTH212|Multivariate Calculus|4
+S4|MTH223|Algebra|4
+S4|MTH213|Numerical Analysis|4
+S4|CS222|Algorithm Design|4
+S4|-|Open Elective|3
+S5|MTH332|Stochastic Processes|3
+S5|MTH3141|Differential Equations I|2
+S5|MTH3142|Differential Equations II|2
+S5|MTH3151|Complex Analysis I|2
+S5|MTH3152|Complex Analysis II|2
+S5|-|Open Elective|3
+S5|-|Open Elective|3
+S6|MTH316|Measure and Probability|3
+S6|MTH317|Topology|3
+S6|CS331|Machine Learning|4
+S6|CS321|Theory of Computation|3
+S6|-|Program Elective|3
+S6|-|Open Elective|3
+S7|-|Program Elective|3
+S7|-|Program Elective|3
+S7|-|Open Elective|3
+S7|-|Open Elective|3
+S8|-|Program Elective|3
+S8|-|Program Elective|3
+S8|-|Open Elective|3
+S8|-|Open Elective|3

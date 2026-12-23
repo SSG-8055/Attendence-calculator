@@ -1,0 +1,246 @@
+COLLEGE|IIIT Una
+URL|https://cdn.iiitu.ac.in/uploads/course/IIITUGCSE24.pdf
+BATCH|IIITUGCSE24, Batch 2024 onwards. Summary total 160 (matches). Optional Honours/Optional online courses (ICHC/ICOC, NPTEL/SWAYAM) not listed. L-T-P-C; C shown.
+B|CSE|B.Tech. Computer Science and Engineering
+S1|CSMC101|Basics of Programming in C|4|
+S1|CSMC102|Computer Workshop|2|
+S1|ECMC102|Basic Electrical and Electronics Engineering|4|
+S1|ICMD101|Introduction to Bioinformatics|3|
+S1|ICMD102|Engineering Chemistry|4|
+S1|ICMD104|Engineering Mathematics-I|4|
+S1|ICVA102|Universal Human Values - I|1|
+S1|ICVA104|Yoga and Sports|0|
+S2|ECMC101|Electronics Workshop|2|
+S2|CSMC103|Data Structures and Algorithms|4|
+S2|ICMD103|Engineering Physics|4|
+S2|ICMD105|Engineering Mathematics-II|4|
+S2|ICAE101|Communication Skills|4|
+S2|ICVA101|Basic Environmental Science and Engineering|3|
+S2|ICVA103|Universal Human Values - II|1|
+S2|ICVA105|Extra- Curricular Activities|0|
+S3|CSMC201|Discrete Structures|4|
+S3|CSMC202|Computer Organization|4|
+S3|CSMC203|Design and Analysis of Algorithms|4|
+S3|CSMC204|Object Oriented Programming|4|
+S3|CSMC205|Operating Systems|4|
+S3|ECMC202|Digital Circuits and Systems|4|
+S3|ECMC213|Product Development Lab|1|
+S4|CSMC206|Database Management Systems|4|
+S4|CSMC207|Theory of Computation|4|
+S4|CSMC208|Computer Networks|4|
+S4|CSMC209|Python Programming|4|
+S4|CSMC210|Compiler Design|4|
+S4|ECMC209|Microprocessors and Microcontrollers|4|
+S5|CSMC301|Big Data Analytics|4|
+S5|CSMC302|Advanced Computer Network|3|
+S5|XXMS3XX|Open Elective-I|3|E
+S5|CSSE3XX|Program Elective- I|4|E
+S5|CSSE3XX|Program Elective- II|4|E
+S5|ICVA301|Professional Ethics|3|
+S6|CSMC303|Distributed Databases|3|
+S6|XXMS3XX|Open Elective-II|4|E
+S6|ICAE302|Entrepreneurship and Start-ups|3|
+S6|CSSE3XX|Program Elective- III|4|E
+S6|ICAE301|Professional Communication and Soft Skills|2|
+S6|ICPR301|Minor Project|4|P
+S7|XXMS4XX|Open Elective -III|4|E
+S7|XXMS4XX|Open Elective -IV|3|E
+S7|CSSE4XX|Program Elective-IV|4|E
+S7|ICPR401|Major Project - I|5|P
+S8|ICPR402|Major Project- II|10|P
+URL|https://cdn.iiitu.ac.in/uploads/course/IIITUGECE24.pdf
+BATCH|IIITUGECE24, Batch 2024 onwards. Summary total 160 (matches). Optional Honours/Optional online courses (ICHC/ICOC, NPTEL/SWAYAM) not listed. L-T-P-C; C shown.
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|CSMC101|Basics of Programming in C|4|
+S1|ECMC101|Electronics Workshop|2|
+S1|ICMD103|Engineering Physics|4|
+S1|ICMD104|Engineering Mathematics-I|4|
+S1|ICAE101|Communication Skills|4|
+S1|ICVA101|Basic Environmental Science and Engineering|3|
+S1|ICVA102|Universal Human Values - I|1|
+S1|ICVA104|Yoga and Sports|0|
+S2|CSMC102|Computer Workshop|2|
+S2|CSMC103|Data Structures and Algorithms|4|
+S2|ECMC102|Basic Electrical and Electronics Engineering|4|
+S2|ICMD101|Introduction to Bioinformatics|3|
+S2|ICMD102|Engineering Chemistry|4|
+S2|ICMD105|Engineering Mathematics - II|4|
+S2|ICVA103|Universal Human Values - II|1|
+S2|ICVA105|Extra-Curricular Activity|0|
+S3|CSMC209|Python Programming|4|
+S3|ECMC201|Electronic Devices and Circuits|4|
+S3|ECMC202|Digital Circuits and Systems|4|
+S3|ECMC203|Signals and Systems|4|
+S3|ECMC204|Electromagnetic Field Theory|4|
+S3|ECMC205|Network Analysis and Synthesis|4|
+S3|ECMC206|Design Engineering|2|
+S4|ECMC207|Microwave Engineering|4|
+S4|ECMC208|Analog Communication|4|
+S4|ECMC209|Microprocessors and Microcontrollers|4|
+S4|ECMC210|Linear Integrated Circuits|4|
+S4|ECMC211|Control Systems|4|
+S4|ECMC212|Digital Signal Processing|4|
+S4|ECMC213|Product Development Lab|1|
+S5|ECMC301|Digital Communication|4|
+S5|XXMS3XX|Open Elective – I|3|E
+S5|ICAE301|Professional Communication and Soft Skills|2|
+S5|ECSE3XX|Program Elective-I|4|E
+S5|ECSE3XX|Program Elective-II|4|E
+S5|ICVA301|Professional Ethics|3|
+S6|ECMC302|VLSI Design|4|
+S6|XXMS3XX|Open Elective - II|4|E
+S6|ICAE302|Entrepreneurship and Start-ups|3|
+S6|ECSE3XX|Program Elective-III|4|E
+S6|ICPR301|Minor Project|4|P
+S7|XXMS4XX|Open Elective - III|4|E
+S7|XXMS4XX|Open Elective - IV|3|E
+S7|ECSE4XX|Program Elective-IV|4|E
+S7|ICPR401|Major Project-I|5|P
+S8|ICPR402|Major Project-II|10|P
+URL|https://cdn.iiitu.ac.in/uploads/course/IIITUGIT24.pdf
+BATCH|IIITUGIT24, Batch 2024-28 (latest IT curriculum listed). Summary prints 160 / Sem VII 16, but Sem VII rows sum to 15 because Open Elective - III is printed 3-0-2-3 (it is 3-0-2-4 in the other branches); copied as printed -> 159. Optional Honours/Optional online courses (ICHC/ICOC, NPTEL/SWAYAM) not listed. L-T-P-C; C shown.
+B|IT|B.Tech. Information Technology
+S1|ITMC101|Basics of Programming in C|4|
+S1|ECMC101|Electronics Workshop|2|
+S1|ICMD103|Engineering Physics|4|
+S1|ICMD104|Engineering Mathematics-I|4|
+S1|ICAE101|Communication Skills|4|
+S1|ICVA101|Basic Environmental Science and Engineering|3|
+S1|ICVA102|Universal Human Values - I|1|
+S1|ICVA104|Yoga and Sports|0|
+S2|ITMC102|Computer Workshop|2|
+S2|ITMC103|Data Structures and Algorithms|4|
+S2|ECMC102|Basic Electrical and Electronics Engineering|4|
+S2|ICMD101|Introduction to Bioinformatics|3|
+S2|ICMD102|Engineering Chemistry|4|
+S2|ICMD105|Engineering Mathematics-II|4|
+S2|ICVA103|Universal Human Values - II|1|
+S2|ICVA105|Extra- Curricular Activities|0|
+S3|ITMC201|Discrete Structures|4|
+S3|ITMC202|Computer Organization|4|
+S3|ITMC203|Design and Analysis of Algorithms|4|
+S3|ITMC204|Object Oriented Programming|4|
+S3|ITMC205|Operating Systems|4|
+S3|ECMC202|Digital Circuits and Systems|4|
+S4|ITMC206|Database Management Systems|4|
+S4|ITMC207|Theory of Computation|4|
+S4|ITMC208|Computer Networks|4|
+S4|ITMC209|Python Programming|4|
+S4|ITMC210|Compiler Design|4|
+S4|ECMC209|Microprocessors and Microcontrollers|4|
+S4|ECMC213|Product Development Lab|1|
+S5|ITMC301|Big Data Analytics|4|
+S5|ITMC302|Advanced Computer Networks|3|
+S5|XXMS3XX|Open Elective – I|3|E
+S5|ICAE301|Professional Communication and Soft Skills|2|
+S5|ITSE3XX|Program Elective-I|4|E
+S5|ITSE3XX|Program Elective-II|4|E
+S5|ICVA301|Professional Ethics|3|
+S6|ITMC303|Distributed Databases|3|
+S6|XXMS3XX|Open Elective - II|4|E
+S6|ICAE302|Entrepreneurship and Start-ups|3|
+S6|ITSE3XX|Program Elective-III|4|E
+S6|ICPR301|Minor Project|4|P
+S7|XXMS4XX|Open Elective - III|3|E
+S7|XXMS4XX|Open Elective - IV|3|E
+S7|ITSE4XX|Program Elective-IV|4|E
+S7|ICPR401|Major Project-I|5|P
+S8|ICPR402|Major Project-II|10|P
+URL|https://cdn.iiitu.ac.in/uploads/course/IIITUGCSEDS251.pdf
+BATCH|IIITUGCSEDS25, Batch 2025 onwards. Summary total 160 (matches). Optional Honours/Optional online courses (ICHC/ICOC, NPTEL/SWAYAM) not listed. L-T-P-C; C shown.
+B|CSDS|B.Tech. Computer Science and Engineering (Data Science)
+S1|CSMC101|Basics of Programming in C|4|
+S1|ECMC101|Electronics Workshop|2|
+S1|ICAE101|Communication Skills|4|
+S1|ICMD103|Engineering Physics|4|
+S1|ICMD104|Engineering Mathematics-I|4|
+S1|ICVA101|Basic Environmental Science and Engineering|3|
+S1|ICVA102|Universal Human Values - I|1|
+S1|ICVA104|Yoga and Sports|0|
+S2|CSMC102|Computer Workshop|2|
+S2|CSMC103|Data Structures and Algorithms|4|
+S2|ECMC102|Basic Electrical and Electronics Engineering|4|
+S2|ICMD101|Introduction to Bioinformatics|3|
+S2|ICMD102|Engineering Chemistry|4|
+S2|ICMD105|Engineering Mathematics-II|4|
+S2|ICVA103|Universal Human Values - II|1|
+S2|ICVA105|Extra- Curricular Activities|0|
+S3|CSMC201|Discrete Structures|4|
+S3|CSMC202|Computer Organization|4|
+S3|CSMC203|Design and Analysis of Algorithms|4|
+S3|CSMC204|Object Oriented Programming|4|
+S3|DSMC201|Mathematical Foundation for Data Science|4|
+S3|ECMC202|Digital Circuits and Systems|4|
+S4|CSMC205|Operating Systems|4|
+S4|CSMC206|Database Management Systems|4|
+S4|CSMC207|Theory of Computation|4|
+S4|CSMC208|Computer Networks|4|
+S4|DSMC202|Python Programming for Data Science|4|
+S4|DSMC203|Data Analysis and Visualization|4|
+S4|ECMC213|Product Development Lab|1|
+S5|DSMC301|Optimization for Data Science|4|
+S5|DSMC302|Introduction to Statistical Learning|3|
+S5|XXMS3XX|Open Elective – I|3|E
+S5|CSSE3XX|Program Elective-I|4|E
+S5|CSSE3XX|Program Elective-II|4|E
+S5|ICAE301|Professional Communication and Soft Skills|2|
+S5|ICVA301|Professional Ethics|3|
+S6|DSMC303|Business Intelligence|3|
+S6|XXMS3XX|Open Elective - II|4|E
+S6|CSSEXXX|Program Elective-III|4|E
+S6|ICAE302|Entrepreneurship and Start-ups|3|
+S6|ICPR301|Minor Project|4|P
+S7|XXMS4XX|Open Elective - III|4|E
+S7|XXMS4XX|Open Elective - IV|3|E
+S7|CSSE4XX|Program Elective-IV|4|E
+S7|ICPR401|Major Project-I|5|P
+S8|ICPR402|Major Project-II|10|P
+URL|https://cdn.iiitu.ac.in/uploads/course/CYSyllabus2025onwards.pdf
+BATCH|IIITUGCSECY25, Batch 2025 onwards. Summary total 160 (matches). Optional Honours/Optional online courses (ICHC/ICOC, NPTEL/SWAYAM) not listed. L-T-P-C; C shown.
+B|CSCY|B.Tech. Computer Science and Engineering (Cybersecurity)
+S1|CSMC101|Basics of Programming in C|4|
+S1|ECMC101|Electronics Workshop|2|
+S1|ICMD103|Engineering Physics|4|
+S1|ICAE101|Communication Skills|4|
+S1|ICVA101|Basic Environmental Science and Engineering|3|
+S1|ICMD104|Engineering Mathematics-I|4|
+S1|ICVA102|Universal Human Values - I|1|
+S1|ICVA104|Yoga and Sports|0|
+S2|CSMC102|Computer Workshop|2|
+S2|CSMC103|Data Structures and Algorithms|4|
+S2|ECMC102|Basic Electrical and Electronics Engineering|4|
+S2|ICMD105|Engineering Mathematics-II|4|
+S2|ICMD101|Introduction to Bioinformatics|3|
+S2|ICMD102|Engineering Chemistry|4|
+S2|ICVA103|Universal Human Values - II|1|
+S2|ICVA105|Extra- Curricular Activities|0|
+S3|CSMC201|Discrete Structures|4|
+S3|CSMC202|Computer Organization|4|
+S3|CSMC203|Design and Analysis of Algorithms|4|
+S3|CSMC204|Object Oriented Programming|4|
+S3|ECMC202|Digital Circuits and Systems|4|
+S3|CYMC201|Introduction to Cryptography|4|
+S4|CSMC205|Operating Systems|4|
+S4|CSMC206|Database Management Systems|4|
+S4|CSMC207|Theory of Computation|4|
+S4|CSMC208|Computer Networks|4|
+S4|CYMC202|Fundamentals of Data Science|4|
+S4|CYMC203|Mobile Forensics and Security|4|
+S4|ECMC213|Product Development Lab|1|
+S5|CYMC301|Blockchain and Cryptocurrencies|4|
+S5|CYMC302|Multimedia Security and Forensics|3|
+S5|XXMS3XX|Open Elective-I|3|E
+S5|CSSE3XX|Program Elective- I|4|E
+S5|CSSE3XX|Program Elective- II|4|E
+S5|ICAE301|Professional Communication and Soft Skills|2|
+S5|ICVA301|Professional Ethics|3|
+S6|CYMC303|Cyber Ethics, Privacy, and Legal Issues|3|
+S6|XXMS3XX|Open Elective-II|4|E
+S6|ICAE302|Entrepreneurship and Start-ups|3|
+S6|CSSE3XX|Program Elective- III|4|E
+S6|ICPR301|Minor Project|4|P
+S7|XXMS4XX|Open Elective -III|4|E
+S7|XXMS4XX|Open Elective -IV|3|E
+S7|CSSE4XX|Program Elective-IV|4|E
+S7|ICPR401|Major Project - I|5|P
+S8|ICPR402|Major Project- II|10|P

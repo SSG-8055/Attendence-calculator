@@ -1,30 +1,30 @@
 COLLEGE|VJTI Mumbai
-URL|https://vjti.ac.in/wp-content/uploads/2024/05/New-FY-BTech-CE-IT-Syllabus-Semester-I-II_Jan_16_2024.pdf
-BATCH|NEP R5 scheme: FY A.Y. 2023-24, SY 2024-25, TY 2025 (semesters 7-8 not found)
+URL|https://vjti.ac.in/wp-content/uploads/2026/01/8-1-26-updated-FY-BTech-CE-Syllabus-Semester-I-II.pdf
+BATCH|NEP R5 scheme, batch admitted 2023-24 (Computer Engineering: semesters 1-6 only; semesters 7-8 not yet published on vjti.ac.in)
 B|CSE|Computer Engineering
-S1|R5CH1011T|Chemistry I|3|T
-S1|R5CH1011L|Chemistry I Laboratory|1|L
-S1|R5MA1003T|Mathematics - I|3|T
-S1|R5CO1026T|FRB 1: Probability & Statistics|2|T
-S1|R5SE1001T|Engineering Mechanics|2|T
-S1|R5SE1001L|Engineering Mechanics Laboratory|1|L
-S1|R5CO1001T|Programming For Problem Solving|2|T
-S1|R5CO1001L|Programming For Problem Solving Laboratory|1|L
-S1|R5CO1027T|FRB 2: Digital Logic Design|2|T
-S1|R5CO1028L|Department Specific Workshop|1.5|L
-S1|R5CO1029T|Indian Knowledge System|2|T
-S1|R5CO1030L|Co-Curricular Course|1.5|
-S2|R5PH1011T|Physics II|3|T
-S2|R5PH1011L|Physics II Laboratory|1|L
-S2|R5MA1014T|Mathematics - II|3|T
-S2|R5ME1001T|Engineering Graphics|2|T
-S2|R5ME1001L|Engineering Graphics Laboratory|1|L
-S2|R5CO1021T|Computer Organisation|3|T
-S2|R5CO1022T|Data Structures|3|T
-S2|R5CO1023L|Data Structures Laboratory|1|L
-S2|R5CO1024L|Web Development Engineering Workshop (Design Thinking And Idea Lab)|1.5|L
-S2|R5HS1001L|Ability Enhancement Course (Communication Skill)|2|L
-URL|https://vjti.ac.in/wp-content/uploads/2025/05/Formatted-1.5-01July-UG-Programme-Computer-Engg-sem_-III_IV_Draft_of_Syllabus_Final-copy-updated-15-5-25.pdf
+S1|R5CH1011T|Chemistry I|3
+S1|R5CH1011L|Chemistry I – Laboratory|1
+S1|R5MA1003T|Mathematics-I|3
+S1|R5CO1026T|FRB 1: Probability & Statistics|2
+S1|R5SE1001T|Engineering Mechanics|2
+S1|R5SE1001L|Engineering Mechanics Laboratory|1
+S1|R5CO1001T|Programming for Problem Solving|2
+S1|R5CO1001L|Programming for Problem Solving Laboratory|1
+S1|R5CO1027T|FRB 2: Digital Logic Design|2
+S1|R5CO1028L|Department Specific Workshop|1.5
+S1|R5CO1029T|Indian Knowledge System|2
+S1|R5CO1030L|Co-Curricular Course|1.5
+S2|R5PH1012T|Physics II|3
+S2|R5PH1012L|Physics II– Laboratory|1
+S2|R5MA1014T|Mathematics-II|3
+S2|R5ME1002T|Engineering Graphics|2
+S2|R5ME1002L|Engineering Graphics Laboratory|1
+S2|R5CO1021T|Computer Organisation|3
+S2|R5CO1022T|Data Structures|3
+S2|R5CO1022L|Data Structures Lab|1
+S2|R5CO1024L|Web Development Engineering Workshop (Design Thinking and Idea Lab)|1.5
+S2|R5HS1002L|Ability Enhancement Course (Communication Skill)|2
+S2|R5CO1025L|Sports and Yoga or NSS/NCC|1.5
 S3|R5MA2007T|Mathematics For Computer Engineers|3|T
 S3|R5CO2001T|Discrete Structure|4|T
 S3|R5CO2002T|Design & Analysis Of Algorithm|3|T
@@ -81,3 +81,266 @@ POOL|R5CO3108T|Software Defined Network
 POOL|R5CO3109T|Management Information System
 POOL|R5CO3110T|Object Oriented Analysis And Design
 POOL|R5CO3111T|Blockchain Technology
+URL|https://vjti.ac.in/wp-content/uploads/2026/09/R12_NEP-EE-Scheme-and-Final-Year-Detailed-Syllabus-26-27.pdf
+BATCH|NEP R5 scheme, batch admitted 2023-24; S5-S8 per the 2026-27 final-year scheme document; total 176 credits
+B|EE|Electrical Engineering
+S1|R5PH1011T|Physics|3
+S1|R5PH1011L|Physics Laboratory|1
+S1|R5MA1002T|Mathematics-I|3
+S1|R5ME1001T|Engineering Graphics|2
+S1|R5ME1001L|Engineering Graphics Laboratory|1
+S1|R5EE1031T|Basic Electrical Science|3
+S1|R5EE1031L|Basic Electrical Science Laboratory|1
+S1|R5ME1021T|Basic of Thermal Engineering|3
+S1|R5EE1024L|Design Thinking and Idea Lab|1.5
+S1|R5HS1001L|Business & Technical Communication|2
+S1|R5EE1025L|From Basket|1.5
+S2|R5CH1012T|Chemistry|3
+S2|R5CH1012L|Chemistry Laboratory|1
+S2|R5MA1012T|Mathematics-II|3
+S2|R5EE1026T|Bio Science for Electrical Engineers|2
+S2|R5SE1002T|Engineering Mechanics|2
+S2|R5SE1002L|Engineering Mechanics Laboratory|1
+S2|R5CO1012T|Programming for Problem Solving|2
+S2|R5CO1012L|Programming for Problem Solving Laboratory|1
+S2|R5EE1027T|Basic Electronics|2
+S2|R5EE1028L|Electrical Workshop|1.5
+S2|R5EE1029T|Introduction to Ancient Indian Technology|2
+S2|R5EE1030L|From Basket|1.5
+S3|R5MA2003T|Mathematics III for Electrical Engineers|4
+S3|R5EE2001T|Electrical Networks|3
+S3|R5EE2002T|Electrical Machines - I|3
+S3|R5EE2003T|Introduction to Power Systems|4
+S3|-|Multi-disciplinary Minor – I|2
+S3|R5EE2004L|Electrical Measurement Laboratory|2
+S3|R5EE2002L|Electrical Machines – I Laboratory|1
+S3|R5CH2401O|Environmental Science|2
+S3|R5HS250XO|Modern Indian Language (Marathi/ Hindi/ Sanskrit/ Kannada/Gujarati/ Punjabi)|2
+S4|R5EE2005T|Electromagnetic Fields|3
+S4|R5EE2006T|Electrical Machines - II|3
+S4|R5EE2007T|Basic Electronics and Digital Circuits|3
+S4|R5EE2008T|Numerical Techniques|2
+S4|R5EE2009T|Signals and Systems|3
+S4|-|Multi-disciplinary Minor- II|2
+S4|R5EE2005L|Electromagnetic Fields Laboratory|1
+S4|R5HS2402O|Universal Human Values|2
+S4|R5EE2006L|Electrical Machines - II Laboratory|1
+S4|R5EE2007L|Basic Electronics and Digital Circuits Laboratory|1
+S4|R5EE2601P|Field Project|2
+S5|R5EE3010T|Power System Analysis|3
+S5|R5EE3011T|Power Electronics|3
+S5|R5EE3012T|Microprocessor and Microcontrollers|3
+S5|R5EE3013T|Control Systems for Electrical Engineers|3
+S5|-|Program Elective –I|4
+S5|-|Multi-disciplinary Minor-III|3
+S5|R5EE3010L|Computer-Aided Power System Analysis Laboratory|1
+S5|R5EE3011L|Power Electronics Laboratory|1
+S5|R5EE3012L|Microprocessor and Microcontrollers Laboratory|1
+S5|R5HS3403|Industrial Management and Entrepreneurship|2
+S6|R5EE3015T|Electrical Drives|3
+S6|R5EE3016T|Power System Protection|3
+S6|-|Program Elective – II|3
+S6|R5EE3017T|Digital Signal Processing|4
+S6|-|Multi-disciplinary Minor- IV|3
+S6|-|Open Elective – I|4
+S6|R5HS3404|Innovation and Product Development in Electrical Engineering|2
+S6|R5EE3015L|Electrical Drives Laboratory|1
+S6|-|Program Elective – II Laboratory|1
+S7|R5EE4018T|Advanced Power Systems|3
+S7|-|Program Elective – III|4
+S7|-|Program Elective –IV|3
+S7|-|Multi-disciplinary Minor-V|4
+S7|-|Open Elective – II|4
+S7|R5EE4019L|Advanced Power System Simulation Laboratory|1
+S7|-|Program Elective – IV Laboratory|1
+S7|R5EE4801P|Project|4
+S8|R5EE4701I|Internship|12
+S8|R5EE4014T|Research Methodology (Online)|2
+POOL|R5EE3101T|Advanced Electronic Devices
+POOL|R5EE3102T|Renewable Energy Resources
+POOL|R5EE3103T|Basics of Communication Engineering
+POOL|R5EE3104T|Applied Linear Algebra
+POOL|R5EE3105T|Digital Electronics
+POOL|R5EE3106T|Wave Theory and Radiating Systems
+POOL|R5EE3107T|Sensors & Transducers
+POOL|R5EE3108T|Internet of Things
+POOL|R5EE4109T|Energy Management and Costing
+POOL|R5EE4110T|Optimization Techniques
+POOL|R5EE4111T|Substation Engineering
+POOL|R5EE4112T|Restructured Power Systems
+POOL|R5EE4113T|Robotics and Automation
+POOL|R5EE4114T|High Voltage Engineering
+POOL|R5EE4115T|Applied Digital Signal Processing
+POOL|R5EE4116T|Advanced Control Systems
+URL|https://vjti.ac.in/wp-content/uploads/2026/08/Final-Year-BTech-Mechanical_Syllabus-2026.pdf
+BATCH|NEP R5 scheme, batch admitted 2023-24; total 176 credits
+B|ME|Mechanical Engineering
+S1|R5PH1011T|Physics|3
+S1|R5PH1011L|Physics Laboratory|1
+S1|R5MA1002T|Mathematics-I|3
+S1|R5ME1001T|Engineering Graphics|2
+S1|R5ME1001L|Engineering Graphics Laboratory|1
+S1|R5EE1021T|Basic Electrical & Electronics Engineering|2
+S1|R5EE1021L|Basic Electrical & Electronics Engineering Laboratory|1
+S1|R5ME1022T|Engineering Materials & Applications|3
+S1|R5ME1023L|Engineering Materials & Applications Laboratory|1
+S1|R5ME1024L|Design Thinking and Idea Lab|1.5
+S1|R5HS1001L|Business & Technical Communication|2
+S1|R5ME1025L|From Basket|1.5
+S2|R5CH1012T|Chemistry|3
+S2|R5CH1012L|Chemistry – Laboratory|1
+S2|R5MA1012T|Mathematics-II|3
+S2|R5ME1026T|Engineering Thermodynamics|2
+S2|R5SE1002T|Engineering Mechanics|2
+S2|R5SE1002L|Engineering Mechanics Laboratory|1
+S2|R5CO1012T|Programming for Problem Solving|2
+S2|R5CO1012L|Programming for Problem Solving Laboratory|1
+S2|R5ME1027T|Manufacturing Processes|2
+S2|R5ME1028L|Manufacturing Practice|1.5
+S2|R5ME1029T|Introduction to Ancient Indian Science and Technology|2
+S2|R5ME1030L|From Basket|1.5
+S3|R5MA2002T|Mathematics for Mechanical Engineers|3
+S3|R5ME2001T|Manufacturing Technology|3
+S3|R5SE2004T|Mechanics of Deformable Solids|3
+S3|R5ME2002T|Applied Thermodynamics|2
+S3|R5ME2003T|Machine Drawing|2
+S3|R5ME2004T|Measurement and Metrology|3
+S3|-|Multi- disciplinary Minor-I|2
+S3|R5ME2001L|Manufacturing Technology Laboratory|1
+S3|R5ME2003L|Machine Drawing Laboratory|1
+S3|R5ME2004L|Measurement and Metrology|1
+S3|R5CH2401T|Environmental Science|2
+S4|R5ME2005T|Kinematics of Machines|3
+S4|R5ME2006T|Fluid Mechanics|3
+S4|R5ME2007T|Mechatronics, Robotics & Control|3
+S4|R5ME2008T|Digital Manufacturing|3
+S4|-|Multi-disciplinary Minor-II|2
+S4|R5HS2402T|Universal Human Values|2
+S4|R5ME2006L|Fluid Mechanics Laboratory|1
+S4|R5ME2007L|Mechatronics, Robotics & Control Laboratory|1
+S4|R5ME2008L|Digital Manufacturing|1
+S4|-|Modern Indian Language|2
+S4|R5ME2601P|Comm. Engg. Project / Field Project|2
+S5|R5ME3001T|Dynamics of Machines|3
+S5|R5ME3002T|Heat Transfer|3
+S5|R5ME3003T|Fluid Machinery|3
+S5|R5ME3004T|Design of Machine Elements|3
+S5|-|Program Elective –I|3
+S5|R5ME3005T|Production Management|2
+S5|-|Multi- disciplinary Minor-III|3
+S5|R5ME3001L|Dynamics of Machines Laboratory|1
+S5|R5ME3002L|Heat Transfer Laboratory|1
+S5|R5ME3003L|Fluid Machinery Laboratory|1
+S5|-|Program Elective –I Laboratory|1
+S6|R5ME3006T|Design of Mechanical Systems|3
+S6|R5ME3007T|Computer Aided Design and Analysis|3
+S6|R5ME3008T|Thermal Engineering|3
+S6|-|Program Elective –II|3
+S6|R5ME3009T|Operations Management|2
+S6|-|Multi- disciplinary Minor-IV|3
+S6|-|Open Elective-I|4
+S6|R5ME3007L|Computer Aided Design and Analysis Laboratory|1
+S6|R5ME3008L|Thermal Engineering Laboratory|1
+S6|-|Program Elective –II Laboratory|1
+S7|R5ME4001T|Research Methodology|2
+S7|R5ME4002T|Renewable Energy Engineering|2
+S7|-|Program Elective –III|4
+S7|-|Program Elective –IV|4
+S7|-|Multi- disciplinary Minor-V|4
+S7|-|Open Elective- II|4
+S7|R5ME4801P|Project|4
+S8|R5ME4701I|Internship|12
+S8|R5ME4003T|Product Innovation & Entrepreneurship (Online)|2
+POOL|R5ME3101T|Automotive Mechanics
+POOL|R5ME3102T|Composite Materials
+POOL|R5ME3103T|Energy Conservation & Management
+POOL|R5ME3111T|Mechanical Vibrations
+POOL|R5ME3112T|Robotics
+POOL|R5ME3113T|Computational Fluid Dynamics
+POOL|R5ME4101T|Tribology
+POOL|R5ME4102T|System Modeling
+POOL|R5ME4103T|Smart Manufacturing
+POOL|R5ME4104T|Supply Chain Management
+POOL|R5ME4105T|Microfluidics
+POOL|R5ME4106T|Air Conditioning Systems Design
+POOL|R5ME4107T|Electric Vehicle
+POOL|R5ME4111T|Pressure Vessel Design
+POOL|R5ME4112T|Piping Engineering
+POOL|R5ME4113T|Industrial Engineering & Management
+POOL|R5ME4114T|Sustainable Manufacturing
+POOL|R5ME4115T|Gas Dynamics
+POOL|R5ME4116T|Design of Heat Exchange Equipment
+URL|https://vjti.ac.in/wp-content/uploads/2026/07/NEP_Production_Engg-Syllabus_Sem_7_8.pdf
+BATCH|NEP R5 scheme, batch admitted 2023-24; S8 Internship credit 12 follows from printed total 14 (row itself shows hours only)
+B|PROD|Production Engineering
+S1|R5PH1011T|Engineering Physics I|3
+S1|R5PH1011L|Engineering Physics I - Lab|1
+S1|R5MA1002T|Applied Mathematics-I|3
+S1|R5ME1001T|Engineering Graphics|2
+S1|R5ME1001L|Engineering Graphics Lab|1
+S1|R5PE1021T|Basic Manufacturing Technology|3
+S1|R5EE1022T|Basic Electrical Engineering|3
+S1|R5EE1022L|Basic Electrical Engineering- Lab|1
+S1|R5PE1024L|Design Thinking and Idea Lab|1.5
+S1|R5HS1001L|Professional Communication Skill|2
+S1|R5PE1025L|Co-Curricular Course|1.5
+S2|R5CH1012T|Engineering Chemistry|3
+S2|R5CH1012L|Engineering Chemistry Lab|1
+S2|R5MA1012T|Applied Mathematics-II|3
+S2|R5PE1026T|Engineering Materials and Applications|2
+S2|R5SE1002T|Engineering Mechanics|2
+S2|R5SE1002L|Engineering Mechanics Lab|1
+S2|R5CO1002T|Programming for Problem-Solving|2
+S2|R5CO1002L|Programming for Problem-Solving|1
+S2|R5PE1027T|Automated Manufacturing|2
+S2|R5PE1028L|Workshop Practice|1.5
+S2|R5PE1029L|Indian Knowledge System (IKS)|2
+S2|R5PE1030L|CC|1.5
+S3|R5MA2004T|Applied Probability and Statistics|3
+S3|R5PE2001T|Basic Thermodynamics|3
+S3|R5PE2002T|Metal Casting and Welding Technology|3
+S3|R5PE2002L|Metal Casting and Welding Technology Laboratory|1
+S3|R5SE2005T|Strength of Materials|3
+S3|R5ET2010T|Basic Electronics Engineering|3
+S3|R5ET2010L|Basic Electronics Engineering Laboratory|1
+S3|R5PE2003T|Industrial Management|2
+S3|-|Multi-Disciplinary Minor – I|2
+S3|R5CH2401O|Environmental Science|2
+S4|R5PE2004T|Fluids and Thermal Engineering|3
+S4|R5PE2004L|Fluids and Thermal Engineering Laboratory|1
+S4|R5PE2005T|Theory of Machines|3
+S4|R5PE2006T|Metrology and Quality Control|3
+S4|R5PE2006L|Metrology and Quality Control Laboratory|1
+S4|R5PE2007L|Computer Aided Machine Drawing|2
+S4|R5PE2008T|Managerial Economics, Finance and Costing|2
+S4|-|Multi-disciplinary Minor – II|2
+S4|R5HS2402O|Universal Human Values|2
+S4|-|Modern Indian Language|2
+S4|R5PE2601P|Community Engagement Project/ Field Project|2
+S5|R5PE3001T|Machining Science and Technology|3
+S5|R5PE3001L|Machining Science and Technology Laboratory|1
+S5|R5PE3002T|Metal Forming and Press Tools|3
+S5|R5PE3002L|Metal Forming Simulation Laboratory|1
+S5|R5PE3003T|CAD CAM CIM|3
+S5|R5PE3004T|Machine Design|4
+S5|R5PE3005L|Digital Fabrication Lab|2
+S5|-|Program Elective – 1|4
+S5|-|Multi-disciplinary Minor – III|3
+S6|R5PE3006T|Mechatronics and Automation|3
+S6|R5PE3006L|Mechatronics and Automation Laboratory|1
+S6|R5PE3007T|Industrial Engineering|3
+S6|R5PE3008T|Supply Chain Management|4
+S6|R5PE3009L|Computer Aided Engineering Lab|2
+S6|-|Program Elective – 2|3
+S6|-|Program Elective – 2 Laboratory|1
+S6|-|Multi-disciplinary Minor – IV|3
+S6|-|Open Elective – 1|4
+S7|R5PE4001T|Operations Research|3
+S7|R5PE4001L|Operations Research Laboratory|1
+S7|-|Program Elective – 3|4
+S7|-|Program Elective – 4|4
+S7|-|Multi-disciplinary Minor – V|4
+S7|-|Open Elective – 2|4
+S7|R5PE4801P|Project|4
+S8|R5PE4701I|Internship|12
+S8|-|Research Methodology (Online)|2

@@ -1,0 +1,698 @@
+COLLEGE|NIT Andhra Pradesh
+URL|https://nitandhra.ac.in/main/btech.php
+BATCH|R20 Scheme of Instruction and Syllabi, effective from 2020-21 (162 credits). First year is common in two cycles: S1 is shown as the Physics cycle and S2 as the Chemistry cycle (half the branches take them in the other order).
+B|CSE|Computer Science and Engineering|https://nitandhra.ac.in/main/B.Tech/CSE_R20_Curriculum.pdf
+S1|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S1|HS101|English for Technical Communication|3
+S1|PH101|Engineering Physics|3
+S1|EC101|Basic Electronics Engineering|2
+S1|CE102|Environmental Science and Engineering|2
+S1|CS101|Introduction to Algorithmic Thinking and Programming|3
+S1|CS102|Introduction to Algorithmic Thinking and Programming Lab|2|L
+S1|PH102|Engineering Physics Lab|2|L
+S1|EA101/EA151|Physical Education/Health Education|1
+S2|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S2|ME102|Engineering Graphics with Computer Aided Drafting|2
+S2|CY101|Engineering Chemistry|3
+S2|EE101|Elements of Electrical Engineering|2
+S2|BT101|Biology for Engineers|2
+S2|ME101|Basics of Mechanical Engineering|2
+S2|CE101|Engineering Mechanics|2
+S2|ME103|Workshop Practice|2|L
+S2|CY102|Engineering Chemistry Lab|2|L
+S2|EA101/EA151|Physical Education/Health Education|1
+S3|MA204|Probability, Statistics and Stochastic Processes|3
+S3|EC237|Digital Logic Design|4
+S3|CS201|Data Structures and Algorithms|3
+S3|CS202|Operating Systems|3
+S3|CS203|Discrete Mathematics|3
+S3|CS204|Data Structures and Algorithms Lab|2|L
+S3|CS205|Operating Systems Lab|2|L
+S4|CS251|Object Oriented Programming|4
+S4|CS252|Design and Analysis of Algorithms|3
+S4|CS253|Computer Organization and Architecture|3
+S4|CS254|Theory of Computation|3
+S4|CS255|Database Management Systems|3
+S4|CS256|Unix Tools and Shell Scripting Lab|2|L
+S4|CS257|DBMS Lab|2|L
+S4|CS299|Mini Project – I (EPICS based)|2|P
+S5|CS301|Language Processors|3
+S5|CS302|Theory and Design of Programming Languages|4
+S5|EC337|Microprocessors|4
+S5|CS303|Artificial Intelligence|3
+S5|CS304|Artificial Intelligence Lab|2|L
+S5|-|Open Elective – 1/ Foreign language|3|E
+S5|MCS3YY|MOOCS-1|2|E
+S6|-|Department Elective –1|3|E
+S6|-|Department Elective –2|3|E
+S6|CS351|Software Engineering|3
+S6|CS352|Computer Networks|3
+S6|CS353|Web Application Development|3
+S6|CS354|Network Programming Lab|2|L
+S6|-|Open Elective – 2/ Foreign language|3|E
+S6|CS399|Mini Project – II|3|P
+S7|SM430|Entrepreneurship for Engineers|3
+S7|-|Department Elective –3|3|E
+S7|-|Department Elective – 4|3|E
+S7|CS401|Cryptography and Engineering Secure Systems**|3
+S7|CS402|Big Data Engineering|4
+S7|CS449|Project-Work Part - A|4|P
+S8|-|Department Elective – 5*|3|E
+S8|-|Open Elective – 3*|3|E
+S8|MCS4YY|MOOCS-2|2|E
+S8|CS499|Project-Work Part – B (with option of Industrial Training /Internship)|6|P
+POOL|CS361|Optimization Techniques
+POOL|CS362|Design and Analysis of Parallel Algorithms
+POOL|CS363|Graph Algorithms
+POOL|CS364|Advanced Data Structures
+POOL|CS371|Business Intelligence and Data Warehousing
+POOL|CS372|Advanced Data Mining
+POOL|CS373|Applied Machine Learning
+POOL|CS374|Natural Language Processing
+POOL|CS375|Advanced Computational Statistics
+POOL|CS381|Agile Methodologies
+POOL|CS382|Software Testing
+POOL|CS383|Design Patterns
+POOL|CS384|Internet of Things and Edge Computing
+POOL|CS411|Randomized Algorithms
+POOL|CS412|Performance Modeling of Computer Systems
+POOL|CS413|Foundations of Data Science
+POOL|CS421|Distributed Computing
+POOL|CS422|Reinforcement Learning
+POOL|CS423|Soft Computing
+POOL|CS424|Probabilistic Graphical Models
+POOL|CS425|Deep Learning for Vision
+POOL|CS426|Advanced Database Systems
+POOL|CS431|Wireless Technologies
+POOL|CS432|Service Oriented Architecture
+POOL|CS433|Cloud Computing
+POOL|CS434|Blockchains
+POOL|CS435|Network Security
+POOL|CS436|Secure Software Engineering
+POOL|CS461|Deep Learning for NLP
+POOL|CS462|Social Network Analytics
+POOL|CS463|Information Retrieval
+POOL|CS471|Security and Privacy
+POOL|CS472|Cyber Laws and IPR
+B|ECE|Electronics and Communication Engineering|https://nitandhra.ac.in/main/B.Tech/ECE_R20_Curriculum.pdf
+S1|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S1|HS101|English for Technical Communication|3
+S1|PH101|Engineering Physics|3
+S1|EC101|Basic Electronics Engineering|2
+S1|CE102|Environmental Science and Engineering|2
+S1|CS101|Introduction to Algorithmic Thinking and Programming|3
+S1|CS102|Introduction to Algorithmic Thinking and Programming Lab|2|L
+S1|PH102|Engineering Physics Lab|2|L
+S1|EA101/EA151|Physical Education/Health Education|1
+S2|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S2|ME102|Engineering Graphics with Computer Aided Drafting|2
+S2|CY101|Engineering Chemistry|3
+S2|EE101|Elements of Electrical Engineering|2
+S2|BT101|Biology for Engineers|2
+S2|ME101|Basics of Mechanical Engineering|2
+S2|CE101|Engineering Mechanics|2
+S2|ME103|Workshop Practice|2|L
+S2|CY102|Engineering Chemistry Lab|2|L
+S2|EA101/EA151|Physical Education/Health Education|1
+S3|MA205|Complex Variables and Special functions|3
+S3|EC201|Network Analysis|4
+S3|EC202|Digital System Design|3
+S3|EC203|Signals and Systems|3
+S3|EC204|Electronic Devices and Circuits – I|3
+S3|EC205|Electronic Devices and Circuits –I lab|2|L
+S3|EC206|Digital System Design lab|2|L
+S4|CS285|Data Structures and Algorithms|4
+S4|EC251|Electronic Devices and Circuits – II|3
+S4|EC252|Probability Theory and Stochastic Processes|3
+S4|EC253|Digital Signal Processing|3
+S4|EC254|Transmission lines & Electromagnetic Waves|3
+S4|EC255|Electronic Devices and Circuits – II lab|2|L
+S4|EC299|Minor Project-I (EPICS)|2|P
+S4|EC256|Digital Signal Processing lab|2|L
+S5|EC301|Control Systems|3
+S5|EC302|Analog & Digital Communications|3
+S5|EC303|Linear IC Applications|3
+S5|EC304|Microcontrollers|4
+S5|EC305|Antennas Theory|3
+S5|-|Open Elective – 1/ Foreign language|3|E
+S5|MEC301|MOOCS-1|2|E
+S6|EC351|CMOS VLSI Design|3
+S6|EC352|Embedded and Real Time Operating Systems|3
+S6|EC353|Information Theory & Coding|3
+S6|-|Department Elective-1|3|E
+S6|-|Department Elective-2|3|E
+S6|EC354|Communication Systems Lab|2|L
+S6|-|Open Elective – 2/ Foreign language elective|3|E
+S6|EC399|Mini Project-II|3|P
+S7|SM430|Entrepreneurship for Engineering|3
+S7|-|Department Elective –3|3|E
+S7|-|Department Elective – 4|3|E
+S7|EC401|Microwave and Light Wave Technologies|3
+S7|EC402|Industry Related Subject|2
+S7|EC403|Microwave and Light Wave Technologies lab|2|L
+S7|EC449|Project work- Part A|4|P
+S8|-|Department Elective – 5|3|E
+S8|-|Open Elective|3|E
+S8|MEC401|MOOCS-2|2|E
+S8|EC499|Project-Work Part – B (with option of Industrial Training /Internship)|6|P
+B|EE|Electrical and Electronics Engineering|https://nitandhra.ac.in/main/B.Tech/Electrical_R20_Curriculum.pdf
+S1|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S1|HS101|English for Technical Communication|3
+S1|PH101|Engineering Physics|3
+S1|EC101|Basic Electronics Engineering|2
+S1|CE102|Environmental Science and Engineering|2
+S1|CS101|Introduction to Algorithmic Thinking and Programming|3
+S1|CS102|Introduction to Algorithmic Thinking and Programming Lab|2|L
+S1|PH102|Engineering Physics Lab|2|L
+S1|EA101/EA151|Physical Education/Health Education|1
+S2|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S2|ME102|Engineering Graphics with Computer Aided Drafting|2
+S2|CY101|Engineering Chemistry|3
+S2|EE101|Elements of Electrical Engineering|2
+S2|BT101|Biology for Engineers|2
+S2|ME101|Basics of Mechanical Engineering|2
+S2|CE101|Engineering Mechanics|2
+S2|ME103|Workshop Practice|2|L
+S2|CY102|Engineering Chemistry Lab|2|L
+S2|EA101/EA151|Physical Education/Health Education|1
+S3|MA206|Complex Variables and Transform Techniques|3
+S3|EE201|Electric and Magnetic Circuits|4
+S3|EE202|Electromagnetic Field Theory|3
+S3|EE203|Analog and Digital Electronic Circuits|3
+S3|EE204|Measurements and Instrumentation|3
+S3|EE205|Analog and Digital Electronic Circuits Laboratory|2|L
+S3|EE206|Measurements and Instrumentation Laboratory|2|L
+S4|CS285|Data Structures and Algorithms|4
+S4|EE251|Energy Conversion Technologies|3
+S4|EE252|DC Machines and Transformers|3
+S4|EE253|Signals and Systems|3
+S4|EE254|Control Systems|3
+S4|EE255|Control Systems Laboratory|2|L
+S4|EE256|Numerical Methods and Programming Analytical Laboratory|2|L
+S4|EE299|Mini Project – I (EPICS based)|2|P
+S5|EE301|Embedded Systems|3
+S5|EE302|Electric Power Transmission|3
+S5|EE303|AC Rotating Machines|3
+S5|EE304|Power Electronics|3
+S5|EE305|Power Electronics Lab|2|L
+S5|EE306|DC Machines and Transformers Lab|2|L
+S5|-|Open Elective – 1 / Foreign language|3|E
+S5|-|MOOCS-1 (DAC)|2|E
+S6|-|Department Elective –1|3|E
+S6|-|Department Elective – 2|3|E
+S6|EE351|Power Systems Distribution & Utilization|3
+S6|EE352|Power System Protection and Control|3
+S6|EE353|Electrical Power Drives|3
+S6|EE354|AC Rotating Machines Lab|2|L
+S6|EE390|Open Elective – 2 / Foreign language|3|E
+S6|EE399|Mini Project – II|3|P
+S7|SM430|Entrepreneurship for Engineers|3
+S7|-|Department Elective –3|3|E
+S7|-|Department Elective – 4|3|E
+S7|EE401|Power System Analysis and Stability|3
+S7|EE402|Electric Vehicle Technologies **|2
+S7|EE403|Power Systems & Renewable Energy Laboratory|2|L
+S7|EE449|Project-Work Part – A|4|P
+S8|-|Department Elective – 5*|3|E
+S8|-|Open Elective – 3*|3|E
+S8|-|MOOCS-2|2|E
+S8|EE499|Project-Work Part – B (with option of Industrial Training /Internship)|6|P
+POOL|EE411|Advanced Computer Methods in Power Systems
+POOL|EE412|HVDC and FACTS Controllers
+POOL|EE413|High Voltage Engineering
+POOL|EE414|Power Systems Security and Reliability
+POOL|EE415|Industrial Electrical Systems
+POOL|EE420|Microgrids and Smart grids
+POOL|EE421|Special Electrical Machines
+POOL|EE422|Switched Mode Power Converters
+POOL|EE423|Soft Computing and Applications
+POOL|EE424|Non-Conventional Energy Systems
+POOL|EE461|Artificial Intelligence Techniques in Power Systems
+POOL|EE463|Design of Electrical Systems and Control
+POOL|EE464|Energy Management and Auditing
+POOL|EE340|Introduction to Renewable Energy Systems
+POOL|EE490|Introduction to Smart Grids
+B|ME|Mechanical Engineering|https://nitandhra.ac.in/main/B.Tech/Mechanical_R20_Curriculum.pdf
+S1|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S1|HS101|English for Technical Communication|3
+S1|PH101|Engineering Physics|3
+S1|EC101|Basic Electronic Engineering|2
+S1|CE102|Environmental Science and Engineering|2
+S1|CS101|Introduction to Algorithmic Thinking and Programming|3
+S1|CS102|Introduction to Algorithmic Thinking and Programming Lab|2|L
+S1|PH102|Engineering Physics Lab|2|L
+S1|EA101/EA151|Physical Education/Health Education|1
+S2|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S2|ME102|Engineering Graphics with Computer Aided Drafting|2
+S2|CY101|Engineering Chemistry|3
+S2|EE101|Elements of Electrical Engineering|2
+S2|BT101|Biology for Engineers|2
+S2|ME101|Basics of Mechanical Engineering|2
+S2|CE101|Engineering Mechanics|2
+S2|ME103|Workshop Practice|2|L
+S2|CY102|Engineering Chemistry Lab|2|L
+S2|EA101/EA151|Physical Education/Health Education|1
+S3|MM235|Materials Engineering|3
+S3|ME201|Engineering Thermodynamics|3
+S3|ME202|Kinematics of Machinery|3
+S3|ME203|Production Processes & Management|3
+S3|ME204||3
+S3|ME205||3
+S3|ME206|Materials Testing Laboratory|1|L
+S3|ME207|Fluid Mechanics and Hydraulics Machines Laboratory|1|L
+S4|MA252|Transformation Techniques|3
+S4|ME251|Dynamics of Machinery|3
+S4|ME252|Turbomachines|3
+S4|ME253|Geometric Modeling for CAD|3
+S4|ME254|Mechanical Measurements and Metrology|3
+S4|ME255|Industrial Engineering|3
+S4|ME256|Production Processes Laboratory|1|L
+S4|ME257|Kinematics and Dynamics Laboratory|1|L
+S4|ME299|Mini Project – I (EPICS based)|2|P
+S5|ME301|Design of Machine Elements|3
+S5|ME302|Prime Movers and Hybrid Vehicles|3
+S5|ME303|Computer Aided Machine Drawing|3
+S5|ME304|Machine Tools and Machining Science|3
+S5|ME305|IC Engines and Fuels Laboratory|2|L
+S5|ME306|Machining and Metrology laboratory|2|L
+S5|-|Open Elective – 1/Sanskrit-1/Foreign language elective|3|E
+S5|MME301|MOOCs-1|2|E
+S6|-|Department Elective –1|3|E
+S6|-|Department Elective – 2|3|E
+S6|ME351|Design of Transmission Elements|3
+S6|ME352|Heat and Mass Transfer|3
+S6|SM351|Engineering Economics and Accountancy|3
+S6|ME353|Heat Transfer Laboratory|1|L
+S6|ME354|Measurements Laboratory|1|L
+S6|-|Open Elective – 2/Sanskrit-1/Foreign language elective|3|E
+S6|ME399|Mini Project - II|3|P
+S7|ME401|Mechatronics|3
+S7|-|Department Elective – 3|3|E
+S7|-|Department Elective – 4|3|E
+S7|ME402|Refrigeration and Air-conditioning|3
+S7|ME403|Computer Aided Manufacturing|3
+S7|ME404|CAE and CAM Lab|1|L
+S7|ME405|Mechatronics Lab|1|L
+S7|ME449|Project-Work Part - A|3|P
+S8|-|Department Elective – 5*|3|E
+S8|-|Open Elective – 3*|3|E
+S8|MME451|MOOCs-2|2|E
+S8|ME499|Project-Work Part – B (with option of Industrial Training/Internship)|6|P
+POOL|ME361|Advanced Thermodynamics
+POOL|ME362|Gas Dynamics
+POOL|ME363|Automobile Engineering
+POOL|ME364|Advanced Welding Technology
+POOL|ME365|Tool Design and Engineering
+POOL|ME366|Non-Destructive Testing
+POOL|ME367|Mechanical Vibrations
+POOL|ME368|Design Optimization Methods
+POOL|ME369|Finite Element Method
+POOL|ME370|Management Science and Productivity
+POOL|ME371|Computational Fluid Dynamics
+POOL|ME372|Advanced IC Engines
+POOL|ME373|Convective Heat Transfer
+POOL|ME374|Advanced Metal Casting
+POOL|ME375|Design for Manufacturing and Assembly
+POOL|ME376|Machine Tool Design
+POOL|ME377|Theory of Elasticity
+POOL|ME378|Design and Analysis of Experiments
+POOL|ME379|Tribology
+POOL|ME380|Production Planning and Control
+POOL|ME411|Jet Propulsion and Rocketry
+POOL|ME413|Cryogenics
+POOL|ME414|Micro and Nano Manufacturing
+POOL|ME415|Advanced Metal forming
+POOL|ME416|Design and Analysis of Engineering Materials
+POOL|ME417|Condition Monitoring
+POOL|ME418|Theory of Plasticity
+POOL|ME419|Robotics
+POOL|ME420|Total Quality Management
+POOL|ME421|Micro-scale Heat Transfer
+POOL|ME422|Power Plant Engineering
+POOL|ME423|Fuels and Combustion
+POOL|ME424|Additive Manufacturing
+POOL|ME425|Industrial Automation
+POOL|ME426|Advanced Materials Processing
+POOL|ME427|Rotor Dynamics
+POOL|ME428|Engineering Acoustics
+POOL|ME429|Mechanics of Composite Materials
+POOL|ME430|Operations Research
+POOL|ME461|Alternative Fuels and Energy Systems
+POOL|ME462|Radiation Heat Transfer
+POOL|ME463|Reliability Engineering
+POOL|ME464|Product Life Cycle Management
+POOL|ME465|Flexible Manufacturing Systems
+POOL|ME466|Laser Processing of Materials
+POOL|ME467|Innovative Design
+POOL|ME468|Theory of Constraints
+POOL|ME469|Advanced Operations Research
+POOL|ME470|Supply Chain Management
+POOL|ME340|Automotive Mechanics
+POOL|ME341|New Venture Creation
+POOL|ME390|Alternate Sources of Energy
+POOL|ME391|Robust Design
+POOL|ME490|Entrepreneurship
+POOL|ME491|Project Management
+B|CE|Civil Engineering|https://nitandhra.ac.in/main/B.Tech/Civil_R20_Curriculum.pdf
+S1|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S1|HS101|English for Technical Communication|3
+S1|PH101|Engineering Physics|3
+S1|EC101|Basic Electronics Engineering|2
+S1|CE102|Environmental Science and Engineering|2
+S1|CS101|Introduction to Algorithmic Thinking and Programming|3
+S1|CS102|Introduction to Algorithmic Thinking and Programming Lab|2|L
+S1|PH102|Engineering Physics Lab|2|L
+S1|EA101/EA151|Physical Education/Health Education|1
+S2|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S2|ME102|Engineering Graphics with Computer Aided Drafting|2
+S2|CY101|Engineering Chemistry|3
+S2|EE101|Elements of Electrical Engineering|2
+S2|BT101|Biology for Engineers|2
+S2|ME101|Basics of Mechanical Engineering|2
+S2|CE101|Engineering Mechanics|2
+S2|ME103|Workshop Practice|2|L
+S2|CY102|Engineering Chemistry Lab|2|L
+S2|EA101/EA151|Physical Education/Health Education|1
+S3|MA203|Mathematical Methods|3
+S3|CE201|Strength of Materials - I|5
+S3|CE202|Fluid Mechanics|4
+S3|CE203|Environmental Engineering - I|3
+S3|CE204|Engineering Geology & Surveying|3
+S3|CE205|Surveying Laboratory|1|L
+S3|CE206|Environmental Engineering Laboratory|1|L
+S4|CE251|Strength of Materials - II|4
+S4|CE252|Open Channel Hydraulics|3
+S4|CE253|Geotechnical Engineering - I|4
+S4|CE254|Building Materials and Concrete Technology|4
+S4|CE255|Engineering Hydrology|3
+S4|CE256|Hydraulic Engineering Laboratory|1|L
+S4|CE257|Concrete Technology Laboratory|1|L
+S4|CE299|Mini Project – I (EPICS based)|2|P
+S5|CE301|Structural Analysis-I|3
+S5|CE302|Geotechnical Engineering-II|3
+S5|CE303|Design of Concrete Structures|4
+S5|CE304|Irrigation Engineering|4
+S5|CE305|Geotechnical Engineering Laboratory|1|L
+S5|CE306|Building Drawing|1
+S5|CE340|Open Elective – 1 / Foreign Language|3|E
+S5|MCE3XX|MOOCS-1|2|E
+S6|CE351|Transportation Engineering-I|3
+S6|CE352|Environmental Engineering - II|4
+S6|CE353|Transportation Engineering Laboratory|1|L
+S6|CE361|Department Elective – 1|3|E
+S6|CE362|Department Elective – 2|3|E
+S6|CE390|Open Elective – 2 / Foreign Language|3|E
+S6|SM355|Engineering Economics and Management|3
+S6|CE399|Mini Project – II|3|P
+S7|CE401|Transportation Engineering-II|3
+S7|CE402|Remote Sensing|3
+S7|CE403|Design of Steel Structures*|3
+S7|CE404|Structural Engineering Software Laboratory|1|L
+S7|CE4XX|Department Elective –3|3|E
+S7|CE4XX|Department Elective – 4|3|E
+S7|CE449|Project-Work Part – A|4|P
+S8|CE4XX|Department Elective – 5|3|E
+S8|CE490|Open Elective – 3*|3|E
+S8|MCE4XX|MOOCS-2|2|E
+S8|CE499|Project-Work Part – B (with option of Industrial Training /Internship)|6|P
+POOL|CE411|Prestressed Concrete
+POOL|CE412|Introduction to Structural Dynamics
+POOL|CE413|Bridge Engineering
+POOL|CE414|Quantity Surveying and Public Works
+POOL|CE415|Foundation Analysis and Design
+POOL|CE416|Ground Improvement Techniques
+POOL|CE417|Applications of Geosynthetics
+POOL|CE418|River Engineering
+POOL|CE419|Design of Hydraulic Structures
+POOL|CE420|Watershed Management
+POOL|CE421|Pavement Analysis and Design
+POOL|CE422|Traffic Engineering and Design
+POOL|CE423|Industrial Waste Treatment
+POOL|CE424|Air Pollution
+POOL|CE425|Environmental Modelling
+POOL|CE461|Applied Stress Analysis
+POOL|CE462|Repair And Rehabilitation of Structures
+POOL|CE463|Design of Earthquake Resistant Structures
+POOL|CE464|Introduction to Soil Dynamics
+POOL|CE465|Earthquake Geotechnical Engineering
+POOL|CE466|Geographical Information Systems
+POOL|CE467|Climatology & Climate Change
+POOL|CE468|Road Safety Engineering
+POOL|CE469|Environmental Impact Assessment
+POOL|CE470|Solid Waste Management
+POOL|CE471|Introduction to Life Cycle Analysis
+B|CHE|Chemical Engineering|https://nitandhra.ac.in/main/B.Tech/Chemical_R20_Curriculum.pdf
+S1|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S1|HS101|English for Technical Communication|3
+S1|PH101|Engineering Physics|3
+S1|EC101|Basic Electronics Engineering|2
+S1|CE102|Environmental Science and Engineering|2
+S1|CS101|Introduction to Algorithmic Thinking and Programming|3
+S1|CS102|Introduction to Algorithmic Thinking and Programming Lab|2|L
+S1|PH102|Engineering Physics Lab|2|L
+S1|EA101/EA151|Physical Education/Health Education|1
+S2|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S2|ME102|Engineering Graphics with Computer Aided Drafting|2
+S2|CY101|Engineering Chemistry|3
+S2|EE101|Elements of Electrical Engineering|2
+S2|BT101|Biology for Engineers|2
+S2|ME101|Basics of Mechanical Engineering|2
+S2|CE101|Engineering Mechanics|2
+S2|ME103|Workshop Practice|2|L
+S2|CY102|Engineering Chemistry Lab|2|L
+S2|EA101/EA151|Physical Education/Health Education|1
+S3|MA202|Complex Variables and Transform Methods|3
+S3|CY201|Industrial Organic Chemistry|3
+S3|CH201|Chemical Process Calculations|4
+S3|CH202|Fluid Mechanics|4
+S3|CH203|Mechanical Operations|4
+S3|CH204|Fluid Mechanics Laboratory|1|L
+S3|CH205|Mechanical Operations Laboratory|1|L
+S4|MA251|Numerical and Statistical Methods|3
+S4|CH251|Heat Transfer|4
+S4|CH252|Chemical Engineering Thermodynamics – I|4
+S4|CH253|Chemical Reaction Engineering – I|4
+S4|CH254|Mass Transfer – I|4
+S4|CH255|Heat Transfer Laboratory|1|L
+S4|CH256|Chemical Reaction Engineering Laboratory|1|L
+S4|CH299|Mini Project – I (EPICS based)|1|P
+S5|CH301|Chemical Engineering Thermodynamics – II|3
+S5|CH302|Chemical Reaction Engineering – II|3
+S5|CH303|Mass Transfer – II|3
+S5|CH304|Transport Phenomena|4
+S5|CH305|Mass Transfer Laboratory|1|L
+S5|CH306|Computational Methods in Chemical Engineering Laboratory|2|L
+S5|CH340|Open Elective – 1 / Foreign Language|3|E
+S5|-|MOOCS – 1|2|E
+S6|CH351|Process Dynamics and Control|4
+S6|CH352|Chemical Technology|4
+S6|CH36X|Department Elective – 1|3|E
+S6|CH37X|Department Elective – 2|3|E
+S6|SM355|Engineering Economics and Management|3
+S6|CH353|Process Control Laboratory|1|L
+S6|CH390|Open Elective – 2 / Foreign Language|3|E
+S6|CH399|Mini Project - II|2|P
+S7|CH401|Industrial Safety and Hazard Mitigation|3
+S7|CH41X|Department Elective – 3|3|E
+S7|CH42X|Department Elective – 4|3|E
+S7|CH402|Process Engineering & Design*|3
+S7|CH403|Plant Design and Process Economics|2
+S7|CH404|Design and Simulation Laboratory|2|L
+S7|CH449|Project Work Part – A|4|P
+S8|CH46X|Department Elective – 5|3|E
+S8|CH490|Open Elective – 3|3|E
+S8|-|MOOCS – 2|2|E
+S8|CH499|Project Work Part – B|6|P
+POOL|CH361|Computational Fluid Dynamics
+POOL|CH362|Separation Processes
+POOL|CH363|Bioprocess Engineering
+POOL|CH364|Characterization of Materials
+POOL|CH365|Water and Wastewater Treatment
+POOL|CH366|Industrial Energy Systems
+POOL|CH367|Fertilizer Technology
+POOL|CH371|Design and Analysis of Experiments
+POOL|CH372|Fluidization Engineering
+POOL|CH373|Food Process Engineering
+POOL|CH374|Science and Technology of Nanomaterials
+POOL|CH375|Solid Waste and Hazard Management
+POOL|CH376|Fuel Cell Technology
+POOL|CH377|Catalysis
+POOL|CH411|Process Modeling and Simulation
+POOL|CH412|Multiphase Flow
+POOL|CH413|Biochemical Engineering
+POOL|CH414|Interfacial Science
+POOL|CH415|Statistical Thermodynamics
+POOL|CH416|Scale up Methods
+POOL|CH421|Polymer Technology
+POOL|CH422|Air Pollution Control
+POOL|CH423|Energy Resources and Systems
+POOL|CH424|Petroleum Refining Processes
+POOL|CH425|Process Modelling and Analysis
+POOL|CH426|Statistical Design of Experiments
+POOL|CH461|Process and Product Design
+POOL|CH462|Mathematical methods in Chemical Engineering
+POOL|CH463|Membrane Technology
+POOL|CH464|Optimization Techniques
+POOL|CH465|Process Intensification
+POOL|CH466|Soft Computing Techniques
+POOL|CH467|Water and Air Quality Management
+B|MME|Metallurgical and Materials Engineering|https://nitandhra.ac.in/main/B.Tech/MME_R20_Curriculum.pdf
+S1|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S1|HS101|English for Technical Communication|3
+S1|PH101|Engineering Physics|3
+S1|EC101|Basic Electronic Engineering|2
+S1|CE102|Environmental Science and Engineering|2
+S1|CS101|Introduction to Algorithmic Thinking and Programming|3
+S1|CS102|Introduction to Algorithmic Thinking and Programming Lab|2|L
+S1|PH102|Engineering Physics Lab|2|L
+S1|EA101/EA151|Physical Education/Health Education|1
+S2|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S2|ME102|Engineering Graphics with Computer Aided Drafting|2
+S2|CY101|Engineering Chemistry|3
+S2|EE101|Elements of Electrical Engineering|2
+S2|BT101|Biology for Engineers|2
+S2|ME101|Basics of Mechanical Engineering|2
+S2|CE101|Engineering Mechanics|2
+S2|ME103|Workshop Practice|2|L
+S2|CY102|Engineering Chemistry Lab|2|L
+S2|EA101/EA151|Physical Education/Health Education|1
+S3|ME235|Strength of Materials|4
+S3|MM201|Physical Metallurgy|3
+S3|MM202|Principles of Extractive Metallurgy|3
+S3|MM203|Metallurgical Thermodynamics and Kinetics|3
+S3|MM204|Transport Phenomena|3
+S3|MM205|Physical Metallurgy and Metallography Laboratory|2|L
+S3|MM206|Extractive Metallurgy Laboratory|2|L
+S4|MA253|Transform Techniques and Numerical Methods|3
+S4|EE257|Numerical Simulations Using Python|4
+S4|MM251|Phase Transformation and Heat Treatment|3
+S4|MM252|Non-Ferrous Extractive Metallurgy|3
+S4|MM253|Casting and Solidification|3
+S4|MM254|Phase Transformation and Heat Treatment Laboratory|2|L
+S4|MM255|Casting and Solidification Laboratory|2|L
+S4|MM299|Mini Project – I (EPICS based)|2|P
+S5|MM301|Iron and Steel Making|3
+S5|MM302|Mechanical Behavior of Materials|3
+S5|MM303|Powder Metallurgy|3
+S5|MM304|Metal Joining|3
+S5|MM305|Mechanical Behavior of Materials Laboratory|2|L
+S5|MM306|Powder Metallurgy Laboratory|2|L
+S5|-|Open Elective – 1/ Foreign language|3|E
+S5|-|MOOCS-1|2|E
+S6|MM351|Corrosion Engineering|3
+S6|MM352|Metal Forming|3
+S6|-|Department Elective – 1|3|E
+S6|-|Department Elective – 2|3|E
+S6|SM355|Engineering Economics and Management|3
+S6|MM353|Corrosion Engineering Lab|2|L
+S6|-|Open Elective – 2/ Foreign language elective|3|E
+S6|MM399|Mini Project - II|3|P
+S7|MM401|Materials Characterization|3
+S7|-|Department Elective – 3|3|E
+S7|-|Department Elective – 4|3|E
+S7|MM402|Computational Materials Engineering|3
+S7|MM403|Materials for Automotive & Aerospace Applications**|2
+S7|MM404|Materials Characterization Lab|2|L
+S7|MM449|Project-Work Part - A|4|P
+S8|-|Department Elective – 5*|3|E
+S8|-|Open Elective – 3*|3|E
+S8|-|MOOCS-2|2|E
+S8|MM499|Project-Work Part – B (with option of Industrial Training /Internship)|6|P
+POOL|MM361|Theory of Metallurgical Processes
+POOL|MM362|Fuels and Refractories
+POOL|MM363|Mineral Processing
+POOL|MM364|Surface Engineering
+POOL|MM365|Advanced Manufacturing Processes
+POOL|MM366|Metallurgical waste recycling
+POOL|MM411|Metallurgical Failure Analysis
+POOL|MM412|Non-Destructive Testing
+POOL|MM413|Materials selection and design
+POOL|MM414|Ceramics, Polymers, and Composites
+POOL|MM415|Energy and Nuclear Materials
+POOL|MM416|Smart Materials
+POOL|MM461|Electronic and Magnetic Materials
+POOL|MM462|Thin Films and Coatings
+POOL|MM463|Introduction to Nano Science and Technology
+POOL|MM340|Introduction to Materials Science and Engineering
+POOL|MM390|Fundamentals of Materials Processing Technology
+POOL|MM490|Materials Testing & Analysis
+B|BT|Biotechnology|https://nitandhra.ac.in/main/B.Tech/Biotechnology_R20_Curriculum.pdf
+S1|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S1|HS101|English for Technical Communication|3
+S1|PH101|Engineering Physics|3
+S1|EC101|Basic Electronics Engineering|2
+S1|CE102|Environmental Science and Engineering|2
+S1|CS101|Introduction to Algorithmic Thinking and Programming|3
+S1|CS102|Introduction to Algorithmic Thinking and Programming Lab|2|L
+S1|PH102|Engineering Physics Lab|2|L
+S1|EA101/EA151|Physical Education/Health Education|1
+S2|MA101/MA151|Differential and Integral Calculus / Matrices and Differential Equations|3
+S2|ME102|Engineering Graphics with Computer Aided Drafting|2
+S2|CY101|Engineering Chemistry|3
+S2|EE101|Elements of Electrical Engineering|2
+S2|BT101|Biology for Engineers|2
+S2|ME101|Basics of Mechanical Engineering|2
+S2|CE101|Engineering Mechanics|2
+S2|ME103|Workshop Practice|2|L
+S2|CY102|Engineering Chemistry Lab|2|L
+S2|EA101/EA151|Physical Education/Health Education|1
+S3|MA201|Applied Mathematical Methods|3
+S3|BT201|Microbiology|3
+S3|BT202|Biochemistry|3
+S3|BT203|Bioprocess Calculations|3
+S3|BT204|Chemical and Biochemical Thermodynamics|4
+S3|BT205|Microbiology Lab|2|L
+S3|BT206|Biochemistry Lab.|2|L
+S4|BT251|Computing for Biotechnology|4
+S4|BT252|Transport Phenomena in Bioprocess Systems|3
+S4|BT253|Cell Biology|3
+S4|BT254|Molecular Biology & Genetics|3
+S4|BT255|Biological Reaction Engineering|3
+S4|BT256|Transport Phenomena in Bioprocess Systems Laboratory|2|L
+S4|BT257|Cell and Molecular Biology Lab.|2|L
+S4|BT299|Mini Project – I (EPICS based)|2|P
+S5|BT301|Bioprocess Engineering|3
+S5|BT302|Immunology|3
+S5|BT303|Genetic Engineering|3
+S5|BT304|Biostatistics|3
+S5|BT305|Bioprocess Engineering Lab.|2|L
+S5|BT306|Genetic Engineering Lab.|2|L
+S5|-|Open Elective – 1/ Foreign language|3|E
+S5|MBT3XX|MOOCS-1$|2|E
+S6|BT351|Downstream Processing Technology|3
+S6|BT352|Analytical Methods in Biotechnology|3
+S6|SM355|Engineering Economics and Management|3
+S6|-|Department Elective –1|3|E
+S6|-|Department Elective – 2|3|E
+S6|BT353|Downstream Processing Technology Lab|2|L
+S6|-|Open Elective – 2/ Foreign language elective|3|E
+S6|BT399|Mini Project - II|3|P
+S7|BT401|Bioinformatics|3
+S7|BT402|Bioprocess Modelling and simulations|3
+S7|BT403|Algal Biotechnology**|2
+S7|-|Department Elective –3|3|E
+S7|-|Department Elective – 4|3|E
+S7|BT404|Bioinformatics Lab|2|L
+S7|BT449|Project-Work Part - A|4|P
+S8|-|Department Elective – 5*|3|E
+S8|-|Open Elective – 3*|3|E
+S8|MBT4XX|MOOCS-2$|2|E
+S8|BT499|Project-Work Part – B (with option of Industrial Training /Internship)|6|P
+POOL|BT361|Industrial Biotechnology
+POOL|BT362|Nano Biotechnology
+POOL|BT363|Biopharmaceutical Technology
+POOL|BT371|Plant Biotechnology
+POOL|BT372|Metabolic Regulation and Engineering
+POOL|BT373|Environmental Biotechnology
+POOL|BT411|Animal Biotechnology
+POOL|BT412|Enzyme Technology
+POOL|BT413|Bioreactor design and analysis
+POOL|BT421|Bioprocess Instrumentation & Control
+POOL|BT422|Food Biotechnology
+POOL|BT423|Bioprocess Design & Economics
+POOL|BT461|Biosafety, Bioethics and IPR
+POOL|BT462|Biofuel Technology
+POOL|BT463|Drug design and development
+POOL|BT341|Environmental Technology
+POOL|BT391|Bioenergy and Biofuels
+POOL|BT491|Ethics and IPR

@@ -45,11 +45,11 @@ S7|UCS802|Compiler Construction|4
 S7|UHU005|Humanities for Engineers|3
 S7|-|Elective - IV|3
 S7|UCS797|Capstone Project|8|P
-S8|UCS898|Option A: Project Semester|15|P
-S8|UCS813|Option B: Social Network Analysis|3
-S8|UCS806|Option B: Ethical Hacking|4
-S8|UCS899|Option B: Project|8|P
-S8|UCS900|Option C: Start-Up Semester|15|P
+S8|UCS898|Project Semester|15|P
+POOL|UCS813|Alternative to Project Semester (Option B): Social Network Analysis - 3 credits
+POOL|UCS806|Alternative to Project Semester (Option B): Ethical Hacking - 4 credits
+POOL|UCS899|Alternative to Project Semester (Option B): Project - 8 credits
+POOL|UCS900|Alternative to Project Semester (Option C): Start-Up Semester - 15 credits
 POOL|UCS531|Cloud Computing
 POOL|UCS532|Computer Vision
 POOL|UCS534|Computer & Network Security
@@ -140,17 +140,17 @@ S6|-|Professional Elective I|3.5
 S6|UCE693|Group Design Project|3.0|P
 S6|UCE892|Capstone Project (Start)||P
 S7|UCE799|Project Semester|15.0|P
-S7|UCE702|Advanced Construction Technology (Alternative to Project Semester)|3.5
-S7|UCE725|Advanced Construction Materials and Techniques (Alternative to Project Semester)|3.5
-S7|UCE800|Project (Alternative to Project Semester)|2.0|P
-S7|UCE796|Practical Training (6 Weeks) (Alternative to Project Semester)|4.0|P
-S7|UCE798|Startup Semester|15.0|P
 S8|UCE809|Seismic Resistant Design of Structures|3.5
 S8|UHU005|Humanities for Engineers|3.0
 S8|-|Professional Elective II|3.5
 S8|-|Professional Elective III|3.5
 S8|-|Generic Elective|2.0
 S8|UCE892|Capstone Project|8.0|P
+POOL|UCE702|Alternative to Project Semester (Option B): Advanced Construction Technology - 3.5 credits
+POOL|UCE725|Alternative to Project Semester (Option B): Advanced Construction Materials and Techniques - 3.5 credits
+POOL|UCE800|Alternative to Project Semester (Option B): Project - 2.0 credits
+POOL|UCE796|Alternative to Project Semester (Option B): Practical Training (6 Weeks) - 4.0 credits
+POOL|UCE798|Alternative to Project Semester (Option C): Startup Semester - 15.0 credits
 POOL|UCE831|Bridge Engineering
 POOL|UCC611|Building Information Modeling in Construction
 POOL|UCE617|Traffic Engineering and Geometric Design
@@ -188,7 +188,6 @@ S3|UCH302|Process Fluid Mechanics|4.5
 S3|UES012|Engineering Materials|4.5
 S3|UCH503|Industrial Pollution Abatement|4.5
 S3|UTD002|Employability Development Skills|2.0
-S3|UES020|Thermo-Fluids|3.0
 S4|UCH410|Numerical Methods in Chemical Engineering|4.0
 S4|UCH408|Chemical Engineering Thermodynamics-II|3.5
 S4|UCH402|Heat Transfer|4.5
@@ -211,16 +210,16 @@ S6|UCH802|Process Modeling and Simulation|4.0
 S6|UCH612|Process Equipment Design Project|3.0|P
 S6|UCH893|Capstone Project (Starts)||P
 S7|UCH796|Project Semester|15|P
-S7|UCH797|Project|8.0|P
-S7|-|Professional Elective I|3.5
-S7|-|Professional Elective II|3.5
-S7|UCH798|Start-Up Semester|15.0|P
 S8|UCH804|Chemical Process Optimization and Statistical Analysis|3.5
 S8|UHU005|Humanities for Engineers|3.0
 S8|UCH801|Process Engineering and Plant Design|3.5
 S8|UCH893|Capstone Project|8.0|P
 S8|-|Professional Elective III|3.0
 S8|-|Professional Elective IV|3.0
+POOL|UCH797|Alternative to Project Semester (Option B): Project - 8.0 credits
+POOL|-|Alternative to Project Semester (Option B): Professional Elective I - 3.5 credits
+POOL|-|Alternative to Project Semester (Option B): Professional Elective II - 3.5 credits
+POOL|UCH798|Alternative to Project Semester (Option C): Start-Up Semester - 15.0 credits
 POOL|UCH833|Fluidization Engineering
 POOL|UCH725|Advanced Separation Processes
 POOL|UCH851|Corrosion Engineering
@@ -302,10 +301,10 @@ S7|UEE795|Capstone Project|8.0|P
 S7|-|Generic Elective|2.0
 S7|-|Professional Elective III|3.0
 S8|UEE894|Project|15.0|P
-S8|UTA027|Artificial Intelligence|4.0
-S8|UEI625|Analog and Digital Communication|3.5
-S8|UEE895|Design Project|7.5|P
-S8|UEE896|Start-Up Semester|15.0|P
+POOL|UTA027|Alternative to Project Semester (Option B): Artificial Intelligence - 4.0 credits
+POOL|UEI625|Alternative to Project Semester (Option B): Analog and Digital Communication - 3.5 credits
+POOL|UEE895|Alternative to Project Semester (Option B): Design Project - 7.5 credits
+POOL|UEE896|Alternative to Project Semester (Option C): Start-Up Semester - 15.0 credits
 POOL|UEE514|Introduction to Database Management Systems
 POOL|UEE515|Data Communication and Computer Networks
 POOL|UEE527|Restructured Power Systems
@@ -380,10 +379,10 @@ S7|UHU005|Humanities for Engineers|3.0
 S7|-|Professional Elective IV|3.0
 S7|UCS797|Capstone Project|8.0|P
 S8|UCS898|Project Semester|15.0|P
-S8|UCS813|Social Network Analysis|3.0
-S8|UCS806|Ethical Hacking|4.0
-S8|UCS899|Project|8.0|P
-S8|UCS900|Start-Up Semester|15.0|P
+POOL|UCS813|Alternative to Project Semester (Option B): Social Network Analysis - 3.0 credits
+POOL|UCS806|Alternative to Project Semester (Option B): Ethical Hacking - 4.0 credits
+POOL|UCS899|Alternative to Project Semester (Option B): Project - 8.0 credits
+POOL|UCS900|Alternative to Project Semester (Option C): Start-Up Semester - 15.0 credits
 POOL|UCS531|Cloud Computing
 POOL|UCS532|Computer Vision
 POOL|UCS534|Computer & Network Security
@@ -480,10 +479,10 @@ S7|UEC797|Capstone Project|8.0|P
 S7|-|Generic Elective|2.0
 S7|-|Elective-IV|3.0
 S8|UEC898|Project Semester|15.0|P
-S8|UNC801|Data Science for Engineers (Alternative to Project Semester)|3.0
-S8|UEC806|5G Wireless Communication (Alternative to Project Semester)|3.0
-S8|UEC897|Project (Alternative to Project Semester)|9.0|P
-S8|UEC899|Start-up Semester||P
+POOL|UNC801|Alternative to Project Semester (Option B): Data Science for Engineers - 3.0 credits
+POOL|UEC806|Alternative to Project Semester (Option B): 5G Wireless Communication - 3.0 credits
+POOL|UEC897|Alternative to Project Semester (Option B): Project - 9.0 credits
+POOL|UEC899|Alternative to Project Semester (Option C): Start-up Semester - 15.0 credits
 POOL|UEC518|Network Security
 POOL|UEC536|Linear Integrated Circuits and Applications
 POOL|UEC714|Fiber Optic Communication
@@ -543,10 +542,10 @@ S7|-|Elective-IV|3.0
 S7|-|Generic Elective|2.0
 S7|UEI793|Capstone Project|8.0|P
 S8|UEI896|Project Semester|15|P
-S8|UEI897|Design Project|8.0|P
-S8|UEI852|Linear Integrated Circuits|4.0
-S8|UEI805|Environmental Instrumentation|3.0
-S8|UEI898|Start-up Semester|15.0|P
+POOL|UEI897|Alternative to Project Semester (Option B): Design Project - 8.0 credits
+POOL|UEI852|Alternative to Project Semester (Option B): Linear Integrated Circuits - 4.0 credits
+POOL|UEI805|Alternative to Project Semester (Option B): Environmental Instrumentation - 3.0 credits
+POOL|UEI898|Alternative to Project Semester (Option C): Start-up Semester - 15.0 credits
 POOL|UEI612|Robotics
 POOL|UEI613|Biometrics
 POOL|UEI514|IoT Based Systems
@@ -636,10 +635,10 @@ S7|-|Elective IV|3.0
 S7|-|Elective V|3.0
 S7|UME793|Capstone Project (Ends)|8.0|P
 S8|UME699|Project Semester|15.0|P
-S8|UME700|Group Project (Alternate Semester)|8.0|P
-S8|UME628|Mechanics of Composite Materials (Alternate Semester)|3.5
-S8|UME754|Machining Science (Alternate Semester)|3.5
-S8|UME690|Start-up Semester|15.0|P
+POOL|UME700|Alternative to Project Semester (Option B): Group Project - 8.0 credits
+POOL|UME628|Alternative to Project Semester (Option B): Mechanics of Composite Materials - 3.5 credits
+POOL|UME754|Alternative to Project Semester (Option B): Machining Science - 3.5 credits
+POOL|UME690|Alternative to Project Semester (Option C): Start-up Semester - 15.0 credits
 POOL|UME418|Power Plant and Process Utility Systems
 POOL|UME419|Renewable Energy Systems
 POOL|-|Vehicle Dynamics
@@ -730,10 +729,10 @@ S7|-|Elective-IV|3.0
 S7|-|Generic Elective|2.0
 S7|UEC797|Capstone Project|8.0|P
 S8|UEC898|Project Semester|15|P
-S8|UNC801|Data Science for Engineers (Alternative to Project Semester)|3
-S8|UEC714|Fiber Optic Communication (Alternative to Project Semester)|3
-S8|UEC897|Project (Alternative to Project Semester)|9|P
-S8|UEC899|Start-up Semester|15|P
+POOL|UNC801|Alternative to Project Semester (Option B): Data Science for Engineers - 3 credits
+POOL|UEC714|Alternative to Project Semester (Option B): Fiber Optic Communication - 3 credits
+POOL|UEC897|Alternative to Project Semester (Option B): Project - 9 credits
+POOL|UEC899|Alternative to Project Semester (Option C): Start-up Semester - 15 credits
 POOL|UEC520|Machine Learning
 POOL|UNC515|Operating Systems
 POOL|UEC521|Design Using System Verilog

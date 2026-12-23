@@ -1,7 +1,29 @@
 COLLEGE|MANIT Bhopal
 URL|https://www.manit.ac.in/sites/default/files/documents/B.Tech_Scheme_27.05.25.pdf
-BATCH|Scheme document dated 27.05.2025 (batch year not stated); semesters 3-8 only
+BATCH|2024 admitted batch onwards (MME scheme document dated 27.05.2025); semesters 1-2 = common 2024-25 first-year scheme (NEW UG I Yr Scheme 2024), Section A-E order shown (Sections F-J take the two semesters in swapped order)
 B|MME|B.Tech. Materials and Metallurgical Engineering
+S1|MTH24101|Mathematics 1|4
+S1|PHY24102|Physics|3
+S1|CE24103|Engineering Mechanics|4
+S1|ME24104|Engineering Graphics|1
+S1|CSE24105|Computer Programming & Problem Solving|2
+S1|HUM24106|Communication Skill|1
+S1|CE24121|Engineering Mechanics Laboratory|1|L
+S1|PHY24122|Physics Laboratory|1|L
+S1|ME24123|Engineering Graphics Laboratory|1|L
+S1|CSE24124|Computer Programming Laboratory|1|L
+S1|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
+S2|MTH24102|Mathematics II|4
+S2|CHY24107|Engineering Chemistry|3
+S2|EE24108|Basic Electrical & Electronics Engineering|4
+S2|ME24109|Manufacturing Science|1
+S2|CHY24110|Environmental Science|2
+S2|BSE24111|Biology for Engineers|2
+S2|CHY24125|Engineering Chemistry Laboratory|1|L
+S2|EE24126|Basic Electrical & Electronics Engineering Laboratory|1|L
+S2|ME24127|Manufacturing Science Laboratory|1|L
+S2|HUM24128|Language Laboratory|1|L
+S2|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
 S3|MC MT 2101|Mathematics-3|4
 S3|HS 2101|Fundamentals of Entrepreneurship|3
 S3|MM 2101|Fundamentals of Metal Extraction|3
@@ -80,28 +102,30 @@ POOL|MM 4256|Polymer-Derived Ceramics
 POOL|MM 4257|Semiconductor Devices
 POOL|MM 4258|Computational Welding Mechanics
 URL|https://www.manit.ac.in/sites/default/files/documents/new%20scheme%20(2).pdf
-BATCH|2024 scheme (course codes prefixed 24); semesters 1-2 are the common 2024 first-year scheme (paired courses: one of each pair per semester depending on section), taken from the CSE 2024 scheme document
+BATCH|2024 admitted batch onwards; semesters 1-2 = common 2024-25 first-year scheme (NEW UG I Yr Scheme 2024), Section A-E order shown (Sections F-J take the two semesters in swapped order)
 B|ECE|B.Tech. Electronics and Communication Engineering
-S1|MTH 24101|Mathematics I|4
-S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
-S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
-S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
-S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
-S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
-S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
-S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
-S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
-S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
-S2|MTH 24102|Mathematics II|4
-S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
-S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
-S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
-S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
-S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
-S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
-S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
-S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
-S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S1|MTH24101|Mathematics 1|4
+S1|PHY24102|Physics|3
+S1|CE24103|Engineering Mechanics|4
+S1|ME24104|Engineering Graphics|1
+S1|CSE24105|Computer Programming & Problem Solving|2
+S1|HUM24106|Communication Skill|1
+S1|CE24121|Engineering Mechanics Laboratory|1|L
+S1|PHY24122|Physics Laboratory|1|L
+S1|ME24123|Engineering Graphics Laboratory|1|L
+S1|CSE24124|Computer Programming Laboratory|1|L
+S1|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
+S2|MTH24102|Mathematics II|4
+S2|CHY24107|Engineering Chemistry|3
+S2|EE24108|Basic Electrical & Electronics Engineering|4
+S2|ME24109|Manufacturing Science|1
+S2|CHY24110|Environmental Science|2
+S2|BSE24111|Biology for Engineers|2
+S2|CHY24125|Engineering Chemistry Laboratory|1|L
+S2|EE24126|Basic Electrical & Electronics Engineering Laboratory|1|L
+S2|ME24127|Manufacturing Science Laboratory|1|L
+S2|HUM24128|Language Laboratory|1|L
+S2|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
 S3|MTH24231|Applied Numerical Methods|4
 S3|ME24252|Fundamentals of Design Methods|3
 S3|ECE24211|Electronic Circuits and Devices|3
@@ -187,28 +211,30 @@ POOL|ECE24462|Probability Theory and Random Process
 POOL|ECE24463|Artificial Intelligence and Machine Learning
 POOL|ECE24464|RF Design and Planning
 URL|https://www.manit.ac.in/sites/default/files/documents/B.Tech%20CSE%20Scheme%202024.pdf
-BATCH|2024 admitted batch onwards; semesters 1-2 common first-year scheme (paired courses: one of each pair per semester depending on section)
+BATCH|2024 admitted batch onwards; semesters 1-2 = common 2024-25 first-year scheme (NEW UG I Yr Scheme 2024), Section A-E order shown (Sections F-J take the two semesters in swapped order)
 B|CSE|B.Tech. Computer Science and Engineering
-S1|MTH 24101|Mathematics I|4
-S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
-S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
-S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
-S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
-S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
-S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
-S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
-S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
-S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
-S2|MTH 24102|Mathematics II|4
-S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
-S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
-S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
-S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
-S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
-S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
-S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
-S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
-S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S1|MTH24101|Mathematics 1|4
+S1|PHY24102|Physics|3
+S1|CE24103|Engineering Mechanics|4
+S1|ME24104|Engineering Graphics|1
+S1|CSE24105|Computer Programming & Problem Solving|2
+S1|HUM24106|Communication Skill|1
+S1|CE24121|Engineering Mechanics Laboratory|1|L
+S1|PHY24122|Physics Laboratory|1|L
+S1|ME24123|Engineering Graphics Laboratory|1|L
+S1|CSE24124|Computer Programming Laboratory|1|L
+S1|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
+S2|MTH24102|Mathematics II|4
+S2|CHY24107|Engineering Chemistry|3
+S2|EE24108|Basic Electrical & Electronics Engineering|4
+S2|ME24109|Manufacturing Science|1
+S2|CHY24110|Environmental Science|2
+S2|BSE24111|Biology for Engineers|2
+S2|CHY24125|Engineering Chemistry Laboratory|1|L
+S2|EE24126|Basic Electrical & Electronics Engineering Laboratory|1|L
+S2|ME24127|Manufacturing Science Laboratory|1|L
+S2|HUM24128|Language Laboratory|1|L
+S2|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
 S3|CSE 24231|Discrete Mathematics|4
 S3|ME 24252|Fundamentals of Design Methods|3
 S3|CSE 24211|Data Structures|3
@@ -288,28 +314,30 @@ POOL|CSE 24466|Software Testing
 POOL|CSE 24467|Wireless Networks
 POOL|CSE 24468|Biometrics
 URL|https://www.manit.ac.in/sites/default/files/documents/EE%20UG%20SCHEME%202024.pdf
-BATCH|2024 admitted batch onwards; semesters 1-2 common 2024 first-year scheme (from CSE 2024 scheme document; paired courses depend on section)
+BATCH|2024 admitted batch onwards; semesters 1-2 = common 2024-25 first-year scheme (NEW UG I Yr Scheme 2024), Section A-E order shown (Sections F-J take the two semesters in swapped order)
 B|EE|B.Tech. Electrical Engineering
-S1|MTH 24101|Mathematics I|4
-S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
-S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
-S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
-S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
-S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
-S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
-S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
-S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
-S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
-S2|MTH 24102|Mathematics II|4
-S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
-S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
-S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
-S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
-S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
-S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
-S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
-S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
-S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S1|MTH24101|Mathematics 1|4
+S1|PHY24102|Physics|3
+S1|CE24103|Engineering Mechanics|4
+S1|ME24104|Engineering Graphics|1
+S1|CSE24105|Computer Programming & Problem Solving|2
+S1|HUM24106|Communication Skill|1
+S1|CE24121|Engineering Mechanics Laboratory|1|L
+S1|PHY24122|Physics Laboratory|1|L
+S1|ME24123|Engineering Graphics Laboratory|1|L
+S1|CSE24124|Computer Programming Laboratory|1|L
+S1|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
+S2|MTH24102|Mathematics II|4
+S2|CHY24107|Engineering Chemistry|3
+S2|EE24108|Basic Electrical & Electronics Engineering|4
+S2|ME24109|Manufacturing Science|1
+S2|CHY24110|Environmental Science|2
+S2|BSE24111|Biology for Engineers|2
+S2|CHY24125|Engineering Chemistry Laboratory|1|L
+S2|EE24126|Basic Electrical & Electronics Engineering Laboratory|1|L
+S2|ME24127|Manufacturing Science Laboratory|1|L
+S2|HUM24128|Language Laboratory|1|L
+S2|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
 S3|MTH24231|Applied Numerical Methods|4
 S3|ME24252|Fundamentals of Design Methods|3
 S3|EE24211|EM Fields and Materials|3
@@ -339,7 +367,6 @@ S5|EE24315|Power System Protection Lab|1
 S5|EE24316|Power Electronics Lab|1
 S5|EE24317|Linear Control System Lab|1
 S5|EE24318|Internship / Industrial Training|1
-S5|EE24319|Skill Based Learning|1|P
 S6|ME24351|Engineering Management|3
 S6|EE24321|Electrical Drives|4
 S6|EE24322|Microprocessor and Microcontrollers|3
@@ -357,7 +384,6 @@ S7|-|Open Elective|3
 S7|EE24412|EMEC-III Lab|1
 S7|EE24413|Project Based Lab-2 (Major Project)|2|P
 S7|EE24414|Industrial / Field Training|1
-S7|EE24415|Skill Based Learning|1|P
 S8|-|Department Elective-5 (NPTEL/SWAYAM)|3
 S8|-|Department Elective-6 (NPTEL/SWAYAM)|3
 S8|EE24421|Internship / Major Project|8
@@ -385,28 +411,30 @@ POOL|EE24458|Application of Power Electronics to Power System
 POOL|EE24459|Industrial Power System Design and Analysis
 POOL|EE24460|Industrial Electronics
 URL|https://www.manit.ac.in/sites/default/files/documents/BTech%20Mechanical%202024%20Syllabus.pdf
-BATCH|2024 admitted batch onwards; semesters 1-2 common 2024 first-year scheme (from CSE 2024 scheme document; paired courses depend on section)
+BATCH|2024 admitted batch onwards; semesters 1-2 = common 2024-25 first-year scheme (NEW UG I Yr Scheme 2024), Section A-E order shown (Sections F-J take the two semesters in swapped order)
 B|ME|B.Tech. Mechanical Engineering
-S1|MTH 24101|Mathematics I|4
-S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
-S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
-S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
-S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
-S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
-S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
-S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
-S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
-S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
-S2|MTH 24102|Mathematics II|4
-S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
-S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
-S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
-S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
-S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
-S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
-S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
-S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
-S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S1|MTH24101|Mathematics 1|4
+S1|PHY24102|Physics|3
+S1|CE24103|Engineering Mechanics|4
+S1|ME24104|Engineering Graphics|1
+S1|CSE24105|Computer Programming & Problem Solving|2
+S1|HUM24106|Communication Skill|1
+S1|CE24121|Engineering Mechanics Laboratory|1|L
+S1|PHY24122|Physics Laboratory|1|L
+S1|ME24123|Engineering Graphics Laboratory|1|L
+S1|CSE24124|Computer Programming Laboratory|1|L
+S1|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
+S2|MTH24102|Mathematics II|4
+S2|CHY24107|Engineering Chemistry|3
+S2|EE24108|Basic Electrical & Electronics Engineering|4
+S2|ME24109|Manufacturing Science|1
+S2|CHY24110|Environmental Science|2
+S2|BSE24111|Biology for Engineers|2
+S2|CHY24125|Engineering Chemistry Laboratory|1|L
+S2|EE24126|Basic Electrical & Electronics Engineering Laboratory|1|L
+S2|ME24127|Manufacturing Science Laboratory|1|L
+S2|HUM24128|Language Laboratory|1|L
+S2|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
 S3|MTH24231|Applied Numerical Methods|4
 S3|HUM24251|Fundamentals of Entrepreneurship|3
 S3|ME24211|Engineering Thermodynamics|3
@@ -502,28 +530,30 @@ POOL|ME 24473|Computational Methods
 POOL|ME 24474|Analysis and Design of Mechanical Control System
 POOL|ME 24475|Advanced Machine Design
 URL|https://www.manit.ac.in/sites/default/files/documents/Main%20File_Approved_B.Tech%20Chemical%20Scheme%20&%20syllabi%202024-25%20Admitted%20Btach%20(10.1.2025)%20(1)%20(1).pdf
-BATCH|w.e.f. 2024-25 admitted batch; semesters 1-2 common 2024 first-year scheme (from CSE 2024 scheme document; paired courses depend on section)
+BATCH|2024 admitted batch onwards; semesters 1-2 = common 2024-25 first-year scheme (NEW UG I Yr Scheme 2024), Section A-E order shown (Sections F-J take the two semesters in swapped order)
 B|CHE|B.Tech. Chemical Engineering
-S1|MTH 24101|Mathematics I|4
-S1|PHY 24102 / CHY 24107|Physics / Engineering Chemistry|3
-S1|CE 24103 / EE 24108|Engineering Mechanics / Basic Electrical & Electronics Engineering|4
-S1|ME 24104 / ME 24109|Engineering Graphics / Manufacturing Science|1
-S1|CSE 24105 / CHY 24110|Computer Programming & Problem Solving / Environmental Science|2
-S1|HUM 24106 / BSE 24111|Communication Skill / Biology for Engineers|
-S1|CE 24121 / EE 24125|Engineering Mechanics / Basic Electrical & Electronics Engineering Lab|1|L
-S1|PHY 24122 / CHY 24126|Physics / Engineering Chemistry Laboratory|1
-S1|ME 24123 / ME 24127|Engineering Graphics / Manufacturing Science Laboratory|1
-S1|CSE 24124 / HUM 24128|Computer Programming / Language Laboratory|1
-S2|MTH 24102|Mathematics II|4
-S2|CHY 24107 / PHY 24102|Engineering Chemistry / Physics|3
-S2|EE 24108 / CE 24103|Basic Electrical & Electronics Engineering / Engineering Mechanics|4
-S2|ME 24109 / ME 24104|Manufacturing Science / Engineering Graphics|1
-S2|CHY 24110 / CSE 24105|Environmental Science / Computer Programming & Problem Solving|2
-S2|BSE 24111 / HUM 24106|Biology for Engineers / Communication Skill|
-S2|CHY 24125 / PHY 24121|Engineering Chemistry / Physics Laboratory|1
-S2|EE 24126 / CE 24122|Basic Electrical & Electronics Engineering / Mechanics Laboratory|1
-S2|ME 24127 / ME 24123|Manufacturing Science / Engineering Graphics Laboratory|1
-S2|HUM 24128 / CSE 24124|Language Laboratory / Computer Programming Lab|1|L
+S1|MTH24101|Mathematics 1|4
+S1|PHY24102|Physics|3
+S1|CE24103|Engineering Mechanics|4
+S1|ME24104|Engineering Graphics|1
+S1|CSE24105|Computer Programming & Problem Solving|2
+S1|HUM24106|Communication Skill|1
+S1|CE24121|Engineering Mechanics Laboratory|1|L
+S1|PHY24122|Physics Laboratory|1|L
+S1|ME24123|Engineering Graphics Laboratory|1|L
+S1|CSE24124|Computer Programming Laboratory|1|L
+S1|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
+S2|MTH24102|Mathematics II|4
+S2|CHY24107|Engineering Chemistry|3
+S2|EE24108|Basic Electrical & Electronics Engineering|4
+S2|ME24109|Manufacturing Science|1
+S2|CHY24110|Environmental Science|2
+S2|BSE24111|Biology for Engineers|2
+S2|CHY24125|Engineering Chemistry Laboratory|1|L
+S2|EE24126|Basic Electrical & Electronics Engineering Laboratory|1|L
+S2|ME24127|Manufacturing Science Laboratory|1|L
+S2|HUM24128|Language Laboratory|1|L
+S2|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
 S3|MTH 231|Applied Numerical Methods|4
 S3|HUM 251|Fundamentals of Entrepreneurship|3
 S3|CHE24-211|Chemical Process Calculations|3
@@ -617,3 +647,125 @@ POOL|CHE24-470|Textile Technology
 POOL|CHE24-471|Petrochemical Technology
 POOL|CHE24-472|Statistical Analysis and Design of Experiments in Chemical Engineering
 POOL|CHE24-473|Electrochemical Engineering
+URL|https://www.manit.ac.in/sites/default/files/documents/UG%20Scheme%20Civil%202024.pdf
+BATCH|2024 admitted batch onwards; semesters 1-2 = common 2024-25 first-year scheme (NEW UG I Yr Scheme 2024), Section A-E order shown (Sections F-J take the two semesters in swapped order)
+B|CE|B.Tech. Civil Engineering
+S1|MTH24101|Mathematics 1|4
+S1|PHY24102|Physics|3
+S1|CE24103|Engineering Mechanics|4
+S1|ME24104|Engineering Graphics|1
+S1|CSE24105|Computer Programming & Problem Solving|2
+S1|HUM24106|Communication Skill|1
+S1|CE24121|Engineering Mechanics Laboratory|1|L
+S1|PHY24122|Physics Laboratory|1|L
+S1|ME24123|Engineering Graphics Laboratory|1|L
+S1|CSE24124|Computer Programming Laboratory|1|L
+S1|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
+S2|MTH24102|Mathematics II|4
+S2|CHY24107|Engineering Chemistry|3
+S2|EE24108|Basic Electrical & Electronics Engineering|4
+S2|ME24109|Manufacturing Science|1
+S2|CHY24110|Environmental Science|2
+S2|BSE24111|Biology for Engineers|2
+S2|CHY24125|Engineering Chemistry Laboratory|1|L
+S2|EE24126|Basic Electrical & Electronics Engineering Laboratory|1|L
+S2|ME24127|Manufacturing Science Laboratory|1|L
+S2|HUM24128|Language Laboratory|1|L
+S2|SAS24141/SAS24142/SAS24143/SAS24144|Life Skill Management / Physical Education / NSS / Yoga|1|P
+S3|MTH24231|Applied Numerical Methods|4
+S3|CE24231|Strength of Materials|3
+S3|CE24232|Engineering Surveying|3
+S3|CE24233|Water Supply Engineering|3
+S3|CE24234|Highway Engineering|3
+S3|CE24235|Fluid Mechanics|3
+S3|CE24236|Fluid Mechanics Lab|1
+S3|CE24237|Engineering Surveying Lab|1
+S3|CE24238|Highway Engineering Lab|1
+S3|CE24239|Civil Engineering Materials Lab|2
+S4|CE24241|Design of RCC Structures|3
+S4|CE24242|Advanced Surveying|3
+S4|CE24243|Wastewater Engineering|3
+S4|CE24244|Engineering Hydrology|3
+S4|CE24245|Structural Analysis-I|3
+S4|CE24246|Soil Mechanics|3
+S4|CE24247|Soil Mechanics Lab|1
+S4|CE24248|Water and Wastewater Lab|1
+S4|CE24249|Planning and Design of Building Structures Lab|2|L
+S5|CE24351|Design of Steel Structures|4
+S5|CE24352|Structural Analysis-II|3
+S5|CE24353|Hydraulics and Hydraulic Machines|3
+S5|CE24354|Environmental Pollution & Management|3
+S5|CE24355|Geotechnical Engineering|3
+S5|-|Departmental Elective-1(A)|3|E
+S5|CE24356|Software Applications in Civil Engineering Lab|1|L
+S5|CE24357|Geotechnical Engineering Lab|1
+S5|CE24358|Structural Analysis Lab|1
+S5|CE24359|Internship/ Industrial Training|1|P
+S6|CS24352|Data Structures and Algorithm|4
+S6|CE24361|Irrigation Engineering|4
+S6|CE24362|Traffic Engineering & Transportation Planning|3
+S6|CE24363|Financing, Planning & Management of Construction Projects|3
+S6|-|Departmental Elective-2(A)|3|E
+S6|CE24365|Remote Sensing & GIS Lab|1
+S6|CE24366|Concrete & Steel Testing Lab|1
+S6|CE24367|Traffic Engineering Lab|1
+S6|CE24368|Design Project|1|P
+S7|HUM24451|Engineering Economics and IPR|3
+S7|CE24471|Detailed Project Report Preparation and Valuation of Infrastructure Projects|3
+S7|-|Programme Elective-3 (A)|3|E
+S7|-|Programme Elective-4 (A)|3|E
+S7|-|Open Elective-1(C)|3|E
+S7|CE24472|Project based lab|1|L
+S7|CE24473|B Tech Project|2|P
+S7|CE24474|Industrial / Field Training|1|P
+S8|-|Programme Elective-5 (A) -NPTEL|3|E
+S8|-|Programme Elective-6 (A) -NPTEL|3|E
+S8|CE24481|Internship|8|P
+S8|CE24482|General Proficiency|1|P
+POOL|CE24301|Geotechnical Investigations for Civil Engineering Structures
+POOL|CE24302|Modern Foundations
+POOL|CE24303|Concrete Technology
+POOL|CE24304|Pre-stressed Concrete
+POOL|CE24305|Highway Geometric Design
+POOL|CE24306|Road Safety Audit
+POOL|CE24307|Noise Pollution & Its Control
+POOL|CE24308|Hazardous Waste Management
+POOL|CE24309|GPS Surveying and its Applications
+POOL|CE24310|Remote Sensing and GIS
+POOL|CE24311|Water Resources Systems, Planning and Management
+POOL|CE24312|River Engineering
+POOL|CE24313|Open Channel Hydraulics
+POOL|CE24314|Hydropower Engineering
+POOL|CE24315|Groundwater Engineering and Management
+POOL|CE24401|Ground Improvement Techniques
+POOL|CE24402|Geosynthetics and Reinforced Soil Structures
+POOL|CE24403|Soil Dynamics & Machine Foundation
+POOL|CE24404|Advanced RCC Design
+POOL|CE24405|Bridge Design
+POOL|CE24406|Earthquake Resistant Design of Structures
+POOL|CE24407|Finite Element Method
+POOL|CE24408|Advanced Technologies in Transport Infrastructure
+POOL|CE24409|Road Safety Engineering
+POOL|CE24410|Intelligent Transport Systems
+POOL|CE24411|Analysis and Design of Pavement Structures
+POOL|CE24412|Railway, Airport, and Harbour Engineering
+POOL|CE24413|Environmental Impact Assessment
+POOL|CE24414|Environmental Legislation
+POOL|CE24415|Sustainable Development and Global Environmental Issues
+POOL|CE24416|Industrial Waste Treatment
+POOL|CE24417|Advanced Treatment Methods
+POOL|CE24418|Air Pollution and Control
+POOL|CE24419|Environmental Quality Monitoring
+POOL|CE24420|Digital Processing of Remotely Sensed Data
+POOL|CE24421|Digital Mapping and Cartography
+POOL|CE24422|Mechanics of Sediment Transport
+POOL|CE24423|Machine Learning and Data Analytics in Civil Engineering
+POOL|CE24424|Fluid Measurement Systems
+POOL|CE24425|Design of Hydraulic Structures
+POOL|CE24426|Disaster Management and Mitigation
+POOL|CE24427|Hydroclimatology
+POOL|CE24428|Optimization Methods for Civil Engineers
+POOL|CE24429|Design of Steel-Concrete Composite Structures
+POOL|CE24430|Modern Construction Equipment and Construction Practices
+POOL|CE24431|Mega Projects in Construction
+POOL|CE24432|Recent Advances in Civil Engineering

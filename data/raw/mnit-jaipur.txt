@@ -1,7 +1,34 @@
 COLLEGE|MNIT Jaipur
 URL|https://mnit.ac.in/dept_cse/downloads/Syllabus/UG/2022_CSE_UG.pdf
-BATCH|2022 scheme (Scheme & Syllabi July 2023); first-year institute-common courses not semester-assigned in source, so semesters 1-2 omitted
+BATCH|2022 scheme (Scheme & Syllabi July 2023); dept S1/S2 courses from the 1st/2nd-semester sections (codes 22CPT101-22CPP107; the summary table on p.2 numbers them 22CPT103-22CPP109); first-year Institute Core split (19 cr S1 / 18 cr S2) taken from the MME dept curriculum structure (CS_UG.pdf) - it matches the 19/18 IC credits printed in this scheme; the other half of the batch takes the two IC groups in swapped order
 B|CSE|B.Tech. Computer Science and Engineering
+S1|22CET102|Environmental Science|2
+S1|22CSP102|Programming with Python Lab|1
+S1|22CST101|Computer Science and Programming (Programming with Python)|2
+S1|22CYP102|Engineering Chemistry Lab|1
+S1|22CYT101|Engineering Chemistry|3
+S1|22ECP101|Electronics Engineering Lab|1
+S1|22EEP102|Electrical Engineering Lab|1
+S1|22EET107|Basic Electrical Engineering|2
+S1|22ECT108|Basics of Electronics Engineering|2
+S1|22MAT101|Mathematics I|4
+S1|22CPT101|Discrete Mathematics|3
+S1|22CPT102|Problem Solving using C|2
+S1|22CPP103|Problem Solving Using C Lab|1
+S2|22CEP113|Engineering Drawing and Sketching Lab|1
+S2|22CET112|Engineering Drawing and Sketching|1
+S2|22HSP107|Communication Skills lab|1
+S2|22HST101|Basic Economics|2
+S2|22HST106|English Communication Skills|2
+S2|22MEP102|Product Realization through Manufacturing|1
+S2|22MET101|Introduction to Mechanical Systems|2
+S2|22PHP103|Classical Physics Lab|1
+S2|22PHT101|Classical Physics|3
+S2|22MAT102|Mathematics II|4
+S2|22CPT104|Data Structures|3
+S2|22CPT105|Logic System Design|2
+S2|22CPP106|Data Structures Lab|1
+S2|22CPP107|Logic System Design Lab|1
 S3|22CPT201|Data Communications|3
 S3|22CPT202|Design and Analysis of Algorithms|3
 S3|22CPT203|Digital Circuits and Microprocessors|3
@@ -199,8 +226,32 @@ POOL|-|Embedded SoC & Cyber Physical Systems
 POOL|-|Medical Engineering & Systems
 POOL|-|Mixed Signal IC Design
 URL|https://mnit.ac.in/dept_ee/downloads/Syllabus/UG/EED_NewSchemeUG.pdf
-BATCH|2022 scheme (Scheme & Syllabi May 2023); first-year institute-common courses not semester-assigned in source, so semesters 1-2 omitted
+BATCH|2022 scheme (Scheme & Syllabi May 2023); I+II sem = 37 fixed IC + 13 programme credits = 50; first-year Institute Core split (19 cr S1 / 18 cr S2) taken from the MME dept curriculum structure (CS_UG.pdf) - it matches the 19/18 IC credits printed in this scheme; the other half of the batch takes the two IC groups in swapped order
 B|EE|B.Tech. Electrical Engineering
+S1|22CET102|Environmental Science|2
+S1|22CSP102|Programming with Python Lab|1
+S1|22CST101|Computer Science and Programming (Programming with Python)|2
+S1|22CYP102|Engineering Chemistry Lab|1
+S1|22CYT101|Engineering Chemistry|3
+S1|22ECP101|Electronics Engineering Lab|1
+S1|22EEP102|Electrical Engineering Lab|1
+S1|22EET107|Basic Electrical Engineering|2
+S1|22ECT108|Basics of Electronics Engineering|2
+S1|22MAT101|Mathematics I|4
+S1|22EET108|Power Generation Sources|4
+S2|22CEP113|Engineering Drawing and Sketching Lab|1
+S2|22CET112|Engineering Drawing and Sketching|1
+S2|22HSP107|Communication Skills lab|1
+S2|22HST101|Basic Economics|2
+S2|22HST106|English Communication Skills|2
+S2|22MEP102|Product Realization through Manufacturing|1
+S2|22MET101|Introduction to Mechanical Systems|2
+S2|22PHP103|Classical Physics Lab|1
+S2|22PHT101|Classical Physics|3
+S2|22MAT102|Mathematics II|4
+S2|22EET151|Measurements and Actuators|4
+S2|22EET152|Network Theory|4
+S2|22EEP153|Measurement and Instrumentation Lab|1
 S3|22EET201|Advanced Programming for Design|3
 S3|22EET202|Analysis & Design of Digital Logic Circuits|4
 S3|22EET203|Electrical Machines-I|4
@@ -265,8 +316,33 @@ POOL|22EET940|Power System Stability
 POOL|22EET941|Smart Grid Systems
 POOL|-|Microcontroller Based System Design
 URL|https://mnit.ac.in/dept_mech/downloads/Syllabus/UG/UG_Scheme_Mech.pdf
-BATCH|UG Scheme 2022; first-year institute-common courses not semester-assigned in source, so semesters 1-2 omitted
+BATCH|UG Scheme 2022; dept first-year courses placed per the scheme's Sem I / Sem II syllabus references; first year = 51 credits; first-year Institute Core split (19 cr S1 / 18 cr S2) taken from the MME dept curriculum structure (CS_UG.pdf) - it matches the 19/18 IC credits printed in this scheme; the other half of the batch takes the two IC groups in swapped order
 B|ME|B.Tech. Mechanical Engineering
+S1|22CET102|Environmental Science|2
+S1|22CSP102|Programming with Python Lab|1
+S1|22CST101|Computer Science and Programming (Programming with Python)|2
+S1|22CYP102|Engineering Chemistry Lab|1
+S1|22CYT101|Engineering Chemistry|3
+S1|22ECP101|Electronics Engineering Lab|1
+S1|22EEP102|Electrical Engineering Lab|1
+S1|22EET107|Basic Electrical Engineering|2
+S1|22ECT108|Basics of Electronics Engineering|2
+S1|22MAT101|Mathematics I|4
+S1|22MET103|Applied Probability and Statistics|3
+S1|22MET104|Casting, Welding and Forming|3
+S1|22MEP105|Casting, Welding and Forming Lab|1
+S2|22CEP113|Engineering Drawing and Sketching Lab|1
+S2|22CET112|Engineering Drawing and Sketching|1
+S2|22HSP107|Communication Skills lab|1
+S2|22HST101|Basic Economics|2
+S2|22HST106|English Communication Skills|2
+S2|22MEP102|Product Realization through Manufacturing|1
+S2|22MET101|Introduction to Mechanical Systems|2
+S2|22PHP103|Classical Physics Lab|1
+S2|22PHT101|Classical Physics|3
+S2|22MAT102|Mathematics II|4
+S2|22MET106|Engineering Thermodynamics|4
+S2|22MET107|Engineering Mechanics|3
 S3|22MET201|Fluid Mechanics|4
 S3|22MET202|Kinematics of Machines|3
 S3|22MET203|Materials Science and Engineering|3
@@ -431,44 +507,113 @@ S8|22CEW451|Major Project|9
 S8|-|Program Elective IV|3
 S8|-|Program Elective V|3
 S8|-|Open Elective II|3
-URL|https://mnit.ac.in/dept_mme/downloads/Syllabus/UG/UG_CS_MME_NEPR.pdf
-BATCH|2022 (NEP) scheme; semesters 1-2 (common courses not listed) and 7-8 (incomplete in source) omitted
+URL|https://mnit.ac.in/dept_mme/downloads/Syllabus/UG/CS_UG.pdf
+BATCH|UG Scheme 2022 - MME dept "Curriculum structure of B.Tech Programme" (22-prefixed codes; S6 codes differ from the separate syllabus book UG_CS_MME_NEPR.pdf, which numbers them 22MTT310-22MTP312)
 B|MME|B.Tech. Metallurgical and Materials Engineering
-S3|22MTT203|Introduction to Extractive Metallurgy|4
-S3|22MTT201|Electrometallurgy & Corrosion|4
+S1|22CET102|Environmental Science|2
+S1|22CSP102|Programming with Python Lab|1
+S1|22CST101|Computer Science and Programming (Programming with Python)|2
+S1|22CYP102|Engineering Chemistry Lab|1
+S1|22CYT101|Engineering Chemistry|3
+S1|22ECP101|Electronics Engineering Lab|1
+S1|22EEP102|Electrical Engineering Lab|1
+S1|22EET107|Basic Electrical Engineering|2
+S1|22ECT108|Basics of Electronics Engineering|2
+S1|22MAT101|Mathematics I|4
+S1|22MTT101|Introduction to Engineering Materials|3
+S1|22MTT102|Fuels, Furnaces and Refractories|4
+S2|22CEP113|Engineering Drawing and Sketching Lab|1
+S2|22CET112|Engineering Drawing and Sketching|1
+S2|22HSP107|Communication Skills lab|1
+S2|22HST101|Basic Economics|2
+S2|22HST106|English Communication Skills|2
+S2|22MEP102|Product Realization through Manufacturing|1
+S2|22MET101|Introduction to Mechanical Systems|2
+S2|22PHP103|Classical Physics Lab|1
+S2|22PHT101|Classical Physics|3
+S2|22MAT102|Mathematics II|4
+S2|22MTT151|Introduction to Physical Metallurgy|4
+S2|22MTT152|Mineral Processing|3
+S2|ICP101|Creative Arts / Sports / NSS|1
+S2|ICP102|Discipline|1
+S3|22MTT201|Electrometallurgy and Corrosion|4
+S3|22MTT202|Foundry Technology|4
+S3|22MTT203|Introduction to Extractive metallurgy|4
 S3|22MTT204|Mechanical Behaviour and Testing of Metals|4
 S3|22MTT205|Metallurgical Thermodynamics and Kinetics|4
-S3|22MTT202|Foundry Technology|4
-S3|22MTP209|Testing of Materials Lab|1
 S3|22MTP206|Foundry Technology Lab|1
-S3|22MTP208|Mineral Processing Lab|1
 S3|22MTP207|Fuel, Furnaces and Refractories Lab|1
-S4|22MTT253|Mechanical Working of Metals|4
-S4|22MTT252|Iron Making|4
-S4|22MTT255|Phase Transformations|4
-S4|22MTT254|NDT and Evaluation|3
+S3|22MTP208|Mineral Processing Lab|1
+S3|22MTP209|Testing of Materials Lab|1
 S4|22MTT251|Basics of Transport Phenomena|4
-S4|22MTP258|Metallography & Structural Characterization Lab|1
-S4|22MTP256|Electrometallurgy and Corrosion Lab|1
-S4|22MTP259|Non Destructive Testing & Metallurgical Analysis Lab|1
+S4|22MTT252|Iron Making|4
+S4|22MTT253|Mechanical Working of Metals|4
+S4|22MTT254|NDT and Evaluation|3
+S4|22MTT255|Phase Transformation|4
+S4|22MTP256|Electrometallurgy and Corrosion Lab.|1
 S4|22MTP257|Metal Working Lab|1
+S4|22MTP258|Metallography and Structural Characterization Lab|1
+S4|2MTP259|NDT and Metallurgical Analysis Lab|1
+S4|22MET291|Introduction to Computer Aided Design and Computer Aided Manufacturing|2
+S4|22MET292|Introduction to Computer Aided Design and Computer Aided Manufacturing Lab|1
+S5|22MTT301|Introduction to Nano Materials and Technology|3
 S5|22MTT302|Materials Characterization|3
-S5|22MTT305|Production of Sponge Iron and Ferroalloys|3
-S5|22MTT301|Introduction to Nanomaterials and Technology|3
 S5|22MTT303|Powder Metallurgy|3
 S5|22MTT304|Principles of Heat Treatment|4
-S5|22MTP308|Material Characterization Lab|1
+S5|22MTT305|Production of Sponge Iron and Ferroalloys|3
 S5|22MTP306|Extractive Metallurgy and Thermodynamics Lab|1
-S5|22MTP309|Powder Metallurgy Lab|1
 S5|22MTP307|Heat Treatment and Thermodynamics Lab|1
-S6|22MTT311|Joining of Materials|4
-S6|22MTT314|Steel Making|4
-S6|22MTT313|Non-Ferrous Extractive Metallurgy|4
-S6|22MTT310|Composite Materials|4
-S6|22MTP312|Joining of Materials Lab|1
+S5|22MTP308|Materials Characterization Lab|1
+S5|22MTP309|Powder Metallurgy Lab|1
+S5|-|Program Elective – I|3
+S6|22MTT351|Composite Materials|4
+S6|22MTT352|Joining of Materials|4
+S6|22MTT353|Non-Ferrous Extractive Metallurgy|4
+S6|22MTT354|Steel Making|4
+S6|22MTP355|Joining of Materials Lab|1
+S6|-|Program Elective – II|3
+S6|22BMT921|Basics of Management|3
+S6|ICP302|Discipline|1
+S7|22MTO401|Training Seminar|2
+S7|22MTW401|Minor Project|3
+S7|-|Program Elective – III|3
+S7|-|Program Elective- IV|3
+S7|-|Program Elective- V|3
+S7|-|Open Elective-I|3
+S8|22MTW451|Major Project|9
+S8|-|Program Elective- VI|3
+S8|-|Program Elective- VII|3
+S8|-|Open Elective-II|3
+S8|ICP402|Discipline|1
 URL|https://mnit.ac.in/dept_aide/downloads/Syllabus/UG/AIDE_SchemeSyll.pdf
-BATCH|AY 2023-24 tentative scheme (course codes partly unassigned, e.g. 22AIT2xx); semesters 1-2 list only "Institute Core Subjects" so omitted
+BATCH|AY 2023-24 tentative scheme (course codes partly unassigned, e.g. 22AIT2xx); dept S1/S2 courses from this scheme; first-year Institute Core split (19 cr S1 / 18 cr S2) taken from the MME dept curriculum structure (CS_UG.pdf) - it matches the 19/18 IC credits printed in this scheme; the other half of the batch takes the two IC groups in swapped order
 B|AIDS|B.Tech. Artificial Intelligence and Data Engineering
+S1|22CET102|Environmental Science|2
+S1|22CSP102|Programming with Python Lab|1
+S1|22CST101|Computer Science and Programming (Programming with Python)|2
+S1|22CYP102|Engineering Chemistry Lab|1
+S1|22CYT101|Engineering Chemistry|3
+S1|22ECP101|Electronics Engineering Lab|1
+S1|22EEP102|Electrical Engineering Lab|1
+S1|22EET107|Basic Electrical Engineering|2
+S1|22ECT108|Basics of Electronics Engineering|2
+S1|22MAT101|Mathematics I|4
+S1|22AIT1xx|Discrete Structures|3
+S1|22AIT1xx|Problem Solving with C|2
+S1|22AIP1xx|Problem Solving with C Lab|1
+S2|22CEP113|Engineering Drawing and Sketching Lab|1
+S2|22CET112|Engineering Drawing and Sketching|1
+S2|22HSP107|Communication Skills lab|1
+S2|22HST101|Basic Economics|2
+S2|22HST106|English Communication Skills|2
+S2|22MEP102|Product Realization through Manufacturing|1
+S2|22MET101|Introduction to Mechanical Systems|2
+S2|22PHP103|Classical Physics Lab|1
+S2|22PHT101|Classical Physics|3
+S2|22MAT102|Mathematics II|4
+S2|22AIT1xx|Data Structures and Algorithms|3
+S2|22AIT1xx|Mathematics for AI|3
+S2|22AIP1xx|Data Structures and Algorithms Lab|1
 S3|22AIT2xx|Digital Systems and Computer Architecture|4
 S3|22AIT2xx|Algorithm Design|3
 S3|22AIT2xx|Operating System Concepts|3
@@ -519,8 +664,26 @@ S8|-|Program Elective-7|3
 S8|-|Program Elective-7 Lab|1|E
 S8|-|Open Elective-2|3
 URL|https://www.mnit.ac.in/dept_chemical/academics
-BATCH|B.Tech. Chemical Engineering Scheme & Syllabi 2023 (new scheme, per-semester PDFs); semesters 1-2 not included
+BATCH|S3-S8: B.Tech. Chemical Engineering 2022-scheme per-semester PDFs (III_UG..VIII_UG); S1-S2: the only first-year scheme on the CHE dept page is the NEW 1st Year B.Tech. Chemical Engineering Scheme & Syllabi - 2026 (1st_Sem.pdf / 2nd_Sem.pdf, 26-prefixed codes, IC bucket courses may swap semesters) - so S1-S2 belong to the 2026 batch
 B|CHE|B.Tech. Chemical Engineering
+S1|-|Mathematics I|3
+S1|-|Chemistry (IC bucket*)|3
+S1|-|Makers Lab (ME+EE+ECE)|6
+S1|26CHT101|Data Analytics|2
+S1|-|Chemistry Lab (IC Lab bucket*)|1
+S1|26CHT102|Introduction to Chemical Engineering|2
+S1|26CHT103|Computer Aided Numerical Methods|2
+S1|26CHP101|Computer Aided Numerical Methods Lab|1
+S2|-|Mathematics II|3
+S2|-|Physics (IC bucket*)|3
+S2|-|Python Programming and Lab (IC bucket*)|3
+S2|-|Environmental Science|1
+S2|-|Soft Skills Foundational Lab|1
+S2|-|Ethics And Human Values|1
+S2|-|Physics Lab (IC Lab bucket*)|1
+S2|-|Engg. Drawing and Sketching Lab (IC Lab bucket*)|1
+S2|26CHT151|Chemical Engineering Thermodynamics-I|3
+S2|26CHT152|Chemical Process Calculations|4
 S3|22CHT201|Chemical Engineering Thermodynamics-II|4
 S3|22CHT202|Computer Aided Numerical Methods|4
 S3|22CHT203|Conventional & Alternate Energy Resources|3

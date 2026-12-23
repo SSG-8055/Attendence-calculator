@@ -1,0 +1,271 @@
+COLLEGE|IIIT Sonepat
+URL|https://iiitsonepat.ac.in/uploads/1750128047852--20250117063405.syllabus-for-b.tech.-cse-%20(1).pdf
+BATCH|Scheme and Syllabus applicable for academic session 2023-24 (listed on iiitsonepat.ac.in as 'from 2023-24 Batch Onwards'; latest published). Sem VII and VIII each offer either Industry/In-House Internship (21 cr) OR main course subjects (21 cr); shown here: Sem VII = main course subjects, Sem VIII = internship (the Sem VIII main-course list repeats Sem VII subjects and sums to 22, not the printed 21). UCS201 Summer Internship carries 0 credits. No newer B.Tech CSE(AI) scheme published.
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MAL101|Engineering Mathematics-I|4|
+S1|SAP102|Health, Sports & Safety|2|
+S1|BEL103|Fundamental of Electrical and Electronics Engineering|3|
+S1|BSL104|Applied Science|3|
+S1|UCS001|Computer Programming|3|
+S1|ECL106|Analog Electronics|3|
+S1|HUL107|Environmental Studies|2|
+S1|BEL108|Fundamental of Electrical and Electronics Engineering Lab|1|
+S1|BSL109|Applied Science Lab|1|
+S1|UCS051|Computer Programming Lab|1|
+S1|ECL111|Analog Electronics Lab|1|
+S2|MAL201|Engineering Mathematics-II|4|
+S2|ECL202|Digital Electronics|3|
+S2|UCS002|Data Structure|3|
+S2|HUL204|Communication Skills|2|
+S2|UCS003|Web Designing|3|
+S2|UCS004|Object Oriented Programming using C++|3|
+S2|ECL207|Digital Electronics Lab|1|
+S2|UCS052|Data Structure Lab|1|
+S2|HUL209|Communication Skills Lab|1|
+S2|UCS053|Web Designing Lab|1|
+S2|UCS054|Object Oriented Programming using C++Lab|1|
+S3|UCS005|Discrete Mathematics|4|
+S3|UCS006|Design and Analysis of Algorithms|3|
+S3|UCS007|Computer Organization|3|
+S3|UCS008|Object Oriented Programming using Java|3|
+S3|UCS009|Automata and Formal Languages|4|
+S3|UCS010|Database Management Systems|3|
+S3|UCS056|Design and Analysis of Algorithms Lab|1|
+S3|UCS057|Computer Organization Lab|1|
+S3|UCS058|Object Oriented Programming using Java lab|1|
+S3|UCS060|Database Management Systems Lab|1|
+S4|UCS011|Software Engineering|3|
+S4|UCS012|Probability and Statistical & Numerical Methods|4|
+S4|UCS013|Operating System|3|
+S4|UCS014|Computer Networks|3|
+S4|UCS015|Microprocessor and Interfacing|3|
+S4|UCS016|Compiler Design|3|
+S4|UCS061|Software Engineering Lab|1|
+S4|UCS063|Operating System Lab|1|
+S4|UCS064|Computer Networks Lab|1|
+S4|UCS065|Microprocessor and Interfacing Lab|1|
+S4|UCS066|Compiler Design Lab|1|
+S5|UCS017|Enterprise Java|3|
+S5|UCS018|Information Security|3|
+S5|UCS019|Mathematics for Data Science|4|
+S5|-|Elective-V-I|3|E
+S5|UCS020|Professional Communication and Soft Skills|3|
+S5|UCS021|Machine Learning|3|
+S5|UCS067|Enterprise Java Lab|1|
+S5|UCS068|Information Security Lab|1|
+S5|UCS071|Machine Learning Lab|1|
+S5|UCS201|Summer Internship|0|P
+S5|-|Elective-V-I Lab|1|L
+S6|UCS022|Artificial Intelligence|3|
+S6|-|Management Elective -VI-I|3|E
+S6|-|Elective II|3|E
+S6|-|Elective III|3|E
+S6|UCS023|Distributed Database and Cloud Computing|3|
+S6|UCS072|Artificial Intelligence Lab|1|
+S6|-|Elective II Lab|1|L
+S6|-|Elective III Lab|1|L
+S6|UCS202|Minor Project-I|2|P
+S7|UCS205|Major Project|5|P
+S7|-|Elective I|3|E
+S7|-|Elective II|3|E
+S7|-|Elective III|3|E
+S7|UCS024|Data Analytics &Visualization|3|
+S7|-|Elective IV|3|E
+S7|UCS074|Data Analytics &Visualization Lab|1|
+S8|UCS207/UCS208|Industry Internship Project / In House Internship|21|P
+POOL|UCS101|Data Warehousing and Data Mining
+POOL|UCS102|Big Data
+POOL|UCS103|Organizational Behavior
+POOL|UCS104|Professional Ethics
+POOL|UCS105|Forecasting methods and applications
+POOL|UCS106|Full Stack Development
+POOL|UCS107|Object Oriented Analysis and Design
+POOL|UCS108|Internet of Things
+POOL|UCS109|Advanced Software Engineering
+POOL|UCS110|Soft Computing
+POOL|UCS111|Signal and Image Processing
+POOL|UCS112|Sensors Technology
+POOL|UCS113|GPU Computing
+POOL|UCS114|Deep Learning
+POOL|UCS115|Blockchain Technologies
+POOL|UCS116|Security & Privacy
+POOL|UCS117|Software Project Management
+POOL|UCS118|Operational Research
+POOL|UCS119|Research Methodology
+URL|https://iiitsonepat.ac.in/uploads/1750128074168--20250117063442.scheme-and-syllabus-for-b.tech.-it-%20(1).pdf
+BATCH|Scheme and Syllabus applicable for academic session 2023-24 (listed on iiitsonepat.ac.in as 'from 2023-24 Batch Onwards'; latest published). Sem VII and VIII each offer either Industry/In-House Internship (21 cr) OR main course subjects (21 cr); shown here: Sem VII = main course subjects, Sem VIII = internship (the Sem VIII main-course list repeats Sem VII subjects and sums to 22, not the printed 21). UCS201 Summer Internship carries 0 credits. No newer B.Tech CSE(AI) scheme published.
+B|IT|B.Tech. Information Technology
+S1|MAL101|Engineering Mathematics-I|4|
+S1|SAP102|Health, Sports & Safety|2|
+S1|BEL103|Fundamental of Electrical and Electronics Engineering|3|
+S1|BSL104|Applied Science|3|
+S1|UCS001|Computer Programming|3|
+S1|ECL106|Analog Electronics|3|
+S1|HUL107|Environmental Studies|2|
+S1|BEL108|Fundamental of Electrical and Electronics Engineering Lab|1|
+S1|BSL109|Applied Science Lab|1|
+S1|UCS051|Computer Programming Lab|1|
+S1|ECL111|Analog Electronics Lab|1|
+S2|MAL201|Engineering Mathematics-II|4|
+S2|ECL202|Digital Electronics|3|
+S2|UCS002|Data Structure|3|
+S2|HUL204|Communication Skills|2|
+S2|UCS003|Web Designing|3|
+S2|UCS004|Object Oriented Programming using C++|3|
+S2|ECL207|Digital Electronics Lab|1|
+S2|UCS052|Data Structure Lab|1|
+S2|HUL209|Communication Skills Lab|1|
+S2|UCS053|Web Designing Lab|1|
+S2|UCS054|Object Oriented Programming using C++Lab|1|
+S3|UCS005|Discrete Mathematics|4|
+S3|UCS006|Design and Analysis of Algorithms|3|
+S3|UCS007|Computer Organization|3|
+S3|UCS008|Object Oriented Programming using Java|3|
+S3|UCS009|Automata and Formal Languages|4|
+S3|UCS010|Database Management Systems|3|
+S3|UCS056|Design and Analysis of Algorithms Lab|1|
+S3|UCS057|Computer Organization Lab|1|
+S3|UCS058|Object Oriented Programming using Java lab|1|
+S3|UCS060|Database Management Systems Lab|1|
+S4|UCS011|Software Engineering|3|
+S4|UCS012|Probability and Statistical & Numerical Methods|4|
+S4|UCS013|Operating System|3|
+S4|UCS014|Computer Networks|3|
+S4|UCS015|Microprocessor and Interfacing|3|
+S4|UCS016|Compiler Design|3|
+S4|UCS061|Software Engineering Lab|1|
+S4|UCS063|Operating System Lab|1|
+S4|UCS064|Computer Networks Lab|1|
+S4|UCS065|Microprocessor and Interfacing Lab|1|
+S4|UCS066|Compiler Design Lab|1|
+S5|UCS017|Enterprise Java|3|
+S5|UCS018|Information Security|3|
+S5|UIT001|Number Theory|4|
+S5|-|Elective-V-I|3|E
+S5|UCS020|Professional Communication and Soft Skills|3|
+S5|UCS021|Machine Learning|3|
+S5|UCS067|Enterprise Java Lab|1|
+S5|UCS068|Information Security Lab|1|
+S5|UCS071|Machine Learning Lab|1|
+S5|UCS201|Summer Internship|0|P
+S5|-|Elective-V-I Lab|1|L
+S6|UCS022|Artificial Intelligence|3|
+S6|-|Management Elective -VI-I|3|E
+S6|-|Elective II|3|E
+S6|-|Elective III|3|E
+S6|UIT002|Cryptography|3|
+S6|UCS072|Artificial Intelligence Lab|1|
+S6|UIT052|Cryptography Lab|1|
+S6|-|Elective III Lab|1|L
+S6|UCS202|Minor Project-I|2|P
+S7|UCS205|Major Project|5|P
+S7|-|Elective I|3|E
+S7|-|Elective II|3|E
+S7|-|Elective III|3|E
+S7|UCS024|Data Analytics &Visualization|3|
+S7|-|Elective IV|3|E
+S7|UCS074|Data Analytics &Visualization Lab|1|
+S8|UCS207/UCS208|Industry Internship Project / In House Internship|21|P
+POOL|UCS101|Data Warehousing and Data Mining
+POOL|UCS102|Big Data
+POOL|UCS103|Organizational Behavior
+POOL|UCS104|Professional Ethics
+POOL|UIT101|Cyber Security and Cyber Law
+POOL|UIT102|Wireless Network Security
+POOL|UCS108|Internet of Things
+POOL|UIT103|Image and Video processing
+POOL|UIT104|Image and Video forensics
+POOL|UIT105|Computer Forensic and Crypto System
+POOL|UCS115|Block Chain Technology
+POOL|UIT107|IOT security
+POOL|UCS106|Full Stack Development
+POOL|UCS114|Deep Learning
+POOL|UCS116|Security & Privacy
+POOL|UCS118|Operational Research
+POOL|UCS119|Research Methodology
+URL|https://iiitsonepat.ac.in/uploads/1750128017467-20250117063539.annexture-viii-scheme-and-syllabus-for-b.tech.-cse-dsa-%20(2).pdf
+BATCH|Scheme and Syllabus applicable for academic session 2023-24 (listed on iiitsonepat.ac.in as 'from 2023-24 Batch Onwards'; latest published). Sem VII and VIII each offer either Industry/In-House Internship (21 cr) OR main course subjects (21 cr); shown here: Sem VII = main course subjects, Sem VIII = internship (the Sem VIII main-course list repeats Sem VII subjects and sums to 22, not the printed 21). UCS201 Summer Internship carries 0 credits. No newer B.Tech CSE(AI) scheme published.
+B|CSDA|B.Tech. Computer Science and Engineering (Data Science and Analytics)
+S1|MAL101|Engineering Mathematics-I|4|
+S1|SAP102|Health, Sports & Safety|2|
+S1|BEL103|Fundamental of Electrical and Electronics Engineering|3|
+S1|BSL104|Applied Science|3|
+S1|UCS001|Computer Programming|3|
+S1|ECL106|Analog Electronics|3|
+S1|HUL107|Environmental Studies|2|
+S1|BEL108|Fundamental of Electrical and Electronics Engineering Lab|1|
+S1|BSL109|Applied Science Lab|1|
+S1|UCS051|Computer Programming Lab|1|
+S1|ECL111|Analog Electronics Lab|1|
+S2|MAL201|Engineering Mathematics-II|4|
+S2|ECL202|Digital Electronics|3|
+S2|UCS002|Data Structure|3|
+S2|HUL204|Communication Skills|2|
+S2|UCS003|Web Designing|3|
+S2|UCS004|Object Oriented Programming using C++|3|
+S2|ECL207|Digital Electronics Lab|1|
+S2|UCS052|Data Structure Lab|1|
+S2|HUL209|Communication Skills Lab|1|
+S2|UCS053|Web Designing Lab|1|
+S2|UCS054|Object Oriented Programming using C++Lab|1|
+S3|UCS005|Discrete Mathematics|4|
+S3|UCS006|Design and Analysis of Algorithms|3|
+S3|UCS007|Computer Organization|3|
+S3|UCS008|Object Oriented Programming using Java|3|
+S3|UCS009|Automata and Formal Languages|4|
+S3|UCS010|Database Management Systems|3|
+S3|UCS056|Design and Analysis of Algorithms Lab|1|
+S3|UCS057|Computer Organization Lab|1|
+S3|UCS058|Object Oriented Programming using Java lab|1|
+S3|UCS060|Database Management Systems Lab|1|
+S4|UCS011|Software Engineering|3|
+S4|UCS012|Probability and Statistical & Numerical Methods|4|
+S4|UCS013|Operating System|3|
+S4|UCS014|Computer Networks|3|
+S4|UCS015|Microprocessor and Interfacing|3|
+S4|UCS016|Compiler Design|3|
+S4|UCS061|Software Engineering Lab|1|
+S4|UCS063|Operating System Lab|1|
+S4|UCS064|Computer Networks Lab|1|
+S4|UCS065|Microprocessor and Interfacing Lab|1|
+S4|UCS066|Compiler Design Lab|1|
+S5|UDS001|Data Mining and Visualization|3|
+S5|UDS002|Introduction to Cryptography|3|
+S5|UCS019|Mathematics for Data Science|4|
+S5|-|Elective-V-I|3|E
+S5|UCS020|Professional Communication and Soft Skills|3|
+S5|UCS021|Machine Learning|3|
+S5|UDS051|Data Mining and Visualization Lab|1|
+S5|UDS052|Introduction to Cryptography Lab|1|
+S5|UCS071|Machine Learning Lab|1|
+S5|UCS201|Summer Internship|0|P
+S5|-|Elective-V-I Lab|1|L
+S6|UCS022|Artificial Intelligence|3|
+S6|-|Management Elective -VI-I|3|E
+S6|UDS004|Big Data Analytics|3|
+S6|-|Elective VI-I|3|E
+S6|UCS023|Distributed Database and Cloud Computing|3|
+S6|UCS072|Artificial Intelligence Lab|1|
+S6|UDS054|Big Data Analytics Lab|1|
+S6|-|Elective VI-I Lab|1|L
+S6|UCS202|Minor Project-I|2|P
+S7|UCS205|Major Project|5|P
+S7|-|Elective I|3|E
+S7|-|Elective II|3|E
+S7|-|Elective III|3|E
+S7|UDS004|Advanced Data Analytics|3|
+S7|UDS005|Advanced Deep Learning|3|
+S7|UDS054|Advanced Data Analytics Lab|1|
+S8|UCS207/UCS208|Industry Internship Project / In House Internship|21|P
+POOL|UDS101|Embedded System and IOT
+POOL|UDS102|Signal and Image Processing
+POOL|UCS103|Organizational Behavior
+POOL|UCS104|Professional Ethics
+POOL|UDS105|Natural Language Processing
+POOL|UDS106|Soft Computing and Evolutionary AI
+POOL|UDS107|Brain Computer Interaction
+POOL|UDS108|Computer Vision
+POOL|UDS109|Robotic Intelligence
+POOL|UCS116|Security & Privacy
+POOL|UCS117|Operational Research
+POOL|UCS118|Research Methodology

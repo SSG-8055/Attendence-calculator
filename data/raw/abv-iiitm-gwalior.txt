@@ -1,0 +1,252 @@
+COLLEGE|ABV-IIITM Gwalior
+BATCH|B.Tech course of study, 2023 batch onwards (updated document)
+URL|https://iiitm.ac.in/public/uploads/media_uploads/1773133621_B-Tech-in-Computer-Science-and-Engineering-2023-Updated.pdf
+B|CSE|Computer Science and Engineering
+S1|EE101|Fundamentals of Electrical and Electronics|4
+S1|ES101|Engineering Physics|4
+S1|ES102|Engineering Mathematics|4
+S1|EE102|Engineering Design Principles|3
+S1|CS101|Principles of Computer Programming|4
+S1|HS101|Freshman Skills|2
+S1|HS102|Sports and Physical Education|2
+S2|EE103|Digital Electronics|4
+S2|ES103|Probability and Statistics|4
+S2|CS102|Data Structures|4
+S2|EE104|Hardware Workshop|3|L
+S2|CS103|Object Oriented Programming|4
+S2|HS103|Ecology and Environment Sciences|2
+S2|CS104|Mobile Application Technologies|2
+S3|HS201|Indian Culture, Ethics and Moral Values|2
+S3|CS201|Discrete Structures|4
+S3|CS202|Computer Organization and Architecture|4
+S3|CS203|Design and Analysis of Algorithms|4
+S3|CS204|Database Systems|4
+S3|CS205|Paradigms of Programming Languages|4
+S4|HS202|Entrepreneurship and Innovation|2
+S4|CS206|Theory of Computation|3
+S4|CS207|Operating Systems|4
+S4|CS208|Computer Networks|4
+S4|CS209|Mathematical Foundations of Computing|4
+S4|CS210|Software Engineering|4
+S5|MS301|Business Economics|3
+S5|CS0XX|Department Elective-1|3|E
+S5|CS304|Data Analytics and Visualisation|3
+S5|CS301|Compiler Design|4
+S5|CS302|Computer Graphics|4
+S5|CS303|Trustworthy Artificial Intelligence|4
+S6|EN301|Art of Engineering Research|2
+S6|-|Multidisciplinary/Open Elective-1/MOOC 1|3|E
+S6|CS0XX|Department Elective-2|3|E
+S6|CS305|Nature Inspired Computing|3
+S6|CS306|Machine Learning|4
+S6|CS307|Information Security Systems|4
+S7|-|Multidisciplinary/Open Elective-2/MOOC 2|3|E
+S7|CS0XX|Department Elective-3|3|E
+S7|CS401|Natural Language Processing|4
+S7|CS402|Digital Image Processing|4
+S7|CS403|Cloud Computing|3
+S7|CS404|Big Data Analytics|3
+S7|CS498|Colloquium (Based on industrial training)/MOOC|3|P
+S8|CS499|BTech Project/Internship|12|P
+S8|-|Multidisciplinary/Open Elective-3/MOOC 3|3|E
+POOL|-|Graph Theory
+POOL|-|Software, System Analysis and Design
+POOL|-|Digital Signal Processing
+POOL|-|Microprocessor and Interfacing
+POOL|-|Cryptography and Network Security
+POOL|-|Control System Engineering
+POOL|-|System Simulation and Modeling
+POOL|-|IoT Protocols
+POOL|-|Game Programming
+POOL|-|Formal languages and Automata
+POOL|-|Advanced Network Technologies
+POOL|-|Empirical Techniques in Software Engineering
+POOL|-|Digital Water Marking and Steganalysis
+POOL|-|Deep Learning
+POOL|-|Blockchain Technology
+POOL|-|Introduction to Robotics
+POOL|-|Stochastic Processes and Queuing Theory
+POOL|-|Advanced Competitive Programming
+POOL|-|Network Programming
+POOL|-|Combinatorial Mathematics
+POOL|-|Network Design and Optimization
+POOL|-|Software reliability
+POOL|-|Computer Vision
+POOL|-|Recommender Systems
+POOL|-|Modern Cryptography
+POOL|-|Robot Motion Planning
+POOL|-|Optimization Techniques
+POOL|-|Game Theory and Applications
+POOL|-|Human – Computer Interaction
+POOL|-|Randomized Algorithms
+URL|https://iiitm.ac.in/public/uploads/media_uploads/1773140083_B-Tech-in-Electrical-and-Electronics-Engineering-2023-Updated.pdf
+B|EEE|Electrical and Electronics Engineering
+S1|EE101|Fundamentals of Electrical and Electronics|4
+S1|ES101|Engineering Physics|4
+S1|ES102|Engineering Mathematics|4
+S1|EE102|Engineering Design Principles|3
+S1|CS101|Principles of Computer Programming|4
+S1|HS101|Freshman Skills|2
+S1|HS102|Sports and Physical Education|2
+S2|EE103|Digital Electronics|4
+S2|ES103|Probability and Statistics|4
+S2|IT102|Data Structures|4
+S2|EE104|Hardware Workshop|3|L
+S2|CS103|Object Oriented Programming|4
+S2|HS103|Ecology and Environment Sciences|2
+S2|CS104|Mobile Application Technologies|2
+S3|HS201|Indian Culture, Ethics and Moral Values|2
+S3|EE207|Signals & Systems|4
+S3|EE202|Network Analysis & Synthesis|4
+S3|CS202|Computer Organization & Architecture|4
+S3|EE203|Microelectronics: Devices and Materials|4
+S3|EE208|Electromagnetic Theory|4
+S4|MS619|Entrepreneurship and Innovation|2
+S4|EE302|System Design using HDL|4
+S4|EE303|Microprocessor and Interfacing|4
+S4|EE201|Principles of Communication|4
+S4|EE204|Analog Electronics|4
+S4|EE209|Control System|4
+S5|MS603|Business Economics|3
+S5|-|Multidisciplinary/Open Elective-1/MOOC3|3|E
+S5|-|Department Elective-1|3|E
+S5|EE301|Digital Signal Processing|4
+S5|EE205|VLSI Design|4
+S5|EE206|Wireless Communication|4
+S6|EN301|Art of Engineering Research|2
+S6|-|Multidisciplinary/Open Elective-2/MOOC4|3|E
+S6|-|Department Elective-2|3|E
+S6|EE304|IoT and Applications|4
+S6|EE305|RF Circuit & Antenna Design|4
+S6|EE306|Microcontroller and Embedded Systems|4
+S7|-|Multidisciplinary/Open Elective-3/MOOC5|3|E
+S7|-|Department Elective-3|3|E
+S7|EE401|Trustworthy AI and Machine Learning|4
+S7|EE402|Intelligent Transportation Systems|3
+S7|EE403|Power Electronics|4
+S7|EE404|IC Technology|3
+S7|EE498|Colloquium (Based on industrial training)/MOOC|3|P
+S8|EE499|BTech Project/Internship|12|P
+S8|-|Multidisciplinary/Open Elective-4/MOOC6|3|E
+URL|https://iiitm.ac.in/public/uploads/media_uploads/1770714130_BTech-MSC-2023-Onward.pdf
+BATCH|From batch 2023 (several slots are printed as 3/4 credits)
+B|MNC|Mathematics and Scientific Computing
+S1|EE101|Fundamentals of Electrical and Electronics|4
+S1|PH101|Engineering Physics|4
+S1|MA101|Engineering Mathematics|4
+S1|EE102|Engineering Design Principles|3
+S1|CS101|Computer Programming|4
+S1|HS101|Freshman Skills|2
+S1|HS102|Sports and Physical Education|2
+S2|EE103|Digital Electronics|4
+S2|MA102|Probability and Statistics|4
+S2|CS102|Data Structures|4
+S2|EE104|Hardware Workshop|3|L
+S2|IT103|Object Oriented Programming|4
+S2|HS102|Ecology and Environment Sciences|2
+S2|CS104|Mobile Application Technologies|2
+S3|HS201|Indian Culture, Ethics and Moral Values|2
+S3|MA201|Discrete Mathematical Structures|4
+S3|MA202|Differential Equations and Integral Transforms|3
+S3|MA203|Real and Functional Analysis|3
+S3|CS203|Design and Analysis of Algorithms|4
+S3|CS204|Database Systems|4
+S3|MA204|Complex Analysis|3
+S4|HS202|Entrepreneurship and Innovation|2
+S4|CS207|Operating Systems|4
+S4|CS208|Software Engineering|4
+S4|CS210|Microprocessor and Embedded Systems|4
+S4|MA204|Multivariate Data Analysis|4
+S4|MA205|Advanced Numerical Methods|4
+S5|MA301|Fuzzy Sets and Their Applications|3
+S5|MA302|Trustworthy Artificial Intelligence|4
+S5|MA303|Vector Calculus|3
+S5|CS303|Computer Graphics|3
+S5|MA304|Software Reliability|3
+S5|MA0XX|Department Elective-1 (3/4 credits)||E
+S5|MA0XX|Department Elective-2 (3/4 credits)||E
+S5|MS301|Business Economics|3
+S6|MA305|Modelling and Simulation|4
+S6|MA306|Optimization Techniques|4
+S6|MA307|Statistical Inference|4
+S6|MA308|Machine Learning|3
+S6|-|Multidisciplinary/Open Elective-1/MOOC (3/4 credits)||E
+S6|-|Department Elective-3 (3/4 credits)||E
+S6|ENXXX|Art of Engineering Research|3
+S7|MA401|Quantum Computing|3
+S7|MA402|Data Mining and Data Warehousing|4
+S7|MA403|Advanced Graph Theory|3
+S7|MA404|Modern Cryptography|4
+S7|-|Multidisciplinary/Open Elective-2/MOOC (3/4 credits)||E
+S7|MA0XX|Department Elective-4 (3/4 credits)||E
+S7|-|Colloquium|2|P
+S8|MA498|Internship/BTech Project|12|P
+S8|-|Multidisciplinary/Open Elective-3/MOOC (3/4 credits)||E
+POOL|-|Parallel Computing
+POOL|-|Computational Biology
+POOL|-|Stochastic Processes and Applications
+POOL|-|Topology and Differential Geometry
+POOL|-|Data Economics
+POOL|-|Intuitionistic Fuzzy Sets and Applications
+POOL|-|Financial Mathematics
+POOL|-|Cluster Computing
+POOL|-|Digital Image Processing
+POOL|-|Big Data Analytics
+POOL|-|Wavelet Analysis
+POOL|-|Introduction to Game Theory
+POOL|-|Computer Vision
+POOL|-|Business Statistics and Industrial Applications
+POOL|-|Distributed Computing
+POOL|-|Robotics
+URL|https://iiitm.ac.in/public/uploads/media_uploads/1796794093_B-Tech-in-Electronics-and-Computing.pdf
+BATCH|Current course of study published by the EEE department (173 credits)
+B|ENC|Electronics and Computing
+S1|EE101|Fundamentals of Electrical and Electronics|4
+S1|ES101|Engineering Physics|4
+S1|ES102|Engineering Mathematics|4
+S1|EE102|Engineering Design Principles|3
+S1|CS101|Principles of Computer Programming|4
+S1|HS101|Freshman Skills|2
+S1|HS102|Sports and Physical Education|2
+S2|EE103|Digital Electronics|4
+S2|ES103|Probability and Statistics|4
+S2|IT102|Data Structures|4
+S2|EE104|Hardware Workshop|3|L
+S2|CS103|Object Oriented Programming|4
+S2|HS103|Ecology and Environment Sciences|2
+S2|CS104|Mobile Application Technologies|2
+S3|HS201|Indian Culture, Ethics and Moral Values|2
+S3|EE207|Signals & Systems|4
+S3|EE202|Network Analysis & Synthesis|4
+S3|CS202/EC202|Computer Organization & Architecture|4
+S3|EE203|Microelectronics: Devices and Materials|4
+S3|EE208|Electromagnetic Theory|4
+S4|MS619|Entrepreneurship and Innovation|2
+S4|EC203|Database Management System|4
+S4|EC204|Operating Systems and Compilers|4
+S4|EE201|Principles of Communication|4
+S4|EC205|Mathematical Foundations of Computing|4
+S4|EC206|Control System & Automation|4
+S5|MS603|Business Economics|3
+S5|EExxx/ECxxx|Department Elective-1/MOOC3|3|E
+S5|EE301|Digital Signal Processing|4
+S5|EC301|Artificial Intelligence & Soft Computing|3
+S5|EE205|VLSI Design|4
+S5|EC302|Computer Communication Networks|4
+S5|EC307|Discipline Project-I|2|P
+S6|ENxxx|Art of Engineering Research|2
+S6|-|Open Elective-1/MOOC4|3|E
+S6|ECxxx|Program Elective|3|E
+S6|EC303|Quantum Computing|3
+S6|EE304|IoT and Applications|4
+S6|EE306|Microcontroller and Embedded Systems|4
+S6|EC304|Data Science & Machine Learning|4
+S6|EC308|Discipline Project-II|2|P
+S7|-|Open Elective-2/MOOC5|3|E
+S7|EExxx/ECxxx|Departmental Elective-2|3|E
+S7|EC401|Deep Learning & Robotics|4
+S7|EC402|High Performance Computing|4
+S7|EC403|Computer Vision|3
+S7|-|Colloquium (Based on Summer training)|3|P
+S8|EC499|BTech Project/Internship|12|P
+S8|-|Open Elective-3/MOOC-6|3|E

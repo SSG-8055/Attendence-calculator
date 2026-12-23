@@ -1,0 +1,131 @@
+COLLEGE|SASTRA University
+URL|https://apps.sastra.edu/prog/SEEE/2025_26/BECE202526/
+BATCH|SASTRA Deemed University B.Tech. ECE curriculum book 2025-26 (flipbook linked from sastra.edu Curriculum and Syllabus page); total 180 credits. First year is split into Group I / Group II; Group I order used (Group I courses in S1, Group II courses in S2). ENG140 and BIT101R01 share one 2-credit row in the document
+B|ECE|Electronics and Communication Engineering
+S1|ENG140|Gen AI and Effective Communication|2|T
+S1|MAT101R01|Engineering Mathematics – I|4|T
+S1|CSE101R01|Problem Solving & Programming in C|4|T
+S1|PHY101R01|Engineering Physics|4|T
+S1|EEE101R01|Basic Electrical Engineering|3|T
+S1|CIV101|Basic Civil Engineering|3|T
+S1|CIV102|Engineering Mechanics|3|T
+S1|MEC102|Introduction to Engineering Design|2|T
+S2|BIT101R01|Biology for Engineers|2|T
+S2|MAT102R01|Engineering Mathematics – II|4|T
+S2|CSE201R01|Object Oriented Programming in C++|4|T
+S2|CHY101|Engineering Chemistry|4|T
+S2|EIE101R01|Basic Electronics Engineering|3|T
+S2|MEC101|Basic Mechanical Engineering|3|T
+S2|CIV103|Engineering Graphics|3|T
+S3|MAT201R01|Engineering Mathematics – III|4|T
+S3|EEE201R01|Electric Networks|4|T
+S3|ECE101R01|Digital System Design|4|T
+S3|EIE201|Electronic Circuits|4|T
+S3|ECE102|Engineering Electromagnetics|4|T
+S3|ECE103|Digital System Design Laboratory|1|L
+S3|EIE202R01|Electronic Circuits Laboratory|1|L
+S4|MAT301R01|Engineering Mathematics – IV|4|T
+S4|EIE301|Linear Integrated Circuits|4|T
+S4|ECE104|Signals & Systems|4|T
+S4|ECE201R01|Microprocessor & Microcontroller|4|T
+S4|ECE202|Analog Communication|3|T
+S4|-|Department Elective – I|3|E
+S4|EIE302R01|Systems Simulation & Design Laboratory|1|L
+S4|ECE203R01|Microprocessor & Microcontroller Laboratory|1|L
+S5|MAT303|Probability & Random Processes|3|T
+S5|ECE301|Digital Communication|3|T
+S5|ECE204|Digital Signal Processing|4|T
+S5|EIE104R01|Control Engineering|4|T
+S5|-|Department Elective – II|3|E
+S5|-|Department Elective – III|3|E
+S5|ECE302R01|Communication Laboratory|1|L
+S5|ECE205|Digital Signal Processing Laboratory|1|L
+S5|TNP101R01|Soft Skills – I|1|P
+S6|ECE206R01|Antenna & Wave Propagation|3|T
+S6|ECE304R01|Microwave Engineering|3|T
+S6|ECE316R01|Digital VLSI Design|4|T
+S6|-|Department Elective – IV|3|E
+S6|-|Department Elective – V|3|E
+S6|ECE305R01|Microwave Laboratory|1|L
+S6|ECE317|FPGA Laboratory|1|L
+S6|TNP102R01|Soft Skills – II|1|P
+S6|ECE300|Mini Project|3|P
+S7|ECE403|Information Theory & Coding|4|T
+S7|ECE307|Optical Communication|3|T
+S7|ECE404|Wireless Communication|4|T
+S7|ECE336|FPGA Implementation of Signal Processing Systems|4|T
+S7|-|Department Elective – VI|3|E
+S7|MAN105|Professional Ethics|1|T
+S7|ECE337|FPGA Signal Processing Laboratory|1|L
+S8|OEXXXX|Open Elective – I|3|E
+S8|OEXXXX|Open Elective – II|3|E
+S8|OEXXXX|Open Elective – III|3|E
+S8|ECE400|Project Work & Viva Voce|12|P
+POOL|EIE207|Pulse & Wave Shaping Circuits
+POOL|EIE107|Measurements & Instrumentation
+POOL|CSE208|Java Programming
+POOL|PHY211|Materials Science
+POOL|PHY126R01|Device Physics
+URL|https://apps.sastra.edu/prog/SEEE/2025_26/BEEE202526/
+BATCH|SASTRA Deemed University B.Tech. EEE curriculum book 2025-26 (flipbook); first year Group I order used (Group I in S1, Group II in S2)
+B|EE|Electrical and Electronics Engineering
+S1|ENG140|Gen AI and Effective Communication|2|T
+S1|MAT101R01|Engineering Mathematics – I|4|T
+S1|CSE101R01|Problem Solving & Programming in C|4|T
+S1|PHY101R01|Engineering Physics|4|T
+S1|EEE101R01|Basic Electrical Engineering|3|T
+S1|CIV101|Basic Civil Engineering|3|T
+S1|CIV102|Engineering Mechanics|3|T
+S1|MEC102|Introduction to Engineering Design|2|T
+S2|BIT101R01|Biology for Engineers|2|T
+S2|MAT102R01|Engineering Mathematics – II|4|T
+S2|CSE201R01|Object Oriented Programming in C++|4|T
+S2|CHY101|Engineering Chemistry|4|T
+S2|EIE101R01|Basic Electronics Engineering|3|T
+S2|MEC101|Basic Mechanical Engineering|3|T
+S2|CIV103|Engineering Graphics|3|T
+S3|MAT201R01|Engineering Mathematics - III|4|T
+S3|EEE201R01|Electric Networks|4|T
+S3|EIE218R02|Analog Electronic Circuits|4|T
+S3|ECE105R01|Digital Electronics|3|T
+S3|EIE102|Electrical & Electronic Measurements|3|T
+S3|EIE229|Analog Circuits Laboratory|1|L
+S3|EIE103|Electrical & Electronics Measurements Laboratory|1|L
+S4|MAT301R01|Engineering Mathematics - IV|4|T
+S4|EEE102|Electromagnetic Field Theory|3|T
+S4|ECE104|Signals & Systems|4|T
+S4|EEE203|D. C. Machines & Transformers|3|T
+S4|ECE231|Embedded Microcontrollers|3|T
+S4|-|Department Elective – I|3|E
+S4|ECE232|Embedded Microcontrollers Laboratory|1|L
+S4|EEE206|D. C. Machines & Transformers Laboratory|1|L
+S5|MAT307R01|Statistical Methods|4|T
+S5|EEE202R01|Power Electronics|4|T
+S5|EEE204|Transmission & Distribution|4|T
+S5|EEE205|Induction & Synchronous Machines|3|T
+S5|-|Department Elective – II|3|E
+S5|-|Department Elective – III|3|E
+S5|EEE207R01|Power Electronics Laboratory|1|L
+S5|EEE210|Induction & Synchronous Machines Laboratory|1|L
+S5|TNP101R01|Soft Skills- I|1|P
+S6|EEE301|Power System Analysis|4|T
+S6|EIE104R01|Control Engineering|4|T
+S6|EEE303|Solid State Drives|3|T
+S6|-|Department Elective – IV|3|E
+S6|-|Department Elective – V|4|E
+S6|EEE307|Solid state Drives Laboratory|1|L
+S6|EIE105|Control Engineering Laboratory|1|L
+S6|TNP102R01|Soft Skills- II|1|P
+S6|EEE300|Mini Project|3|P
+S7|EEE304|Power System Protection Techniques|3|T
+S7|EEE305|Operation & Control of Power Systems|3|T
+S7|EEE306R01|Renewable Energy Conversion & Storage Systems|4|T
+S7|EEE302|Electrical Machine Design|4|T
+S7|MAN105|Professional Ethics|1|T
+S7|-|Department Elective – VI|4|E
+S7|EEE308|Power Systems Laboratory|1|L
+S7|EEE343|Renewable Energy & Smart Grid Laboratory|1|L
+S8|OEXXXX|Open Elective – I|3|E
+S8|OEXXXX|Open Elective – II|3|E
+S8|OEXXXX|Open Elective – III|3|E
+S8|EEE400|Project & Viva Voce|12|P

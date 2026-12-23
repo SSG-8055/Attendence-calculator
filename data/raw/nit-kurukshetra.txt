@@ -201,34 +201,8 @@ S4|MEPC214|Theory of Machines (Practical)|1|L
 S4|MEPC215|Fluid Machines (Practical)|1|L
 S4|MEPC216|Production Technology-I (Practical)|1|L
 BATCH|1st year: 2023 batch onwards (common scheme); 2nd year: draft CoE scheme w.e.f. 2022-23 (Sem III table unlabelled in source, placed by course numbering); semesters 5-8 not found; Sem 2 programme-specific course not named
-B|CSE|B.Tech. Computer Engineering|https://nitkkr.ac.in/wp-content/uploads/2023/12/Scheme-Syllabi-of-B.Tech_.-2nd-Year-COE-1.pdf
-S1|HSIC101 / HSIC103|Communication Skills in English / Financial Education|3
-S1|MAIC101|Differential Calculus and Differential Equations|3
-S1|PHIC101|Engineering Physics|4
-S1|MEIC102|Engineering Practice|2|L
-S1|CSIC101|Problem Solving and Programming Using C|4
-S1|CHIC101|Energy and Environmental Science|3
-S2|HSIC102 / HSIC104|Economics for Engineers / Business Studies|3
-S2|MAIC102|Integral Calculus and Difference Equations|3
-S2|CSIC100|Digital System Design|4
-S2|CSIC102|Engineering Graphics (Web Design)|2|L
-S2|CSIC104|Programming Using Python|4
-S3|MAIC 201|Mathematics III|4
-S3|CSPC 201|Design and Analysis of Algorithms|4
-S3|CSPC 203|Computer Organization and Architecture|3
-S3|CSPC 205|Object-Oriented Programming Using Java|4
-S3|CSPC 207|Software Engineering|4
-S3|CSPC 209|IoT Programming|2
-S4|CSPC 200|Operating Systems|4
-S4|CSPC 202|Computer Networks|4
-S4|CSPC 204|Artificial Intelligence and Soft Computing|4
-S4|-|Department Elective-I|4
-S4|CSPC 206|Database Management Systems|4
-POOL|CSPE 210|Software Development Using UML and Agile Methodology
-POOL|CSPE 212|Competitive Programming and Efficient Coding
-POOL|CSPE 214|Scripting Language
 URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Proposed-Scheme-Syllabi-B.Tech_.-Civil-5-8-sem.pdf
-BATCH|Semesters 5-8: PROPOSED scheme (Dec 2023, marked "proposed, feedback awaited" on official page); course codes not given
+BATCH|Semesters 5-8: PDF posted Dec 2023 as "Proposed Scheme" (feedback awaited) on nitkkr.ac.in; the 53rd Senate (10-07-2024) minutes state the revised 3rd & 4th year schemes of all UG programmes were approved, but no separately published approved PDF was found - verify against the department; course codes not given
 B|CE|B.Tech. Civil Engineering
 S5|-|Geotechnical Engineering - I|3
 S5|-|Water Supply & Treatment|3
@@ -261,7 +235,7 @@ S8|-|Geotechnical Engineering - II|3
 S8|-|Programme Elective - V (Project-II)|3|E
 S8|-|Open Elective - IV|3
 URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Proposed-Scheme-Syllabi-B.Tech_.-Electrical-5-8-Semester.pdf
-BATCH|Semesters 5-8: PROPOSED scheme (Dec 2023, marked "proposed, feedback awaited" on official page)
+BATCH|Semesters 5-8: PDF posted Dec 2023 as "Proposed Scheme" (feedback awaited) on nitkkr.ac.in; the 53rd Senate (10-07-2024) minutes state the revised 3rd & 4th year schemes of all UG programmes were approved, but no separately published approved PDF was found - verify against the department
 B|EE|B.Tech. Electrical Engineering
 S5|EEPC301|Power System Protection|3
 S5|EEPC302|Microprocessors and Microcontrollers|3
@@ -301,7 +275,7 @@ S8|-|Program Elective 5|3
 S8|-|Program Elective 6|3
 S8|-|Open Elective 4|3
 URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Proposed-Scheme-Syllabi-of-B.Tech_.-ECE-5-8-Semester.pdf
-BATCH|Semesters 5-8: PROPOSED scheme (Dec 2023, marked "proposed, feedback awaited" on official page)
+BATCH|Semesters 5-8: PDF posted Dec 2023 as "Proposed Scheme" (feedback awaited) on nitkkr.ac.in; the 53rd Senate (10-07-2024) minutes state the revised 3rd & 4th year schemes of all UG programmes were approved, but no separately published approved PDF was found - verify against the department
 B|ECE|B.Tech. Electronics and Communication Engineering
 S5|ECPC 301|Digital Signal Processing|3
 S5|ECPC 302|Antenna & Wave Propagation|3
@@ -337,7 +311,7 @@ S8|-|Open Elective - IV|3
 S8|ECPC-405|Microwave Lab|2
 S8|ECPC-406|Project - II|3|P
 URL|https://nitkkr.ac.in/wp-content/uploads/2023/12/Proposed-Scheme-Syllabi-of-B.Tech_.-Mechanical-5-8-Semester.pdf
-BATCH|Semesters 5-8: PROPOSED scheme (Dec 2023, marked "proposed, feedback awaited" on official page)
+BATCH|Semesters 5-8: PDF posted Dec 2023 as "Proposed Scheme" (feedback awaited) on nitkkr.ac.in; the 53rd Senate (10-07-2024) minutes state the revised 3rd & 4th year schemes of all UG programmes were approved, but no separately published approved PDF was found - verify against the department
 B|ME|B.Tech. Mechanical Engineering
 S5|MEPC301|Machine Design I|4
 S5|MEPC302|Production Technology - II|3
@@ -371,3 +345,105 @@ S8|-|Elective: Any One Subject From Group IX|3|E
 S8|-|Elective: Any One Subject From Group X|3|E
 S8|-|Open Elective|3
 S8|MEIC426|Metrology & Measurements (P)|1|L
+URL|https://nitkkr.ac.in/wp-content/uploads/2024/07/Scheme-and-Syllabus-of-B.Tech-Computer-Science-and-Engineering.pdf
+BATCH|Scheme for B.Tech. (Computer Science and Engineering) w.e.f. Academic Year 2023-24 (Dept. of Computer Engineering; APPROVED, signed 14-6-24; tables for S3-S8 are headed "2022-23 admitted" in the document); total 160 credits (21+21+20+20+22+21+20+15); S8 is the coursework option (full-semester internship option exists for eligible students); first-year course codes taken from the common 2023 first-year scheme; Communication Skills / Financial Education and Economics for Engineers / Business Studies are either-or choices
+B|CSE|B.Tech. Computer Science and Engineering
+S1|HSIC101 / HSIC103|Communication Skills in English / Financial Education|3
+S1|MAIC101|Differential Calculus and Differential Equations|3
+S1|PHIC101|Engineering Physics|4
+S1|CSIC101|Problem Solving and Programming Skills I|4
+S1|CHIC101|Energy and Environmental Science|3
+S1|MEIC102|Engineering Practices|2|L
+S1|-|AU1|
+S1|-|Sports|1
+S1|-|NCC/NSS/Yoga|1
+S2|HSIC102 / HSIC104|Economics for Engineers / Business Studies|3
+S2|MAIC102|Integral Calculus and Difference Equations|3
+S2|CSIC100|Digital System Design|3
+S2|CSIC102|Web Design|2|L
+S2|CSIC104|Programming Using Python|4
+S2|CSPC100|Data Structures|4
+S2|-|AU2|
+S2|-|Sports|1
+S2|-|NCC/Yoga/Clubs/NSS|1
+S3|MAIC201|Mathematics III|3
+S3|CSPC201|Design and Analysis of Algorithms|4
+S3|CSPC203|Computer Organization and Architecture|3
+S3|CSPC205|Object-Oriented Programming using Java|4
+S3|CSPC207|Software Engineering|4
+S3|CSPC209|IoT Programming|2|L
+S4|CSPC200|Operating Systems|4
+S4|CSPC202|Computer Networks|4
+S4|CSPC204|Artificial Intelligence and Soft Computing|4
+S4|CSPC206|Database Management Systems|4
+S4|CSPEXXX|Department Elective I|4|E
+S5|CSIC301|Machine Learning|4
+S5|CSPC301|Theory of Computation|3
+S5|CSPC303|Data Mining and Analytics|4
+S5|CSPC305|Advanced Data Structures and Algorithms|4
+S5|CSPC307|Information Security|3
+S5|-|Open Elective I|3|E
+S5|CSPC309|Seminar and Group Discussion|1|P
+S6|CSPC302|Big Data Analytics|4
+S6|CSPC304|Distributed Computing|3
+S6|CSTCXXX|Track Course I|4|E
+S6|CSPEXXX|Department Elective II|4|E
+S6|CSPEXXX|Department Elective III|3|E
+S6|-|Open Elective II|3|E
+S7|-|Entrepreneurship and Start-ups|3
+S7|CSPEXXX|Department Elective IV|4|E
+S7|CSTCXXX|Track Course II|4|E
+S7|-|Open Elective III|3|E
+S7|CSPC401|Project|6|P
+S8|CSPC402|Cloud, IoT and Big Data Security|3
+S8|CSPC404|Mobile Application Development|4
+S8|CSPC406|Multicore and GPU Programming|3
+S8|-|Open Elective IV|3|E
+S8|CSPC408|Term Work|2|P
+POOL|CSPE210|Department Elective I: Software Development using UML and Agile Methodology
+POOL|CSPE212|Department Elective I: Competitive Programming and Efficient Coding
+POOL|CSPE214|Department Elective I: Scripting Languages
+POOL|CSPE302|Department Elective II: Advanced Database Management System
+POOL|CSPE304|Department Elective II: Game Theory and Applications
+POOL|CSPE306|Department Elective II: Image Processing
+POOL|CSPE308|Department Elective II: Software Verification and Validation
+POOL|CSPE310|Department Elective II: Ethical Hacking
+POOL|CSPE312|Department Elective II: Full Stack Development
+POOL|CSPE314|Department Elective III: Bio-Informatics
+POOL|CSPE316|Department Elective III: Advanced Topics in Computer Networks
+POOL|CSPE318|Department Elective III: Software Project Management
+POOL|CSPE320|Department Elective III: Compiler Design
+POOL|CSPE322|Department Elective III: Stochastic Processes and Queuing Theory
+POOL|CSPE324|Department Elective III: Human Centered Computing
+POOL|CSPE407|Department Elective IV: Medical Image Computing
+POOL|CSPE409|Department Elective IV: Modern Network Security
+POOL|CSPE411|Department Elective IV: Number Theory and Cryptography
+POOL|CSPE413|Department Elective IV: DevOps
+POOL|CSTC302|Track Course I (Algorithms and Computing): Randomized Algorithms and Probabilistic Analysis
+POOL|CSTC304|Track Course I (Algorithms and Computing): High Performance Computing
+POOL|CSTC306|Track Course I (Algorithms and Computing): Distributed Blockchain Technologies
+POOL|CSTC308|Track Course I (AI and ML): Deep Learning
+POOL|CSTC310|Track Course I (AI and ML): Knowledge Representation and Reasoning
+POOL|CSTC312|Track Course I (AI and ML / Data Science): Information Retrieval
+POOL|CSTC314|Track Course I (Data Science): Introduction to Statistical Modelling and R programming
+POOL|CSTC316|Track Course I (Data Science): Optimization Techniques for Data Science
+POOL|CSTC401|Track Course II (Algorithms and Computing): Parallel and Distributed Algorithms
+POOL|CSTC403|Track Course II (Algorithms and Computing): Cloud Architecture and Networking
+POOL|CSTC405|Track Course II (Algorithms and Computing): Quantum Computing
+POOL|CSTC407|Track Course II (AI and ML): Cognitive applications of ML
+POOL|CSTC409|Track Course II (AI and ML): Natural Language Processing
+POOL|CSTC411|Track Course II (AI and ML / Data Science): Semantic Web
+POOL|CSTC413|Track Course II (Data Science): Advances in Data Science
+POOL|CSTC415|Track Course II (Data Science): Natured Inspired Optimization Techniques
+POOL|CSOE301|Open Elective I (for branches other than CO and IT): Data Structures
+POOL|CSOE303|Open Elective I (for branches other than CO and IT): Machine Learning
+POOL|CSOE305|Open Elective I (for branches other than CO and IT): Database Management Systems
+POOL|CSOE302|Open Elective II (for branches other than CO and IT): Design and Analysis of Algorithms
+POOL|CSOE304|Open Elective II (for branches other than CO and IT): Operating Systems
+POOL|CSOE306|Open Elective II (for branches other than CO and IT): Object-Oriented Programming using Java
+POOL|CSOE401|Open Elective III (for branches other than CO and IT): Advanced Data Structures and Algorithms
+POOL|CSOE403|Open Elective III (for branches other than CO and IT): Computer Networks
+POOL|CSOE405|Open Elective III (for branches other than CO and IT): Deep Learning
+POOL|CSOE402|Open Elective IV (for branches other than CO and IT): Artificial Intelligence
+POOL|CSOE404|Open Elective IV (for branches other than CO and IT): Information Security
+POOL|CSOE406|Open Elective IV (for branches other than CO and IT): Theory of Computation

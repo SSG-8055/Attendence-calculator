@@ -1,6 +1,6 @@
 COLLEGE|NIT Delhi
 URL|https://old.nitdelhi.ac.in/wp-content/uploads/2025/07/B.-Tech-CSE-Scheme-and-Syllabus_1.pdf
-BATCH|B.Tech CSE scheme and syllabus (published July 2025; batch year not stated in document)
+BATCH|B.Tech CSE scheme and syllabus (published July 2025; batch year not stated in document); total 160 credits, S1 courses sum to 19 vs printed 20 (HSPB 150 Holistic Health and Sports has no credit in the document); Elective 1-7 are chosen from the specialization buckets (Bucket 1 AI&ML, 2 Data Science, 3 Information Security, 4 Computer Systems, 5 Networks & Distributed Systems), pool lists all bucket courses; Internship CSPB 301 credit (1) is shown in Sem 7
 B|CSE|B.Tech. Computer Science and Engineering
 S1|CSBB 103|Problem Solving & Computer Programming|3
 S1|CSBB 102|Introduction to Computer Systems|4
@@ -21,32 +21,82 @@ S3|CSBB 203|Operating System|4
 S3|CSBB 204|Database Management Systems|4
 S3|MALB 202|Probability and Statistics|4
 S3|ECBB 206|Digital Electronics and Logic Design|4
-S3|CSPB 200|Project II|1|P
 S4|CSBB 251|Computer Architecture and Organization|4
 S4|CSBB 252|Artificial Intelligence|4
 S4|CSBB 254|Software Engineering|4
 S4|HMBB 251|Professional Communication|3
 S4|ECBB 254|Communication Systems|4
+S4|CSPB 200|Project II|1|P
 S5|CSBB 301|Computer Networks|4
 S5|CSLB 302|Theory of Computation|4
 S5|CSBB 303|Data Mining|4
 S5|CSBB 304|Quantum Computing|4
 S5|-|Elective 1|4
-S5|CSPB 300|Project III|2|P
 S6|CSBB 351|Compiler Design|4
 S6|CSBB 352|Theory of App Development|3
 S6|-|Open Elective|3
 S6|-|Elective 2|4
 S6|-|Elective 3|4
+S6|CSPB 300|Project III|2|P
 S7|-|Elective 4|4
 S7|-|Elective 5|4
 S7|-|Elective 6|4
 S7|-|Elective 7|4
 S7|HMLB 401|Management Principles and Practices|3
+S7|CSPB 301|Internship (Completed in Last Summer Break)|1|P
 S8|CSPB 400|B.Tech Project (Internship Inside or Outside NIT Delhi)|16|P
 S8|CSPB 401|MOOC Course|3
 S8|CSPB 402|Seminar|1|P
-S8|CSPB 301|Internship (Completed in Last Summer Break)|1|P
+POOL|CSBB 311|Machine Learning
+POOL|CSBB 312|Pattern Recognition
+POOL|CSBB 313|Digital Image Processing
+POOL|CSBB 314|Computer Vision
+POOL|CSLB 315|Optimization Techniques
+POOL|CSBB 316|Information Storage & Retrieval
+POOL|CSBB 317|Soft Computing
+POOL|CSLB 321|Mathematical Foundation of Data Science
+POOL|CSBB 323|Data Handling & Visualization
+POOL|CSBB 325|Time Series Analysis
+POOL|CSBB 326|Distributed System
+POOL|CSBB 331|Network and Data Security
+POOL|CSBB 333|Cryptography and Computer Security
+POOL|CSBB 335|Information Security
+POOL|CSBB 341|Advanced Computer Networks
+POOL|CSBB 343|Computer Graphics
+POOL|CSBB 344|Object Oriented Programming
+POOL|CSBB 346|Parallel Algorithms
+POOL|CSLB 348|Randomized Algorithms
+POOL|CSBB 352|Optical Networks
+POOL|CSLB 353|Queuing Theory
+POOL|CSBB 354|Mobile Computing
+POOL|CSBB 356|Network and Wireless Security
+POOL|CSBB 357|High Performance Computing
+POOL|CSBB 358|Information Theory and Coding
+POOL|CSBB 405|Fuzzy Logic and Applications
+POOL|CSBB 406|Cloud Computing
+POOL|CSBB 407|Natural Language Processing
+POOL|CSBB 408|Reinforcement Learning and Applications
+POOL|CSBB 409|Social Network Analysis
+POOL|CSBB 410|Wireless Sensor Networks
+POOL|CSBB 411|Distributed Databases
+POOL|CSBB 412|Motion Analytics
+POOL|CSBB 413|Introduction to Cognitive Computing
+POOL|CSLB 414|Game Theory
+POOL|CSBB 415|Motion Planning for Robotics
+POOL|CSBB 421|Internet of Things
+POOL|CSBB 422|Big Data Analytics
+POOL|CSBB 424|Deep Learning and Applications
+POOL|CSBB 425|Information Security and Privacy
+POOL|CSBB 426|Business Intelligence and Analytics
+POOL|CSBB 427|Advanced Databases
+POOL|CSBB 436|Block chain Technology
+POOL|CSBB 439|Database and Online Social Media Security
+POOL|CSBB 440|Introduction to Cyber Security
+POOL|CSBB 444|Software Security
+POOL|CSBB 452|Advanced Operating Systems
+POOL|CSLB 454|Computational Complexity
+POOL|CSBB 456|Real Time Systems
+POOL|CSBB 472|Next Generation Networks
 URL|https://old.nitdelhi.ac.in/wp-content/uploads/2026/01/B_TECH_ECE_2025_2026_ONWARDS.pdf
 BATCH|2025-26 onwards
 B|ECE|B.Tech. Electronics and Communication Engineering
@@ -97,3 +147,76 @@ S7|HMLB 401|Management Principles and Practices|3
 S7|ECPB 402|Seminar / Summer Internship II|1|P
 S8|ECPB 451|Project|16|P
 S8|ECPB 452|Independent Study and Seminar|4|P
+URL|https://nitdelhi.ac.in/wp-content/uploads/2025/07/B.Tech-EE-2022-onwards.pdf
+BATCH|B.Tech Electrical Engineering NEP-2020 scheme effective 2022-23 onwards (Dept. of Electrical Engineering); 20 credits every semester, total 160; Summer Training I credit shown in Sem 5, Summer Training II in Sem 7; Elective I-IV are chosen from the department bouquets (Power Electronics / Power Systems / Signal Processing and Control); Open Elective listed in scheme: Fundamentals of Renewable Energy Systems
+B|EE|B.Tech. Electrical Engineering
+S1|PHLB 102|Electrical Engineering Materials|3
+S1|EEBB 102|Basic Electrical Engineering|4
+S1|MEBB 162|Engineering Visualization|4
+S1|MALB 101|Advanced Calculus|4
+S1|MEPB 121|Product Design and Realization Laboratory|1
+S1|HMLB 101|Communication Skills|2
+S1|CELB 101|Environmental Sciences|2
+S2|MALB 153|Ordinary Differential Equation and Transforms|4
+S2|EELB 151|Network Analysis|3
+S2|CSBB 181|Problem Solving and Computer Programming|4
+S2|MELB 151|Engineering Mechanics|3
+S2|EEBB 152|Electrical Workshop|4
+S2|HSPB 150|Holistic Health & Sport|1
+S2|EEPB 153|Project|1|P
+S3|MABB 203|Numerical & Engineering Optimization Methods|4
+S3|EELB 201|Electro Magnetic Field Theory|4
+S3|EEBB 202|Electronic Devices and Circuits|4
+S3|EELB 203|Signal & Systems|3
+S3|EEBB 204|Electrical Measurements|4
+S3|EEPB 205|Technical Report Writing|1
+S4|EEBB 251|Electrical Machines-I|4
+S4|EEBB 252|Control Systems|4
+S4|EELB 253|Power Transmission and Distribution|3
+S4|EEBB 254|Digital Electronics and Logic Design|4
+S4|EEBB 255|Internet of Things|3
+S4|HMPB 256|Professional Ethics|1
+S4|EEPB 257|Project|1|P
+S5|EEBB 301|Electrical Machines-II|4
+S5|EELB 302|Power System Analysis|4
+S5|EELB XXX|Elective-I|3|E
+S5|EEBB 303|Microprocessors and Microcontrollers|4
+S5|EEBB 304|Power Electronics|4
+S5|EEPB 305|Summer Training -I|1|P
+S6|EEBB 351|Electric Drives|4
+S6|EEPB 352|Electrical Simulation Lab|1|L
+S6|EELB 353|Switchgear & Protection|4
+S6|HMLB 352|Engineering Economics and Accountancy|3
+S6|EELB 3XX|Elective-II|3|E
+S6|-|Open Elective-I|3|E
+S6|EEPB 354|Project|2|P
+S7|EELB 401|Smart Grid|3
+S7|EELB 402|Fundamentals of Machine Learning|3
+S7|EELB 4XX|Elective-III|3|E
+S7|EELB 4XX|Elective-IV|3|E
+S7|-|Open Elective-II|3|E
+S7|EEPB 403|Power System Lab|1|L
+S7|EEPB 404|Summer Training -II|2|P
+S7|EEPB 405|Project Work|2|P
+S8|EEPB 451|Project Report|16|P
+S8|EEPB 452|Independent Study and Seminar|4|P
+POOL|EELB 391|Fundamentals of Renewable Energy Systems
+POOL|EELB 312|Distributed Power Generation
+POOL|EELB 361|Switched Mode DC-DC Converters
+POOL|EELB 362|Special Electrical Machines
+POOL|EELB 373|Utilization of Electrical Energy
+POOL|EELB 411|Power Converters for Renewable Energy Sources
+POOL|EELB 414|Fundamental of Electric Vehicles
+POOL|EELB 415|Power Quality
+POOL|EELB 322|Power System Deregulation
+POOL|EELB 323|Renewable Energy Systems
+POOL|EELB 371|Power System Operation and control
+POOL|EELB 372|Energy Auditing and Management
+POOL|EELB 425|Power System Stability
+POOL|EELB 331|Advanced Applications of IOT
+POOL|EELB 332|Industrial Automation and Control
+POOL|EELB 381|Image Processing
+POOL|EELB 382|Intelligent Control Systems
+POOL|EELB 431|Biomedical Instruments and Data Interpretation
+POOL|EELB 432|Sensor Design and System Development
+POOL|EELB 433|Embedded Control Systems Modeling and Simulation

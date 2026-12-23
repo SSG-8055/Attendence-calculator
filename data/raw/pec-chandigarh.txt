@@ -36,9 +36,9 @@ S5|ECP5101|Minor Project|4|P
 S6|ECN6001|Internship Training Part - I|6|P
 S6|ECN6002|Internship Training Part - II|2|P
 S6|ECN6003|Internship Training Part - III|4|P
-S6|-|Department Elective Course - V|4|E
-S6|-|Open Elective|4|E
-S6|ECP6001|Project Work|4|P
+S6|-|Department Elective Course - V (course-work option, instead of internship)|4|E
+S6|-|Open Elective (course-work option, instead of internship)|4|E
+S6|ECP6001|Project Work (course-work option, instead of internship)|4|P
 S7|-|HSM - III / HSM - IV|3
 S7|-|Department Elective Course - I|4|E
 S7|-|Department Elective Course - II|4|E
@@ -76,7 +76,7 @@ POOL|ECO1002|Computer Networks
 POOL|ECO1003|Semiconductor Package Manufacturing
 POOL|ECO1004|Neural Networks
 URL|https://pec.ac.in/sites/default/files/2024-10/Electrical_syllabus_24.pdf
-B|EE|Electrical Engineering (semesters 1-2 not listed in the source)
+B|EE|Electrical Engineering (semesters 1-2 not given in the EE programme document; the common first-year choice for EE is not stated)
 S3|EEN3001|Networks And Systems|4
 S3|EEN3002|Measurement And Instrumentation|4
 S3|EEN3003|Electrical Machine - I|4
@@ -96,9 +96,9 @@ S5|EEP5101|Minor Project|4|P
 S6|EEN6001|Internship Part - I|6|P
 S6|EEN6002|Internship Part - II|2|P
 S6|EEN6003|Internship Part - III|4|P
-S6|-|Department Elective Course|4|E
-S6|-|Open Elective|4|E
-S6|EEP6001|Project Work|4|P
+S6|-|Department Elective Course (course-work option, instead of internship)|4|E
+S6|-|Open Elective (course-work option, instead of internship)|4|E
+S6|EEP6001|Project Work (course-work option, instead of internship)|4|P
 S7|-|HSM - III / HSM - IV|3
 S7|-|Department Elective Course - I|4|E
 S7|-|Department Elective Course - II|4|E
@@ -149,9 +149,9 @@ S5|MEP5101|Minor Project|4|P
 S6|MEN6001|Internship Training Part - I|6|P
 S6|MEN6002|Internship Training Part - II|2|P
 S6|MEN6003|Internship Training Part - III|4|P
-S6|-|Department Elective Course - V|4|E
-S6|MEO1001|Open Elective|4|E
-S6|MEP6001|Project Work|4|P
+S6|-|Department Elective Course - V (course-work option, instead of internship)|4|E
+S6|MEO1001|Open Elective (course-work option, instead of internship)|4|E
+S6|MEP6001|Project Work (course-work option, instead of internship)|4|P
 S7|-|HSM - IV|3
 S7|-|Department Elective Course - I|4|E
 S7|-|Department Elective Course - II|4|E
@@ -199,9 +199,9 @@ S5|AIP 5101|Minor Project|4|P
 S6|AIN 6001|Internship Part - I|6|P
 S6|AIN 6002|Internship Part - II|2|P
 S6|AIN 6003|Internship Part - III|4|P
-S6|-|Department Elective Course - V|4|E
-S6|AIO 1001|Open Elective|4|E
-S6|AIP 6001|Project Work|4|P
+S6|-|Department Elective Course - V (course-work option, instead of internship)|4|E
+S6|AIO 1001|Open Elective (course-work option, instead of internship)|4|E
+S6|AIP 6001|Project Work (course-work option, instead of internship)|4|P
 S7|-|HSM - III / HSM - IV|3
 S7|-|Department Elective Course - I|4|E
 S7|-|Department Elective Course - II|4|E
@@ -215,7 +215,7 @@ S8|AIO 1004|Open Elective - III|4|E
 S8|-|Proficiency|2|P
 S8|AIP 8001|Major Project - II|4|P
 URL|https://pec.ac.in/sites/default/files/2024-10/Aerospace_syllabus_24.pdf
-B|AE|Aerospace Engineering (semester 2 omitted: course list could not be read unambiguously)
+B|AE|Aerospace Engineering (semester-2 ES2305 per the 2023 first-year table in the ECE programme document, which assigns ES2305 to Aero)
 S1|OR2301|Orientation|1
 S1|OR2302|Introduction To Aerospace Engineering|1
 S1|MA2301|Calculus|4
@@ -225,6 +225,12 @@ S1|ES2302|Engineering Drawing With CAD Software|4
 S1|ES2303|Skill Development Workshop|2
 S1|ES2307|Introduction To Product Design|2
 S1|ES2304|Introduction To Mechatronics|4
+S2|MA2302|Linear Algebra, Differential Equations and Vector Calculus|4
+S2|PY2302|Mechanics and Optics|4
+S2|ES2301|Introduction to Computer Programming|4
+S2|GS2301|Introduction to Environmental Sciences|1
+S2|HS2351|Communication Skills|3
+S2|ES2305|Introduction to Electronics and Electrical Engineering|4
 S3|AEN3001|Aerodynamics|4
 S3|AEN3002|Engineering Fundamentals|4
 S3|AEN3003|Aircraft Performance|4
@@ -245,9 +251,9 @@ S5|AEP5101|Minor Project|4|P
 S6|AEN6001|Internship Part - I|6|P
 S6|AEN6002|Internship Part - II|2|P
 S6|AEN6003|Internship Part - III|4|P
-S6|-|Department Elective Course - V|4|E
-S6|-|Open Elective|4|E
-S6|AEP6001|Project Work|4|P
+S6|-|Department Elective Course - V (course-work option, instead of internship)|4|E
+S6|-|Open Elective (course-work option, instead of internship)|4|E
+S6|AEP6001|Project Work (course-work option, instead of internship)|4|P
 S7|-|Department Elective Course - I|4|E
 S7|-|Department Elective Course - II|4|E
 S7|-|Open Elective - I|4|E
@@ -295,9 +301,9 @@ S5|MMN 5003|Welding Technology|4
 S5|MMN 5004|Materials Characterization & Testing|4
 S5|MMP 5101|Minor Project|4|P
 S6|MMN 6001/6002/6003|Internship Training|12|P
-S6|-|Department Elective Course - V|4|E
-S6|-|Open Elective Course|4|E
-S6|-|Project Work|4|P
+S6|-|Department Elective Course - V (course-work option, instead of internship)|4|E
+S6|-|Open Elective Course (course-work option, instead of internship)|4|E
+S6|-|Project Work (course-work option, instead of internship)|4|P
 S7|-|HSM - III / HSM - IV|3
 S7|-|Department Elective Course - I|4|E
 S7|-|Department Elective Course - II|4|E

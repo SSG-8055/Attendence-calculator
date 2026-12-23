@@ -1,0 +1,934 @@
+COLLEGE|NIT Raipur
+BATCH|CBCS scheme (first year 24+24 credits; semesters V-VIII per 49th Senate modification / department schemes on nitrr.ac.in/syllabus.php); semester VIII shown for the regular (8A) option, not Major Internship
+URL|https://www.nitrr.ac.in/syllabus.php
+B|CSE|Computer Science and Engineering
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I005PH|Physics I|3
+S1|CY10I007CY|Applied Chemistry|3
+S1|HS10I009HS|Communication Skills|3
+S1|ME10I024ME|Engineering Graphics|3
+S1|HS10I401HS|Value Education|1
+S1|CY10I402CY|Applied Chemistry Lab|1
+S1|HS10I403HS|Communication Skills Lab|1
+S1|ME10I404ME|Workshop|2
+S1|PH10I405PH|Physics I Lab|1
+S1|ME10I424ME|Engineering Graphics Lab|1
+S1|HS10I406HS|Yoga and Health|1
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I006PH|Physics II|3
+S2|CY10I008CY|Environment and Ecology|3
+S2|CS10I010CS|Computer programming|3
+S2|IT10I025IT|Data Structure|3
+S2|EL10I022EL|Basic Electrical Engineering|3
+S2|CS10I407CS|Computer programming Lab|1
+S2|PH10I408PH|Physics II Lab|1
+S2|CY10I409CY|Environment and Ecology Lab|1
+S2|IT10I425IT|Data Structure Lab|1
+S2|EL10I422EL|Basic Electrical Engineering Lab|1
+S2|HS10I410HS|NCC/NSS|0
+S3|CS103101CS|Digital Logic & Design|4
+S3|CS103102CS|Discrete Mathematics|4
+S3|CS103103CS|Object Oriented Programming using JAVA|4
+S3|CS103104CS|Theory of Computation|4
+S3|CS103105CS|Operating System|4
+S3|CS103001MA|Mathematics III|4
+S3|CS103401CS|Object Oriented Programming using JAVA Lab|1
+S3|CS103402CS|Operating System Lab|1
+S4|CS104101CS|Computer System Architecture|4
+S4|CS104102CS|Analysis & Design of Algorithms|4
+S4|CS104103CS|Computer Networks|4
+S4|CS104104CS|Principles of Programming Languages|4
+S4|CS104105CS|Compiler Design|4
+S4|CS104001MA|Mathematics IV|4
+S4|CS104401CS|Computer Networks Lab|1
+S4|CS104402CS|Analysis & Design of Algorithms Lab|1
+S5|CS105101CS|Compiler Design|4
+S5|CS105102CS|Database Management System|4
+S5|CS105103CS|Operating System|4
+S5|CS1052XXCS|Elective - I|3
+S5|CS1053XXCS|Open Elective - I|3
+S5|CS105401CS|Database Management System Lab|1
+S5|CS105402CS|Operating System & Compiler Design Lab|1
+S5|CS105701CS|Summer Internship I|1
+S6|CS106101CS|Data Warehousing and Data Mining|4
+S6|CS106102CS|Cryptography and Network Security|4
+S6|CS106103CS|Artificial Intelligence & Expert System|4
+S6|CS1062XXCS|Elective - II|3
+S6|CS1063XXCS|Open Elective - II|3
+S6|CS106401CS|Data Warehousing and Data Mining Lab & AI Lab|1
+S6|CS106402CS|Cryptography and Network Security Lab|1
+S7|CS107101CS|Distributed Systems|4
+S7|CS1072XXCS|Elective - III|3
+S7|CS1072XXCS|Elective - IV|3
+S7|CS1073XXCS|Open Elective - III|3
+S7|CS107401CS|Distributed Systems Lab|1
+S7|CS107501CS|Project Work|4
+S7|CS107701CS|Summer Internship II|2
+S8|CS1082XXCS|Elective - V|3
+S8|CS1082XXCS|Elective - VI|3
+S8|CS1083XXCS|Open Elective - IV|3
+S8|CS1083XXCS|Open Elective - V|3
+POOL|CS105201CS|Advanced Data Structures
+POOL|CS105301CS|Web Technology
+POOL|CS105202CS|Advanced Computer Architecture
+POOL|CS105302CS|Data Science
+POOL|CS105203CS|Computer Graphics
+POOL|CS105303CS|Advanced Java Technologies
+POOL|CS105204CS|Embedded System
+POOL|CS106201CS|Network Programming
+POOL|CS106301CS|Cloud Computing
+POOL|CS106202CS|Advanced Algorithms
+POOL|CS106302CS|Applied Machine Learning
+POOL|CS106203CS|Computer Vision
+POOL|CS106303CS|E-Commerce
+POOL|CS106204CS|Soft Computing
+POOL|CS106304CS|Information Retrieval
+POOL|CS107201CS|Deep Learning
+POOL|CS107301CS|Mobile Application Development
+POOL|CS107202CS|Wireless Sensor Network
+POOL|CS107302CS|Internet of Things
+POOL|CS107203CS|Advanced Computer Vision
+POOL|CS107303CS|Software Testing
+POOL|CS107204CS|Block Chain Technology
+POOL|CS107304CS|Software Metrics and Quality Management
+POOL|CS107205CS|Big Data Analytics
+POOL|CS107305CS|Advanced Machine Learning
+POOL|CS108201CS|Software Project Management
+POOL|CS108301CS|Cyber Laws and Rights
+POOL|CS108202CS|Design Patterns
+POOL|CS108302CS|Evolutionary Computing
+POOL|CS108203CS|Real Time Systems
+POOL|CS108303CS|Quantum Computing
+POOL|CS108204CS|Graph Theory
+POOL|CS108304CS|Intellectual Property Rights
+POOL|CS108205CS|Reinforcement Learning
+POOL|CS108305CS|Augmented Reality & Virtual Reality
+POOL|CS108206CS|Advanced Database Management System
+POOL|CS108306CS|Advanced AI and edge Computing
+URL|https://www.nitrr.ac.in/syllabus.php
+B|ECE|Electronics and Communication Engineering
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I005PH|Physics I|3
+S1|CY10I007CY|Applied Chemistry|3
+S1|HS10I009HS|Communication Skills|3
+S1|EL10I022EL|Basic Electrical Engineering|3
+S1|HS10I401HS|Value Education|1
+S1|CY10I402CY|Applied Chemistry Lab|1
+S1|HS10I403HS|Communication Skills Lab|1
+S1|ME10I404ME|Workshop|2
+S1|PH10I405PH|Physics I Lab|1
+S1|EL10I422EL|Basic Electrical Engineering Lab|1
+S1|HS10I406HS|Yoga and Health|1
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I006PH|Physics II|3
+S2|CY10I008CY|Environment and Ecology|3
+S2|CS10I010CS|Computer programming|3
+S2|IT10I025IT|Data Structure|3
+S2|ME10I023ME|Engineering Mechanics|3
+S2|CS10I407CS|Computer programming Lab|1
+S2|PH10I408PH|Physics II Lab|1
+S2|CY10I409CY|Environment and Ecology Lab|1
+S2|IT10I425IT|Data Structure Lab|1
+S2|ME10I423ME|Engineering Mechanics Lab|1
+S2|HS10I410HS|NCC/NSS|0
+S3|EC103101EC|Network Analysis and Synthesis|4
+S3|EC103102EC|Microelectronics Devices and Circuits|4
+S3|EC103103EC|Signal and Systems|4
+S3|EC103104EC|Digital Logic Design|4
+S3|EC103105EC|Electronic Measurement and Instruments|4
+S3|MA103001MA|Mathematics III|4
+S3|EC103401EC|Devices & Circuit Laboratory|1
+S3|EC103402EC|Digital Logic Design Laboratory|1
+S4|EC104101EC|Electro-Magnetic Field Theory|4
+S4|EC104102EC|Digital Signal Processing|4
+S4|EC104103EC|Computer System Architecture|3
+S4|EC104104EC|Linear Integrated Circuits and Applications|3
+S4|EC104105EC|Analog Communication|4
+S4|MA104001MA|Mathematics IV|4
+S4|EC104401EC|DSP Laboratory|1
+S4|EC104402EC|Analog Communication Laboratory|1
+S4|EC104403EC|Computer System Architecture Laboratory|1
+S4|EC104404EC|Linear Integrated Circuits & Applications Laboratory|1
+S5|EC105101EC|Digital Communication|4
+S5|EC105102EC|Microprocessors & Microcontrollers|4
+S5|EC105103EC|Control System Engineering|4
+S5|-|Program Elective 1|3
+S5|-|Open Elective 1|3
+S5|EC105401EC|Digital Comm. Lab|1
+S5|EC105402EC|Microprocessors and Microcontrollers Lab|1
+S5|EC105701EC|Summer Internship I|1
+S6|EC106101EC|Wireless Communication|4
+S6|EC106102EC|Microwave Engineering|4
+S6|EC106103EC|VLSI Design|4
+S6|-|Program Elective 2|3
+S6|-|Program Elective 3|3
+S6|-|Open Elective 2|3
+S6|EC106401EC|Microwave Lab|1
+S6|EC106402EC|VLSI Design Lab|1
+S7|EC107101EC|Optical Communication|4
+S7|EC107102EC|5G Communication and Beyond|4
+S7|-|Program Elective 4|3
+S7|-|Program Elective 5|3
+S7|-|Open Elective 3|3
+S7|EC107401EC|Optical Communication Lab|1
+S7|EC107501EC|Project I|3
+S7|EC107701EC|Summer Internship II|2
+S8|-|Open Elective 4|3
+S8|-|Open Elective 5|3
+S8|EC108501EC|Project-II|4
+POOL|EC105201EC|Operating Systems
+POOL|EC105202EC|Optimization Techniques
+POOL|EC105203EC|Data Analytics with Python
+POOL|EC105301EC|Semiconductor Devices and IC Technology
+POOL|EC105302EC|Optoelectronic Components and Devices
+POOL|EC106201EC|Advanced Digital Signal Processing
+POOL|EC106202EC|Computer Communication Network
+POOL|EC106203EC|Metaheuristic Optimization
+POOL|EC106204EC|Statistical Signal Processing
+POOL|EC106205EC|Soft Computing
+POOL|EC106206EC|Biomedical Signal Processing
+POOL|EC106207EC|VLSI Technology
+POOL|EC106208EC|Semiconductor Device Modeling
+POOL|EC106301EC|Machine Learning and Pattern Recognition
+POOL|EC106302EC|Information Theory and Coding
+POOL|EC107201EC|Introduction to Deep Learning
+POOL|EC107202EC|Satellite and Space Systems
+POOL|EC107203EC|Digital Image Processing
+POOL|EC107204EC|Low Power Circuit Design
+POOL|EC107205EC|Wireless Sensor Network
+POOL|EC107206EC|Radar Engineering
+POOL|EC107207EC|Design, Verification, and Testing of VLSI Circuits
+POOL|EC107208EC|Analog IC Design
+POOL|EC107301EC|Real-time Embedded Systems
+POOL|EC107302EC|Industrial Internet of Things
+POOL|EC107303EC|Nanoelectronics
+POOL|EC108301EC|Computer Vision
+POOL|EC108302EC|Free space Optics
+POOL|EC108303EC|Natural Language Processing
+POOL|EC108304EC|VLSI Signal Processing
+POOL|EC108305EC|Cryptography and Network Security
+POOL|EC108306EC|Introduction to Reinforcement Learning
+POOL|EC108307EC|MEMS Systems
+URL|https://www.nitrr.ac.in/syllabus.php
+B|EE|Electrical Engineering
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I005PH|Physics I|3
+S1|CY10I007CY|Applied Chemistry|3
+S1|HS10I009HS|Communication Skills|3
+S1|EL10I022EL|Basic Electrical Engineering|3
+S1|HS10I401HS|Value Education|1
+S1|CY10I402CY|Applied Chemistry Lab|1
+S1|HS10I403HS|Communication Skills Lab|1
+S1|ME10I404ME|Workshop|2
+S1|PH10I405PH|Physics I Lab|1
+S1|EL10I422EL|Basic Electrical Engineering Lab|1
+S1|HS10I406HS|Yoga and Health|1
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I006PH|Physics II|3
+S2|CY10I008CY|Environment and Ecology|3
+S2|CS10I010CS|Computer programming|3
+S2|ME10I024ME|Engineering Graphics|3
+S2|ME10I027ME|Basic Mechanical Engineering|3
+S2|CS10I407CS|Computer programming Lab|1
+S2|PH10I408PH|Physics II Lab|1
+S2|CY10I409CY|Environment and Ecology Lab|1
+S2|ME10I424ME|Engineering Graphics Lab|1
+S2|ME10I427ME|Basic Mechanical Engineering Lab|1
+S2|HS10I410HS|NCC/NSS|0
+S3|EL103101EL|Electrical Measurement and Instrumentation|4
+S3|EL103102EL|Analog Electronics|4
+S3|EL103103EL|Generation of Electrical Energy (Conventional & Non-Conventional)|4
+S3|EL103104EL|Electromagnetic Field Theory|4
+S3|EL103105EL|Electrical Power System|4
+S3|MA103006MA|Mathematics-III|4
+S3|EL103401EL|Electrical Measurement and Instrumentation Laboratory|1
+S3|EL103402EL|Analog Electronics Laboratory|1
+S4|EL104101EL|Electrical Circuits & Network Analysis|4
+S4|EL104102EL|Electrical Machine-I|4
+S4|EL104103EL|Power Electronics|4
+S4|EL104104EL|Signals & Systems|4
+S4|EL104105EL|Utilization of Electrical Energy|4
+S4|MA104006MA|Mathematics-IV|4
+S4|EL104401EL|Electrical Machine-I Laboratory|1
+S4|EL104402EL|Power Electronics Laboratory|1
+S5|EL105101EL|Control System Engineering|4
+S5|EL105102EL|Electrical Machines-II|4
+S5|EL105103EL|Power System Analysis|4
+S5|-|Program Elective|3
+S5|-|Open Elective|3
+S5|EL105401EL|Control System Engineering Laboratory|1
+S5|EL105402EL|Electrical Machines-II Laboratory|1
+S5|EL105701EL|Summer Internship I|1
+S6|EL106101EL|Power System Protection & Switchgear|4
+S6|EL106102EL|High Voltage Engineering|4
+S6|EL106103EL|Electrical Machines-III|4
+S6|-|Program Elective (EXX2)|3
+S6|-|Program Elective (EXX3)|3
+S6|-|Open Elective (0XX2)|3
+S6|EL106401EL|Power System Protection & Switchgear Laboratory|1
+S6|EL106402EL|High Voltage Engineering Laboratory|1
+S7|EL107101EL|Modern Control System Engineering|4
+S7|EL107102EL|Installation, Maintenance and Testing of Electrical Apparatus|4
+S7|-|Program Elective (EXX4)|3
+S7|-|Program Elective (EXX5)|3
+S7|-|Open Elective (0XX3)|3
+S7|EL107501EL|Project - I|3
+S7|EL107401EL|Electrical Machines-III Laboratory|1
+S7|EL107701EL|Summer Internship II|2
+S8|-|Open Elective (0XX4)|3
+S8|-|Open Elective (0XX5)|3
+S8|-|Project-II|4
+POOL|EL105201EL|Advanced Power Electronics
+POOL|EL105202EL|Digital Electronics & Embedded Systems
+POOL|EL105203EL|Introduction to AI and ML
+POOL|EL105204EL|Biomedical Instrumentation
+POOL|EL105205EL|Electrical Engineering Materials
+POOL|EL105301EL|Energy Conversion System
+POOL|EL105302EL|Instrumentation & Control
+POOL|EL105303EL|Digital System Design
+POOL|EL105304EL|Advanced Semiconductor Devices
+POOL|EL105305EL|Design and Integration of Optical Sensors in Mechatronic Systems
+POOL|EL106201EL|Advanced Digital Signal Processors for Power Application
+POOL|EL106202EL|Simulation and Modeling of Electrical Systems
+POOL|EL106203EL|Advanced Instrumentation
+POOL|EL106204EL|Power Quality
+POOL|EL106205EL|System Modelling and Identification
+POOL|EL106206EL|Extra High Voltage AC Transmission
+POOL|EL106214EL|Flexible AC Transmission Systems
+POOL|EL106207EL|Process Control
+POOL|EL106208EL|Advanced Control System
+POOL|EL106209EL|Electrical Machine Design
+POOL|EL106210EL|Advanced Electric Drives
+POOL|EL106211EL|Power Converter Design
+POOL|EL106212EL|Industrial Electronics
+POOL|EL106213EL|Power System Dynamics
+POOL|EL106301EL|Design of Photovoltaic Systems
+POOL|EL106302EL|Building Energy Management Systems
+POOL|EL106303EL|Advanced Digital Signal Processing
+POOL|EL106304EL|Basics of Electrical Machines
+POOL|EL106305EL|Design and integration of optical sensors in mechatronic systems
+POOL|EL106306EL|Introduction to Hybrid and Electric Vehicles
+POOL|EL107201EL|Digital Control System
+POOL|EL107202EL|Power Apparatus System
+POOL|EL107203EL|Smart Grid Technology
+POOL|EL107205EL|HVDC Power Transmission
+POOL|EL107206EL|Advanced Power System Protection
+POOL|EL107207EL|Switched Mode Power Converter
+POOL|EL107208EL|Policy and Planning of Power System
+POOL|EL107209EL|Power Converters for Electric Vehicles
+POOL|EL107301EL|Applied Optimization
+POOL|EL107302EL|Process Control and Instrumentation
+POOL|EL107303EL|Renewable and Distributed Energy Systems
+POOL|EL107304EL|Soft Computing Techniques and Its Applications
+POOL|EL108301EL|Industrial Drives
+POOL|EL108302EL|Illumination Engineering
+POOL|EL108303EL|Energy Audit, Conservation and Management
+POOL|EL108304EL|Medical Signal & Image Processing
+POOL|EL108305EL|PLC and SCADA
+POOL|EL108306EL|Mechatronics
+URL|https://www.nitrr.ac.in/syllabus.php
+B|IT|Information Technology
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I005PH|Physics I|3
+S1|CY10I007CY|Applied Chemistry|3
+S1|HS10I009HS|Communication Skills|3
+S1|ME10I024ME|Engineering Graphics|3
+S1|HS10I401HS|Value Education|1
+S1|CY10I402CY|Applied Chemistry Lab|1
+S1|HS10I403HS|Communication Skills Lab|1
+S1|ME10I404ME|Workshop|2
+S1|PH10I405PH|Physics I Lab|1
+S1|ME10I424ME|Engineering Graphics Lab|1
+S1|HS10I406HS|Yoga and Health|1
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I006PH|Physics II|3
+S2|CY10I008CY|Environment and Ecology|3
+S2|CS10I010CS|Computer programming|3
+S2|IT10I025IT|Data Structure|3
+S2|EL10I022EL|Basic Electrical Engineering|3
+S2|CS10I407CS|Computer programming Lab|1
+S2|PH10I408PH|Physics II Lab|1
+S2|CY10I409CY|Environment and Ecology Lab|1
+S2|IT10I425IT|Data Structure Lab|1
+S2|EL10I422EL|Basic Electrical Engineering Lab|1
+S2|HS10I410HS|NCC/NSS|0
+S3|IT103101IT|Discrete Structures|4
+S3|IT103102IT|Digital Electronics & Logic Design|4
+S3|IT103103IT|Object Oriented Methodology|4
+S3|IT103104IT|Communication Systems|4
+S3|IT103105IT|Operating System|4
+S3|IT103003MA|Mathematics-III (Computational Mathematics)|4
+S3|IT103401IT|OOPS Lab (Java)|1
+S3|IT103402IT|Operating System Lab (Unix)|1
+S4|IT104101IT|Computer Organization|4
+S4|IT104102IT|Theory of Computation|4
+S4|IT104103IT|Database Management System|4
+S4|IT104104IT|Internet and Web Technologies|4
+S4|T104004MA|Mathematics-IV (Probability and Statistics)|4
+S4|IT104105IT|Software Engineering|4
+S4|IT104401IT|DBMS Lab|1
+S4|IT104402IT|Web Technology Lab|1
+S5|IT105101IT|Design Analysis of Algorithms|4
+S5|IT105102IT|Computer Networks|4
+S5|IT105103IT|Data Mining|4
+S5|IT1052XXIT|Program Elective - I|3
+S5|IT1053XXIT|Open Elective - I|3
+S5|IT105401IT|Design Analysis of Algorithms Lab|1
+S5|IT105402IT|Computer Networks Lab|1
+S5|IT105701IT|Summer Internship I|1
+S6|IT106101IT|Compiler Design|4
+S6|IT106102IT|Artificial Intelligence|4
+S6|IT106103IT|Computer Graphics|4
+S6|-|Program Elective (EXX2)|3
+S6|-|Program Elective (EXX3)|3
+S6|-|Open Elective (OXX2)|3
+S6|IT106401IT|Artificial Intelligence Lab|1
+S6|IT106402IT|Computer Graphics Lab|1
+S7|IT107101IT|Internet of Things|4
+S7|IT107102IT|Distributed Systems|4
+S7|-|Program Elective (EXX4)|3
+S7|-|Program Elective (EXX5)|3
+S7|-|Open Elective (OXX3)|3
+S7|IT107501IT|Project-I|3
+S7|IT107401IT|Internet of Things Lab|1
+S7|IT107701IT|Summer Internship II|2
+S8|-|Open Elective (OXX4)|3
+S8|-|Open Elective (OXX5)|3
+S8|IT108501IT|Project-II|4
+POOL|IT105301IT|Digital Image Processing
+POOL|IT105202IT|Digital Signal Processing
+POOL|IT105302IT|Advance Computer Architecture
+POOL|IT105203IT|Microprocessor
+POOL|IT105303IT|E- Business
+POOL|IT106201IT|Cryptography and Network Security
+POOL|IT106202IT|Process Mining
+POOL|IT106203IT|Cyber Law
+POOL|IT106204IT|Cloud and IoT Security
+POOL|IT106205IT|Cellular Mobile Computing
+POOL|IT106206IT|Quantum Computing
+POOL|IT106207IT|Advanced Database Management System
+POOL|IT106208IT|Secure Coding
+POOL|IT106301IT|Machine Learning
+POOL|IT106302IT|Graph Theory
+POOL|IT106303IT|Computational Geometry
+POOL|IT106304IT|Data Science and Analytics
+POOL|IT107201IT|Text Mining
+POOL|IT107202IT|Adhoc and Sensor Network
+POOL|IT107203IT|Software Testing
+POOL|IT107204IT|Cyber Forensics and Audits
+POOL|IT107205IT|Quantum Machine Learning
+POOL|IT107206IT|Information Retrieval
+POOL|IT107207IT|Bioinformatics
+POOL|IT107208IT|Secure Software Engineering
+POOL|IT107301IT|Neural Network and Fuzzy Logic
+POOL|IT107302IT|Human Computer Interaction & Design
+POOL|IT107303IT|Computer Vision
+POOL|IT108301IT|Blockchain
+POOL|IT108302IT|Cloud Computing
+POOL|IT108303IT|Medical Imaging
+POOL|IT108304IT|High Performance Computing
+POOL|IT108306IT|Deep Learning
+POOL|IT108307IT|Pattern Recognition
+POOL|IT108308IT|Decision Support System
+URL|https://www.nitrr.ac.in/syllabus.php
+B|ME|Mechanical Engineering
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I005PH|Physics I|3
+S1|CY10I007CY|Applied Chemistry|3
+S1|HS10I009HS|Communication Skills|3
+S1|EL10I022EL|Basic Electrical Engineering|3
+S1|HS10I401HS|Value Education|1
+S1|CY10I402CY|Applied Chemistry Lab|1
+S1|HS10I403HS|Communication Skills Lab|1
+S1|ME10I404ME|Workshop|2
+S1|PH10I405PH|Physics I Lab|1
+S1|EL10I422EL|Basic Electrical Engineering Lab|1
+S1|HS10I406HS|Yoga and Health|1
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I006PH|Physics II|3
+S2|CY10I008CY|Environment and Ecology|3
+S2|CS10I010CS|Computer programming|3
+S2|ME10I024ME|Engineering Graphics|3
+S2|ME10I023ME|Engineering Mechanics|3
+S2|CS10I407CS|Computer programming Lab|1
+S2|PH10I408PH|Physics II Lab|1
+S2|CY10I409CY|Environment and Ecology Lab|1
+S2|ME10I424ME|Engineering Graphics Lab|1
+S2|ME10I423ME|Engineering Mechanics Lab|1
+S2|HS10I410HS|NCC/NSS|0
+S3|ME103101ME|Material Science|4
+S3|ME103102ME|Mechanics of Solids - I|4
+S3|ME103103ME|Applied Thermodynamics|4
+S3|ME103104ME|Manufacturing Science - I|4
+S3|ME103105ME|Machine Drawing|4
+S3|ME103001MA|Mathematics-III|4
+S3|ME103401ME|Mechanical Lab-1|1
+S3|ME103402ME|Mechanical Lab-2|1
+S4|ME104101ME|Fluid Mechanics|4
+S4|ME104102ME|Mechanics of Solids - II|4
+S4|ME104103ME|Internal Combustion Engines|4
+S4|ME104104ME|Kinematics of Machines|4
+S4|ME104105ME|Manufacturing Science - II|4
+S4|ME104001MA|Mathematics-IV|4
+S4|ME104407ME|Mechanical Lab-3|1
+S4|ME104408ME|Mechanical Lab-4|1
+S5|ME105101ME|Heat and Mass Transfer|4
+S5|ME105102ME|Refrigeration and Air Conditioning|4
+S5|ME105103ME|Machine Design - 1|4
+S5|-|Program Elective-I|3
+S5|-|Program Elective-II|3
+S5|-|Open Elective-I|3
+S5|ME105401ME|Mechanical Lab - 5|1
+S5|ME105402ME|Mechanical Lab - 6|1
+S5|ME105701ME|Summer Internship 1|1
+S6|ME106101ME|Machine Design II-Mechanical Drives|4
+S6|ME106102ME|Dynamics of Machines|4
+S6|ME106103ME|Turbo Machinery|4
+S6|-|Program Elective-III|3
+S6|-|Open Elective-II|3
+S6|ME106401ME|Mechanical Lab - 7|1
+S6|ME106402ME|Mechanical Lab - 8|1
+S7|ME107101ME|Production Management|4
+S7|-|Program Elective-IV|3
+S7|-|Program Elective-V|3
+S7|-|Open Elective-III|3
+S7|ME107401ME|Mechanical Lab - 9|1
+S7|ME107701ME|Summer Internship II|2
+S7|ME107801ME|Project Work|4
+S8|-|Program Elective-VI|3
+S8|-|Program Elective-VII|3
+S8|-|Open Elective-IV|3
+S8|-|Open Elective-V|3
+POOL|ME105202ME|Industrial Engineering & Management
+POOL|ME105203ME|Introduction to Aerospace Engineering
+POOL|ME105204ME|Fluid Mechanics II- Fluid Machinery
+POOL|ME105302ME|Composite Materials and Mechanics
+POOL|ME105211ME|Design and Optimization of Energy Systems
+POOL|ME105304ME|Design Thinking and Production Innovation
+POOL|ME105212ME|Measurement and Control
+POOL|ME105213ME|Dynamics and Vibration
+POOL|ME105305ME|Smart Manufacturing
+POOL|ME106201ME|Air Conditioning Techniques and System Design
+POOL|ME106202ME|Fatigue Creep and Fracture
+POOL|ME106203ME|Operations Research
+POOL|ME106301ME|Design Thinking and Product Innovation
+POOL|ME106302ME|Experimental Stress Analysis
+POOL|ME106303ME|Robotics
+POOL|ME106304ME|Smart Materials and Systems
+POOL|ME107202ME|Solar Energy Utilization
+POOL|ME107203ME|Computational Fluid Dynamics
+POOL|ME107204ME|Finite Element Method
+POOL|ME107211ME|Energy Conversion System
+POOL|ME107212ME|Power Plant Engineering
+POOL|ME107213ME|Tribology
+POOL|ME107301ME|Air Pollution Control
+POOL|ME107302ME|Integrated Product Development
+POOL|ME107303ME|Optimization Techniques
+POOL|ME107304ME|Industry 5.0 for Engineers
+POOL|ME108201ME|Additive Manufacturing
+POOL|ME108202ME|Computer Aided Design and Manufacturing
+POOL|ME108203ME|Heat Exchangers: Fundamental & Design
+POOL|ME108211ME|Advance Refrigeration and Air Conditioning
+POOL|ME108212ME|Alternative fuels and emission control in internal combustion engines
+POOL|ME108213ME|Automobile Engineering
+POOL|ME108301ME|Experimental Techniques for the Engineers
+POOL|ME108302ME|Welding Technology
+POOL|ME108311ME|Non-Conventional Energy Resources
+POOL|ME108312ME|Nature Inspired Design
+URL|https://www.nitrr.ac.in/syllabus.php
+B|CE|Civil Engineering
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I006PH|Physics II|3
+S1|CY10I008CY|Environment and Ecology|3
+S1|CS10I010CS|Computer programming|3
+S1|ME10I024ME|Engineering Graphics|3
+S1|ME10I023ME|Engineering Mechanics|3
+S1|CS10I407CS|Computer programming Lab|1
+S1|PH10I408PH|Physics II Lab|1
+S1|CY10I409CY|Environment and Ecology Lab|1
+S1|ME10I424ME|Engineering Graphics Lab|1
+S1|ME10I423ME|Engineering Mechanics Lab|1
+S1|HS10I410HS|NCC/NSS|0
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I005PH|Physics I|3
+S2|CY10I007CY|Applied Chemistry|3
+S2|HS10I009HS|Communication Skills|3
+S2|EL10I022EL|Basic Electrical Engineering|3
+S2|HS10I401HS|Value Education|1
+S2|CY10I402CY|Applied Chemistry Lab|1
+S2|HS10I403HS|Communication Skills Lab|1
+S2|ME10I404ME|Workshop|2
+S2|PH10I405PH|Physics I Lab|1
+S2|EL10I422EL|Basic Electrical Engineering Lab|1
+S2|HS10I406HS|Yoga and Health|1
+S3|CV103101CV|Fluid Mechanics-I|4
+S3|CV103102CV|Mechanics of Solids|4
+S3|CV103103CV|Surveying|4
+S3|CV103104CV|Civil Engineering Construction and Materials|4
+S3|CV103105CV|Concrete Technology|4
+S3|CV103001MA|Mathematics III|4
+S3|CV103401CV|Material Testing Lab & Concrete Lab|1
+S3|CV103402CV|Surveying Lab|1
+S4|CV104101CV|Structural Analysis I|4
+S4|CV104102CV|Fluid Mechanics II|4
+S4|CV104103CV|Geotechnical Engineering-I|4
+S4|CV104104CV|Civil Engineering Drawing|4
+S4|CV104105CV|Water Resource Engineering|4
+S4|CV104001MA|Mathematics IV|4
+S4|CV104401CV|Geotechnical Engineering Lab|1
+S4|CV104402CV|Fluid Mechanics Lab|1
+S5|CV105101CV|Structural Analysis II|4
+S5|CV105102CV|Highway and Railway Engineering|4
+S5|CV105103CV|Design of Reinforced Concrete Structures|4
+S5|-|Program Elective-I|3
+S5|-|Open Elective-I|3
+S5|CV105401CV|Transportation Engineering Lab|1
+S5|CV105402CV|Structural Analysis Lab|1
+S5|CV105701CV|Summer Internship-I|1
+S6|CV106101CV|Design of Steel Structures|4
+S6|CV106102CV|Environmental Engineering-I|4
+S6|CV106103CV|Quantity Surveying, Cost Estimation & Valuation|4
+S6|-|Program Elective-I|3
+S6|-|Open Elective-I|3
+S6|CV106401CV|Environmental Engineering Lab|1
+S6|CV106402CV|Computer applications in Civil Engineering Lab|1
+S7|CV107101CV|Environmental Engineering II|4
+S7|-|Program Elective-I|3
+S7|-|Program Elective-II|3
+S7|-|Open Elective-I|3
+S7|CV107401CV|Structural Engineering Drawing Lab|1
+S7|CV107501CV|Project Work|4
+S7|CV107701CV|Summer Internship-II|2
+S8|-|Program Elective-I|3
+S8|-|Program Elective-II|3
+S8|-|Open Elective-I|3
+S8|-|Open Elective-II|3
+POOL|CV105201CV|Geotechnical Engineering-II
+POOL|CV105301CV|Project Planning and Management
+POOL|CV105202CV|Modern Surveying Techniques
+POOL|CV105302CV|Mechanics of composite materials
+POOL|CV106201CV|Advanced Structural Analysis
+POOL|CV106301CV|Air & Noise Pollution and Control
+POOL|CV106202CV|Advanced hydrology
+POOL|CV106302CV|Construction Management
+POOL|CV106203CV|Geo-synthetics and Reinforced soil
+POOL|CV106204CV|Advanced Pavement Engineering
+POOL|CV107201CV|Irrigation & Hydraulic Structures
+POOL|CV107251CV|Advanced Design of Reinforced Concrete Structures
+POOL|CV107301CV|Environmental Impact Assessment & Environmental Management
+POOL|CV107202CV|Seismic Design of Buildings
+POOL|CV107252CV|Intelligent Transportation Systems
+POOL|CV107302CV|Finite Element Methods
+POOL|CV107203CV|Probabilistic approaches in Civil engineering
+POOL|CV107253CV|Rock Engineering
+POOL|CV107303CV|Urban Hydrology
+POOL|CV108201CV|Advanced Design of steel structures
+POOL|CV108251CV|Prestressed Concrete
+POOL|CV108301CV|Remote Sensing, GIS & its applications
+POOL|CV108351CV|Stability of slopes & Ground improvement Techniques
+POOL|CV108202CV|Airport, Tunnel & Harbour Engineering
+POOL|CV108252CV|Expansive soils
+POOL|CV108302CV|Hazardous Wastes Management
+POOL|CV108203CV|Geo- Environmental Engineering
+POOL|CV108253CV|Transportation Planning & Management
+URL|https://www.nitrr.ac.in/syllabus.php
+B|CHE|Chemical Engineering
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I006PH|Physics II|3
+S1|CY10I008CY|Environment and Ecology|3
+S1|CS10I010CS|Computer programming|3
+S1|IT10I025IT|Data Structure|3
+S1|ME10I023ME|Engineering Mechanics|3
+S1|CS10I407CS|Computer programming Lab|1
+S1|PH10I408PH|Physics II Lab|1
+S1|CY10I409CY|Environment and Ecology Lab|1
+S1|IT10I425IT|Data Structure Lab|1
+S1|ME10I423ME|Engineering Mechanics Lab|1
+S1|HS10I410HS|NCC/NSS|0
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I005PH|Physics I|3
+S2|CY10I007CY|Applied Chemistry|3
+S2|HS10I009HS|Communication Skills|3
+S2|EL10I022EL|Basic Electrical Engineering|3
+S2|HS10I401HS|Value Education|1
+S2|CY10I402CY|Applied Chemistry Lab|1
+S2|HS10I403HS|Communication Skills Lab|1
+S2|ME10I404ME|Workshop|2
+S2|PH10I405PH|Physics I Lab|1
+S2|EL10I422EL|Basic Electrical Engineering Lab|1
+S2|HS10I406HS|Yoga and Health|1
+S3|CH103101CH|Industrial Process Calculations|4
+S3|CH103102CH|Heat Transfer|4
+S3|CH103103CH|Fluid Particle Operations|4
+S3|CH103104CH|Fluid Mechanics|4
+S3|CH103105CH|Numerical Methods|4
+S3|CH103001MA|Mathematics-III|4
+S3|CH103401CH|Fluid Particle & Mechanics Lab|1
+S3|CH103402CH|Heat Transfer Lab|1
+S4|CH104101CH|Chemical Engineering Thermodynamics|4
+S4|CH104102CH|Mass Transfer-I|4
+S4|CH104103CH|Chemical Technology|4
+S4|CH104104CH|Chemical Reaction Engineering-I|4
+S4|CH104105CH|Fuel Technology|4
+S4|CH104001MA|Mathematics-IV|4
+S4|CH104401CH|Analytical Lab|1
+S4|CH104402CH|Fuel Technology Lab|1
+S5|CH105101CH|Process Equipment Design - I|4
+S5|CH105102CH|Chemical Reaction Engineering-II|4
+S5|CH105103CH|Mass Transfer - II|4
+S5|CH105201CH|Material Technology (Program Elective-I)|3
+S5|CH105301CH|Industrial Economics and Management (Open Elective-I)|3
+S5|CH105401CH|Chemical Reaction Engineering Lab|1
+S5|CH105402CH|Mass Transfer Lab|1
+S5|CH105701CH|Summer Training I|1
+S6|CH106101CH|Environmental Engineering|4
+S6|CH106102CH|Process Dynamics and Control|4
+S6|CH106103CH|Transport Phenomena|4
+S6|CH106201CH|Process Equipment Design - II (Program Elective-I)|3
+S6|CH106301CH|Non-Conventional Energy Sources (Open Elective-I)|3
+S6|CH106401CH|Process Dynamics and Control Lab|1
+S6|CH106402CH|Environmental Engineering Lab|1
+S7|CH107101CH|Process Modeling & Simulation|4
+S7|CH107201CH|Plant Design and Costing (Program Elective-I)|3
+S7|CH107251CH|Petroleum Refining Engineering (Program Elective-II)|3
+S7|CH107301CH|Computational Fluid Dynamics (Open Elective-I)|3
+S7|CH107501CH|Project Work|4
+S7|CH107401CH|Chemical Engineering Computational and Simulation Lab|1
+S7|CH105801CH|Summer Internship - II|2
+S8|CH108201CH|Process Safety and Hazard Management (Program Elective-I)|3
+S8|CH108251CH|Fluidization Engineering (Program Elective-II)|3
+S8|CH108301CH|Project Planning Evaluation and Management (Open Elective-I)|3
+S8|CH108351CH|Solid Waste Management (Open Elective-II)|3
+URL|https://www.nitrr.ac.in/syllabus.php
+B|BT|Biotechnology
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I006PH|Physics II|3
+S1|CY10I008CY|Environment and Ecology|3
+S1|CS10I010CS|Computer programming|3
+S1|IT10I025IT|Data Structure|3
+S1|BT10I026BT|Basic Bio-sciences|3
+S1|CS10I407CS|Computer programming Lab|1
+S1|PH10I408PH|Physics II Lab|1
+S1|CY10I409CY|Environment and Ecology Lab|1
+S1|IT10I425IT|Data Structure Lab|1
+S1|BT10I426BT|Basic Bio-sciences Lab|1
+S1|HS10I410HS|NCC/NSS|0
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I005PH|Physics I|3
+S2|CY10I007CY|Applied Chemistry|3
+S2|HS10I009HS|Communication Skills|3
+S2|EL10I022EL|Basic Electrical Engineering|3
+S2|HS10I401HS|Value Education|1
+S2|CY10I402CY|Applied Chemistry Lab|1
+S2|HS10I403HS|Communication Skills Lab|1
+S2|ME10I404ME|Workshop|2
+S2|PH10I405PH|Physics I Lab|1
+S2|EL10I422EL|Basic Electrical Engineering Lab|1
+S2|HS10I406HS|Yoga and Health|1
+S3|BT103101BT|Biochemistry|4
+S3|BT103102BT|Biophysical Techniques|4
+S3|BT103103BT|Bioprocess Calculations|4
+S3|BT103104IT|Object Oriented Methodology|4
+S3|BT103105BT|Microbiology|4
+S3|BT103001MA|Mathematics III|4
+S3|BT103401BT|Biochemistry and Microbiology Lab|1
+S3|BT103402IT|OOM lab using JAVA and UML|1
+S4|BT104101BT|Cell and Molecular Biology|4
+S4|BT104102BT|Enzyme Technology|4
+S4|BT104103BT|Genetics|4
+S4|BT104104BT|Animal Cell and Plant Tissue Culture|4
+S4|BT104105BT|Thermodynamics & Reaction Engineering|4
+S4|BT104001MA|Mathematics IV (Numerical Methods)|4
+S4|BT104401BT|Cell and Molecular Biology Lab|1
+S4|BT104402BT|Enzyme Technology Lab|1
+S5|BT105101BT|Bioinformatics|4
+S5|BT105102BT|Heat and Mass Transfer|4
+S5|BT105103BT|Recombinant DNA Technology|4
+S5|-|Program Elective 1|3
+S5|-|Open Elective 1|3
+S5|BT105401BT|Bioinformatics Lab|1
+S5|BT105402BT|Heat and Mass Transfer Lab|1
+S5|-|Summer Internship I|1
+S6|BT106104BT|Database Management System|4
+S6|BT106105BT|Fluid Flow Operations|4
+S6|BT106106BT|Immunology|4
+S6|-|Program Elective 2|3
+S6|-|Program Elective 3|3
+S6|BT106302BT|Intellectual Property Rights (Open Elective 2)|3
+S6|BT106403BT|Database Management System Lab|1
+S6|BT106404BT|Immunology Lab|1
+S7|BT107107BT|Microbial Biotechnology|4
+S7|BT108212BT|Genomics and Proteomics|4
+S7|-|Program Elective 4|3
+S7|-|Program Elective 5|3
+S7|-|Open Elective 3|3
+S7|BT107405BT|Microbial Technology Lab|2
+S7|-|Project Work|4
+S7|-|Summer Internship II|1
+S8|BT108304BT|Bioreactor Design and Analysis (OE4)|3
+S8|BT108407BT|Interactomics (OE5)|3
+S8|-|Project Work|4
+URL|https://www.nitrr.ac.in/syllabus.php
+B|BME|Biomedical Engineering
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I006PH|Physics II|3
+S1|CY10I008CY|Environment and Ecology|3
+S1|CS10I010CS|Computer programming|3
+S1|IT10I025IT|Data Structure|3
+S1|BM10I028BM|Basic Biomedical Engineering|3
+S1|CS10I407CS|Computer programming Lab|1
+S1|PH10I408PH|Physics II Lab|1
+S1|CY10I409CY|Environment and Ecology Lab|1
+S1|IT10I425IT|Data Structure Lab|1
+S1|BM10I428BM|Basic Biomedical Engineering Lab|1
+S1|HS10I410HS|NCC/NSS|0
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I005PH|Physics I|3
+S2|CY10I007CY|Applied Chemistry|3
+S2|HS10I009HS|Communication Skills|3
+S2|ME10I024ME|Engineering Graphics|3
+S2|HS10I401HS|Value Education|1
+S2|CY10I402CY|Applied Chemistry Lab|1
+S2|HS10I403HS|Communication Skills Lab|1
+S2|ME10I404ME|Workshop|2
+S2|PH10I405PH|Physics I Lab|1
+S2|ME10I424ME|Engineering Graphics Lab|1
+S2|HS10I406HS|Yoga and Health|1
+S3|BM103101BM|Signal and System|4
+S3|BM103102BM|Analog Electronic Circuits|4
+S3|BM103103BM|Biomedical Transducers and Sensors|4
+S3|BM103104BM|Network Analysis|4
+S3|BM103105BM|Anatomy and Physiology|4
+S3|BM103003MA|Mathematics III|4
+S3|BM103401BM|Biomedical Electronics Lab|1
+S3|BM103402BM|Anatomy and Physiology Lab|1
+S4|BM104106BM|Biomedical Signal Processing|4
+S4|BM104107BM|Digital Electronics|4
+S4|BM104108BM|Microprocessor|4
+S4|BM104109BM|Biomedical Instrumentation and Measurement|4
+S4|BM104110BM|Biomechanics|4
+S4|BM104004MA|Mathematics IV (Numerical Methods in Biomedical Engineering)|4
+S4|BM104403BM|Biomedical Signal Processing Lab|1
+S4|BM104404BM|Biomedical Instrumentation and Measurement Lab|1
+S5|BM105101BM|Microcontrollers|4
+S5|BM105102BM|Medical Imaging|4
+S5|BM105103BM|Biomedical Equipments|4
+S5|BM10520XBM|Program Elective I|3
+S5|BM10530XBM|Open Elective I|3
+S5|BM105401BM|Microprocessor & Microcontroller Lab|1
+S5|BM105402BM|Biomedical Equipments Lab|1
+S5|BM105701BM|Summer Internship I|1
+S6|BM106101BM|Biomaterials|4
+S6|BM106102BM|Microelectronic and Integrated Circuits|4
+S6|BM106103BM|Telemedicine|4
+S6|BM10620XBM|Program Elective II|3
+S6|BM10620XBM|Program Elective III|3
+S6|BM10630XBM|Open Elective II|3
+S6|BM106401BM|Biomaterials Lab|1
+S6|BM106402BM|Microelectronic and Integrated Circuits Lab|1
+S7|BM107101BM|Tissue Engineering|4
+S7|BM107102BM|Biophotonics|4
+S7|BM10720XBM|Program Elective III|3
+S7|BM10720XBM|Program Elective IV|3
+S7|BM10730XBM|Open Elective III|3
+S7|BM107401BM|Tissue Engineering Lab|1
+S7|BM107501BM|Project I|3
+S7|BM107701BM|Summer Internship II|2
+S8|BM10830XBM|Open Elective IV|3
+S8|BM10830XBM|Open Elective V|3
+S8|BM108501BM|Project II|4
+POOL|BM105201BM|Physiological Systems & Modelling
+POOL|BM105202BM|Artificial Intelligence
+POOL|BM105301BM|Analytical & Diagnostic Medical Equipment
+POOL|BM105302BM|Computational Biomechanics
+POOL|BM106201BM|Sports Biomechanics
+POOL|BM106202BM|Biomicrofluidics
+POOL|BM106203BM|Data Base Management System
+POOL|BM106204BM|Principle of Communication
+POOL|BM106301BM|Advanced Biosignal Processing
+POOL|BM106302BM|Machine Learning & Deep Learning in Healthcare & Lifescience
+POOL|BM107201BM|Rehabilitation Engineering
+POOL|BM107202BM|Medical Image Processing
+POOL|BM107203BM|Biochemistry
+POOL|BM107221BM|Basic Clinical Sciences
+POOL|BM107301BM|Lab on Chip Devices
+POOL|BM107302BM|Biostatistics
+POOL|BM108301BM|Biofluid Dynamics
+POOL|BM108302BM|Drug Delivery Systems
+POOL|BM108304BM|Healthcare Management
+URL|https://www.nitrr.ac.in/syllabus.php
+B|MME|Metallurgical Engineering
+S1|MA10I001MA|Mathematics I|4
+S1|PH10I005PH|Physics I|3
+S1|CY10I007CY|Applied Chemistry|3
+S1|HS10I009HS|Communication Skills|3
+S1|ME10I024ME|Engineering Graphics|3
+S1|HS10I401HS|Value Education|1
+S1|CY10I402CY|Applied Chemistry Lab|1
+S1|HS10I403HS|Communication Skills Lab|1
+S1|ME10I404ME|Workshop|2
+S1|PH10I405PH|Physics I Lab|1
+S1|ME10I424ME|Engineering Graphics Lab|1
+S1|HS10I406HS|Yoga and Health|1
+S2|MA10I001MA|Mathematics II|4
+S2|PH10I006PH|Physics II|3
+S2|CY10I008CY|Environment and Ecology|3
+S2|CS10I010CS|Computer programming|3
+S2|IT10I025IT|Data Structure|3
+S2|ME10I023ME|Engineering Mechanics|3
+S2|CS10I407CS|Computer programming Lab|1
+S2|PH10I408PH|Physics II Lab|1
+S2|CY10I409CY|Environment and Ecology Lab|1
+S2|IT10I425IT|Data Structure Lab|1
+S2|ME10I423ME|Engineering Mechanics Lab|1
+S2|HS10I410HS|NCC/NSS|0
+S5|MM105101MM|Materials Characterization|4
+S5|MM105102MM|Metals Joining|4
+S5|MM105103MM|Physics of Materials|4
+S5|MM10520XMM|Program Elective (5.1)|3
+S5|MM10530XMM|Open Elective (5.1)|3
+S5|MM105401MM|Materials Characterization Laboratory|1
+S5|MM105402MM|Metal Joining Laboratory|1
+S5|MM105701MM|Summer Internship - I|1
+S6|MM106101MM|Corrosion Engineering|4
+S6|MM106102MM|Polymer, Ceramic and Composite Materials|4
+S6|MM106103MM|Metal Forming Processes|4
+S6|MM10620XMM|Program Elective (6.1)|3
+S6|MM10630XMM|Open Elective (6.1)|3
+S6|MM106401MM|Corrosion Engineering Laboratory|1
+S6|MM106601MM|Academic Writing and Seminar|1
+S7|MM107101MM|Materials Data Science and Informatics|4
+S7|MM10720XMM|Program Elective 7.2|3
+S7|MM10720XMM|Program Elective 7.3|3
+S7|MM10730XMM|Open Elective 7.4|3
+S7|MM107401MM|Materials Data Science and Informatics Lab|1
+S7|MM107501MM|Project Work|4
+S7|MM107701MM|Summer Internship - II|2
+S8|-|Program Elective 8.1|3
+S8|-|Program Elective 8.2|3
+S8|-|Open Elective 8.3|3
+S8|-|Open Elective 8.4|3
+POOL|MM105201MM|Special steels and Alloys
+POOL|MM105202MM|Light Metals and Alloy
+POOL|MM105301MM|Non Destructive Testing
+POOL|MM105302MM|Powder Metallurgy
+POOL|MM106201MM|Artificial Intelligence in Materials Engineering
+POOL|MM106202MM|Liquid Metal Engineering
+POOL|MM106301MM|Fracture Mechanics and Failure Analysis
+POOL|MM106302MM|Tribology of Materials
+POOL|MM107201MM|Introduction to Electrical, Magnetic and Optical Materials
+POOL|MM107202MM|Energy Materials and Technologies
+POOL|MM107203MM|Additive Manufacturing of Materials
+POOL|MM107204MM|Biomaterials
+POOL|MM107301MM|X-Ray Diffraction and Electron Microscopy
+POOL|MM107302MM|Materials Selection in Mechanical Design
+POOL|MM108201MM|Open Elective 8.4
+POOL|MM108202MM|Nuclear Materials
+POOL|MM108203MM|Grain Boundary Engineering
+POOL|MM108204MM|High Temperature Materials
+POOL|MM108205MM|Metallurgical Waste Management
+POOL|MM108206MM|Furnace Technology
+POOL|MM108301MM|Advanced Materials
+POOL|MM108302MM|Science and Technology of Nano Materials
+POOL|MM108303MM|Automotive Engineering
+POOL|MM108304MM|Engineering Economics

@@ -1,0 +1,245 @@
+COLLEGE|IIT Palakkad
+URL|https://iitpkd.ac.in/programs
+BATCH|IIT Palakkad UG Curriculum 2022 onwards (official sample templates per department; admission 2022 batch onward). Elective slots as in the template (SME/HSE/OE/PME). Optional Honours rows (PME*) are not included; semester totals printed as e.g. 17/20 are the without/with-Honours figures and the lower one is used. EE: the template shows flexible project credits (3(0) in sem 6, 0(3) in sem 7, 6(3) in sem 8); the base plan (3, 0, 6) is used. Materials Engineering (2026 intake) is not included. CSE sem 8 printed total (11/14) does not equal the printed rows (10); Civil/CSE/ME shown as printed.
+B|CSE|B.Tech. Computer Science and Engineering
+S1|PH1030|Physics|3
+S1|MA1011|Linear Algebra and Series|4
+S1|ME1130|Engineering Drawing|3
+S1|ID1010|Ecology and Environment|2
+S1|ID1050A|Engineering Design|3
+S1|ME1150|Mechanical Workshop|2
+S1|PH1130/CY1140|Physics/Chemistry Lab|2
+S2|MA1021|Multivariable Calculus|4
+S2|CY1040|Basic Chemistry for Engineers|3
+S2|HS1010|Technology and Society|2
+S2|CE1020|Engineering Mechanics|4
+S2|ID1110|Introduction to Programming|4
+S2|EE1110|Electrical Workshop|2
+S2|PH1130/CY1140|Physics/Chemistry Lab|2
+S3|CS2020A|Discrete Mathematics|4
+S3|CS2011|Foundations of Computing Systems|3
+S3|CS2111|Foundations of Computing Systems Lab|2
+S3|CS2013|Systems Programming|3
+S3|-|Science and Mathematics Elective 1|3|E
+S3|-|Humanities and Social Sciences Elective 1|3|E
+S3|-|Open Elective 1|3|E
+S4|CS2030|Data Structures and Algorithms|3
+S4|CS2130|Data Structures and Algorithms Lab|2
+S4|CS3060|Computer Architecture|3
+S4|CS3160|Computer Architecture Lab|2
+S4|DS2020|Introduction to Artificial Intelligence|4
+S4|-|Science and Mathematics Elective 2|3|E
+S4|-|Humanities and Social Sciences Elective 2|3|E
+S5|CS3070|Design and Analysis of Algorithms|4
+S5|CS3050|Theory of Computation|4
+S5|CS3010|Operating Systems|3
+S5|CS3110|Operating Systems Lab|2
+S5|-|Program Major Elective 1|3|E
+S5|-|Open Elective 2|3|E
+S5|-|Life Sciences|2
+S6|CS3040|Compiler Design|3
+S6|CS3140|Compiler Design Lab|2
+S6|-|Program Major Elective 2|3|E
+S6|-|Program Major Elective 3|3|E
+S6|-|Open Elective 3|3|E
+S6|-|Project|3|P
+S7|-|Project|3|P
+S7|-|Program Major Elective 4|3|E
+S7|-|Program Major Elective 5|3|E
+S7|-|Humanities and Social Sciences Elective 3|3|E
+S7|-|Open Elective 4|3|E
+S8|-|Project|3|P
+S8|-|Program Major Elective 6|3|E
+S8|-|Program Major Elective 7|1|E
+S8|-|Open Elective 5|3|E
+B|CE|B.Tech. Civil Engineering
+S1|PH1030|Physics|3
+S1|MA1011|Linear Algebra and Series|4
+S1|ME1130|Engineering Drawing|3
+S1|ID1010|Ecology and Environment|2
+S1|ID1050A|Engineering Design|3
+S1|ME1150|Mechanical Workshop|2
+S1|PH1130/|Physics/Chemistry Lab|2
+S2|MA1021|Multivariable Calculus|4
+S2|CY1040|Basic Chemistry for Engineers|3
+S2|HS1010|Technology and Society|2
+S2|CE1020|Engineering Mechanics|4
+S2|ID1110|Introduction to Programming|4
+S2|EE1110|Electrical Workshop|2
+S2|PH1130/CY1140|Physics/Chemistry Lab|2
+S3|CE2080A|Surveying Theory and Practice|3
+S3|CE2010|Strength of Materials|3
+S3|CE2030A|Introduction to Civil Engineering Materials|3
+S3|CE2150|Building Drawing and Modeling|1
+S3|BT2010|Life Sciences|2
+S3|-|Science and Mathematics Elective 1|3|E
+S3|-|Humanities and Social Sciences Elective 1|3|E
+S3|-|Open Elective 1|3|E
+S4|CE2020|Structural Analysis|4
+S4|CE2060|Soil Mechanics|4
+S4|CE2040|Hydraulic Engineering|4
+S4|-|Science and Mathematics Elective 2|3|E
+S4|-|Humanities and Social Sciences Elective 2|3|E
+S4|-|Open Elective 2|3|E
+S5|CE3050A|Basic Reinforced Concrete Design|3
+S5|CE3070A|Geotechnical Engineering|3
+S5|CE3011|Transportation Planning and Traffic Engineering|3
+S5|CE3030|Environmental Engineering|4
+S5|CE3090A|Water Resources Engineering|3
+S5|CE3013|Construction Contracts and Estimation|2
+S6|CE3012|Highway Engineering - Principles & Practices|3
+S6|CE3014|Construction Scheduling and Control|2
+S6|CE3040A|Basic Structural Steel Design|3
+S6|-|Program Major Elective 1|3|E
+S6|-|Program Major Elective 2|3|E
+S6|-|Open Elective 3 / Project I|3|E
+S7|-|Humanities and Social Sciences Elective 3|3|E
+S7|-|Program Major Elective 3|3|E
+S7|-|Program Major Elective 4|3|E
+S7|-|Project I / Open Elective 3|3|E
+S7|-|Open Elective 4 / Project II|3|E
+S8|-|Project II / Open Elective 4|3|E
+S8|-|Project III|3|P
+S8|-|Program Major Elective-5|3|E
+S8|-|Open Elective -5|3|E
+B|DSE|B.Tech. Data Science and Engineering
+S1|PH1030|Physics|3
+S1|MA1011|Linear Algebra and Series|4
+S1|ME1130|Engineering Drawing|3
+S1|ID1010|Ecology and Environment|2
+S1|ID1050A|Engineering Design|3
+S1|ME1150|Mechanical Workshop|2
+S1|PH1130/CY1140|Physics/Chemistry Lab|2
+S2|MA1021|Multivariable Calculus|4
+S2|CY1040|Basic Chemistry for Engineers|3
+S2|HS1010|Technology and Society|2
+S2|CE1020|Engineering Mechanics|4
+S2|ID1110|Introduction to Programming|4
+S2|EE1110|Electrical Workshop|2
+S2|PH1130/CY1140|Physics/Chemistry Lab|2
+S3|DS1010|Introduction to Data Science and Engineering|1
+S3|CS2020A|Discrete Mathematics|4
+S3|DS2010|Introduction to Optimization|3
+S3|DS2030|Data Structures and Algorithms for Data Science|5
+S3|BT2010|Life Sciences|2
+S3|-|Science and Mathematics Elective 1|3|E
+S3|-|Humanities and Social Sciences Elective 1|3|E
+S4|DS2020|Introduction to Artificial Intelligence|4
+S4|DS2040|Computer Systems for Data Science|5
+S4|DS3020|Database Systems|5
+S4|-|Science and Mathematics Elective 2|3|E
+S4|-|Open Elective 1|3|E
+S5|DS3010|Machine Learning|5
+S5|DS3030|Data Analytics|4
+S5|-|Program Major Elective 1|3|E
+S5|-|Open Elective 2|3|E
+S5|-|Humanities and Social Sciences Elective 2|3|E
+S6|DS3040|Deep Learning|5
+S6|DS3060|AI Ethics|2
+S6|-|Program Major Elective 2|3|E
+S6|-|Program Major Elective 31|2|E
+S6|-|Humanities and Social Sciences Elective 3|3|E
+S7|-|Program Major Elective 4|3|E
+S7|-|Program Major Elective 5|3|E
+S7|-|Open Elective 3|3|E
+S7|-|Open Elective 4|3|E
+S7|-|Project I|3|P
+S8|-|Program Major Elective 6|3|E
+S8|-|Program Major Elective 7|3|E
+S8|-|Open Elective-5|3|E
+S8|-|Project|6|P
+B|EE|B.Tech. Electrical Engineering
+S1|PH1030|Physics|3
+S1|MA1011A|Linear Algebra and Series|4
+S1|ME1130|Engineering Drawing|3
+S1|ES1010|Ecology and Environment|2
+S1|ID1050A|Engineering Design|3
+S1|ME1150|Mechanical Workshop|2
+S1|PH1130/CY1140|Physics/Chemistry Lab|2
+S2|MA1021|Multivariable Calculus|4
+S2|CY1040|Basic Chemistry for Engineers|3
+S2|HS1010|Technology and Society|2
+S2|CE1020|Engineering Mechanics|4
+S2|ID1110|Introduction to Programming|4
+S2|EE1110|Electrical Workshop|2
+S2|PH1130/CY1140|Physics/Chemistry Lab|2
+S3|-|Science and Mathematics Elective 1|3|E
+S3|EE2070|Digital Systems|4
+S3|EE2030A|Electrical and Magnetic Circuits|3
+S3|EE2050A|Signals and Systems|3
+S3|EE3010A|Solid State Devices|3
+S3|EE2060A|Engineering Electromagnetics|4
+S4|-|Science and Mathematics Elective 2|3|E
+S4|-|Humanities and Social Sciences Elective 1|3|E
+S4|EE3060A|Control Engineering|4
+S4|EE2040A|Analog Circuits Theory and Lab|4
+S4|EE2080|Microprocessor Systems Design and Interfacing|4
+S4|EE3020A|Digital Signal Processing|3
+S5|EE3030A|Measurements and Instrumentation|4
+S5|EE3050A|Principles of Communication|4
+S5|EE2020A|Electrical Machines|4
+S5|BT2010|Life Sciences|2
+S5|-|Open Elective 1|3|E
+S5|-|Program Major Elective 1|3|E
+S6|EE3040A|Power Systems|4
+S6|-|Program Major Elective 2|3|E
+S6|-|Program Major Elective 3|3|E
+S6|-|Open Elective 2|3|E
+S6|-|Open Elective 3|3|E
+S6|-|Project|3|P
+S7|-|Program Major Elective 4|3|E
+S7|-|Program Major Elective 5|3|E
+S7|-|Humanities and Social Sciences Elective 2|3|E
+S7|-|Open Elective 4|3|E
+S8|-|Humanities and Social Sciences Elective 3|3|E
+S8|-|Open Elective 5|3|E
+S8|-|Project|6|P
+B|ME|B.Tech. Mechanical Engineering
+S1|PH1030|Physics|3
+S1|MA1011|Linear Algebra and Series|4
+S1|ME1130|Engineering Drawing|3
+S1|ID1010|Ecology and Environment|2
+S1|ID1050A|Engineering Design|3
+S1|ME1150|Mechanical Workshop|2
+S1|PH1130/CY1140|Physics/Chemistry Lab|2
+S2|MA1021|Multivariable Calculus|4
+S2|CY1040|Basic Chemistry for Engineers|3
+S2|HS1010|Technology and Society|2
+S2|CE1020|Engineering Mechanics|4
+S2|ID1110|Introduction to Programming|4
+S2|EE1110|Electrical Workshop|2
+S2|PH1130/CY1140|Physics/Chemistry Lab|2
+S3|ME1020|Engineering Thermodynamics|3
+S3|ME2070|Dynamics|2
+S3|ME2080A|Materials Science and Engineering|3
+S3|ME2090|Mechanical Measurements: Theory and Practice|2
+S3|BT2010|Life Sciences|2
+S3|-|Humanities and Social Sciences Elective 1|3|E
+S3|-|Science and Mathematics Elective 1|3|E
+S3|-|Open Elective 1|3|E
+S4|ME2010|Fluid Mechanics Theory and Practice|4
+S4|ME2030A|Manufacturing Processes-I|3
+S4|ME2012|Mechanics of Solids: Theory and Practice|4
+S4|-|Humanities and Social Sciences Elective 2|3|E
+S4|-|Science and Mathematics Elective 2|3|E
+S4|-|Open Elective 2|3|E
+S5|ME3050A|Heat and Mass Transfer|3
+S5|ME3070A|Design of Machine Elements|4
+S5|ME3011|Manufacturing Processes-II|3
+S5|ME2060A|Mechanisms and Machines: Theory and Practice|3
+S5|ME3013|Energy Conversion Systems|4
+S5|-|Program Major Elective 1|3|E
+S6|ME3080|Automation in Manufacturing|3
+S6|ME4010A|Industrial Engineering and Operations Research|3
+S6|ME3110|Thermal Engineering Lab|2
+S6|ME3112|Manufacturing and Materials Engineering Lab|2
+S6|-|Program Major Elective 2|3|E
+S6|-|Program Major Elective 3|3|E
+S6|-|Open Elective 3/Project|3|E
+S7|-|Program Major Elective 4|3|E
+S7|-|Program Major Elective 5|3|E
+S7|-|Humanities and Social Sciences Elective 3|3|E
+S7|-|Open Elective 4|3|E
+S7|-|Project|3|P
+S8|-|Project|6|P
+S8|-|Open Elective 5|3|E

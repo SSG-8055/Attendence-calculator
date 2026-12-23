@@ -1,0 +1,173 @@
+COLLEGE|NIT Sikkim
+BATCH|2024 admitted batch (EEE: full 8 semesters; other branches: only the official common first year is published as a course structure)
+URL|https://eee.nitsikkim.ac.in/files/Course%20Structure%20for%20B.%20Tech%20Batch%202024-2028.pdf
+B|EE|Electrical and Electronics Engineering
+S1|MA11101|Mathematics I|4
+S1|PH11101|Engineering Physics|3
+S1|EE11101|Principles of Electrical Engineering|3
+S1|CS11101|Computer Programming and Problem Solving|3
+S1|HS11101|English Language and Literature|3
+S1|CS11201|Computer Programming Laboratory|2
+S1|PH11201|Engineering Physics Laboratory|1
+S1|EE11201|Electrical Engineering Laboratory|1
+S1|ME11201|Workshop Practice|2
+S1|HS11201|Language Laboratory I|1
+S2|MA12101|Mathematics II|4
+S2|CY12101|Engineering Chemistry|3
+S2|EC12101|Electronics Devices and Circuits|3
+S2|CS12101|Foundation of Computing|2
+S2|CY12102|Health, Safety and Environment|2
+S2|HS12101|Human Values and Effective Communication|2
+S2|CY12201|Engineering Chemistry Laboratory|2
+S2|CS12201|Computing Laboratory|2
+S2|EC12201|Electronics Engineering Laboratory|1
+S2|ME12202|Engineering Graphics|2
+S2|HS12201|Language Laboratory II|1
+S2|ZZ12202|Behaviour and Discipline|0
+S3|EE13101|Circuit Theory|3
+S3|EE13102|Analog Electronic Circuits and Systems|3
+S3|EE13103|Electrical and Electronics Measurements|3
+S3|EE13104|Digital Electronics|3
+S3|EE13105|Electrical Machines I|3
+S3|EE13106|Computational Mathematics|4
+S3|EE13201|Circuit Theory Laboratory|1
+S3|EE13202|Electronics Laboratory|1
+S3|EE13203|Measurements Laboratory|1
+S3|EE13204|Electrical Machines Laboratory I|2
+S3|ZZ13201|Professional Practice I|0
+S4|EE14101|Numerical Analysis and Programming|3
+S4|EE14102|Network Analysis and Synthesis|3
+S4|EE14103|Power Generation and Economics|3
+S4|EE14104|Microprocessor and Microcontroller|3
+S4|EE14105|Power Transmission and Distribution|3
+S4|EE14106|Electrical Machines II|3
+S4|EE14201|Numerical Analysis and Programming Laboratory|1
+S4|EE14202|Computer System Design Laboratory|1
+S4|EE14203|Power Systems Laboratory I|1
+S4|EE14204|Electrical Machines Laboratory II|2
+S4|ZZ14201|Professional Practice II|0
+S4|ZZ14202|Behaviour and Discipline|0
+S5|HS15101|Engineering Economics and Management|3
+S5|EE15101|Digital Signal Processing|3
+S5|EE15102|Power System Protection and Switchgear|3
+S5|EE15103|Control Systems|3
+S5|EE15104|Power Electronics|3
+S5|EE15106|Artificial Intelligence|3
+S5|EE15202|Power Systems Laboratory II|1
+S5|EE15203|Control Systems Laboratory I|1
+S5|EE15204|Power Electronics Laboratory|1
+S5|EE15205|Artificial Intelligence Laboratory|1
+S5|ZZ15201|Professional Practice III|0
+S6|HS16102|Entrepreneurship and Startup|2
+S6|EE16101|Electric Drives|3
+S6|EE16102|Advanced Control Systems|3
+S6|EE16103|Power System Stability and Control|3
+S6|EE16104|Machine Learning|3
+S6|EE16105|Communication Systems|3
+S6|EE16201|Drives Laboratory|1
+S6|EE16202|Control Systems Laboratory II|1
+S6|EE16203|Power Systems Laboratory III|1
+S6|EE16204|Machine Learning Laboratory|1
+S6|ZZ16201|Professional Practice IV|0
+S6|ZZ16202|Behaviour and Discipline|0
+S7|EE171xx|Elective I|3
+S7|EE171xx|Elective II|3
+S7|EE171xx|Elective III|3
+S7|EE171xx|Elective IV (Online NPTEL Course)|3
+S7|EE172**|Laboratory I|1
+S7|EE172**|Laboratory II|1
+S7|EE172**|Laboratory III|1
+S7|EE17204|Practical Training Evaluation|2
+S7|EE17205|Project Part I|4
+S8|EE181xx|Elective-IV|3
+S8|EE181xx|Elective -V|3
+S8|-|Open Elective/Elective VI|3
+S8|EE182xx|Laboratory II|1
+S8|EE182xx|Laboratory III|1
+S8|EE18201|Project Part II|6
+S8|ZZ18201|Behaviour and Discipline|0
+URL|https://nitsikkim.ac.in/academics/syllabus/btech/firstYearCommon/2024-25/Course%20Structure%202024-25.pdf
+B|CSE|Computer Science and Engineering
+S1|MA11101|Mathematics I|4
+S1|PH11101|Engineering Physics|3
+S1|EE11101|Principles of Electrical Engineering|3
+S1|CS11101|Computer Programming and Problem Solving|3
+S1|HS11102|English Language and Literature|2
+S1|CS11201|Computer Programming Laboratory|2
+S1|PH11201|Engineering Physics Laboratory|1
+S1|ID11201|Workshop Practice|2
+S1|HS11201|Language Laboratory|1
+S2|MA12101|Mathematics II|4
+S2|CY12101|Engineering Chemistry|3
+S2|EC12102|Electronics Devices and Circuits|4
+S2|CS12102|Foundation of Computing|3
+S2|CY12102|Health, Safety and Environment|2
+S2|CY12201|Engineering Chemistry Laboratory|2
+S2|CS12201|Computing Laboratory|2
+S2|EC12201|Electronics Engineering Laboratory|1
+S2|ME12202|Engineering Graphics|2
+S2|HS12202|Human Values and Effective Communication|2
+S2|ZZ12201|Behaviour and Discipline|0
+B|ECE|Electronics and Communication Engineering
+S1|MA11101|Mathematics I|4
+S1|PH11101|Engineering Physics|3
+S1|EE11101|Principles of Electrical Engineering|3
+S1|CS11101|Computer Programming and Problem Solving|3
+S1|HS11102|English Language and Literature|2
+S1|CS11201|Computer Programming Laboratory|2
+S1|PH11201|Engineering Physics Laboratory|1
+S1|ID11201|Workshop Practice|2
+S1|HS11201|Language Laboratory|1
+S2|MA12101|Mathematics II|4
+S2|CY12101|Engineering Chemistry|3
+S2|EC12102|Electronics Devices and Circuits|4
+S2|CS12102|Foundation of Computing|3
+S2|CY12102|Health, Safety and Environment|2
+S2|CY12201|Engineering Chemistry Laboratory|2
+S2|CS12201|Computing Laboratory|2
+S2|EC12201|Electronics Engineering Laboratory|1
+S2|ME12202|Engineering Graphics|2
+S2|HS12202|Human Values and Effective Communication|2
+S2|ZZ12201|Behaviour and Discipline|0
+B|CE|Civil Engineering
+S1|MA11101|Mathematics I|4
+S1|CY11101|Engineering Chemistry|3
+S1|EE11102|Principles of Electrical & Electronics Engineering|3
+S1|ME11101|Engineering Mechanics|4
+S1|HS11102|English Language and Literature|2
+S1|EE11201|Electrical & Electronics Engineering Laboratory|1
+S1|CY11201|Engineering Chemistry Laboratory|2
+S1|ME11202|Engineering Graphics|2
+S1|HS11201|Language Laboratory|1
+S2|MA12101|Mathematics II|4
+S2|PH12101|Engineering Physics|3
+S2|CS12103|Computer Programming and Problem Solving|2
+S2|ME12103/CE12101|Solid Mechanics|4
+S2|CY12102|Health, Safety and Environment|2
+S2|PH12201|Engineering Physics Laboratory|1
+S2|CS12202|Computer Programming Laboratory|2
+S2|ME12204|Mechanical Workshop|2
+S2|ME12203/CE12201|Solid Mechanics Laboratory|2
+S2|HS12202|Human Values and Effective Communication|2
+S2|ZZ12201|Behaviour and Discipline|0
+B|ME|Mechanical Engineering
+S1|MA11101|Mathematics I|4
+S1|CY11101|Engineering Chemistry|3
+S1|EE11102|Principles of Electrical & Electronics Engineering|3
+S1|ME11101|Engineering Mechanics|4
+S1|HS11102|English Language and Literature|2
+S1|EE11201|Electrical & Electronics Engineering Laboratory|1
+S1|CY11201|Engineering Chemistry Laboratory|2
+S1|ME11202|Engineering Graphics|2
+S1|HS11201|Language Laboratory|1
+S2|MA12101|Mathematics II|4
+S2|PH12101|Engineering Physics|3
+S2|CS12103|Computer Programming and Problem Solving|2
+S2|ME12103/CE12101|Solid Mechanics|4
+S2|CY12102|Health, Safety and Environment|2
+S2|PH12201|Engineering Physics Laboratory|1
+S2|CS12202|Computer Programming Laboratory|2
+S2|ME12204|Mechanical Workshop|2
+S2|ME12203/CE12201|Solid Mechanics Laboratory|2
+S2|HS12202|Human Values and Effective Communication|2
+S2|ZZ12201|Behaviour and Discipline|0

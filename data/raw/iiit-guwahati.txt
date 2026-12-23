@@ -1,0 +1,174 @@
+COLLEGE|IIIT Guwahati
+URL|https://www.iiitg.ac.in/cse-btech-curriculum-for-2022-batch-onwards.html
+BATCH|CSE B.Tech Curriculum for 2022 batch onwards; credits on 2-per-lecture-hour scale (3-0-0 = 6). Sem VII/VIII have options; Option-I shown (Opt-II S7: Data Analytics, Open Elective, Elective II, Project II 12, HSS Elective; S8 Opt-II/III: Elective 6, HSS Elective 6, Project III / Internship 18)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MA101|Mathematics I|8
+S1|CS101|Computer Programming|6
+S1|CS110|Computer Programming Lab|3
+S1|EC101|Digital Design|8
+S1|EC110|Digital Design Lab|3
+S1|EC102|Electrical Circuit Analysis|8
+S1|HS101|English|4
+S1|GE101|Induction Program|6
+S2|MA102|Mathematics II|8
+S2|CS103|Data Structures|8
+S2|CS111|Data Structures Lab|3
+S2|CS104|Computer Organization and Architecture|8
+S2|EC103|Basic Electronic Circuits|8
+S2|EC111|Basic Electronics Lab|3
+S2|HSXXX|HSS Elective|6|E
+S3|MA203|Mathematics III|6
+S3|MA205|Discrete Mathematics|6
+S3|CS201|Algorithms|6
+S3|CS210|Algorithm Lab|3
+S3|CS202|IT Workshop I|7|L
+S3|SC201|Physics I|6
+S3|HSXXX|HSS Elective|6|E
+S4|MA206|Optimization Techniques|6
+S4|CS231|Operating Systems|6
+S4|CS232|Operating Systems Lab|3
+S4|CS235|Artificial Intelligence|6
+S4|CS236|Artificial Intelligence Lab|3
+S4|CS240|Database Management Systems|6
+S4|CS241|DBMS Lab|3
+S4|SC202|Chemistry|6
+S4|HSXXX|HSS Elective|6|E
+S5|CS301|Theory of Computation|8
+S5|CS352|Computer Networks|6
+S5|CS353|Computer Networks Lab|3
+S5|CS306|Machine Learning|6
+S5|CS360|Machine Learning Lab|3
+S5|CS351|IT Workshop II : Cloud Computing|7|L
+S5|SC301|Biology|6
+S5|HSXXX|HSS Elective|6|E
+S6|CS330|Software Engineering|6
+S6|CS331|Software Engineering Lab|3
+S6|CS320|Compilers|6
+S6|CS321|Compilers Lab|3
+S6|CS361|Computer Security|6
+S6|SC302|Physics II|6
+S6|CS300|Project-I / Elective - I|6|E
+S6|HSXXX|HSS Elective|6|E
+S7|CS401|Data Analytics|6
+S7|CS4XX|Open Elective|6|E
+S7|CS4XX|Elective II|6|E
+S7|CS4XX|Elective III|6|E
+S7|CS4XX|Elective IV|6|E
+S7|HSXXX|HSS Elective|6|E
+S8|CS4XX|Elective|6|E
+S8|CS4XX|Elective|6|E
+S8|CS4XX|Elective|6|E
+S8|CS4XX|Elective|6|E
+S8|HS4XX|Elective (HSS)|6|E
+POOL|CS418/CS681|Real Time Systems
+POOL|CS412/CS678|Game Theory
+POOL|CS671|Introduction to Graph Theory
+POOL|CS4XX|Number Theory in Cryptography
+POOL|CS430|Parallel Programming
+POOL|CS440/CS679|Image and Video Processing
+POOL|CS414/CS674|Advanced Computer Architecture
+POOL|CS415|Ubiquitous Computing
+POOL|CS451|Design of Internet of Things
+POOL|CS460|Financial Engineering
+POOL|CS470|Network Science
+POOL|CS673|Evolutionary Computation
+POOL|CS672|Semantic Web Technology
+POOL|CS682|Human Computer Interaction
+POOL|CS683|Natural Language Processing
+POOL|CS472|Deep learning
+POOL|CS675|Introduction to Blockchain and Cryptocurrency
+POOL|CS481|Reinforcement Learning (NPTEL)
+POOL|CS482|Social Networks (NPTEL)
+POOL|CS475/CS685|Fuzzy Sets, Logic and Systems
+POOL|CS474|Web Data Mining
+POOL|CS462|Computer Vision
+POOL|CS476|Continual Learning
+POOL|CS483|Social Network Analysis
+POOL|CS413|Parallel Computer Architecture
+POOL|CSXXX|Introduction to Big Data Processing
+POOL|CS653|Approximation Algorithms
+POOL|CSXXX|Blockchain and its Applications (NPTEL)
+POOL|CS477|High Performance Computer Architecture
+POOL|CS480|Design & Implementation of Human-Computer Interfaces
+POOL|CS485|Introduction to Large Language Models
+URL|https://www.iiitg.ac.in/ece-undergraduate-curriculum.html
+BATCH|ECE undergraduate curriculum as on iiitg.ac.in (page states no batch year); credits on 2-per-lecture-hour scale (3-0-0 = 6). S6 Project is optional (printed total 51/45). S8 Option 1 shown (Option 2: Internship EC402 18 instead of Project II)
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MA101|Mathematics I|8
+S1|CS101|Computer Programming|6
+S1|CS110|Computer Programming Lab|3
+S1|EC101|Digital Design|8
+S1|EC110|Digital Design Lab|3
+S1|EC102|Electrical Circuit Analysis|8
+S1|HS101|English|4
+S1|GE101|Induction Program|6
+S2|MA102|Mathematics II|8
+S2|CS103|Data Structures|8
+S2|CS111|Data Structures Lab|3
+S2|CS104|Computer Organization|8
+S2|EC103|Basic Electronic Circuits|8
+S2|EC111|Basic Electronics Lab|3
+S2|HSXXX|HSS Elective|6|E
+S3|MA203|Mathematics III|6
+S3|EC201|Analog Circuits|6
+S3|EC260|Semiconductor Devices|6
+S3|EC241|Signals and Systems|6
+S3|CS202|IT Workshop I|7|L
+S3|SC201|Physics I|6
+S3|HSXXX|HSS Elective|6|E
+S4|MA204|Mathematics IV|6
+S4|EC251|Principles of Communication|8
+S4|EC252|Communications Lab|3
+S4|EC243|Digital Signal Processing|6
+S4|EC244|Digital Signal Processing Lab|3
+S4|CS231|Operating Systems|6
+S4|SC202|Chemistry|6
+S4|HSXXX|HSS Elective|6|E
+S5|EC351|Digital Communication|8
+S5|EC352|Digital Communication Lab|3
+S5|EC301|Analog Integrated Circuits|6
+S5|EC302|Analog Integrated Circuit Lab|3
+S5|EC370|Electromagnetics|8
+S5|EC380|Control Systems|8
+S5|SC301|Biology|6
+S5|HSXXX|HSS Elective|6|E
+S6|EC353|Information Theory and Coding|6
+S6|EC361|VLSI Design|6
+S6|EC362|VLSI Design Lab|3
+S6|EC371|Microwave Engineering|6
+S6|EC372|Microwave Engineering Lab|3
+S6|EC381|Embedded Systems|6
+S6|EC382|Embedded Systems Lab|3
+S6|SC302|Physics II|6
+S6|HSXXX|HSS (Elective)|6|E
+S6|EC300|Project (optional)|6|P
+S7|EC456|Communication Network|6
+S7|ECXXX|Elective I|6|E
+S7|EC400|Project I|12
+S7|XXXXX|Open Elective|6|E
+S7|HSXXX|HSS Elective|6|E
+S8|EC401|Project II|18
+S8|ECXXX|Elective II|6|E
+S8|HSXXX|HSS Elective|6|E
+POOL|EC452|Detection and Estimation Theory
+POOL|EC455|Wireless Sensor Networks
+POOL|EC461|VLSI Technology
+POOL|EC471|Antennas and Wave Propagation
+POOL|EC453|Error Control Codes
+POOL|EC462|Advanced Semiconductor Devices
+POOL|EC454|Communication Systems
+POOL|EC480|Digital Control Systems
+POOL|EC402|Data Converters
+POOL|EC441|Image Processing
+POOL|EC482|Systems on Chip with IoT Applications
+POOL|EC442|Pattern Recognition and Machine Learning
+POOL|EC457|Modern Error Correcting Codes
+POOL|EC472|Microwave System Design
+POOL|EC481/EC681|Advanced Control Systems
+POOL|EC622|Mobile Communication (Open Elective)
+POOL|EC673|Optical Wireless Communications
+POOL|EC659|MIMO
+POOL|EC683|Applied Optimization
+POOL|EC684|Antenna Theory and Design
+POOL|EC614|Dynamics, Learning, and Security in Network Systems
+POOL|EC657|Cognitive Radio

@@ -1,0 +1,665 @@
+COLLEGE|NIT Arunachal Pradesh
+URL|https://www.nitap.ac.in/departments/
+BATCH|NEP 2020 course curricula, students admitted 2025-26 onwards (department syllabus files on the official site; 160 credits). Honours and Minor courses are not listed. CHE is the exception: the only Chemical Engineering B.Tech syllabus published on the department page is an older one with no batch year printed (28-31 credits per semester), so it may not match the current NEP batches.
+B|CSE|Computer Science and Engineering|https://api.nitap.ac.in/nitap/documents/0HP3h8wquQQk7ES3ItEgXBVCoCs2m3fM/1781089194228-Complete_Syllabus__NEP2020__2025-26_Admission_compressed.pdf
+S1|BS-1101|Engineering Mathematics-I|2
+S1|BS-1102|Engineering Chemistry|2
+S1|BS-1103|Engineering Physics|2
+S1|CS-1101|Coding Laboratory|2|L
+S1|EC-1101|Digital Logic Design|3
+S1|MH-1101|Communication Skill|2
+S1|EE-1101|Basic of Electrical and Electronics Engineering|2
+S1|EE-1102|Basic of Electrical and Electronics Engineering|1
+S1|BS-1104|Engineering Physics Laboratory|1|L
+S1|ME-1102|Engineering Drawing|1
+S1|EC-1102|Digital Logic Design Laboratory|1|L
+S1|MH-1102|Language Laboratory|1|L
+S1|MH-1103|NSS/NCC/Yoga (Audit Pass)|0
+S2|BS-1201|Engineering Mathematics-II|2
+S2|BT-1201|Biology for Engineers|2
+S2|CS-1201|Programming and Data Structure|3
+S2|CS-1202|AI in Engineering|2
+S2|ME-1201|Engineering Mechanics|3
+S2|CS-1203|Multimedia and Web Design|3
+S2|MH-1201|Law and Financial Aspects in Engineering|2
+S2|CS-1204|Do It Yourself (DIY)/Industry Exposure|2
+S2|BS-1202|Engineering Chemistry Laboratory|1|L
+S2|CS-1205|Programming and Data Structure Laboratory|1|L
+S2|MH-1202|Indian Knowledge System|1
+S3|BS-2101|Engineering Mathematics-III|3
+S3|BS-2102|Discrete Mathematics|3
+S3|CS-2101|Object Oriented Programming|4
+S3|CS-2102|Computer Organization & Architecture|3
+S3|CS-2103|Design & Analysis of Algorithm|3
+S3|MH-2101|Introduction to Innovation and Creativity|2
+S3|CS-2104|Object Oriented Programming Laboratory|1|L
+S3|CS-2105|Design Analysis of Algorithm Laboratory|1|L
+S3|CS-2106|Computer Organization & Architecture Laboratory|1|L
+S3|CS-2107|Skill Development (Internship)|1|P
+S4|CS-2201|Software Engineering|3
+S4|CS-2202|Formal Language and Automata Theory|3
+S4|CS-2203|Operating System|3
+S4|CS-2204|Database Management System|3
+S4|CS-220A|Signal and Data Communication|3
+S4|CS-2205|Operating System Laboratory|1|L
+S4|CS-2206|Software Engineering Laboratory|1|L
+S4|CS-2207|Database Management Laboratory|1|L
+S4|CS-2208|Skill Development|1
+S4|CS-2209|Minor project|2|P
+S5|BS-3101|Optimization Techniques|3
+S5|CS-3101|Compiler Design|3
+S5|-|Open Elective|3|E
+S5|EC-3109|Microprocessor and Interfacing|3
+S5|MH-2201|Entrepreneur Essential and Early Stage Start-up|3
+S5|CS-3102|Internship-I|1|P
+S5|CS-3103|System Software and administration Laboratory|1|L
+S5|CS-3104|Compiler Design Laboratory|1|L
+S5|CS-3105|Skill Development|1
+S5|EC-3110|Microprocessor Interfacing Laboratory|1|L
+S6|CS-321A|Computer Networking|3
+S6|CS-322A|Computer Graphics|3
+S6|CS-323A|Machine Learning & Artificial Intelligence|3
+S6|CS-324A|Python for Data Science|3
+S6|-|Open Elective|3|E
+S6|CS-3205|Machine Learning & Artificial Intelligence Laboratory|1|L
+S6|CS-3206|Computer Networking Laboratory|1|L
+S6|CS-3207|Python for Data Science Laboratory|1|L
+S6|CS-3208|Skill Development|1
+S6|CS-3209|Minor Project-II|2|P
+S7|CS-411A|Cryptography and Network Security|3
+S7|CS-412A|Natural Language Processing (NLP)|3
+S7|CS-413A|Internet and Web Technology|3
+S7|CS-414A|Introduction to IoT|3
+S7|CS-415A|Wireless Sensor Networks|3
+S7|CS-4106|Cryptography and Network Security Laboratory|1|L
+S7|CS-4107|Internet and Web Technology Laboratory|1|L
+S7|CS-4108|Introduction to IoT Laboratory|1|L
+S7|CS-4109|Major Project-I|3|P
+S7|CS-4110|Internship-II|1|P
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|CS-4201|Major Project-II|3|P
+POOL|CS-422A|Soft Computing
+POOL|CS-422C|Advanced Java Programming
+POOL|CS-421A|Data Mining & Warehousing
+POOL|CS-421B|Introduction to Speech Processing
+POOL|CS-422B|Virtualization and Cloud Computing
+POOL|CS-423A|Software Project Management
+POOL|CS-423B|Pattern Recognition and Image Processing
+B|ECE|Electronics and Communication Engineering|https://api.nitap.ac.in/nitap/documents/i08a4ntF07LEOfNgbQ761kyKIK0DPuVh/1788330574617-UG_Syllabus.pdf
+S1|BS-1101|Engineering Mathematics-I|2
+S1|BS-1102|Engineering Chemistry|2
+S1|BS-1103|Engineering Physics|2
+S1|CS-1101|Coding Laboratory|2|L
+S1|EC-1101|Digital Logic Design|3
+S1|MH-1101|Communication Skill|2
+S1|EE-1101|Basic of Electrical and Electronics Engineering|2
+S1|EE-1102|Basic of Electrical and Electronics Engineering Laboratory|1|L
+S1|BS-1104|Engineering Physics Laboratory|1|L
+S1|ME-1102|Engineering Drawing|1
+S1|EC-1102|Digital Logic Design Laboratory|1|L
+S1|MH-1102|Language Laboratory|1|L
+S1|MH-1103|NSS/NCC/Yoga (Audit Pass)|0
+S2|BS-1201|Engineering Mathematics-II|2
+S2|BT-1201|Biology for Engineers|2
+S2|CS-1201|Programming and Data Structure|3
+S2|CS-1202|AI in Engineering|2
+S2|ME-1201|Engineering Mechanics|3
+S2|EE-1201|Electromagnetics Field Theory|3
+S2|MH-1201|Law and Financial Aspects in Engineering|2
+S2|EC-1201|Do It Yourself (DIY)/Industry Exposure|2
+S2|BS-1202|Engineering Chemistry Laboratory|1|L
+S2|CS-1205|Programming and Data Structure Laboratory|1|L
+S2|MH-1202|Indian Knowledge System|1
+S3|BS-2101|Engineering Mathematics-III|3
+S3|MH-2101|Introduction to Innovation and Creativity|2
+S3|EE-2101|Electrical Circuit Analy sis|3
+S3|EC-2101|Signals and Systems|3
+S3|EC-2102|Semiconductor Device Physics|3
+S3|EE-2102|Linear Control Systems|3
+S3|EC-2103|Microprocessor and Interfacing|3
+S3|EE-2104|Linear Control Systems Laboratory|1|L
+S3|EC-2104|Skill Development-I (Microprocessor Lab)|1|L
+S4|EC-2201|Electronic Circuits|3
+S4|EC-2202|Analog Communication|3
+S4|EC-2203|Introduction to Digital Integrated Circuits|3
+S4|EC-2204|Digital Signal Processing|3
+S4|EC-2205|Microcontrollers and Embedded Systems|3
+S4|EC-2206|Electronic Circuits Laboratory|1|L
+S4|EC-2207|Analog Communication Laboratory|1|L
+S4|EC-2208|Digital Signal Processing Laboratory|1|L
+S4|EC-2209|Skill Development-II (Microcontroller Lab)|1|L
+S4|EC-2210|Minor Project-I|2|P
+S5|EC-3101|Digital Communication|3
+S5|EC-3102|Antennas & Microwaves|3
+S5|EC-3103|Introduction to Analog Integrated Circuits|3
+S5|MH-3101|Entrepreneur Essential and Early Stage Start Up|3
+S5|EC-3104|VLSI Circuit Laboratory|1|L
+S5|EC-3105|Digital Communication Laboratory|1|L
+S5|EC-3106|Antennas & Microwaves Laboratory|1|L
+S5|EC-3107|Skill Development-III (Verilog HDL)|1
+S5|EC-3108|Internship-I|1|P
+S5|-|Open Elective|3|E
+S6|EC-321A|Introduction to VLSI Fabrication|3
+S6|EC-322A|Information Theory and Coding|3
+S6|EC-323A|Wireless Communication|3
+S6|EC-324A|Electronic Instrument and Measurement|2
+S6|EC-325A|Machine Learning|3
+S6|EC-3201|Electronic Instrument and Measurement Laboratory|1|L
+S6|EC-3202|Skill Development-IV (Machine Learning)|1
+S6|EC-3203|Minor Project-II|2|P
+S6|-|Open Elective|3|E
+S7|EC-411A|Robotics Engineering|3
+S7|EC-412A|5G & Advanced Communication|3
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|EC-4101|Robotics Engineering Laboratory|1|L
+S7|EC-4102|5G & Advanced Communication Laboratory|1|L
+S7|-|Elective Laboratory|1|E
+S7|EC-4105|AECC2 – Internship-II|1|P
+S7|EC-4106|Major Project-I|3|P
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|EC-4201|Major Project-II|3|P
+POOL|EC-413A|Biomedical Instrumentation
+POOL|EC-413B|Memory Design
+POOL|EC-414A|Optical Communication
+POOL|EC-414B|VLSI System Design
+POOL|EC-415A|Low Power VLSI
+POOL|EC-415B|Digital Image Processing
+POOL|EC-416A|Optical Communication Laboratory
+POOL|EC-416B|VLSI System Design Laboratory
+B|EE|Electrical Engineering|https://api.nitap.ac.in/nitap/documents/cmmolj8y000002lohcozhhuty/1773847945979-EE_BTECH_25.pdf
+S1|BS-1101|Engineering Mathematics-I|2
+S1|BS-1102|Engineering Chemistry|2
+S1|BS-1103|Engineering Physics|2
+S1|EC-1101|Digital Logic Design|3
+S1|MH-1101|Communication Skill|2
+S1|EE-1101|Basic of Electrical and Electronics Engineering|2
+S1|CS-1102|Coding Laboratory|2|L
+S1|EE-1102|Basic of Electrical and Electronics Engineering Laboratory|1|L
+S1|BS-1104|Engineering Physics Laboratory|1|L
+S1|ME-1102|Engineering Drawing|1
+S1|EC-1102|Digital Logic Design Laboratory|1|L
+S1|MH-1102|Language Laboratory|1|L
+S1|MH-1103|NSS/NCC/Yoga (Audit Pass)|0
+S2|BS-1201|Engineering Mathematics-II|2
+S2|BT-1201|Biology for Engineers|2
+S2|CS-1201|Programming and Data Structure|3
+S2|CS-1202|AI in Engineering|2
+S2|ME-1201|Engineering Mechanics|3
+S2|EE-1201|Electromagnetic Field Theory|3
+S2|MH-1201|Law and Financial Aspects in Engineering|2
+S2|EE-1202|Do It Yourself (DIY)/Industry Exposure|2
+S2|BS-1202|Engineering Chemistry Laboratory|1|L
+S2|CS-1205|Programming and Data Structure Laboratory|1|L
+S2|MH-1202|Indian Knowledge System (IKS)|1
+S3|BS-2101|Engineering Mathematics-III|3
+S3|EC-2101|Microprocessor and Interfacing|3
+S3|EC-3102|Signal and Systems|3
+S3|EE-2101|Electrical Circuit Analysis|3
+S3|EE-2102|Linear Control Systems|4
+S3|MH-2101|Introduction to Innovation and Creativity|2
+S3|EE-2103|Electrical Circuit Analysis Laboratory|1|L
+S3|EE-2104|Linear Control Systems Laboratory|1|L
+S3|EC-2104|Microprocessor Laboratory|1|L
+S3|EE-2105|Skill Development - 01|1
+S4|EC-2201|Analog Circuits|3
+S4|EE-2201|Power Electronics|3
+S4|EE-2202|Electric Machine-I|3
+S4|EE-2203|Electrical and Electronics Measurement|3
+S4|EE-2204|Power System-I|3
+S4|EE-2205|MINOR PROJECT|2|P
+S4|EE-2206|Power Electronics Laboratory|1|L
+S4|EE-2207|Power System-I Laboratory|1|L
+S4|EE-2208|Electric Machines-I Laboratory|1|L
+S4|EE-2209|Electrical and Electronics Measurement Laboratory (Skill Development- 02)|1|L
+S5|EE-3101|Electrical Machines - II|3
+S5|EE-3102|Power System– II|3
+S5|EE-3103|Electrical Drives|3
+S5|-|Open Elective|3|E
+S5|MH-3101|Entrepreneur essential and early stage start up|3
+S5|EE-3104|Internship-I|1|P
+S5|EE-3105|Electrical Machines – II Laboratory|1|L
+S5|EE-3106|Power Systems II Laboratory|1|L
+S5|EE-3107|Electrical Drives Laboratory|1|L
+S5|EE-3108|Skill Development - 03|1
+S6|EE-3201|Switchgear and Protection|3
+S6|-|Department Elective|3|E
+S6|-|Open Elective|3|E
+S6|-|Department Elective|3|E
+S6|-|Department Elective|3|E
+S6|EE-3202|Minor Project|2|P
+S6|EE-3203|Switchgear and Protection Laboratory|1|L
+S6|EE-3204|Solar PV Laboratory|1|L
+S6|EE-3205|Non-Conventional Energy Systems Laboratory|1|L
+S6|EE-3206|Skill Development - 04|1
+S7|EE-4101|High Voltage Engineering|3
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|EE-4102|Internship-II|1|P
+S7|EE-4103|Major Project-I|3|P
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|EE-4201|Major Project-II|3|P
+POOL|EE-321A|Fundamentals of FACTs
+POOL|EE-321B|Energy Storage Systems and Battery Management
+POOL|EE-322A|Fundamentals of Solar PV Systems
+POOL|EE-322B|Power Plant Engineering
+POOL|EE-323A|Electrical Drives and Motor Control
+POOL|EE-323B|Power Electronics and Grid Integration of Renewable Energy sources
+POOL|EE-411A|Power System Restructuring and Deregulation
+POOL|EE-411B|Power Electronics for EV applications
+POOL|EE-411C|Energy Policy, Economics and Environmental Impacts
+POOL|EE-412A|Principles of Energy Conversion Systems
+POOL|EE-412B|Special Electrical Machines
+POOL|EE-412C|EV Charging Infrastructure and Smart Grid Integration
+POOL|EE-413A|Smart Grids
+POOL|EE-413B|Robotics and Control
+POOL|EE-413C|Embedded System Design
+POOL|EE-414A|Smart and Green Building Energy Systems
+POOL|EE-414B|EV Design and Prototyping
+POOL|EE-415A|Industrial Electrical Systems and Safety
+POOL|EE-415B|Load Forecasting
+B|ME|Mechanical Engineering|https://api.nitap.ac.in/nitap/documents/xqdN0RgCalf8blDjfhsszCnH5Bj4q9g0/1791284026914-UG_Syllabus_with_New_Course_Structure_effective_from_2025_onwards__corrected_.pdf
+S1|BS-1101|Engineering Mathematics-I|2
+S1|BS-1102|Engineering Chemistry|2
+S1|BS-1103|Engineering Physics|2
+S1|ME-1101|Fundamentals of Mechanical Engineering|3
+S1|MH-1101|Communication Skill|2
+S1|EE-1101|Basic of Electrical and Electronics Engineering|2
+S1|CS-1102|Coding Laboratory|2|L
+S1|EE-1102|Basic of Electrical and Electronics Engineering Laboratory|1|L
+S1|BS-1104|Engineering Physics Laboratory|1|L
+S1|ME-1102|Engineering Drawing|1
+S1|ME-1103|Basic Mechanical Engineering Laboratory|1|L
+S1|MH-1102|Language Laboratory|1|L
+S1|MH-1103|NSS/NCC/Yoga (Audit Pass)|0
+S2|BS-1201|Engineering Mathematics-II|2
+S2|BT-1201|Biology for Engineers|2
+S2|CS-1201|Programming and Data Structure|3
+S2|CS-1202|AI in Engineering|2
+S2|ME-1201|Engineering Mechanics|3
+S2|ME-1202|Material Science and Metallurgy|3
+S2|MH-1201|Law and financial aspects in Engineering|2
+S2|ME-1204|Do It Yourself (DIY)/Industry Exposure|2
+S2|BS-1202|Engineering Chemistry Laboratory|1|L
+S2|CS-1205|Programming and Data Structure Laboratory|1|L
+S2|MH-1202|Indian Knowledge Systems (IKS)|1
+S3|BS-2101|Engineering Mathematics-III|3
+S3|ME-2101|Basic Thermodynamics|3
+S3|ME-2102|Solid Mechanics|4
+S3|ME-2103|Fluid Mechanics-I|3
+S3|ME-2104|Manufacturing Processes-I|3
+S3|MH-2101|Introduction to Innovation and Creativity|2
+S3|ME-2105|Laboratory-I Machine Drawing|1|L
+S3|ME-2106|Laboratory-II Strength of Materials Laboratory|1|L
+S3|ME-2107|Laboratory-IIII Workshop Practice -II|1|L
+S3|ME-2101|Learning Modelling software|1
+S4|ME-2201|Fluid Mechanics-II|3
+S4|ME-2202|Theory of Machines|3
+S4|ME-2203|Manufacturing Processes II|3
+S4|ME-2204|Applied Thermodynamics|3
+S4|ME-220A|Design of Machine Elements|3
+S4|ME-2205|Minor Project-I|2|P
+S4|ME-2206|Laboratory-IV Fluid Mechanics and Machinery Laboratory|1|L
+S4|ME-2207|Laboratory-V Theory of Machine Laboratory|1|L
+S4|ME-2208|Laboratory-VI - Manufacturing Processes Laboratory-I|1|L
+S4|ME-2201|Learning Analysis software|1
+S5|ME-3101|Heat Transfer|3
+S5|ME-3102|Machine Design|3
+S5|ME-3103|Industrial Engineering & Operations Research|3
+S5|-|Open Elective|3|E
+S5|MH-3101|Entrepreneur Essential and Early Stage Start-up|3
+S5|ME-3104|Internship-I|1|P
+S5|ME-3105|Laboratory-VII Thermal Laboratory-I|1|L
+S5|ME-3106|Laboratory-VIII Manufacturing Process Laboratory- II|1|L
+S5|ME-3107|Laboratory-XI Design Practices|1|L
+S5|ME-3101|CNC Machining|1
+S6|-|Department Elective|3|E
+S6|-|Department Elective|3|E
+S6|-|Department Elective|3|E
+S6|-|Department Elective|3|E
+S6|-|Open Elective|3|E
+S6|ME-3201|Minor Project-II|2|P
+S6|ME-3202|Laboratory-X Thermal Laboratory-II|1|L
+S6|ME-313A|Laboratory-IX Advanced Manufacturing Laboratory ELECTIVE-12-DSE-12-IC Engine Lab|1|L
+S6|ME-326A|Laboratory-XII Mechatronics and Automation Laboratory|1|L
+S6|ME-3201|3D printing|1
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|ME-412A|Gas Dynamics ELECTIVE-20-DSE-20-Composite Materials and Structure|3
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|ME-4101|Internship-II|1|P
+S7|ME-4102|Major Project-I|3|P
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|ME-4201|Major Project-II|3|P
+POOL|ME-320A|Additive Manufacturing
+POOL|ME-320B|IC Engine & EV
+POOL|ME-321A|Control System Engineering
+POOL|ME-321B|Viscous Fluid Flow
+POOL|ME-323A|Mechatronics and Automation
+POOL|ME-323B|Materials Characterization Methods
+POOL|ME-410A|Convective Heat Transfer
+POOL|ME-410B|Mechanical Vibration
+POOL|ME-410C|Nanotechnology
+POOL|ME-411A|Robotics
+POOL|ME-411B|Gas Turbine Technology
+POOL|ME-413A|Energy Storage System
+POOL|ME-413B|Principle of Tribology
+POOL|ME-414A|Automobile Engineering
+POOL|ME-414B|Advanced Machine Tools and Operations
+POOL|ME-414C|Introduction to Aeronautics
+POOL|ME-415A|CAD/CAM
+POOL|ME-415B|Finite Element Analysis
+POOL|ME-421A|Materials selection and Design
+POOL|ME-421B|Product Design and Development
+POOL|ME-421C|Industry 4.0 and Machine Learning
+POOL|ME-322A|Refrigeration and Air-conditioning
+POOL|ME-322B|Optimization Techniques
+POOL|-|Sustainable Energy Conversion
+B|CE|Civil Engineering|https://api.nitap.ac.in/nitap/documents/YX4VFGaYWnhreMbHNcuJe9U8tV14dYip/1779885578867-2025-syllabus-compressed.pdf
+S1|BS-1101|Engineering Mathematics-I|2
+S1|BS-1102|Engineering Chemistry|2
+S1|BS-1103|Engineering Physics|2
+S1|CE-1101|Building Planning, Construction Technology and Material|3
+S1|MH-1101|Communication Skill|2
+S1|EE-1102|Basic of Electrical and Electronics Engineering|2
+S1|CS-1102|Coding Laboratory|2|L
+S1|EE-1103|Basic of Electrical and Electronics Engineering Laboratory|1|L
+S1|BS-1104|Engineering Physics Laboratory|1|L
+S1|ME-1102|Engineering Drawing and Graphics|1
+S1|CE-1102|Building Material Testing Laboratory|1|L
+S1|MH-1102|Language Laboratory|1|L
+S1|MH-1103|NSS/NCC/Yoga (Audit Pass)|0
+S2|BS-1201|Engineering Mathematics-II|2
+S2|BT-1201|Biology for Engineers|2
+S2|CS-1201|Programming and Data Structure|3
+S2|CS-1202|AI in Engineering|2
+S2|ME-1201|Engineering Mechanics|3
+S2|CE-1201|Concrete Technology|3
+S2|MH-1201|Law and Financial Aspects in Engineering|2
+S2|CE-1202|Do It Yourself (DIY)/Industry Exposure|2
+S2|BS-1202|Engineering Chemistry Laboratory|1|L
+S2|CS-1205|Programming and Data Structure Laboratory|1|L
+S2|MH-1202|Indian Knowledge System (IKS)|1
+S3|BS-2101|Engineering Mathematics-III|3
+S3|CE-2101|Mechanics of Solids|4
+S3|CE-2102|Fluid Mechanics - I|3
+S3|CE-2103|Environmental Engineering - I|3
+S3|CE-2104|Surveying-I|3
+S3|MH-2101|Introduction to Innovation and Creativity|2
+S3|CE-2105|Surveying Laboratory - I|1|L
+S3|CE-2106|Concrete Technology Laboratory|1|L
+S3|CE-2107|Environmental Engineering Laboratory - I|1|L
+S3|CE-2108|Skill Development - 01|1
+S4|CE-2201|Structural Analysis-I|3
+S4|CE-2202|Geotechnical Engineering - I|3
+S4|CE-2203|Design of RCC Structures - I|3
+S4|CE-2204|Highway Engineering|3
+S4|-|Department Elective|3|E
+S4|CE-2206|MINOR PROJECT|2|P
+S4|CE-2207|Highway Engineering Laboratory -I|1|L
+S4|CE-2208|Structural Mechanics Laboratory|1|L
+S4|CE-2209|Geotechnical Engineering Laboratory-I|1|L
+S4|CE-2210|Skill Development - 02|1
+S5|CE-3101|Fluid Mechanics – II|3
+S5|CE-3102|Geotechnical Engineering – II|3
+S5|CE-3103|Design of RCC Structure -II|3
+S5|-|Open Elective|3|E
+S5|MH-3101|Entrepreneur essential and early stage start up|3
+S5|CE-3105|Internship-I|1|P
+S5|CE-3106|Geotechnical Engineering Laboratory – II|1|L
+S5|CE-3107|Structural Engineering Laboratory|1|L
+S5|CE-3108|Fluid Mechanics Laboratory|1|L
+S5|CE-3109|Skill Development - 03|1
+S6|-|Department Elective|3|E
+S6|-|Department Elective|3|E
+S6|-|Department Elective|3|E
+S6|-|Department Elective|3|E
+S6|-|Open Elective|3|E
+S6|CE-3206|Minor Project|2|P
+S6|CE-3207|Computer Applications in Civil Engineering|1
+S6|CE-3208|Civil Engineering Drawing Lab- I|1|L
+S6|-|Elective Laboratory|1|E
+S6|CE-3210|Skill Development - 04|1
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|CE-4106|Internship-II|1|P
+S7|CE-4107|Major Project-I|3|P
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|CE-4202|Major Project-II|3|P
+POOL|CE-225A|Design of Steel Structure-I
+POOL|CE-225B|Advanced Structural Analysis
+POOL|CE-321A|Surveying - II
+POOL|CE-321B|Environmental Engineering-II
+POOL|CE-322A|Design of Advanced Steel structural Elements
+POOL|CE-322B|Prestressed Concrete Structure
+POOL|CE-323A|Structural System Analysis
+POOL|CE-323B|Construction Management
+POOL|CE-324A|Sustainable Construction and Green Manufacturing
+POOL|CE-324B|Engineering Hydrology
+POOL|CE-325A|Surveying Laboratory – II
+POOL|CE-325B|Advanced Environmental Engineering Laboratory
+POOL|CE-411A|Civil Engineering Construction and Development
+POOL|CE-411B|Maintenance and Rehabilitation of Structures
+POOL|CE-412A|Prefabricated structures
+POOL|CE-412B|Environmental Systems Design and Modelling
+POOL|CE-413A|Remote Sensing and GIS
+POOL|CE-413B|Disaster Management
+POOL|CE-414A|Traffic Engineering
+POOL|CE-414B|Railway, Airport and Tunnel
+POOL|CE-415A|Irrigation and Hydraulic Structures
+POOL|CE-415B|Ground Water Engineering
+POOL|CE-415C|River Engineering
+POOL|CE-416A|Estimation, Contract and Valuation
+POOL|CE-416B|Optimization in Civil Engineering (SWAYAM/NPTEL)
+POOL|CE-422B|Earthquake Resistance Structures
+POOL|CE-423B|Basic of Bridge Engineering
+POOL|CE-421A|Environmental Impact Assessment
+POOL|CE-421B|Engineering Geology
+B|BT|Biotechnology (Biosciences and Bioengineering)|https://api.nitap.ac.in/nitap/documents/0HP3h8wquQQk7ES3ItEgXBVCoCs2m3fM/1777384093051-Full_syllabus_as_per_NITPDC.all.pdf
+S1|BS-1101|Engineering Mathematics-I|2
+S1|BS-1102|Engineering Chemistry|2
+S1|BS-1103|Engineering Physics|2
+S1|BT-1101|Fundamentals of Biosciences and Bioengineering|3
+S1|MH-1101|Communication Skill|2
+S1|EE-1102|Basic of Electrical and Electronics Engineering|2
+S1|CS-1102|Coding Laboratory|2|L
+S1|EE-1103|Basic of Electrical and Electronics Engineering Laboratory|1|L
+S1|BS-1104|Engineering Physics Lab|1|L
+S1|ME-1102|Engineering Drawing|1
+S1|BT-1102|Fundamentals of Biosciences and Bioengineering Laboratory|1|L
+S1|MH-1102|Language Laboratory|1|L
+S1|MH-1103|NSS/NCC/Yoga (Audit Pass)|0
+S2|BS-1201|Engineering Mathematics-II|2
+S2|BT-1201|Biology for Engineers|2
+S2|CS-1201|Programming and Data Structure|3
+S2|CS-1202|AI in Engineering|2
+S2|ME-1201|Engineering Mechanics|3
+S2|BT-1202|Biochemistry|3
+S2|MH-1201|Law and Financial Aspects in Engineering|2
+S2|BT-1203|Do It Yourself (DIY)/Industry Exposure|2
+S2|BS-1202|Engineering Chemistry Laboratory|1|L
+S2|CS-1205|Programming and Data Structure Laboratory|1|L
+S2|MH-1202|Indian Knowledge System (IKS)|1
+S3|BS-2101|Engineering Mathematics-III|3
+S3|BT-2101|Microbiology|3
+S3|BT-2102|Cell Biology and Genetics|3
+S3|BT-2103|Molecular Biology|3
+S3|BT-210A|Bioprocess Calculations|4
+S3|MH-2101|Introduction to Innovation and Creativity|2
+S3|BT-2104|Microbiology Laboratory|1|L
+S3|BT-2105|Biochemistry Laboratory|1|L
+S3|BT-2106|Cell Biology and Genetics Laboratory|1|L
+S3|BT-2107|Skilled development course (Internship)-01|1|P
+S4|BT-2201|Immunology|3
+S4|BT-2202|Recombinant DNA Technology|3
+S4|BT-2203|Plant Biotechnology|3
+S4|BT-2204|Biophysics|3
+S4|-|Department Elective|3|E
+S4|BT2205|Minor project|2|P
+S4|BT2206|Immunotechnology laboratory|1|L
+S4|BT2207|Recombinant DNA Technology Laboratory|1|L
+S4|BT2208|Plant Tissue Culture Laboratory|1|L
+S4|BT2209|Skill development course (Internship)-02|1|P
+S5|BT-3101|Biochemical Engineering|3
+S5|BT-3102|Computational Biology and Bioinformatics|3
+S5|-|Department Elective|3|E
+S5|-|Open Elective|3|E
+S5|MH3101|Entrepreneur essential and early stage start up|3
+S5|BT-3104|Internship-I|1|P
+S5|BT-3105|Biochemical Engineering Laboratory|1|L
+S5|BT-3106|Computational Biology and Bioinformatics laboratory|1|L
+S5|-|Elective Laboratory|1|E
+S5|BT-3108|Skilled development course (Internship)-03|1|P
+S6|BT-3201|Animal Biotechnology|3
+S6|BT-3202|Indigenous Technical Knowledge of North East India|3
+S6|-|Department Elective|3|E
+S6|-|Department Elective|3|E
+S6|-|Open Elective|3|E
+S6|BT-3204|Minor Project|2|P
+S6|BT-3205|Indigenous Technical Knowledge of North East India|1|L
+S6|-|Elective Laboratory|1|E
+S6|-|Elective Laboratory|1|E
+S6|BT-3208|Skilled development course (internship)-04|1|P
+S7|BT-4101|Pharmaceutical Biotechnology|3
+S7|BT-4102|Biostatistics|3
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|-|Department Elective|3|E
+S7|BT-4103|Internship-II|1|P
+S7|BT-4104|Major Project-I|3|P
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|-|Department Elective|3|E
+S8|BT-4201|Major Project-II|3|P
+POOL|BT-220A|Biothermodynamics
+POOL|BT-220B|Industrial Biotechnology
+POOL|BT-3103|Analytical Biotechnology
+POOL|CS-210A|Computer organization and architecture
+POOL|BT-3107|Analytical Biotechnology Laboratory
+POOL|CS-2103|Computer organization and architecture laboratory
+POOL|BT-3203|Nanotechnology
+POOL|CS-320A|Database Management System
+POOL|BT-320A|Enzyme Technology
+POOL|CS-2203|Design Analysis of Algorithm Laboratory
+POOL|-|Design Analysis of Algorithm
+POOL|BT-3206|Nano-Biotechnology Laboratory
+POOL|CS-3207|Database Management System
+POOL|BT-3207|Enzyme Technology Laboratory
+POOL|BT-410A|Product design and development
+POOL|BT-410B|Introduction to Biomedical Engineering & Bio-tronics
+POOL|BT-411A|Systems Biology
+POOL|ME-2103|Fluid mechanics
+POOL|BT-412A|Bio-mass and Biofuels
+POOL|ME-412B|Tissue Engineering and Biomaterials
+POOL|BT-413A|Cancer Biology and Therapeutics
+POOL|BT-413B|Engineering ethics and IPR in Bioengineering
+POOL|BT-420A|Medicinal Plant Chemistry
+POOL|ME-324A|Sustainable Energy Conversion
+POOL|BT-421A|Human Biology and Diseases
+B|CHE|Chemical Engineering|https://api.nitap.ac.in/nitap/documents/cmmolj8y000002lohcozhhuty/1773847334401-CHE_BTECH.pdf
+S1|MAS-101|Engineering Mathematics – I|4
+S1|CHY-101|Engineering Chemistry|4
+S1|PHY-101|Engineering Physics – I|4
+S1|BIO-101|Life Science|3
+S1|CE-101|Engineering Drawing|2
+S1|ME-101|Engineering Mechanics|3
+S1|ME-102|Workshop Practice|2|L
+S1|EE-101|Basic Electrical & Electronics Engineering|4
+S1|HSS-101|Communication Skill|1
+S1|HSS-102|NSS/NCC|1
+S1|HSS-103|Foreign Language (French / Korean) (Audit)|0
+S2|MAS-201|Engineering Mathematics – II|4
+S2|ME-201|Basic Elements of Mechanical Engineering|3
+S2|CSE-201|Programming in C|4
+S2|CHY-201|Environmental Science|3
+S2|PHY-201|Engineering Physics II|4
+S2|ECE-201|Digital Electronics & Logic Design|4
+S2|HSS-201|Historiography of Science & Technology|3
+S2|HSS-202|Foreign Language (French ) (Audit)|0
+S2|CE-201|Basic Civil Engineering|3
+S2|ME-202|Workshop Practice II|2|L
+S3|CHE-301|Chemical Engineering Thermodynamics|4
+S3|CHE-302|Fluid Mechanics|3
+S3|CSE-302|Data Structure & Algorithm|4
+S3|CHE-303|Physical Chemistry|3
+S3|MAS-301|Discrete Mathematics|4
+S3|HSS-301|Behavioral Science|2
+S3|CHE-304|Instrumental Analysis|3
+S3|CHE-305|Numerical Methods in Chemical Engineering|4
+S3|HSS-302|Yoga|1
+S4|CHE-401|Chemical process Technology - I|3
+S4|CHE-402|Mechanical Operation|4
+S4|CHE-403|Heat Transfer|4
+S4|MAS-401|Stochastic Processes|4
+S4|CHE-404|Process Control|4
+S4|CHE-405|Fuel and Combustion|3
+S4|CHE-406|Numerical Methods Laboratory|3|L
+S4|CHE-407|Fluid Mechanics Laboratory|3|L
+S5|CHE-501|Mass Transfer – I|4
+S5|CHE-502|Chemical Reaction Engineering – I|4
+S5|CHE-503|Process Instrumentation|3
+S5|CHE-504|Chemical Process Calculations|4
+S5|CHE-505|Chemical Process Technology – II|3
+S5|CHE-506|Heat Transfer Laboratory|3|L
+S5|CHE-507|Mechanical Operation Laboratory|3|L
+S5|CHE-508|Fuel Technology Laboratory|3|L
+S6|CHE-601|Mass Transfer – II|4
+S6|CHE-602|Chemical Reaction Engineering – II|4
+S6|HSS-601|Engineering Ethics & IPR|3
+S6|CHE-603|Process Equipment Design – I|4
+S6|CHE-606X|Elective - I|3|E
+S6|CHE-607X|Elective - II|3|E
+S6|CHE-604|Instrumentation & Control Lab.|3|L
+S6|CHE-605|Reaction Engineering Lab.|3|L
+S7|CHE-701|Creative Design|4
+S7|HSS-401|Entrepreneurship & Innovation for Practices|3
+S7|HSS-703|Industrial Economics|3
+S7|HSS-501|Industrial Management|3
+S7|CHE-702|Transport Phenomena|3
+S7|CHE-703|Process Equipment Designs-II|4
+S7|CHE-704|Project Work|6|P
+S7|CHE-705|Seminar|2|P
+S7|CHE-706|Mass Transfer - II Lab.|3|L
+S8|CHE-801X|Elective - III|3|E
+S8|CHE-802X|Elective - IV|3|E
+S8|CHE-803|Project Work|6|P
+S8|CHE-804|In-Plant Training|1|P
+S8|CHE-805|Grand Viva|6
+POOL|CHE-606A|Petroleum Refining & Petrochemicals
+POOL|CHE-606B|Energy Engineering
+POOL|CHE-606C|Pollution Control in Process Industries
+POOL|CHE-607A|Nuclear Energy
+POOL|CHE-607B|Pulp and Paper Technology
+POOL|CHE-607C|Chemical Plant Safety and Occupational Hazard
+POOL|CHE-607D|Power Plant Engineering
+POOL|CHE-801A|Nanotechnology
+POOL|CHE-801B|Polymer Technology
+POOL|CHE-801C|Frontiers of Chemical Engineering
+POOL|CHE-801D|Membrane Technology
+POOL|CHE-801E|
+POOL|CHE-802A|Colloid and Interface Science and Engineering
+POOL|CHE-802B|Biochemical Engineering
+POOL|CHE-802C|Material Technology
+POOL|CHE-802D|Food Technology
+POOL|CHE-802E|

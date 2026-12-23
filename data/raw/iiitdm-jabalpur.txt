@@ -1,0 +1,172 @@
+COLLEGE|IIITDM Jabalpur
+BATCH|B.Tech curriculum structure published on institute website (2020-batch-onwards template); Sem 7/8 are interchangeable; batch-A placement of Biology (Sem 3) used
+URL|https://www.iiitdmj.ac.in/academics/BTech%20Electronics%20and%20Communication%20Engineering.php
+B|ECE|Electronics and Communication Engineering
+S1|NS1|Mathematics I|4
+S1|NS2|Physics I|4
+S1|HS1a|Effective Communications (or HS1b Alternate HSS Course)|2
+S1|ES1|Introduction to Programming|3
+S1|SM1|Introduction to Profession|1
+S2|NS3|Mathematics II|4
+S2|NS4|Physics II|4
+S2|HS102|Indian Culture, Ethics and Human Values|3
+S2|ES101|Basic Electronics|4
+S2|IT102|Data Structure|3
+S2|ES2|Innovation Theory and Practice|2
+S2|PC1|Professional Development Course|1|P
+S3|DS101|Engineering Graphics|3
+S3|DC1|Digital Electronics and Microprocessor Interfacing|4
+S3|DC2a|Principle of Analog Communications|2
+S3|DC2b|Network Theory (Analysis and Synthesis)|2
+S3|DC3a|Electronics Devices and Circuits|2
+S3|DC3b|Instrumentation and Measurement|2
+S3|OE01|Open Elective OE01|3|E
+S3|NS5|Biology for Engineers|2
+S3|-|IT Workshop I (Matlab and Simulink, PSpice)|2|L
+S4|DC4|Digital Signal Processing|4
+S4|DC5|Control Systems|4
+S4|DC6a|AI and its Application|2
+S4|DC6b|Architecture of Cellular Systems (1G-5G)|2
+S4|DC7|Analog Integrated Circuit|4
+S4|OE02|Open Elective OE02|3|E
+S4|-|IT Workshop II (CST, LabVIEW)|2|L
+S4|PR1|Discipline Project|2|P
+S4|PC2|Professional Development Course|1|P
+S5|DS302|Engineering Design|4
+S5|DC8|VLSI System Design|3
+S5|DC9|Fundamentals of Electromagnetic Theory|3
+S5|DC10|Digital Communications|3
+S5|OE03|Open Elective OE03|3|E
+S5|-|IT Workshop III (Tanner Tool (TSpice), VHDL and Verilog)|2|L
+S6|MN2|Fabrication Project|4|P
+S6|OE04|Open Elective OE04|3|E
+S6|OE05|Open Elective OE05|3|E
+S6|OE06|Open Elective OE06|3|E
+S6|HS3|Ecology and Environment|2
+S6|-|IT Workshop IV (Cadence, Silvaco, Xilinx, Sentaurus TCAD)|2|L
+S6|PC3|Professional Development Course|1|P
+S7|OE07|Open Elective OE07|3|E
+S7|OE08|Open Elective OE08|3|E
+S7|OE09|Open Elective OE09|3|E
+S7|OE10|Open Elective OE10|3|E
+S7|OE11|Open Elective OE11|3|E
+S7|PC4|Professional Development Course|1|P
+S8|-|Project-based Internship (or BTP 10 cr + 2 Open Electives 6 cr)|16|P
+POOL|-|Biomedical Instrumentation
+POOL|-|Optical Communication
+POOL|-|RF and Microwave Engineering
+POOL|-|Advanced Signal Processing
+POOL|-|Digital VLSI Design
+POOL|-|Computer Networks
+POOL|-|Information Theory and Coding
+POOL|-|Introduction to Machine Learning
+POOL|-|Image Processing
+POOL|-|Wireless Communications
+POOL|-|Power Electronics
+POOL|-|VLSI Physical Design
+POOL|-|Introduction to Deep Learning
+POOL|-|Computer Vision
+POOL|-|Digital System Design
+POOL|-|Detection and Estimation Theory
+POOL|-|Internet of Things
+POOL|-|CMOS Memory Design
+POOL|-|Mixed-Mode Circuit Design
+URL|https://www.iiitdmj.ac.in/academics/BTech%20Mechanical%20Engineering%20Curriculum%20V7.php
+B|ME|Mechanical Engineering
+S1|NS1|Mathematics I|4
+S1|NS2|Physics I|4
+S1|HS1a|Effective Communications (or HS1b Alternate HSS Course)|2
+S1|ES1|Introduction to Programming|3
+S1|SM1|Introduction to Profession|1
+S2|NS3|Mathematics II|4
+S2|NS4|Physics II|4
+S2|HS2|Indian Culture, Ethics and Human Values|3
+S2|ES3|Basic Electronics|4
+S2|ES4|Engineering Graphics|3
+S2|ES2|Innovation Theory and Practice|2
+S2|PC1|Professional Development Course|1|P
+S3|ES5|Data Structure|3
+S3|DC1|Manufacturing Processes|4
+S3|DC2|Solid Mechanics|4
+S3|DC3|Engineering Thermodynamics|4
+S3|-|Open Elective OE1|3|E
+S3|NS5|Biology for Engineers (A batch, B batch takes it in Sem 4)|2
+S3|-|IT Workshop I (drawing/drafting/modelling)|2|L
+S4|DC4|Engineering Materials and Characterization|3
+S4|DC5|Kinematics and Dynamics of Machines|4
+S4|DC6|Manufacturing Technology|4
+S4|DC7|Fluid Mechanics and Machines|4
+S4|-|Open Elective OE2|3|E
+S4|-|IT Workshop II (solid modelling and manufacturing)|2|L
+S4|PR|Discipline Project|2|P
+S4|PC2|Professional Development Course|1|P
+S5|DS1|Engineering Design|4
+S5|DC8|Design of Mechanical Components|3
+S5|DC9|Industrial Internet of Things|3
+S5|DC10|Heat Transfer|4
+S5|-|Open Elective OE3|3|E
+S5|-|IT Workshop III (simulation)|2|L
+S6|MN1|Fabrication Project|4|P
+S6|-|Open Elective OE4|3|E
+S6|-|Open Elective OE5|3|E
+S6|-|Open Elective OE6|3|E
+S6|HS3|Ecology and Environment|2
+S6|-|IT Workshop IV (CAE)|2|L
+S6|PC3|Professional Development Course|1|P
+S7|-|Open Elective OE7|3|E
+S7|-|Open Elective OE8|3|E
+S7|-|Open Elective OE9|3|E
+S7|-|Open Elective OE10|3|E
+S7|-|Open Elective OE11|3|E
+S7|PC4|Professional Development Course|1|P
+S8|-|Project-based Internship (or BTP 9 cr + 2 Open Electives 6 cr)|15|P
+URL|https://www.iiitdmj.ac.in/academics/Smart%20Manufacturing%20Curriculum%20V9.php
+B|SM|Smart Manufacturing
+S1|NS1|Mathematics I|4
+S1|NS2|Physics I|4
+S1|HS1a|Effective Communications (or HS1b Alternate HSS Course)|2
+S1|ES1|Introduction to Programming|3
+S1|SM1|Introduction to Profession|1
+S2|NS3|Mathematics II|4
+S2|NS4|Physics II|4
+S2|HS2|Indian Culture, Ethics and Human Values|3
+S2|ES3|Basic Electronics|4
+S2|ES4|Engineering Graphics|3
+S2|ES2|Innovation Theory and Practice|2
+S2|PC1|Professional Development Course|1|P
+S3|ES5|Data Structure|3
+S3|DC1|Manufacturing Processes|4
+S3|DC2|Solid Mechanics + Design of Mechanical Components|4
+S3|DC3|Engineering Thermodynamics + Heat Transfer|4
+S3|-|Open Elective OE1|3|E
+S3|NS5|Biology for Engineers (A batch, B batch takes it in Sem 4)|2
+S3|-|IT Workshop I (drawing/drafting/modelling)|2|L
+S4|DC4|Engineering Materials and Characterization|3
+S4|DC5|Kinematics and Dynamics of Machines|4
+S4|DC6|Cyber Physical Production Systems|3
+S4|DC7|Industrial Automation|3
+S4|-|Open Elective OE2|3|E
+S4|-|IT Workshop II (solid modelling and manufacturing)|2|L
+S4|PR|Discipline Project|2|P
+S4|PC2|Professional Development Course|1|P
+S5|DS1|Engineering Design|4
+S5|DC8|Additive and Subtractive Manufacturing Processes|3
+S5|DC9|Computer Aided Product Development|3
+S5|DC10|Control Systems|3
+S5|DC11|Advanced Cyber Physical System|3
+S5|-|Open Elective OE3|3|E
+S5|-|IT Workshop III (simulation)|2|L
+S6|MN1|Fabrication Project|4|P
+S6|-|Open Elective OE4|3|E
+S6|-|Open Elective OE5|3|E
+S6|-|Open Elective OE6|3|E
+S6|HS3|Ecology and Environment|2
+S6|-|IT Workshop IV (CAE)|2|L
+S6|PC3|Professional Development Course|1|P
+S7|-|Open Elective OE7|3|E
+S7|-|Open Elective OE8|3|E
+S7|-|Open Elective OE9|3|E
+S7|-|Open Elective OE10|3|E
+S7|-|Open Elective OE11|3|E
+S7|PC4|Professional Development Course|1|P
+S8|-|Project-based Internship (or BTP 9 cr + 2 Open Electives 6 cr)|15|P

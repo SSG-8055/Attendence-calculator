@@ -1,0 +1,99 @@
+COLLEGE|JNU School of Engineering
+URL|https://soe.jnu.ac.in/sites/default/files/2026-02/btech_course_structure_2024_onwards.pdf
+BATCH|B.Tech structure 2024 and onwards (Appendix 2). Document lists L-T-P only; credits computed as L+T+P/2, which reproduces every semester total printed in the document (CSE total 162)
+B|CSE|B.Tech. Computer Science & Engineering
+S1|-|Engg Foundation-I (Computer Programming)|4
+S1|-|Engg Mathematics-I (Calculus and Transform)|4
+S1|-|Environmental Studies|3
+S1|-|Engg Drawing & Visualization|3
+S1|-|Physics|4
+S1|-|English in Practice|3
+S2|-|Engg Foundation-II (Data Structure)|4
+S2|-|Engg Mathematics-II (Probability and Statistics)|4
+S2|-|Principles of Economics|2
+S2|-|Product Realization|2
+S2|-|Intro to Data Science using Python|4
+S2|-|Introduction to Electrical and Electronics Engg|4
+S3|-|Digital Logic and Systems Design|4
+S3|-|Engg Foundation-III (Introduction to AI)|4
+S3|-|Linear Algebra|4
+S3|-|Object Oriented Programming with JAVA|4
+S3|-|DBMS|4
+S4|-|Computer Architecture|4
+S4|-|IPR and IT Law|2
+S4|-|Discrete Mathematical Structures|4
+S4|-|Design and Analysis of Algorithms|4
+S4|-|Mobile App Development|4
+S4|-|Elective 1|4|E
+S5|-|Machine Learning|4
+S5|-|Professional Ethics and Technical Writing|3
+S5|-|Operating Systems|4
+S5|-|Theory of Computation|4
+S5|-|Computer Networks|4
+S5|-|Software Engineering|4
+S6|-|Computer Vision|4
+S6|-|Mobile Computing|3
+S6|-|Compiler Design|4
+S6|-|Elective 2|3|E
+S6|-|Elective 3|3|E
+S6|-|Elective 4|3|E
+S7|-|Project (Engineering Specific)|6|P
+S7|-|Elective 5|4|E
+S7|-|Elective 6|3|E
+S7|-|Elective 7|3|E
+S8|-|Dissertation On-campus/ Industry internship|20|P
+POOL|-|Elective 1: CG / DIP / NumAna / DSP / Mini project
+POOL|-|Elective 2: Intro to Cyber Threats
+POOL|-|Elective 3: Quantam Computing / BioInformatics
+POOL|-|Elective 4: OT / OR / Web Technology / Mini Project
+POOL|-|Elective 5: NLP / Malware
+POOL|-|Elective 6: SWARM / nature inspired / Mini Project
+POOL|-|Elective 7: Cryptography / Data Warehouse / Network Security
+B|ECE|B.Tech. Electronics & Communication Engineering
+S1|-|Engg Foundation-I (Computer Programming)|4
+S1|-|Engg Mathematics-I (Calculus and Transform)|4
+S1|-|Environmental Studies|3
+S1|-|Engg Drawing & Visualization|3
+S1|-|Physics|4
+S1|-|English in Practice|3
+S2|-|Engg Foundation-II (Data Structure)|4
+S2|-|Engg Mathematics-II (Probability and Statistics)|4
+S2|-|Principles of Economics|2
+S2|-|Product Realization|2
+S2|-|Intro to Data Science using Python|4
+S2|-|Introduction to Electrical and Electronics Engg|4
+S3|-|Digital Logic and Systems Design|4
+S3|-|Engg Foundation-III (Introduction to AI)|4
+S3|-|Linear Algebra|4
+S3|-|Object Oriented Programming with JAVA|4
+S3|-|Network Analysis and Synthesis|4
+S3|-|DBMS|4
+S4|-|Computer Architecture|4
+S4|-|IPR and IT Law|2
+S4|-|Semiconductor Devices & Circuits|4
+S4|-|Digital Signal Processing|4
+S4|-|Mobile App Development|4
+S4|-|Elective 1|4|E
+S5|-|Machine Learning|4
+S5|-|Professional Ethics and Technical Writing|3
+S5|-|Analog Electronics|4
+S5|-|Control Systems|4
+S5|-|EMFT|4
+S5|-|Microprocessors|4
+S6|-|Analog and Digital Communication|4
+S6|-|Elective 2 (Introduction to VLSI design/OT)|3|E
+S6|-|Elective 2 (Antenna & Wave Propagation/Digital Image Processing/Computer Vision)|4|E
+S6|-|Elective 3|3|E
+S6|-|Elective 4|3|E
+S6|-|Elective 5|3|E
+S7|-|Project (Engineering Specific)|6|P
+S7|-|Elective 5 (NLP/RF Microwave circuits)|4|E
+S7|-|Elective 6|3|E
+S7|-|Elective 7|3|E
+S8|-|Dissertation On-campus/ Industry internship|20|P
+POOL|-|Elective 1: CG / Num-Ana / Cloud-Computing / Mini Project
+POOL|-|Elective 3: Mobile Computing / Mobile and Wireless communication
+POOL|-|Elective 4: Quantum Computing / Bioinformatics
+POOL|-|Elective 5 (6th sem): Intro to Nonlinear dynamics / OR / Web Technology / OT / Mini Project
+POOL|-|Elective 6: SWARM / Nature Inspired / Soft Computing / Wavelet Transform / Mini Project
+POOL|-|Elective 7: Cryptography / Introduction to Quantum Information Processing / Network Security / Time-series analysis

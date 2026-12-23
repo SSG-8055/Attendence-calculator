@@ -1,0 +1,309 @@
+COLLEGE|IIT Bhubaneswar
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Computer-Science-and-Engineering-2025.pdf
+BATCH|B.Tech 1st Year Curriculum 2025 (2025-26 admitted batch, NEP scheme)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MA1L003|Calculus and Ordinary Differential Equations|4
+S1|ID2L002|Introduction to Bio Science and Technology|2
+S1|ID1L001|Happiness and life skill|1
+S1|ID1L002|Introduction to Bharatiya Knowledge Traditions|2
+S1|CS1L002|Programming in C|3
+S1|EE1L002|Basic Electrical and Electronics Engineering|4
+S1|EE1P002|Basic Electrical and Electronics Engineering Laboratory|2|L
+S1|ID1T001|Extra Academic Activity-1|1
+S2|MA1L004|Linear Algebra and Complex Analysis|4
+S2|ID2L003|Environmental Science, Technology and Management|2
+S2|HS1L007|English for Learning and Communication|3
+S2|PH1L002/CY1L002|Physics/Chemistry (Students can choose one subject)|3
+S2|PH1P001/CY1P001|Physics/Chemistry Laboratory (Theory corresponding one lab)|2|L
+S2|CE1P001|Engineering Drawing and Graphics|3|L
+S2|CS2L001|Discrete Structures|3
+S2|ID1T002|Extra Academic Activity-2|1
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2026/09/CSE_NEP_2026.pdf
+BATCH|B.Tech NEP curriculum, 2nd year (3rd & 4th semesters) published 2026 for 2025 admitted batch; semesters 5-8 of this scheme not yet published on the official site
+S3|-|HSS 2|3|E
+S3|MA2L011|Probability & Statistics|3
+S3|CS2L004|Data Structures|3
+S3|CS2L003|Formal Language and Automata Theory|4
+S3|CS2L008|Digital Logic|3
+S3|CS2P002|Data Structures Lab|2|L
+S4|-|HSS 3|3|E
+S4|CS2L002|Design & Analysis of Algorithms|4
+S4|CS2L009|Computer Organization & Architecture|4
+S4|-|Open Elective Basket (OE 1)|3|E
+S4|CS2L007|Object Oriented Programming|3
+S4|CS2P001|Design & Analysis of Algorithms Lab|2|L
+S4|CS2P003|Computer Organization & Architecture Lab|2|L
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Electrical-Engineering-2025.pdf
+BATCH|B.Tech 1st Year Curriculum 2025 (2025-26 admitted batch, NEP scheme)
+B|EE|B.Tech. Electrical Engineering
+S1|MA1L003|Calculus and Ordinary Differential Equations|4
+S1|ID2L002|Introduction to Bio Science and Technology|2
+S1|ID1L001|Happiness and life skill|1
+S1|ID1L002|Introduction to Bharatiya Knowledge Traditions|2
+S1|ME1L002|Engineering Mechanics|4
+S1|EE1L002|Basic Electrical and Electronics Engineering|4
+S1|EE1P002|Basic Electrical and Electronics Engineering Laboratory|2|L
+S1|ME1P001|Introduction to Manufacturing Process|2|L
+S1|ID1T001|Extra Academic Activity-1|1
+S2|MA1L004|Linear Algebra and Complex Analysis|4
+S2|ID2L003|Environmental Science, Technology and Management|2
+S2|HS1L007|English for Learning and Communication|3
+S2|CS1L002|Programming in C|3
+S2|PH1L002|Physics|3
+S2|PH1P001|Physics Laboratory|2|L
+S2|EE1L003|Analog and Digital Electronic Circuits|4
+S2|ID1T002|Extra Academic Activity-2|1
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2026/09/EE_NEP_2026.pdf
+BATCH|B.Tech NEP curriculum, 2nd year (3rd & 4th semesters) published 2026 for 2025 admitted batch; semesters 5-8 of this scheme not yet published on the official site
+S3|-|HSS-2|3|E
+S3|EE2L008|Electrical Measurements|3
+S3|EE2L005|Signals and Linear Systems|4
+S3|EE2L006|Electric Machines-I|4
+S3|EE2L007|Electromagnetic Engineering|3
+S3|EE2P002|Analog and Digital Electronic Circuits Lab|2|L
+S3|EE2P003|Electrical Machines Laboratory – I|2|L
+S4|-|HSS-3|3|E
+S4|-|SDC-3|3|E
+S4|-|Elective-1 (OE-1)|3|E
+S4|EE2L009|Electric Machines-II|4
+S4|EE2L010|Network Analysis|4
+S4|EC2L107|Embedded Systems|3
+S4|EE2P004|Electrical Machines Laboratory – II|2|L
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Electronics-and-Communication-Engineering-2025.pdf
+BATCH|B.Tech 1st Year Curriculum 2025 (2025-26 admitted batch, NEP scheme)
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MA1L003|Calculus and Ordinary Differential Equations|4
+S1|ID2L002|Introduction to Bio Science and Technology|2
+S1|ID1L001|Happiness and life skill|1
+S1|ID1L002|Introduction to Bharatiya Knowledge Traditions|2
+S1|PH1L002|Physics|3
+S1|PH1P001|Physics Laboratory|2|L
+S1|EE1L002|Basic Electrical and Electronics Engineering|4
+S1|EE1P002|Basic Electrical and Electronics Engineering Laboratory|2|L
+S1|ID1T001|Extra Academic Activity-1|1
+S2|MA1L004|Linear Algebra and Complex Analysis|4
+S2|ID2L003|Environmental Science, Technology and Management|2
+S2|HS1L007|English for Learning and Communication|3
+S2|CS1L002|Programming in C|3
+S2|CE1P001|Engineering Drawing and Graphics|3|L
+S2|EC1L001|Fundamentals of Semiconductor Devices|4
+S2|ID1T002|Extra Academic Activity-2|1
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2026/10/ECE-syllabus.pdf
+BATCH|B.Tech NEP curriculum, 2nd year (3rd & 4th semesters) published 2026 for 2025 admitted batch; semesters 5-8 of this scheme not yet published on the official site
+S3|-|HSS 2|3|E
+S3|EC2L101|Network Theory|4
+S3|EC2L102|Signals and Systems|4
+S3|EC2L103|Digital Electronic Circuits|4
+S3|EC2L104|Introduction to EDA Tools|3
+S3|EC2P102|Signals and Systems Lab|2|L
+S3|EC2P103|Digital Electronic Circuits Lab|2|L
+S4|-|HSS 3|3|E
+S4|EC2L105|Analog Communications|3
+S4|EC2L106|Analog Electronic Circuits|3
+S4|EC2L107|Embedded Systems|3
+S4|EC2P105|Analog Communications Lab|2|L
+S4|EC2P106|Analog Electronic Circuits Lab|2|L
+S4|-|Open Elective (OE 1)|3|E
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Mechanical-Engineering-2025.pdf
+BATCH|B.Tech 1st Year Curriculum 2025 (2025-26 admitted batch, NEP scheme)
+B|ME|B.Tech. Mechanical Engineering
+S1|MA1L003|Calculus and Ordinary Differential Equations|4
+S1|ID2L003|Environmental Science, Technology and Management|2
+S1|HS1L007|English for Learning and Communication|3
+S1|CS1L002|Programming in C|3
+S1|PH1L002/CY1L002|Physics/Chemistry (Students can choose one subject)|3
+S1|PH1P001/CY1P001|Physics/Chemistry Laboratory (Theory corresponding one lab)|2|L
+S1|CE1P001|Engineering Drawing and Graphics|3|L
+S1|ID1T001|Extra Academic Activity-1|1
+S2|MA1L004|Linear Algebra and Complex Analysis|4
+S2|ID2L002|Introduction to Bio Science and Technology|2
+S2|ID1L001|Happiness and life skill|1
+S2|ID1L002|Introduction to Bharatiya Knowledge Traditions|2
+S2|ME1P001|Introduction to Manufacturing Process|2|L
+S2|EE1L002|Basic Electrical and Electronics Engineering|4
+S2|EE1P002|Basic Electrical and Electronics Engineering Laboratory|2|L
+S2|ME1L002|Engineering Mechanics|4
+S2|ID1T002|Extra Academic Activity-2|1
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2026/08/ME_NEP_2026.pdf
+BATCH|B.Tech NEP curriculum, 2nd year (3rd & 4th semesters) published 2026 for 2025 admitted batch; semesters 5-8 of this scheme not yet published on the official site
+S3|-|HSS 2|3|E
+S3|ME2L001|Theory of Machines - I|4
+S3|ME2L105|Thermodynamics|4
+S3|ME2L004|Mechanics of Solids|4
+S3|ME2L101|Applied Partial Differential Equations|2
+S3|ME2L102|Measurements and Instrumentation|3
+S3|ME2P001|Workshop Practices|2|L
+S3|ME2P004|Material Testing Laboratory|2|L
+S4|-|HSS 3|3|E
+S4|ME2L005|Theory of Machines - II|4
+S4|ME2L002|Fluid Mechanics|4
+S4|ME2L103|Engineering Materials|2
+S4|ME2L104|Applied Numerical Methods|3
+S4|ME2P101|Mechanisms and Vibration Laboratory|2|L
+S4|ME2P002|Fluid Mechanics Laboratory|2|L
+S4|-|OE 1|3|E
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Civil-Engineering-2025.pdf
+BATCH|B.Tech 1st Year Curriculum 2025 (2025-26 admitted batch, NEP scheme)
+B|CE|B.Tech. Civil Engineering
+S1|MA1L003|Calculus and Ordinary Differential Equations|4
+S1|ID2L003|Environmental Science, Technology and Management|2
+S1|HS1L007|English for Learning and Communication|3
+S1|PH1L002/CY1L002|Physics/Chemistry (Students can choose one subject)|3
+S1|PH1P001/CY1P001|Physics/Chemistry Laboratory (Theory corresponding one lab)|2|L
+S1|ME1L002|Engineering Mechanics|4
+S1|ME1P001|Introduction to Manufacturing Process|2|L
+S1|ID1T001|Extra Academic Activity-1|1
+S2|MA1L004|Linear Algebra and Complex Analysis|4
+S2|ID2L002|Introduction to Bio Science and Technology|2
+S2|ID1L001|Happiness and life skill|1
+S2|ID1L002|Introduction to Bharatiya Knowledge Traditions|2
+S2|CS1L002|Programming in C|3
+S2|EE1L002|Basic Electrical and Electronics Engineering|4
+S2|EE1P002|Basic Electrical and Electronics Engineering Laboratory|2|L
+S2|CE1P001|Engineering Drawing and Graphics|3|L
+S2|ID1T002|Extra Academic Activity-2|1
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2026/10/CE-Syllabus.pdf
+BATCH|B.Tech NEP curriculum, 2nd year (3rd & 4th semesters) published 2026 for 2025 admitted batch; semesters 5-8 of this scheme not yet published on the official site
+S3|-|HSS 2|3|E
+S3|CE2L101|Mechanics of Solids|3
+S3|CE2L102|Hydraulics|3
+S3|CE2L103|Geology and Soil Characterization|3
+S3|CE2L104|Introduction to Transportation Engineering|3
+S3|CE2L105|Geomatics Practices|3
+S3|CE2P101|Hydraulics Laboratory|2|L
+S4|-|HSS 3|3|E
+S4|CE2L106|Structural Analysis-I|3
+S4|CE3L107|Water Resources Engineering|3
+S4|CE3L108|Soil Mechanics|3
+S4|CE2L109|Construction Materials|3
+S4|-|OE-1|3|E
+S4|CE2P102|Geotechnical Engineering Laboratory|2|L
+S4|CE2P103|Transportation Engineering Laboratory|2|L
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Mathematics-and-Computing-2025.pdf
+BATCH|B.Tech 1st Year Curriculum 2025 (2025-26 admitted batch, NEP scheme)
+B|MNC|B.Tech. Mathematics and Computing
+S1|MA1L003|Calculus and Ordinary Differential Equations|4
+S1|ID2L002|Introduction to Bio Science and Technology|2
+S1|ID1L001|Happiness and life skill|1
+S1|ID1L002|Introduction to Bharatiya Knowledge Traditions|2
+S1|CS1L002|Programming in C|3
+S1|PH1L002/CY1L002|Physics/Chemistry (Students can choose one subject)|3
+S1|PH1P001/CY1P001|Physics/Chemistry Laboratory (Theory corresponding one lab)|2|L
+S1|CE1P001|Engineering Drawing and Graphics|3|L
+S1|ID1T001|Extra Academic Activity-1|1
+S2|MA1L004|Linear Algebra and Complex Analysis|4
+S2|ID2L003|Environmental Science, Technology and Management|2
+S2|HS1L007|English for Learning and Communication|3
+S2|EE1L002|Basic Electrical and Electronics Engineering|4
+S2|EE1P002|Basic Electrical and Electronics Engineering Laboratory|2|L
+S2|MA1L005|Discrete Mathematics|4
+S2|ID1T002|Extra Academic Activity-2|1
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2026/10/MC-Syllabus.pdf
+BATCH|B.Tech NEP curriculum, 2nd year (3rd & 4th semesters) published 2026 for 2025 admitted batch; semesters 5-8 of this scheme not yet published on the official site
+S3|-|HSS 2|3|E
+S3|MA2L011|Probability and Statistics|3
+S3|CS2L004|Data Structure|3
+S3|CS2L003|Formal Languages and Automata Theory|4
+S3|MA2L013|Simulation|3
+S3|MA2P011|Probability and Statistics Lab|2|L
+S3|CS2P002|Data Structure Lab|2|L
+S4|-|HSS 3|3|E
+S4|CS2L002|Design and Analysis of Algorithms|4
+S4|MA2L014|Mathematical Analysis|4
+S4|MA2L012|Financial Risk Management|3
+S4|CS2P001|Design and Analysis of Algorithms Lab|2|L
+S4|MA2L016|Mathematical Finance|3
+S4|MA2L015|Introduction to Algebra and Number Theory (OE 1)|4
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Metallurgical-and-Materials-Engineering-2025.pdf
+BATCH|B.Tech 1st Year Curriculum 2025 (2025-26 admitted batch, NEP scheme)
+B|MME|B.Tech. Metallurgical and Materials Engineering
+S1|MA1L003|Calculus and Ordinary Differential Equations|4
+S1|ID2L003|Environmental Science, Technology and Management|2
+S1|HS1L007|English for Learning and Communication|3
+S1|EE1L002|Basic Electrical and Electronics Engineering|4
+S1|EE1P002|Basic Electrical and Electronics Engineering Laboratory|2|L
+S1|CE1P001|Engineering Drawing and Graphics|3|L
+S1|CY1L002|Chemistry|3
+S1|CY1P001|Chemistry Laboratory|2|L
+S1|ID1T001|Extra Academic Activity-1|1
+S2|MA1L004|Linear Algebra and Complex Analysis|4
+S2|ID2L002|Introduction to Bio Science and Technology|2
+S2|ID1L001|Happiness and life skill|1
+S2|ID1L002|Introduction to Bharatiya Knowledge Traditions|2
+S2|ME1L002|Engineering Mechanics|4
+S2|CS1L002|Programming in C|3
+S2|PH1L002|Physics|3
+S2|PH1P001|Physics Laboratory|2|L
+S2|ID1T002|Extra Academic Activity-2|1
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2026/10/SMME-Syllabus.pdf
+BATCH|B.Tech NEP curriculum, 2nd year (3rd & 4th semesters) published 2026 for 2025 admitted batch; semesters 5-8 of this scheme not yet published on the official site
+S3|-|HSS 2|3|E
+S3|MM2L001|Metallurgical Thermodynamics|3
+S3|MM2L002|Transport Phenomena|3
+S3|MM2L003|Structure of Materials|3
+S3|MM2L004|Metal Processing|3
+S3|MM2P001|Thermodynamics and Kinetics of Materials Laboratory|2|L
+S3|MM2L005|Practical Metal Processing|3
+S4|-|HSS 3|3|E
+S4|MM2L006|Physical Metallurgy|3
+S4|MM2L007|Nonferrous Extractive Metallurgy|3
+S4|MM2L008|Mineral Processing|3
+S4|MM2P002|Process Control and Instrumentation Laboratory|2|L
+S4|MM2P003|Physical Metallurgy Laboratory|2|L
+S4|-|OE 1|3|E
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Engineering-Physics-2025.pdf
+BATCH|B.Tech 1st Year Curriculum 2025 (2025-26 admitted batch, NEP scheme)
+B|EP|B.Tech. Engineering Physics
+S1|MA1L003|Calculus and Ordinary Differential Equations|4
+S1|ID2L002|Introduction to Bio Science and Technology|2
+S1|ID1L001|Happiness and life skill|1
+S1|ID1L002|Introduction to Bharatiya Knowledge Traditions|2
+S1|CS1L002|Programming in C|3
+S1|CY1L002|Chemistry|3
+S1|CY1P001|Chemistry Laboratory|2|L
+S1|ME1P001|Introduction to Manufacturing Process|2|L
+S1|ID1T001|Extra Academic Activity-1|1
+S2|MA1L004|Linear Algebra and Complex Analysis|4
+S2|ID2L003|Environmental Science, Technology and Management|2
+S2|HS1L007|English for Learning and Communication|3
+S2|EE1L002|Basic Electrical and Electronics Engineering|4
+S2|EE1P002|Basic Electrical and Electronics Engineering Laboratory|2|L
+S2|CE1P001|Engineering Drawing and Graphics|3|L
+S2|EP1L001|Classical Mechanics and Special Relativity|3
+S2|ID1T002|Extra Academic Activity-2|1
+URL|https://www.iitbbs.ac.in/wp-content/uploads/2026/06/EP_NEP_2026.pdf
+BATCH|B.Tech Curriculum for Engineering Physics (NEP), total 155 credits; S8 shown is the regular track (a six-month-internship S8 variant also exists)
+S3|-|HSS 2|3|E
+S3|EP2L001|Mathematical Methods for Physics|4
+S3|EP2L003|Thermal Physics|3
+S3|EP2L005|Elements of Quantum Mechanics|4
+S3|-|AI course (SDC 3)|3
+S3|EP2P001|Engineering Physics Lab - I|4|L
+S4|-|HSS 3|3|E
+S4|EP2L004|Electromagnetic Theory and Applications|4
+S4|EP2L006|Statistical Physics|4
+S4|EP2L007|Numerical Techniques and Computational Physics|3
+S4|EP2P002|Engineering Physics Lab - II|4|L
+S4|-|Survey of Quantum Technologies and Applications|3
+S5|-|HSS 4|3|E
+S5|EP3L007|Solid State Physics|4
+S5|EP3L008|Optics and Photonics|3
+S5|EP3L006|Introduction to Nuclear and Particle Physics|3
+S5|-|Materials Characterisation Techniques|3
+S5|EP3P001|Engineering Physics Lab - III|4|L
+S5|-|OE 1|3|E
+S6|EP3L003|Physics of Atoms and Molecules|3
+S6|EP3L004|Advanced Quantum Mechanics|3
+S6|-|Industrial Instrumentation and Inverse Design|3
+S6|EP3P002|Product Development Lab|4|L
+S6|-|OE 2|3|E
+S6|-|OE 3 / DE 1|3|E
+S7|-|OE 4 / DE 2|3|E
+S7|-|OE 5 / DE 3|3|E
+S7|-|OE 6 / DE 4|3|E
+S7|-|Summer Internship|2|P
+S7|-|BTP - 1 (Project 1/DE/OE-A)|3|P
+S8|-|OE 7 / DE 5|3|E
+S8|-|OE 8 / DE 6|3|E
+S8|-|OE 9 / DE 7|3|E
+S8|-|BTP - 2 (Project 2/DE/OE- B & C)|6|P

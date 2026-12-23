@@ -1,0 +1,225 @@
+COLLEGE|IIIT Kota
+URL|https://cdn.iiitkota.ac.in/curriculum/BTECH CSE 2024-25 (1).pdf
+BATCH|Revised syllabi B.Tech CSE w.e.f. 2024-25 (listed on iiitkota.ac.in/curriculum as "Batch 2024 & After"). Total Credits 173 printed. Optional "Specialization in AI and ML" courses (AIT3XX/AIT4XX, extra 15 credits) omitted. Project-II (CSD401/CSD402, 5 cr) is taken in either Sem 7 or Sem 8; printed S8 total (13) excludes it, so it is listed in S7 only. Internship allowed in 7th or 8th sem. 2026-27 scheme published so far covers only the common 1st year.
+B|CSE|B.Tech. Computer Science and Engineering
+S1|CST101|Computer Systems and Programming|3|T
+S1|ECT101|Digital Design|4|T
+S1|AIT101|Foundation of AI|3|T
+S1|HST101|Communication Skills|2|T
+S1|MAT101|Mathematics – I|4|T
+S1|CSP101|Computer Systems and Programming Lab|2|L
+S1|AIP111|AI Tinkering Lab|2|L
+S1|ECP101|Digital Design Lab|1|L
+S1|HSP101|Communication Skills Lab|1|L
+S1|HSP111|Upnayan-The Induction Programme|2|P
+S2|CST102|Data Structures and Algorithms|3|T
+S2|ECT102|Electronic Devices and Circuits|4|T
+S2|AIT102|Foundation of Data Engineering|3|T
+S2|HST102|Technical Writing and Presentation Skills|1|T
+S2|MAT102|Discrete Mathematics|4|T
+S2|MMT102|Basics of Management|3|T
+S2|CSP102|Data Structures and Algorithms Lab|2|L
+S2|ECP102|Electronic Devices and Circuits Lab|1|L
+S2|AIP102|Foundation of Data Engineering Lab|1|L
+S2|CSP112|Python Programming Lab|2|L
+S2|HSP102|Technical Writing and Presentation Skills Lab|1|L
+S3|CST201|Database Management Systems|3|T
+S3|CST203|Software Engineering|3|T
+S3|ECT201|Microprocessors and Microcontrollers|3|T
+S3|ECT211|Communication Systems|3|T
+S3|MAT201|Mathematics – II|4|T
+S3|HST201|Engineering for Social Empowerment|3|T
+S3|CSP201|Database Management Systems Lab|1|L
+S3|ECP201|Microprocessors and Microcontrollers Lab|1|L
+S3|AIP211|Web Development Lab|2|L
+S3|MMP201|Engineering Creativity, Innovation and Design|1|L
+S4|CST202|Object Oriented System Design|3|T
+S4|CST204|Design and Analysis of Algorithms|3|T
+S4|CST206|Operating Systems|3|T
+S4|AIT202|Artificial Intelligence|3|T
+S4|ECT206|Computer Architecture and Organization|3|T
+S4|MAT202|Applied Probability and Random Processes|3|T
+S4|CSP202|Object Oriented System Design Lab|1|L
+S4|CSP204|Design and Analysis of Algorithms Lab|1|L
+S4|CSP206|Operating Systems Lab|1|L
+S4|ECP206|Computer Architecture and Organization Lab|1|L
+S4|MMP202|Entrepreneurship and Business Incubation|2|L
+S5|CST301|Theory of Computation|4|T
+S5|CST303|Computer Networks|3|T
+S5|CST305|Cryptography and Cyber Security|3|T
+S5|AIT301|Machine Learning|3|T
+S5|CST307|Elective - 5.1|3|E
+S5|CST309|Elective - 5.2|3|E
+S5|CSP303|Computer Networks Lab|1|L
+S5|AIP301|Machine Learning Lab|1|L
+S5|CSP307|Elective - 5.1 Lab|1|L
+S5|CSD301|Survey of Technical Articles|3|P
+S6|CST302|Compiler Design|4|T
+S6|CST304|Elective - 6.1|3|E
+S6|CST306|Elective - 6.2|3|E
+S6|HST302|Professional Development|2|T
+S6|CSD302|Project – I|5|P
+S6|CSP302|Compiler Design Lab|1|L
+S6|CSP304|Elective - 6.1 Lab|1|L
+S6|HSP302|Professional Development Lab|1|L
+S7|CST401|Elective - 7.1|3|E
+S7|CST403|Elective - 7.2|3|E
+S7|CST405|Elective - 7.3|3|E
+S7|OTT401|Open Elective – 7.1|3|E
+S7|CSD401/CSD402|Project - II (in 7th or 8th sem)|5|P
+S7|CSP401|Elective - 7.1 Lab|1|L
+S8|CST402|Elective - 8.1|3|E
+S8|CST404|Elective - 8.2|3|E
+S8|CST406|Elective - 8.3|3|E
+S8|OTT402|Open Elective - 8.1|3|E
+S8|CSP402|Elective - 8.1 Lab|1|L
+URL|https://cdn.iiitkota.ac.in/curriculum/BTECH ECE 2024-25.pdf
+BATCH|Curriculum Scheme for B.Tech. ECE, applicable to batch admitted in AY 2024-25 and onwards (Dept. of ECE, July 2024). Total 172 credits (matches document). Optional Major/Minor courses omitted. Open electives from Pool 3/4/5.
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|AIT101|Foundation of AI|3|T
+S1|CST101|Computer Systems and Programming|3|T
+S1|ECT101|Digital Design|4|T
+S1|ECT103|Basic Electrical Engineering|2|T
+S1|HST101|Communication Skills|2|T
+S1|MAT101|Mathematics – I|4|T
+S1|CSP101|Computer Systems and Programming Lab|2|L
+S1|ECP101|Digital Design Lab|1|L
+S1|ECP111|AI Tinkering Lab|1|L
+S1|HSP101|Communication Skills Lab|1|L
+S1|HSP111|Upnayan - The Induction Programme|2|P
+S2|AIT102|Foundation of Data Engineering|3|T
+S2|CST102|Data Structures and Algorithms|3|T
+S2|ECT102|Electronic Devices and Circuits|4|T
+S2|HST102|Technical Writing and Presentation Skills|1|T
+S2|MAT102|Discrete Mathematics|4|T
+S2|MMT102|Basics of Management|3|T
+S2|AIP102|Foundation of Data Engineering Lab|1|L
+S2|CSP102|Data Structures and Algorithms Lab|2|L
+S2|CSP112|Python Programming Lab|2|L
+S2|ECP102|Electronic Devices and Circuits Lab|1|L
+S2|HSP102|Technical Writing and Presentation Skills Lab|1|L
+S3|ECT201|Microprocessors and Microcontrollers|3|T
+S3|ECT203|Analog Integrated Circuits|3|T
+S3|ECT205|Signals and Systems|3|T
+S3|ECT207|Circuits and Networks|3|T
+S3|MAT201|Mathematics – II|4|T
+S3|XXT241|Open Elective – I [Pool 3 / Pool 4 / Pool 5]|3|E
+S3|AIP211|Web Development Lab|2|L
+S3|ECP201|Microprocessors and Microcontrollers Lab|1|L
+S3|ECP203|Analog Integrated Circuits Lab|1|L
+S3|MMP201|Engineering Creativity, Innovation and Design|1|L
+S3|XXP241|Open Elective – II [Pool 3 / Pool 4 / Pool 5]|1|L
+S4|ECT202|Analog Communication|3|T
+S4|ECT204|Measurement and Instrumentation Technology|3|T
+S4|ECT206|Computer Architecture and Organization|3|T
+S4|ECT208|Electromagnetic Theory|3|T
+S4|ECT210|Electronic Circuit Analysis|3|T
+S4|MAT202|Applied Probability and Random Processes|3|T
+S4|ECD202|Technical Seminar|2|P
+S4|ECP202|Analog Communication Lab|1|L
+S4|ECP204|Measurement and Instrumentation Technology Lab|1|L
+S4|ECP206|Computer Architecture and Organization Lab|1|L
+S4|MMP202|Entrepreneurship and Business Incubation|2|L
+S5|ECT301|Digital Signal Processing|3|T
+S5|ECT303|Digital Communication|3|T
+S5|ECT305|Digital CMOS IC Design|3|T
+S5|ECT307|Microwave Engineering|3|T
+S5|ECT309|Control Systems|3|T
+S5|XXT341|Open Elective – III [Pool 3 / Pool 4 / Pool 5]|3|E
+S5|ECP301|Digital Signal Processing Lab|1|L
+S5|ECP303|Digital Communication Lab|1|L
+S5|ECP305|Digital CMOS IC Design Lab|1|L
+S5|ECP307|Microwave Engineering Lab|1|L
+S5|XXP341|Open Elective – IV [Pool 3 / Pool 4 / Pool 5]|1|L
+S6|ECT302|Wireless and Mobile Communication|3|T
+S6|ECT304|Optical Communication|3|T
+S6|ECT306|Analog CMOS IC Design|3|T
+S6|ECT308|Antenna and Wave Propagation|3|T
+S6|ECT310|Digital System Design and FPGAs|3|T
+S6|XXT342|Open Elective – V [Pool 3 / Pool 4 / Pool 5]|3|E
+S6|ECP304|Optical Communication Lab|1|L
+S6|ECP306|Analog CMOS IC Design Lab|1|L
+S6|ECT308|Antenna and Wave Propagation Lab|1|L
+S6|HSP312|Group Discussion and Personal Interview Lab|1|L
+S6|XXP342|Open Elective – VI [Pool 3 / Pool 4 / Pool 5]|1|L
+S7|ECT421|ECE Departmental Elective – I [Pool 1]|3|E
+S7|ECT423|ECE Departmental Elective – II [Pool 1]|3|E
+S7|ECT431|ECE Departmental Fractal Elective – I [Pool 2]|1|E
+S7|ECT433|ECE Departmental Fractal Elective – II [Pool 2]|1|E
+S7|ECD401|Project – I|5|P
+S8|ECT422|ECE Departmental Elective – III [Pool 1]|3|E
+S8|ECT424|ECE Departmental Elective – IV [Pool 1]|3|E
+S8|ECT432|ECE Departmental Fractal Elective – III [Pool 2]|1|E
+S8|ECT434|ECE Departmental Fractal Elective – IV [Pool 2]|1|E
+S8|ECD402|Project – II|5|P
+URL|https://cdn.iiitkota.ac.in/curriculum/Annexure_B_AIDE.pdf
+BATCH|Syllabi for B.Tech. (Artificial Intelligence and Data Engineering) w.e.f. 2024-25. Total Credits 167 (matches document). Internship allowed in VII or VIII sem (electives waived; Project still required). Project-II code printed as AID401 in the document.
+B|AIDE|B.Tech. Artificial Intelligence and Data Engineering
+S1|CST101|Computer Systems and Programming|3|T
+S1|ECT101|Digital Design|4|T
+S1|AIT101|Foundation of Learning|3|T
+S1|HST101|Communication Skills|2|T
+S1|MAT101|Mathematics–I|4|T
+S1|CSP101|Computer Systems and Programming Lab|2|L
+S1|AIP111|AI Tinkering Lab|2|L
+S1|ECP101|Digital Design Lab|1|L
+S1|HSP101|Communication Skills Lab|1|L
+S1|HSP111|Upnayan-The Induction Programme|2|P
+S2|CST102|Data Structures and Algorithms|3|T
+S2|ECT102|Electronic Devices and Circuits|4|T
+S2|AIT102|Foundation of Data Engineering|3|T
+S2|HST102|Technical Writing and Presentation Skills|1|T
+S2|MAT102|Discrete Mathematics|4|T
+S2|MMT102|Basics of Management|3|T
+S2|CSP102|Data Structures and Algorithms Lab|2|L
+S2|ECP102|Electronic Devices and Circuits Lab|1|L
+S2|AIP102|Foundation of Data Engineering Lab|1|L
+S2|CSP112|Python Programming Lab|2|L
+S2|HSP102|Technical Writing and Presentation Skills Lab|1|L
+S3|AIT201|Digital Systems and Computer Architecture|3|T
+S3|CST207|Design and Analysis of Algorithms|3|T
+S3|AIT203|Artificial Intelligence|3|T
+S3|AIT205|Machine Learning|3|T
+S3|MAT201|Mathematics-II|4|T
+S3|HST203|Social Sciences and Professional Ethics|3|T
+S3|CSP207|Design and Analysis of Algorithms Lab|1|L
+S3|AIP203|Artificial Intelligence Lab|1|L
+S3|AIP205|Machine Learning Lab|1|L
+S3|AIP211|Web Development Lab|2|L
+S4|CST206|Operating Systems|3|T
+S4|MAT202|Probability and Statistics|3|T
+S4|AIT202|Image Processing and Computer Vision|3|T
+S4|AIT204|Deep Learning|3|T
+S4|CST210|Database Management Systems|3|T
+S4|MMT202|Introduction to Entrepreneurship|3|T
+S4|CSP206|Operating Systems Lab|1|L
+S4|AIP204|Deep Learning Lab|2|L
+S4|CSP210|Database Management Systems Lab|1|L
+S5|AIT301|Reinforcement Learning|3|T
+S5|AIT303|Natural Language Processing|3|T
+S5|AIT305|Data Visualization|3|T
+S5|CST301|Theory of Computation|4|T
+S5|CST303|Computer Networks|3|T
+S5|AIT307|Elective-1|3|E
+S5|AIP303|Natural Language Processing Lab|1|L
+S5|CSP303|Computer Networks Lab|1|L
+S5|AIP305|Data Visualization Lab|1|L
+S6|AIT302|Generative AI|3|T
+S6|AIT304|Social Network Analysis|3|T
+S6|AIT306|Data Analytics|3|T
+S6|AIT308|Ethical and Responsible AI|2|T
+S6|AIT310|AI for Cyber Security|3|T
+S6|AIT312|Elective-2|3|E
+S6|AIP302|Generative AI Lab|1|L
+S6|AIP304|Social Network Analysis Lab|1|L
+S6|AIP306|Data Analytics Lab|1|L
+S7|AIT401|Elective–3|3|E
+S7|AIT403|Elective-4|3|E
+S7|OTT401|Open Elective-1|3|E
+S7|AIP401|Elective–3 Lab|1|L
+S7|AID401|Project-I|5|P
+S8|AIT402|Elective–5|3|E
+S8|AIT404|Elective-6|3|E
+S8|OTT402|Open Elective-2|3|E
+S8|AIP402|Elective–5 Lab|1|L
+S8|AID401|Project-II|5|P

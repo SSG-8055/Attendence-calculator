@@ -1,0 +1,187 @@
+COLLEGE|NIT Mizoram
+URL|https://nitmz.ac.in/academics/academic-curricula/
+BATCH|CSE, ECE, EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B.Tech Regulations, March 2023). Chemical Science and Technology: full course structure for batch 2025-26 onwards.
+B|CSE|Computer Science and Engineering|https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf
+S1|MAL1101|Engineering Mathematics – I|4
+S1|CHL1101|Engineering Chemistry|3
+S1|HUL1101|Communicative English|2
+S1|MEL1101|Engineering Mechanics|3
+S1|EEL1101|Basic Electrical Engineering|3
+S1|OBE1101|Outcome Base Education (Audit)|0
+S1|CHP1101|Engineering Chemistry Laboratory|1.5|L
+S1|HUP1101|Language Laboratory|1|L
+S1|MEP1101|Engineering Mechanics Laboratory|1.5|L
+S1|EEP1101|Basic Electrical Engineering Laboratory|1.5|L
+S2|MAL1202|Engineering Mathematics – II|4
+S2|PHL1201|Engineering Physics|3
+S2|HUL1202|Social Science|2
+S2|CSL1201|Introduction to Computer Programming|3
+S2|ECL1201|Basic Electronics Engineering|3
+S2|PHP1201|Engineering Physics Laboratory|1.5|L
+S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
+S2|MEP1202|Engineering Drawing|2
+S2|MEP1203|Workshop|1.5|L
+S2|ECA1201|Extracurricular Activity|0
+B|ECE|Electronics and Communication Engineering|https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf
+S1|MAL1101|Engineering Mathematics – I|4
+S1|CHL1101|Engineering Chemistry|3
+S1|HUL1101|Communicative English|2
+S1|MEL1101|Engineering Mechanics|3
+S1|EEL1101|Basic Electrical Engineering|3
+S1|OBE1101|Outcome Base Education (Audit)|0
+S1|CHP1101|Engineering Chemistry Laboratory|1.5|L
+S1|HUP1101|Language Laboratory|1|L
+S1|MEP1101|Engineering Mechanics Laboratory|1.5|L
+S1|EEP1101|Basic Electrical Engineering Laboratory|1.5|L
+S2|MAL1202|Engineering Mathematics – II|4
+S2|PHL1201|Engineering Physics|3
+S2|HUL1202|Social Science|2
+S2|CSL1201|Introduction to Computer Programming|3
+S2|ECL1201|Basic Electronics Engineering|3
+S2|PHP1201|Engineering Physics Laboratory|1.5|L
+S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
+S2|MEP1202|Engineering Drawing|2
+S2|MEP1203|Workshop|1.5|L
+S2|ECA1201|Extracurricular Activity|0
+B|EE|Electrical Engineering|https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf
+S1|MAL1101|Engineering Mathematics – I|4
+S1|CHL1101|Engineering Chemistry|3
+S1|HUL1101|Communicative English|2
+S1|MEL1101|Engineering Mechanics|3
+S1|EEL1101|Basic Electrical Engineering|3
+S1|OBE1101|Outcome Base Education (Audit)|0
+S1|CHP1101|Engineering Chemistry Laboratory|1.5|L
+S1|HUP1101|Language Laboratory|1|L
+S1|MEP1101|Engineering Mechanics Laboratory|1.5|L
+S1|EEP1101|Basic Electrical Engineering Laboratory|1.5|L
+S2|MAL1202|Engineering Mathematics – II|4
+S2|PHL1201|Engineering Physics|3
+S2|HUL1202|Social Science|2
+S2|CSL1201|Introduction to Computer Programming|3
+S2|ECL1201|Basic Electronics Engineering|3
+S2|PHP1201|Engineering Physics Laboratory|1.5|L
+S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
+S2|MEP1202|Engineering Drawing|2
+S2|MEP1203|Workshop|1.5|L
+S2|ECA1201|Extracurricular Activity|0
+B|ME|Mechanical Engineering|https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf
+S1|MAL1101|Engineering Mathematics – I|4
+S1|CHL1101|Engineering Chemistry|3
+S1|HUL1101|Communicative English|2
+S1|MEL1101|Engineering Mechanics|3
+S1|EEL1101|Basic Electrical Engineering|3
+S1|OBE1101|Outcome Base Education (Audit)|0
+S1|CHP1101|Engineering Chemistry Laboratory|1.5|L
+S1|HUP1101|Language Laboratory|1|L
+S1|MEP1101|Engineering Mechanics Laboratory|1.5|L
+S1|EEP1101|Basic Electrical Engineering Laboratory|1.5|L
+S2|MAL1202|Engineering Mathematics – II|4
+S2|PHL1201|Engineering Physics|3
+S2|HUL1202|Social Science|2
+S2|CSL1201|Introduction to Computer Programming|3
+S2|ECL1201|Basic Electronics Engineering|3
+S2|PHP1201|Engineering Physics Laboratory|1.5|L
+S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
+S2|MEP1202|Engineering Drawing|2
+S2|MEP1203|Workshop|1.5|L
+S2|ECA1201|Extracurricular Activity|0
+B|CE|Civil Engineering|https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf
+S1|MAL1101|Engineering Mathematics – I|4
+S1|CHL1101|Engineering Chemistry|3
+S1|HUL1101|Communicative English|2
+S1|MEL1101|Engineering Mechanics|3
+S1|EEL1101|Basic Electrical Engineering|3
+S1|OBE1101|Outcome Base Education (Audit)|0
+S1|CHP1101|Engineering Chemistry Laboratory|1.5|L
+S1|HUP1101|Language Laboratory|1|L
+S1|MEP1101|Engineering Mechanics Laboratory|1.5|L
+S1|EEP1101|Basic Electrical Engineering Laboratory|1.5|L
+S2|MAL1202|Engineering Mathematics – II|4
+S2|PHL1201|Engineering Physics|3
+S2|HUL1202|Social Science|2
+S2|CSL1201|Introduction to Computer Programming|3
+S2|ECL1201|Basic Electronics Engineering|3
+S2|PHP1201|Engineering Physics Laboratory|1.5|L
+S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
+S2|MEP1202|Engineering Drawing|2
+S2|MEP1203|Workshop|1.5|L
+S2|ECA1201|Extracurricular Activity|0
+B|CHST|Chemical Science and Technology|https://nitmz.ac.in/wp-content/uploads/2025/06/DEPTUP_FILES_30-05-2025_Course-Structure_BTech-CST_Chemistry18.pdf
+S1|HUL1101|Communicative English|2
+S1|MAL1101|Engineering Mathematics I|4
+S1|CHL1101|Engineering Chemistry|3
+S1|EEL1101|Basic Electrical Engineering|3
+S1|MEL1101|Engineering Mechanics|3
+S1|MAL1102|Data Analysis and Visualization|0
+S1|EEP1101|Basic Electrical Engineering Laboratory|1.5|L
+S1|CHP1101|Engineering Chemistry Laboratory|1.5|L
+S1|MEP1101|Engineering Mechanics Laboratory|1.5|L
+S1|HUP1101|Language Laboratory|1|L
+S1|OBE1101|OBE and Standardization|0
+S2|ECL1201|Basic Electronics Engineering|3
+S2|HUL1202|Social Science|2
+S2|MAL1202|Engineering Mathematics II|4
+S2|PHL1201|Engineering Physics|3
+S2|CSL1201|Introduction to Computer Programming|3
+S2|CHL1201|Environmental Science|2
+S2|MEP1201|Engineering Drawing|2
+S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
+S2|PHP1201|Engineering Physics Laboratory|1.5|L
+S2|MEP1202|Workshop|1.5|L
+S2|ECA1201|Extracurricular Activity|0
+S3|CHL1301|Fundamentals of Organic Chemistry|3
+S3|CHL1302|Fundamentals of Physical Chemistry|3
+S3|CHL1303|Introduction to Chemical Technology|3
+S3|MEL1301|Material Science|3
+S3|HUL1301|Managerial Economics|3
+S3|CSL1301|Data Structures|3
+S3|CHP1301|Chemical Technology Laboratory-I|1.5|L
+S3|CSP1301|Data Structures Laboratory|1|L
+S4|CHL1401|Fundamentals of Inorganic Chemistry|3
+S4|CHL1402|Introduction to Quantum Chemistry|3
+S4|CHL1403|Organometallic Chemistry|3
+S4|CHL1404|Chemistry of Biomolecules and their Functions|3
+S4|CHL1405|Industrial Chemistry|3
+S4|CHL1406|Electrochemistry and Chemical Kinetics|3
+S4|CHP1401|Chemical Technology Laboratory-II|3|L
+S5|CHL1501|Polymer Science and Engineering|3
+S5|CHL1502|Nanomaterials: Synthesis and Applications|3
+S5|CHL1503|Spectroscopic and Instrumental Techniques for Chemical Analysis|4
+S5|CHL15XX|Elective-I|3|E
+S5|CSL1506|Artificial Intelligence|3
+S5|CHP1501|Chemical Technology Laboratory-III|3|L
+S6|CHL1601|Medicinal Chemistry|3
+S6|CHL1602|Chemical Technology: From Principle to Products|3
+S6|CHL1603|Computational Chemistry|3
+S6|CHL1604|Environmental Science and Engineering|3
+S6|CHL16XX|Elective–II|3|E
+S6|CHL16XX|Elective–III|3|E
+S6|CHP1601|Computational Chemistry Laboratory|1.5|L
+S6|CHP1602|Industrial Training / Visit|1|P
+S7|CHL17XX|Elective–IV|3|E
+S7|CHL17XX|Elective–V|3|E
+S7|CHL17XX|Elective–VI|3|E
+S7|CHD1701|Project Phase–I|6|P
+S7|CHD1702|Seminar|2
+S8|CHL18XX|Elective–VII|3|E
+S8|CHL18XX|Elective–VIII|3|E
+S8|CHD1801|Project Phase–II|10|P
+S8|CHD1802|Grand Viva|2
+POOL|CHL1505|Group Theory and Spectroscopy
+POOL|CHL1506|Bioinorganic Chemistry
+POOL|CHL1507|Lubricant Chemistry
+POOL|CHL1508|Dyes, Paints and Pigments
+POOL|CHL1605|Drug Design and Development
+POOL|CHL1606|Catalysis
+POOL|CHL1607|Colloids and Interface Chemistry
+POOL|CHL1608|Metal Based Drugs
+POOL|CHL1702|Heterocyclic Chemistry
+POOL|CHL1703|Synthetic Organic Chemistry
+POOL|CHL1704|Advanced Spectroscopy
+POOL|CHL1705|Nuclear Chemistry
+POOL|CHL1706|Phytochemistry
+POOL|CHL1707|Advanced Materials and Engineering
+POOL|CHL1801|Chemistry of Propellants and Pyrotechnics
+POOL|CHL1802|Petroleum Chemistry and Engineering
+POOL|CHL1803|Artificial Intelligence and Machine Learning in Chemistry
+POOL|CHL1804|Green and Sustainable Chemistry

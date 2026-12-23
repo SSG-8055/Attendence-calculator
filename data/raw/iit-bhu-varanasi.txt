@@ -1,6 +1,6 @@
 COLLEGE|IIT (BHU) Varanasi
 URL|https://iitbhu.ac.in/contents/cse/doc/cse_btech_course_2024-25.pdf
-BATCH|UG Course Structure 2024-25 onwards (credits on the document's older scale, e.g. 3-1-0 = 11)
+BATCH|UG Course Structure for CSE (2024-25 onwards) - latest CSE scheme published on iitbhu.ac.in; credits on the document's older scale (e.g. 3-1-0 = 11, total ~432-449); unlike ECE/EE/ME/CE, CSE has not published a 2025-26 scheme on the new scale
 B|CSE|B.Tech. Computer Science and Engineering
 S1|BL101|Biology|11
 S1|PHY101|Physics I: Classical, Quantum & Relativistic Mechanics|13
@@ -40,6 +40,7 @@ S6|CSE305|Software Engineering|11
 S6|CSE306|UG Project|10|P
 S6|-|Department Elective 2|9|E
 S6|-|Open Elective 2|9|E
+S7|CSE393|Project / Industrial Project / Industrial Training (Summer Term after VI Sem.)|5|P
 S7|CSE401|Compiler Design|11
 S7|-|Department Elective 3|9|E
 S7|-|Open Elective 3|9|E
@@ -51,7 +52,7 @@ S8|-|Open Elective 4|9|E
 S8|-|Language / Management Course|9|E
 S8|CSE404|Seminar|3|P
 URL|https://www.iitbhu.ac.in/sites/default/files/ece/doc/ece_final_ug_courses.pdf
-BATCH|UG Course Structure 2025-26 onwards
+BATCH|UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elective + 15-credit internship; optional B.Tech Honours stream projects not listed)
 B|ECE|B.Tech. Electronics Engineering
 S1|HLM101|Universal Human Values|2
 S1|PE101|Elementary Physical Education|2.5
@@ -99,7 +100,6 @@ S7|-|Department Elective 2|3|E
 S7|-|Department Elective 3|3|E
 S7|-|Open Elective 2|3|E
 S7|-|HLM Course|3|E
-S7|EC391S|Stream Project (Hons., Optional)|5|P
 S8|EC412|Wireless Communication|3
 S8|-|Department Elective 4|3|E
 S8|-|Department Elective 5|3|E
@@ -107,9 +107,8 @@ S8|-|Department Elective 6|3|E
 S8|EC471|Computer Aided Design and Simulation|1.5|L
 S8|-|HLM Course|3|E
 S8|EC472|Microwave Engineering Lab|1.5
-S8|EC493|Stream Project (Hons., Optional)|5|P
 URL|https://iitbhu.ac.in/sites/default/files/eee/doc/eee_btech_course.pdf
-BATCH|UG Course Structure 2025-26 onwards
+BATCH|UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elective + 15-credit internship; optional B.Tech Honours stream projects not listed)
 B|EE|B.Tech. Electrical Engineering
 S1|HLM101|Universal Human Values|2
 S1|PE101|Elementary Physical Education|2.5
@@ -158,7 +157,7 @@ S8|-|Department Elective 6|3|E
 S8|-|Department Elective 7|3|E
 S8|-|HLM Course|3|E
 URL|https://www.iitbhu.ac.in/sites/default/files/mec/doc/mec_btech_2025-26.pdf
-BATCH|UG Course Structure 2025-26
+BATCH|UG Course Structure 2025-26 (semester VI is the internship semester; optional B.Tech Honours stream projects not listed)
 B|ME|B.Tech. Mechanical Engineering
 S1|PE101|Elementary Physical Education|2.5
 S1|CP101|Creative Practices|2.5
@@ -204,16 +203,14 @@ S7|ME405|Tool Design and Metrology|4
 S7|-|Open Elective 2|3|E
 S7|-|Departmental Elective 3|3|E
 S7|-|Departmental Elective 4|3|E
-S7|-|Stream Project|5|P
 S8|ME402|Turbomachines|3
 S8|-|Humanities, Social Science, Language and Management Course|3|E
 S8|-|Departmental Elective 5|3|E
 S8|-|Departmental Elective 6|3|E
 S8|-|Departmental Elective 7|3|E
 S8|ME412|Computational Mechanics Lab|1
-S8|-|Stream Project|5|P
 URL|https://www.iitbhu.ac.in/contents/civ/doc/civ_ug_course.pdf
-BATCH|UG Course Structure 2025-26 onwards
+BATCH|UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elective + 15-credit internship; optional B.Tech Honours stream projects not listed)
 B|CE|B.Tech. Civil Engineering
 S1|HLM101|Universal Human Values|2
 S1|PE101|Elementary Physical Education|2.5

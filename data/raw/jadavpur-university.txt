@@ -1,0 +1,731 @@
+COLLEGE|Jadavpur University
+URL|https://jadavpuruniversity.in/storage/2025/11/CurriculumCOMPSC_2025.pdf
+BATCH|B.E. CSE curriculum 2025
+B|CSE|Computer Science and Engineering
+S1|UG/CSE/MTH/BS/T/111|Mathematics-I|3
+S1|UG/CSE/PHY/BS/T/112|Physics|3
+S1|UG/CSE/MEC/ES/T/113|Engineering Mechanics|3
+S1|UG/CSE/ETC/ES/T/114|Basic Electronics|3
+S1|UG/CSE/ELE/ES/T/115|Basic Electrical Engineering|3
+S1|UG/CSE/PHY/BS/S/111|Physics Lab|1.5|L
+S1|UG/CSE/ELE-ETC/ES/S/112|Electrical and Electronics Lab|1.5|L
+S1|UG/CSE/MEC/ES/S/113|Engineering Drawing|1.5|L
+S1|UG/CSE/MEC/ES/S/114|Workshop|1.5|L
+S2|UG/CSE/MTH/BS/T/121|Mathematics-II|4
+S2|UG/CSE/ES/T/122|Computer Programming and Numerical Methods|4
+S2|UG/CSE/ES/T/123|Digital Electronics|4
+S2|UG/CSE/ENG/HS/T/124|Technical Communicative English & Soft Skill|2
+S2|UG/CSE/PHL/HS/T/125|Universal Human Values and Professional Ethics|3
+S2|UG/CSE/ENG/HS/S/121|Technical Communicative English & Soft Skill Lab|1|L
+S2|UG/CSE/ES/S/122|Digital Electronics Lab|1.5|L
+S2|UG/CSE/ES/S/123|Computer Programming Lab|1.5|L
+S3|UG/CSE/MTH/BS/T/211|Mathematics-III|3
+S3|UG/CSE/BS/T/212|Math-IV|3
+S3|UG/CSE/PC/T/213|Data Structures and Algorithms|3
+S3|UG/CSE/PC/T/214|Object Oriented Programming|3
+S3|UG/CSE/PC/T/215|Computer Organisation and Architecture|3
+S3|UG/CSE/PC/S/211|Data Structures Lab|1|L
+S3|UG/CSE/PC/S/212|Object Oriented Programming Lab|1|L
+S3|UG/CSE/PC/S/213|Hardware Design Lab|1.5|L
+S4|UG/CSE/PC/T/221|Advanced Computer Programming|3
+S4|UG/CSE/PC/T/222|Microprocessors|3
+S4|UG/CSE/PC/T/223|Data Communication and Computer Networks|3
+S4|UG/CSE/PC/T/224|Design and Analysis of Algorithms|3
+S4|UG/CSE/PC/T/225|Database Management Systems|3
+S4|UG/CSE/PC/S/221|Advanced Programming Lab|1|L
+S4|UG/CSE/PC/S/222|Microprocessor Lab|1|L
+S4|UG/CSE/PC/S/223|Computer Networks Lab|1|L
+S4|UG/CSE/PC/S/224|Database Management System Lab|1|L
+S5|UG/CSE/PC/T/311|Formal Language and Automata Theory|3
+S5|UG/CSE/PC/T/312|Software Engineering|3
+S5|UG/CSE/PC/T/313|Operating System|3
+S5|UG/CSE/PC/T/314|Artificial Intelligence|3
+S5|UG/CSE/PC/T/315|Computer Graphics|3
+S5|UG/CSE/PE/T/316A-F|Elective 1|3|E
+S5|UG/CSE/PC/S/311|Operating System Lab|1|L
+S5|UG/CSE/PC/S/312|Computer Graphics Lab|1|L
+S5|UG/CSE/PS/S/313|Mini Project 1 with report and seminar|1.5|P
+S6|UG/CSE/PC/T/321|Compiler Design|3
+S6|UG/CSE/PC/T/322|Internet Technology|3
+S6|UG/CSE/PE/T/323A-E|Elective 2|3|E
+S6|UG/CSE/PC/T/324|Machine Learning|3
+S6|UG/CSE/MCS/OE/T/201-207|Open Elective 1|3|E
+S6|UG/CSE/PC/S/321|AI and Machine Learning Lab|1.5|L
+S6|UG/CSE/PC/S/322|Compiler Design Lab|1|L
+S6|UG/CSE/PS/S/323|Mini Project 2 with report and seminar|1.5|P
+S7|UG/CSE/PC/T/411|Computer and Network Security|3
+S7|UG/CSE/HS/T/412|Industrial Management|3
+S7|UG/CSE/PE/T/413A-F|Elective 3|3|E
+S7|UG/CSE/PE/T/414A-F|Elective 4|3|E
+S7|UG/CSE/PE/T/415A-D|Elective 5|3|E
+S7|UG/CSE/MCS/OE/T/101-107|Open Elective 2|3|E
+S7|UG/CSE/PS/S/411|Major Project|3|P
+S8|UG/CSE/IN/420|Internship (6 months, or internship plus open electives)|12|P
+POOL|-|Principles of Programming Languages
+POOL|-|Advanced Computer Architecture
+POOL|-|Computational Geometry
+POOL|-|Cryptography
+POOL|-|Approximation Algorithms
+POOL|-|Information and Coding Theory
+POOL|-|Advanced Graph Theory and Combinatorics
+POOL|-|Optimization Techniques
+POOL|-|Embedded Systems
+POOL|-|High Performance Parallel Computing
+POOL|-|Quantum Computing
+POOL|-|Image Processing and Computer Vision
+POOL|-|Natural Language Processing
+POOL|-|Speech Processing
+POOL|-|Bioinformatics
+POOL|-|Information Retrieval and Recommendation Systems
+POOL|-|Biometric Systems
+POOL|-|Distributed Computing
+POOL|-|Wireless Sensor Networks
+POOL|-|Mobile Computing
+POOL|-|Internet of Things
+POOL|-|Cloud Computing
+POOL|-|Information Security
+POOL|-|Deep Learning
+POOL|-|Pattern Recognition
+POOL|-|Soft Computing
+POOL|-|Introduction to Data Science
+URL|https://jadavpuruniversity.in/storage/2026/05/Curriculum_EE_2025.pdf
+BATCH|BEE curriculum 2025 (total 153)
+B|EE|Electrical Engineering
+S1|UG/ELE/SOC/HS/T/111|Humanities and Sociology|4
+S1|UG/ELE/MTH/BS/T/112|Mathematics-I|4
+S1|UG/ELE/PHY/BS/T/113|Physics-I|3
+S1|UG/ELE/MEC/ES/T/114|Engineering Mechanics|3
+S1|UG/ELE/MEC/ES/S/111|Engineering Drawing and CAD|2|L
+S1|UG/ELE/PHY/BS/S/112|Physics Laboratory|1|L
+S1|UG/ELE/ENG/HS/S/113|Technical Communicative English|1|L
+S2|UG/ELE/MTH/BS/T/121|Mathematics-II|4
+S2|UG/ELE/PHY/BS/T/122|Physics-II|3
+S2|UG/ELE/ETC/ES/T/123|Analog Electronics|3
+S2|UG/ELE/ES/T/124|Principles of Electrical Engineering|3
+S2|UG/ELE/ES/T/125|Computer Programming and Numerical Methods|3
+S2|UG/ELE/ETC/ES/S/121|Electronics Laboratory|1|L
+S2|UG/ELE/PC/S/122|CPNM Laboratory|1|L
+S3|UG/ELE/MEC/ES/T/211|Engineering Thermodynamics and Heat Power|3
+S3|UG/ELE/PC/T/212|Electric Circuits and Network Analysis|3
+S3|UG/ELE/ES/T/213|Electrical Engineering Materials|3
+S3|UG/ELE/PC/T/214|Digital Electronics|3
+S3|UG/ELE/PC/T/215|Illumination Engineering|3
+S3|UG/ELE/PC/T/216|Measurement and Instrumentation|3
+S3|UG/ELE/PC/S/211|Electrical Engineering Laboratory-I|1|L
+S3|UG/ELE/PC/S/212|Electric Circuits and Network Analysis Laboratory|1|L
+S4|UG/ELE/PC/T/221|Field Theory|3
+S4|UG/ELE/ES/T/222|Signals and Systems|3
+S4|UG/ELE/PC/T/223|Electrical Machines-I|3
+S4|UG/ELE/PC/T/224|Power Supply Systems|3
+S4|UG/ELE/PC/T/225|Microcontroller and Embedded Systems|3
+S4|UG/ELE/PC/S/221|Electrical Engineering Laboratory-II|1|L
+S4|UG/ELE/PC/S/222|Electrical System Design-I|1|L
+S5|UG/ELE/ES/T/311|Digital Signal Processing|3
+S5|UG/ELE/PC/T/312|High Voltage Engineering|3
+S5|UG/ELE/PC/T/313|Power System Performance|3
+S5|UG/ELE/PC/T/314|Control System|3
+S5|UG/ELE/PC/T/315|Electrical Machines-II|3
+S5|UG/ELE/PC/T/316|Power Electronics|3
+S5|UG/ELE/PC/S/311|Power Electronics Design and Laboratory|1|L
+S5|UG/ELE/PC/S/312|Electrical Engineering Laboratory-III|1.5|L
+S5|UG/ELE/PC/S/313|Microcontroller and Embedded Systems Laboratory|1|L
+S5|UG/ELE/PC/S/314|Electrical System Design-II|1|L
+S6|UG/ELE/PE/T/321|Elective-I|3|E
+S6|UG/ELE/PE/T/322|Common Basket-I|3|E
+S6|UG/ELE/PC/T/323|AI and ML in Electrical Systems|3
+S6|UG/ELE/PC/T/324|Power System Protection and Switchgear|3
+S6|UG/ELE/ES/T/325|Probability, Statistics and Random Processes|3
+S6|-|Open Elective-I|3|E
+S6|UG/ELE/PS/S/321|Seminar-I|1.5|P
+S6|UG/ELE/PS/S/322|Project-I|1.5|P
+S6|UG/ELE/PE/S/323|Elective Sessional-I|1.5|L
+S6|UG/ELE/PC/S/324|Electrical Engineering Laboratory-IV|1.5|L
+S7|UG/ELE/ECN-MEC/HS/T/411|Economics and Industrial Management|4
+S7|UG/ELE/PE/T/412|Elective-II|3|E
+S7|UG/ELE/PE/T/413|Common Basket-II|3|E
+S7|UG/ELE/PC/T/414|Communication Systems|3
+S7|-|Open Elective-II|3|E
+S7|UG/ELE/PS/S/411|Seminar-II|1.5|P
+S7|UG/ELE/PS/S/412|Project-II|1.5|P
+S7|UG/ELE/PE/S/413|Elective Sessional-II|1.5|L
+S7|UG/ELE/PC/S/414|AI and ML in Design Optimization|1|L
+S8|UG/ELE/IN/T/420|Internship of six months (or shorter internship plus open electives)|12|P
+POOL|-|Special Electrical Machines & Applications
+POOL|-|AI and ML in HV Insulation System
+POOL|-|Smart Lighting Technologies and Applications
+POOL|-|Advanced Digital Signal Processing
+POOL|-|Nonlinear Dynamics and Control
+POOL|-|Computer Control and Automation in Power System
+POOL|-|Electrical Drives
+POOL|-|Insulation Coordination for Over-voltage Mitigation
+POOL|-|Photonics in Nanotechnology
+POOL|-|Sensor Systems and Sensor Networks
+POOL|-|Digital Control
+POOL|-|Robotics Engineering
+POOL|-|Power Quality
+POOL|-|Advanced Electrical Machine Modelling & Analysis
+POOL|-|Nano-Dielectrics and Smart Insulating Materials
+POOL|-|Advanced Lighting Design
+POOL|-|Internet of Things and Cyber Physical Systems
+POOL|-|Robust Control Systems
+POOL|-|Restructured Power System
+POOL|-|Powertrain for Electric Vehicles
+POOL|-|Insulation Materials and Technologies
+POOL|-|IoT Based Human Centric Lighting
+POOL|-|Digital Image Processing
+POOL|-|Control of Industrial Processes
+POOL|-|Control and Navigation of Autonomous Vehicles
+POOL|-|Smartgrid and Microgrid
+URL|https://jadavpuruniversity.in/storage/2023/09/UG-IEE-Curriculum_valid-for-2022-26-batch-onwards.pdf
+BATCH|Revised UG curriculum effective 2022-26 batch onwards (total 180)
+B|IN|Instrumentation and Electronics Engineering
+S1|BS/MTH/T111|Mathematics I|4
+S1|ES/BE/T102B|Basic Electronics|4
+S1|ES/EE/T101A|Basic Electrical Engineering|4
+S1|ES/CM/TP104A|Computer Prog. & Numerical Methods|5.5
+S1|ES/EL/P105B|Electrical & Electronics Laboratory|1.5|L
+S1|ES/ED/P106A|Engineering Drawing|2|L
+S2|BS/MTH/T122|Mathematics II|4
+S2|ES/EM/T103A|Engineering Mechanics|4
+S2|BS/PH/TP104|Physics|4
+S2|BS/CH/TP103|Chemistry|4
+S2|HSMC/HS/T101|Humanities & Sociology|3
+S2|MC/TS/P101|Technical English|0
+S2|ES/WS/P107A|Workshop|1.5|L
+S3|FET/BS/B/Math/T/211|Mathematics III|3
+S3|IEE/PC/B/T/212|Circuit Theory|4
+S3|IEE/PC/B/T/213|Fundamentals of Instrumentation|3
+S3|IEE/PC/B/T/214|Electronic Circuits|4
+S3|IEE/PC/B/T/215|Digital Electronics|4
+S3|IEE/ES/B/T/216|Applied Fluid Mechanics|3
+S3|IEE/PC/B/S/211|Digital Circuits Lab|1.5|L
+S3|IEE/PC/B/S/212|Electronic & Instrument Workshop|1.5|L
+S3|IEE/PS/B/S/213|Seminar|1.5|P
+S4|IEE/PC/B/IT/T/221|Data Structure, Algorithms & OOPs|3
+S4|IEE/PC/B/T/222|Analog Integrated Circuit|4
+S4|IEE/PC/B/T/223|Industrial Instrumentation|4
+S4|IEE/PC/B/T/224|Linear Control Systems|4
+S4|IEE/PC/B/T/225|Signal Transmission & Communication Systems|3
+S4|IEE/PC/B/T/226|Measurements & Electronic Instrumentation|3
+S4|IEE/PC/B/S/221|Analog Electronics Laboratory|1.5|L
+S4|IEE/PC/B/S/222|Computing Software Laboratory|1.5|L
+S5|IEE/PC/B/T/311|Digital Signal Processing|3
+S5|IEE/PC/B/T/312|Microcontrollers|3
+S5|IEE/PC/B/T/313|Process Dynamics and Control|3
+S5|IEE/PC/B/T/314|Process Instrumentation|3
+S5|IEE/PE/B/T/315|Program Elective Course 1|3|E
+S5|IEE/PE/B/T/316|Program Elective Course 2|3|E
+S5|IEE/PC/B/S/311|Control Systems Laboratory|1.5|L
+S5|IEE/PC/B/S/312|Sensor & Signal Conditioning Laboratory|1.5|L
+S5|IEE/PS/B/S/313|Mini Project (Electronic Design Laboratory)|1.5|P
+S6|IEE/HS/B/Prod/T/321|Industrial Management|3
+S6|IEE/PC/B/IT/T/322|Comp Organization, Architecture & Networking|3
+S6|IEE/PE/B/T/323|Program Elective Course 3|3|E
+S6|IEE/PE/B/T/324|Program Elective Course 4|3|E
+S6|IEE/PC/B/S/321|Digital Signal Processing Laboratory|1.5|L
+S6|IEE/PC/B/S/322|Process Control Laboratory|1.5|L
+S6|IEE/PS/B/S/323|Mini Project (Microcontroller Laboratory)|1.5|P
+S6|IEE/PS/B/S/324|Mini Project (Automation Laboratory)|3|P
+S6|IEE/PS/B/S/325|Mini Project (FPGA Laboratory)|1.5|P
+S7|IEE/PC/H/T/411|Telemetry and Remote Control|4
+S7|IEE/PC/H/T/412|Power Electronics|4
+S7|IEE/PC/H/T/413|Embedded Systems|4
+S7|-|Open Elective Course 1|3|E
+S7|IEE/PC/H/S/411|Power Electronics Laboratory|2|L
+S7|IEE/PC/H/S/412|Telemetry & Remote Control Laboratory|2|L
+S7|IEE/PS/B/S/413|Project I or Internship (extended, up to 6 months)|3|P
+S8|IEE/PE/B/T/421|Program Elective Course 5|3|E
+S8|IEE/PE/B/T/422|Program Elective Course 6|3|E
+S8|IEE/PC/H/T/423|Advanced Process Control|4
+S8|-|Open Elective Course 2|3|E
+S8|-|Open Elective Course 3|3|E
+S8|IEE/HS/B/Eco/T/421|Economics|3
+S8|IEE/PC/B/S/421|Project II|4.5|P
+URL|https://jadavpuruniversity.in/storage/2025/11/WEB-BME-Programme_final_wo_CO-PO-mapping.pdf
+BATCH|BE Mechanical curriculum 2025 (total 153)
+B|ME|Mechanical Engineering
+S1|ME/HS/HUM/T/111|Humanities and Sociology|3
+S1|ME/BS/MATH/T/112|Mathematics-I|3
+S1|ME/BS/MATH/T/113|Mathematics II|3
+S1|ME/BS/PHY/T/114|Physical Science for Mechanical Engineering|4
+S1|ME/ES/ET/T/115|Electronics|3
+S1|ME/ES/T/116|Engineering Mechanics I|3
+S1|ME/ES/S/117|Engineering Drawing|1.5|L
+S1|ME/ES/S/118|Basic Workshop Practice|1.5|L
+S2|ME/BS/MATH/T/121|Mathematics-III|3
+S2|ME/BS/T/122|Introduction to Biology and Environment|3
+S2|ME/ES/EE/T/123|Electrical Technology|4
+S2|ME/ES/EE/S/124|Electrical Technology Laboratory|1|L
+S2|ME/PC/T/125|Mechanics of Deformable Solids|3
+S2|ME/ES/T/126|Fluid Mechanics I|3
+S2|ME/ES/T/127|Thermodynamics|3
+S2|ME/PC/S/128|Machine Drawing|1.5|L
+S2|ME/MC/ENG/S/129|Technical Communicative English and Soft Skill|0
+S3|ME/PC/T/211|Engineering Mechanics-II|3
+S3|ME/PC/TP/212|Fluid Mechanics II|3
+S3|ME/PC/T/213|Heat Transfer|3
+S3|ME/PC/T/214|Manufacturing Processes|2
+S3|ME/PC/T/215|Material Science and Engineering|2
+S3|ME/OE/T/216|Open Elective I|3|E
+S3|ME/ES/S/217|Computer Programming and Numerical Analysis|1.5|L
+S3|ME/ES/S/218|Computer Aided Drafting and Modelling|1.5|L
+S3|ME/PC/S/219|Workshop Practice I|1|L
+S4|ME/PC/T/221|Thermal Engineering I|3
+S4|ME/PC/T/222|Electro Hydraulic Systems and Control|3
+S4|ME/PC/T/223|Kinematic Analysis and Synthesis|3
+S4|ME/PC/T/224|Manufacturing, Metrology and Material Handling|3
+S4|ME/ES/TP/225|Measurement and Instrumentation|3
+S4|ME/PE/T/226|Professional Elective I|3|E
+S4|ME/PC/S/227|Metallography and Metrology Lab|1|L
+S4|ME/PC/S/228|Workshop Practice II A|1|L
+S4|ME/PC/S/229|Heat Power Lab.-I|1|L
+S5|ME/PC/T/311|Dynamics of Machines|3
+S5|ME/ES/TP/312|Artificial Intelligence and Machine Learning for Mechanical Engineers|3
+S5|ME/PC/TP/313|Fluid Machinery|4
+S5|ME/PC/T/314|Machine Design-I|3
+S5|ME/PE/T/315|Professional Elective II|3|E
+S5|ME/PE/T/316|Professional Elective III|3|E
+S5|ME/PC/S/317|Workshop Practice II B|1|L
+S5|ME/PC/S/318|Applied Mechanics Laboratory|1|L
+S6|ME/HS/T/321|Industrial Management|3
+S6|ME/PC/T/322|Machine Design-II|3
+S6|ME/PC/T/323|Metal Cutting and Machine Tool|3
+S6|ME/PC/T/324|Thermal Engineering II|2
+S6|ME/OE/T/325|Open Elective II|3|E
+S6|ME/PE/T/326|Professional Elective IV|3|E
+S6|ME/PC/S/327|Computer Aided Simulation and Analysis|1.5|L
+S6|ME/PC/S/328|Workshop Practice III A|1.5|L
+S6|ME/PS/S/329|Professional Skill Development|1.5|P
+S7|ME/HS/T/411|Engineering Economics and Costing|3
+S7|ME/PE/T/412|Professional Elective V|3|E
+S7|ME/PE/T/413|Professional Elective VI|3|E
+S7|ME/PC/S/414|Heat Power Lab.-II (Devices)|1|L
+S7|ME/PE/S/415|Machine Elements Lab|1|L
+S7|ME/PE/S/416|Workshop Practice III B|1.5|L
+S7|ME/PS/S/417|Project|1.5|P
+S8|ME/IN/421|Internship|12|P
+URL|https://jadavpuruniversity.in/storage/2025/10/Final-Draft-curriculum-2025_18.06.2025.pdf
+BATCH|UG Chemical Engineering curriculum 2025 onwards (file published as final draft)
+B|CHE|Chemical Engineering
+S1|UG/CHE/MTH/BS/T/111|Maths-I|4
+S1|UG/CHE/PHY/BS/T/112|Physics|3
+S1|UG/CHE/CSE/ES/T/113|Introduction to Computer Programming & AI|4
+S1|UG/CHE/MEC/ES/T/114|Engineering Mechanics|3
+S1|UG/CHE/ELE/ES/T/115|Basic Electrical Technology|3
+S1|UG/CHE/SOC/HS/T/116|Humanities and Sociology|4
+S1|UG/CHE/ENG/HS/S/111|Technical Communicative English and Soft Skills|2|L
+S1|UG/CHE/MEC/ES/S/112|Basic Engineering Drawing|1.5|L
+S2|UG/CHE/PC/T/121|Mechanics of Fluid|3
+S2|UG/CHE/PC/T/122|Chemical Engineering Thermodynamics|3
+S2|UG/CHE/MTH/BS/T/123|Maths-II|3
+S2|UG/CHE/CHM/BS/T/124|Physical Chemistry|3
+S2|UG/CHE/MEC/ES/T/125|Strength of Materials|3
+S2|UG/CHE/ETC/ES/T/126|Elementary Electronics|3
+S2|UG/CHE/MEC/ES/S/121|Computer Aided Drafting|1.5|L
+S2|UG/CHE/ELE-ETC/ES/S/122|Electrical and Electronics Lab|1.5|L
+S3|UG/CHE/PC/T/211|Chemical Process Principles|3
+S3|UG/CHE/PC/T/212|Numerical Methods|3
+S3|UG/CHE/PC/T/213|Mechanical Operations|3
+S3|UG/CHE/PC/T/214|Introduction to Transport Phenomena|4
+S3|UG/CHE/MET/ES/T/215|Material Science and Engineering|3
+S3|UG/CHE/CHM/BS/S/211|Physical Chemistry Laboratory|2|L
+S3|UG/CHE/MEC/ES/S/212|Workshop Practice-XII|1.5|L
+S4|UG/CHE/PC/T/221|Separation Processes-I|3
+S4|UG/CHE/PC/T/222|Chemical Reaction Engineering-I|3
+S4|UG/CHE/PC/T/223|Chemical Technology-I|3
+S4|UG/CHE/PC/T/224|Process Heat Transfer|3
+S4|UG/CHE/PC/T/225|Energy Engineering|3
+S4|UG/CHE/PC/S/221|Momentum Transfer and Mechanical Operation Laboratory|2|L
+S4|UG/CHE/PC/S/222|Computer Application Laboratory|2|L
+S4|UG/CHE/PS/S/223|Seminar|1.5|P
+S5|UG/CHE/PC/T/311|Process Control and Instrumentation|3
+S5|UG/CHE/PC/T/312|Separation Processes-II|3
+S5|UG/CHE/PC/T/313|Chemical Technology-II|3
+S5|UG/CHE/PC/T/314|Chemical Reaction Engineering-II|3
+S5|UG/CHE/PE/T/315|Elective-I|3|E
+S5|UG/CHE/PC/S/311|Chemical Reaction Engineering Laboratory|2|L
+S5|UG/CHE/PC/S/312|Energy Engineering Laboratory|2|L
+S6|UG/CHE/PC/T/321|Chemical Project Engineering & Economics|3
+S6|-|Open Elective|3|E
+S6|UG/CHE/PE/T/323|Elective-II|3|E
+S6|UG/CHE/PE/T/324|Elective-III|3|E
+S6|UG/CHE/PC/S/321|Process Equipment Design and Drawing|2|L
+S6|UG/CHE/PC/S/322|Chemical Process Simulation Laboratory|1.5|L
+S6|UG/CHE/PS/S/323|Chemical Engineering Project-I|1.5|P
+S7|UG/CHE/MEC/HS/T/411|Industrial Management|3
+S7|UG/CHE/PE/T/412|Elective-IV|3|E
+S7|-|Open Elective|3|E
+S7|UG/CHE/PC/S/411|Heat & Mass Transfer Laboratory|2|L
+S7|UG/CHE/PC/S/412|Chemical Plant Design & Drawing|1.5|L
+S7|UG/CHE/PC/S/413|Process Control Laboratory|1.5|L
+S7|UG/CHE/PS/S/414|Chemical Engineering Project-II|1.5|P
+S7|UG/CHE/PS/S/415|General Viva-voce|2|P
+S8|UG/CHE/IN/420|Internship|12|P
+URL|https://jadavpuruniversity.in/storage/2026/07/BEcivilSyllabus.pdf
+BATCH|BE Civil Engineering syllabus published 2026 (credits from per-course pages)
+B|CE|Civil Engineering
+S1|-|Chemistry For Civil Engineers|3
+S1|-|Engineering Physics|3
+S1|-|Mathematics IC|3
+S1|-|Elements Of Mechanical Engineering|4
+S1|-|English & Sociology|2
+S1|-|Applied Mechanics Laboratory|1
+S1|-|Basic Engineering Science Laboratory|1.5
+S1|-|Engineering Drawing I|1.5
+S1|-|Language Lab|1
+S2|-|Mathematics IIC|3
+S2|-|Elements Of Electrical Engineering|2
+S2|-|Engineering Geology|2
+S2|-|Fluid Mechanics|4
+S2|-|Building Materials & Construction|3
+S2|-|Electrical Engineering Laboratory|1
+S2|-|Engineering Drawing II|1.5
+S2|-|Engineering Geology Laboratory|1
+S2|-|Fluid Mechanics Laboratory|1
+S3|-|Mathematics IIIC|3
+S3|-|Computer Programming|3
+S3|-|Geotechnical Engineering-I|2
+S3|-|Structural Mechanics-I|3
+S3|-|Open Elective-I|3|E
+S3|-|Water Resource Engineering-I|2
+S3|-|Computer Programming Laboratory|1.5
+S3|-|CE Laboratory-I (Concrete/Structural)|1.5
+S3|-|Civil Engineering Drawing (0-0-3)|1.5
+S4|-|Numerical Methods In Engineering|2
+S4|-|Design Of Steel Structures|3
+S4|-|Environmental Engineering-I|2
+S4|-|Geotechnical Engineering-II|2
+S4|-|Open Elective-II|3|E
+S4|-|Structural Mechanics-II|3
+S4|-|CE Laboratory-II (Concrete/Geotechnical)|1.5
+S4|-|CE Laboratory-III (Environmenal/Transportation)|1.5
+S4|-|Structural Design Project-I|1.5|P
+S5|-|Economics & Financial Management For Civil Engineers|3
+S5|-|Design Of Concrete Structures|3
+S5|-|Geotechnical Engineering-III|2
+S5|-|Environmental Engineering-II|2
+S5|-|Surveying|4
+S5|-|Theory Of Structures-I|3
+S5|-|Quantity Survey & Estimation|1.5
+S5|-|CE Laboratory-Iv (Environmental/Geotechnical)|1.5
+S5|-|Structural Design Project-II|1.5|P
+S6|-|Advanced Design Of Structures|4
+S6|-|Construction Management|3
+S6|-|Environmental Engineering-III|2
+S6|-|Theory Of Structures-II|2
+S6|-|Transportation Engineering|4
+S6|-|Water Resource Engineering-II|2
+S6|-|Surveying Practice & Academic Tour - Field Work|2
+S6|-|Computer Aided Analysis & Design Of Structures|2
+S6|-|Structural Design Project-III|1.5|P
+S7|-|Theory Of Structures-III|2
+S7|-|Elective-I|3|E
+S7|-|Elective-II|3|E
+S7|-|Elective-III|3|E
+S7|-|CE Laboratory-V (Structural/Transportation)|1.5
+S7|-|General Viva Voce|1.5
+S7|-|Elective Project-1|1.5|P
+S7|-|Elective Project-II|1.5|P
+S7|-|Civil Engineering Project|1.5|P
+S8|-|Internship|12|P
+URL|https://jadavpuruniversity.in/wp-content/uploads/2023/03/Curriculum-BE-IT-NEW.pdf
+BATCH|BE IT new syllabus as published by the department (batch not stated)
+B|IT|Information Technology
+S1|IT/T/111|Introduction to Programming|3
+S1|IT/PHY/T/112|Physics-IA|3
+S1|IT/IEE/T/113|Basic Electronics|3
+S1|IT/MATH/T/114|Mathematics I|3
+S1|IT/PE/T/115|Engineering Mechanics|3
+S1|IT/PE/T/116|Electrical Circuits|3
+S1|IT/IEE/S/111|Basic Electronics Laboratory|3|L
+S1|IT/S/112|Programming Laboratory|3|L
+S1|IT/PE/S/113|Engineering Drawing|3|L
+S1|IT/PE/S/114|Workshop|3|L
+S2|IT/T/121|Data Structures & Algorithms|3
+S2|IT/MATH/T/122|Mathematics II|3
+S2|IT/IEE/T/123|Digital Logic & Digital Circuit|3
+S2|IT/PE/T/124|Electrical Measurements|3
+S2|IT/PHY/T/125|Physics II A|3
+S2|IT/Hum/T/126|English For Communication & Social Studies|3
+S2|IT/S/121|Data Structure Laboratory|3|L
+S2|IT/IEE/S/122|Digital Logic Laboratory|3|L
+S2|IT/PE/S/123|Electrical Technology Laboratory|3|L
+S3|IT/T/211|Object Oriented Programming|3
+S3|IT/MATH/T/212|Mathematics-III|3
+S3|IT/T/213|Database Management Systems|3
+S3|IT/T/214|Principles of Communication Engineering|3
+S3|IT/T/215|Computer Graphics|3
+S3|IT/T/216|Computer Architecture|3
+S3|IT/S/211|Object Oriented Programming Laboratory|3|L
+S3|IT/S/212|Database Management Systems Laboratory|3|L
+S3|IT/S/213|Programming Practice Laboratory|3|L
+S4|IT/T/221|Object Oriented Systems|3
+S4|IT/MATH/T/222|Mathematics-IV|3
+S4|IT/T/223|Software Engineering|3
+S4|IT/T/224|Microprocessors|3
+S4|IT/T/225|Computer Networks|3
+S4|IT/T/226|Numerical Methods & Optimization Techniques|3
+S4|IT/S/211|Object Oriented Programming Laboratory-II|3|L
+S4|IT/S/212|Microprocessor Laboratory|3|L
+S4|IT/S/213|Numerical Analysis Laboratory|3|L
+S5|IT/T/311|Multimedia Coding & Communications|3
+S5|IT/T/312|Wireless Networks|3
+S5|IT/T/313|Graph Theory|3
+S5|IT/T/314|Web Technologies-I|3
+S5|IT/T/315|Principles of Compiler Design|3
+S5|IT/T/316|Operating Systems|3
+S5|IT/S/311|Multimedia Laboratory|3|L
+S5|IT/S/312|Systems Programming Laboratory|3|L
+S5|IT/S/313|Operating System Laboratory|3|L
+S6|IT/T/321|Design & Analysis of Algorithm|3
+S6|IT/T/322|Cryptography & Network Security|3
+S6|IT/T/323|Distributed Systems: Algorithms|3
+S6|IT/T/324|Web Technologies-II|3
+S6|IT/T/325|Formal Language & Automata Theory|3
+S6|IT/T/326|Elective-I|3|E
+S6|IT/S/321|Web Application Laboratory|3|L
+S6|IT/S/322|Software Laboratory-I|3|L
+S6|IT/S/323|Software Laboratory-II||L
+S7|IT/T/411|Elective-I|3|E
+S7|IT/T/412|Elective-II|3|E
+S7|IT/T/413|Image Processing|3
+S7|IT/T/414|Economics|3
+S7|IT/S/411|Image Processing Laboratory|3|L
+S7|IT/S/312|Project Laboratory|4|P
+S7|IT/S/313|Seminar|3|P
+S8|IT/T/421|Distributed System & Applications|3
+S8|IT/T/422|Management|3
+S8|IT/T/423|Elective-IV|3|E
+S8|IT/T/424|Digital Signal Processing|3
+S8|IT/S/421|Comprehensive Viva Voce|3|P
+S8|IT/S/422|Project|4|P
+S8|IT/S/423|Seminar|3|P
+URL|https://jadavpuruniversity.in/storage/2026/09/UG_Curriculum-Syllabus-2025-2026_Department-of-Production-Engineering_31_10_2025.pdf
+BATCH|New UG curriculum 2025-2026
+B|PIE|Production Engineering
+S1|UG/PRD/MTH/BS/T/111|Mathematics-I|3
+S1|UG/PRD/ES/T/112|Engineering Mechanics|3
+S1|UG/PRD/ELE/ES/T/113|Basic Electrical Engineering|3
+S1|UG/PRD/ETC/ES/T/114|Basic Electronics Engineering|3
+S1|UG/PRD/ES/T/115|Projection & Spatial Graphics|3
+S1|UG/PRD/CSE/ES/T/116|Computer Programming & Numerical Methods|3
+S1|UG/PRD/ENG/HS/T/117|Communicative English & Flexible Skill|0
+S1|UG/PRD/ELE-ETC/ES/S/111|Electrical & Electronics Lab|1.5|L
+S1|UG/PRD/ES/S/112|Graphics Lab-I|1|L
+S1|UG/PRD/CSE/S/113|Computer Programming & Numerical Methods Lab|1|L
+S2|UG/PRD/HS/T/121|Universal Human Values & Professional Ethics|3
+S2|UG/PRD/MTH/BS/T/122|Mathematics-II|3
+S2|UG/PRD/BS/T/123|Materials Science|3
+S2|UG/PRD/BS/T/124|Thermodynamics & Heat Transfer|3
+S2|UG/PRD/PC/T/125|Analysis and Synthesis of Mechanisms|3
+S2|UG/PRD/PC/T/126|Primary Production Processes|3
+S2|UG/PRD/MEC/ES/S/121|Workshop|1.5|L
+S2|UG/PRD/ES/S/122|Engineering Experimentation Lab|1|L
+S3|UG/PRD/BS/T/211|Statistics for Engineers|3
+S3|UG/PRD/ES/T/212|Fluid Mechanics and Machines|3
+S3|UG/PRD/ES/T/213|Deformation of Solids|3
+S3|UG/PRD/PC/T/214|Technology of Machining|3
+S3|UG/PRD/PC/T/215|Ergonomics & Work Design|3
+S3|-|Open Elective-I|3|E
+S3|UG/PRD/ES/S/211|Graphics Laboratory-II|1|L
+S3|UG/PRD/PC/S/212|Manufacturing System Lab-I|1|L
+S3|UG/PRD/PC/S/213|Ergonomics & Work Design Laboratory|1|L
+S4|UG/PRD/HS/T/221|Behavioural Science & Human Resources Management|3
+S4|UG/PRD/PC/T/222|Design of Machine Elements|3
+S4|UG/PRD/PC/T/223|Operations Research|3
+S4|UG/PRD/PC/T/224|Mechatronics|3
+S4|UG/PRD/PC/T/225|Energy Production Systems|3
+S4|UG/PRD/PC/T/226|Machine Dynamics|3
+S4|UG/PRD/ES/S/221|Graphics Laboratory-III|1|L
+S4|UG/PRD/PC/S/222|Manufacturing Systems Laboratory-II|1|L
+S4|UG/PRD/PC/S/223|Mechatronics Laboratory|1|L
+S4|UG/PRD/PS/S/224|Seminar|1|P
+S5|UG/PRD/PC/T/311|Production & Operations Management|3
+S5|UG/PRD/PC/T/312|Inspection & Product Handling|3
+S5|UG/PRD/PC/T/313|Mass Production Technology & Automation|3
+S5|UG/PRD/PC/T/314|CNC Machines & Robotics|3
+S5|UG/PRD/PC/T/315|Quality, Reliability and Productivity Engineering|3
+S5|UG/PRD/PE/T/311|Professional Elective-I|3|E
+S5|UG/PRD/PC/S/311|Inspection & Product Handling Laboratory|1|L
+S5|UG/PRD/PC/S/312|Automation, CNC & Robotics Lab|1|L
+S5|UG/PRD/PC/S/313|Project & Term Paper|1|P
+S5|UG/PRD/PS/S/311|Industrial Training|0|P
+S6|UG/PRD/HS/T/321|Production Economics & Financial Management|3
+S6|UG/PRD/PC/T/322|Metal Forming|3
+S6|UG/PRD/PC/T/323|Non-Traditional Machining|3
+S6|UG/PRD/PC/T/324|Machine Tool Systems|3
+S6|UG/PRD/PE/T/321|Professional Elective-II|3|E
+S6|-|Open Elective-II|3|E
+S6|UG/PRD/PC/S/321|Production Management Laboratory|1|L
+S6|UG/PRD/PC/S/322|Advanced Machining Laboratory|1|L
+S6|UG/PRD/PC/S/323|Computer Aided Product Modelling|1|L
+S7|UG/PRD/PE/T/411|Professional Elective-III|3|E
+S7|UG/PRD/PE/T/412|Professional Elective-IV|3|E
+S7|UG/PRD/PE/T/413|Professional Elective-V|3|E
+S7|UG/PRD/PE/T/414|Professional Elective-VI|3|E
+S7|UG/PRD/PS/S/411|Manufacturing Project|1.5|P
+S7|UG/PRD/PS/S/412|General Viva-Voce|0.5|P
+S7|UG/PRD/PS/S/413|Industrial Training|0|P
+S8|UG/PRD/IN/420|Internship / Major Project|12|P
+URL|https://jadavpuruniversity.in/storage/2026/04/Construction_New_Curriculum_Modified.pdf
+BATCH|BE Construction Engineering new curriculum (published 2026, total 153)
+B|CNE|Construction Engineering
+S1|-|Engineering Mechanics|3
+S1|-|Mathematics I|3
+S1|-|Computer Programming & Numerical Method|3
+S1|-|Basic Electrical Engineering|3
+S1|-|Basic Electronics Engineering|3
+S1|-|Engineering Geology|3
+S1|-|Engineering Drawing|2|L
+S2|-|Mathematics II|3
+S2|-|Strength of Materials|3
+S2|-|Hydraulics|4
+S2|-|Chemistry|3
+S2|-|Physics|3
+S2|-|Concrete Technology|4
+S2|-|Civil Engg. Drawing|2.5|L
+S2|-|Workshop|1.5|L
+S3|-|Surveying|3
+S3|-|Theory of Structure-I|3
+S3|-|Soil Mechanics-I|3
+S3|-|Construction Management-I|3
+S3|-|Construction Plants & Process|4
+S3|-|Transportation Engineering|3
+S3|-|Survey Sessional & Camp|2|L
+S4|-|Theory of Structure-II|4
+S4|-|Design of Structure-I (Steel)|5
+S4|-|Soil Mechanics-II|5
+S4|-|Environmental Engineering and Management|3
+S4|-|Open Elective|3|E
+S5|-|Design of Structure-II (Concrete)|5
+S5|-|Foundation Engineering|3
+S5|-|Professional Elective (Water Resources & Irrigation Engg / Fabrication Technology)|3|E
+S5|-|Pre-cast & Pre-stressed Concrete|3
+S5|-|Construction Management-II|3
+S5|-|Open Elective|3|E
+S6|-|Bridge Engineering|3
+S6|-|Underground Construction|3
+S6|-|Estimating & Pricing|3
+S6|-|Highway Engineering|4
+S6|-|Design of Structure-III (High Rise)|4
+S6|-|Project (Construction Management / Structural Design (High Rise) / Estimating & Pricing)|2.5|P
+S7|-|Repair Rehabilitation and Maintenance of Structure|3
+S7|-|Professional Elective (412)|3|E
+S7|-|Professional Elective (413)|3|E
+S7|-|Professional Elective (414)|3|E
+S7|-|Project (Computer Aided Structural Analysis and Design / Computer Aided Construction Management)|2.5|P
+S7|-|Grand Viva|2|P
+S8|-|Internship|12|P
+URL|https://jadavpuruniversity.in/storage/2025/10/Course-Curriculum-and-Syllabus-for-Power-Engineering-UG1-to-UG4.pdf
+BATCH|UG Power Engineering curriculum 2025-26
+B|POW|Power Engineering
+S1|-|Engineering Mathematics 1|3
+S1|-|Engineering Mechanics|3
+S1|-|Engineering Physics|3
+S1|-|Basic Electrical Engineering|3
+S1|-|Environment Science and Technology|3
+S1|-|Engineering Graphics|2|L
+S1|-|Mechanical Workshop|2|L
+S2|-|Engineering Mathematics 2|3
+S2|-|Engineering Chemistry|3
+S2|-|Humanities and Social Science|3
+S2|-|Electronics|4
+S2|-|Computer Programming|4
+S2|-|Basic Computer Programming Lab|1.5|L
+S2|-|Electrical Workshop|1.5|L
+S3|-|Artificial Intelligence/Machine Learning (AI/ML) and Data Science|3
+S3|-|Engineering Thermodynamics|3
+S3|-|Applied Fluid Mechanics|3
+S3|-|Circuit Theory|3
+S3|-|Electrical Generators and Transformers|3
+S3|-|Electrical Machines Lab|1|L
+S3|-|Artificial Intelligence and Machine Learning Laboratory|1|L
+S4|-|Non-Conventional Power Generation|3
+S4|-|Material Science|3
+S4|-|Heat Transfer|3
+S4|-|Applied Solid Mechanics and Mechanisms|3
+S4|-|Power Electronics and Motor-drives|3
+S4|-|Control Systems|3
+S4|-|Applied Solid and Fluid Mechanics Lab|1.5|L
+S4|-|Nonconventional Power Generation Lab|1|L
+S4|-|Computational Lab|1.5|L
+S5|-|Power Transfer System|3
+S5|-|Thermal Power Generation|3
+S5|-|Hydro Power Generation|3
+S5|-|Measurement and Transducers|3
+S5|-|Open Elective 1 (Energy Conversion Methods)|3|E
+S5|-|Energy System Design Lab|1|L
+S5|-|Thermodynamics and Heat Transfer Lab|1.5|L
+S5|-|Control and Transducer Lab|1|L
+S6|-|Energy Storage and Sustainability|3
+S6|-|Nuclear Power Generation|3
+S6|-|Professional Elective-I|4|E
+S6|-|Professional Elective II|4|E
+S6|-|Open Elective 2 (Energy and Environmental Sustainability)|3|E
+S6|-|Power System Analysis and Operation|3
+S6|-|Power System Lab|1|L
+S6|-|Prime Mover Lab|1.5|L
+S6|-|Pollution Control Lab|1|L
+S7|-|Energy Planning, Management, Audit and Acts|3
+S7|-|Protection of Energy Systems|3
+S7|-|Elective-III|3|E
+S7|-|Elective-IV|3|E
+S7|-|Engineering Economics and Costing|3
+S7|-|Capstone Project|4|P
+S8|-|Internship|12|P
+URL|https://jadavpuruniversity.in/storage/2026/05/REVISED-BE-FTBE-SYLLABUS-DEPT.-FTBE-JU.pdf
+BATCH|Revised BE FTBE syllabus (published 2026)
+B|FTBE|Food Technology and Biochemical Engineering
+S1|-|Chemistry|3
+S1|-|Mathematics|4
+S1|-|Physics|3
+S1|-|Chemical Engineering Fundamentals and Fluid Mechanics|4
+S1|-|Basic Microbiology|3
+S1|-|Engineering Drawing|2|L
+S1|-|Physics Laboratory|1|L
+S1|-|Chemistry Laboratory|1|L
+S2|-|Engineering Mechanics|4
+S2|-|Chemistry of Food, Biochemistry and Nutrition-I|4
+S2|-|Basic Electrical Engineering|3
+S2|-|Basic Electronics|3
+S2|-|Humanities and Sociology|3
+S2|-|Technical Communicative English and Soft Skill|3
+S2|-|Workshop Practice|1.5|L
+S2|-|Electrical and Electronics Laboratory|1.5|L
+S3|-|Chemistry of Food, Biochemistry and Nutrition-II|4
+S3|-|Food Microbiology|3
+S3|-|Principles of Food Preservation|3
+S3|-|Food Process Technology-I: Fish, Meat and Poultry Products|3
+S3|-|Chemical Engineering Thermodynamics and Kinetics|3
+S3|-|Computer Programming and Numerical Methods|4
+S3|-|Food Chemistry Laboratory|1.5|L
+S3|-|Food Microbiology Laboratory|1.5|L
+S3|-|Computer Programming and Numerical Methods Laboratory|1.5|L
+S4|-|Biochemical Engineering-I|3
+S4|-|Food Process Technology-II: Cereals, Pulses, Legumes, Fats and Oils|3
+S4|-|Food Process Technology-III: Fruits, Vegetables, Dairy Products and Confections|3
+S4|-|Mass Transfer Operations|3
+S4|-|Heat Transfer|3
+S4|-|Microbial Technology|4
+S4|-|Machine Design and Drawing|3
+S4|-|Machine Design and Drawing Laboratory|1.5|L
+S5|-|Food Engineering Operations|3
+S5|-|Biochemical Engineering-II|3
+S5|-|Food Process Technology-IV: Non-alcoholic Beverages, Herbs-Spices, Nutraceuticals and Functional Foods|3
+S5|-|Professional Elective I|4|E
+S5|-|Professional Elective II|4|E
+S5|-|Biochemical Engineering and Microbial Technology Laboratory-I|1.5|L
+S6|-|Professional Elective III|4|E
+S6|-|Waste Treatment Engineering|3
+S6|-|Open Elective I|3|E
+S6|-|Project/Seminar-I|1.5|P
+S6|-|Food Processing Laboratory-I|1.5|L
+S6|-|Chemical and Mechanical Engineering Laboratory|1.5|L
+S6|-|Biochemical Engineering and Microbial Technology Laboratory-II|1.5|L
+S7|-|Professional Elective IV|4|E
+S7|-|Project Planning and Industrial Management|3
+S7|-|Open Elective II|3|E
+S7|-|Project/Seminar-II|1.5|P
+S7|-|Food Processing Laboratory-II|1.5|L
+S7|-|Food Analysis and Quality Control Laboratory|1.5|L
+S8|-|Industrial/Laboratory Training|12|P

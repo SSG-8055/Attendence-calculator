@@ -1,6 +1,6 @@
 COLLEGE|SVNIT Surat
 URL|https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-CSE-2023-24-Curriculum-First-Year-Syllabus.pdf
-BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023)
+BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023); elective slots carry "3/4" minimum credits in the scheme (3 or 4 depending on the elective chosen), so their credit is left blank
 B|CSE|B.Tech. Computer Science and Engineering
 S1|CS101|Introduction to Computer Science|4
 S1|CS103|Introduction to Programming|4
@@ -26,19 +26,19 @@ S4|CS232|Information Security and Cryptography|4
 S5|CS301|System Software|4
 S5|CS331|Machine Learning|4
 S5|MG210|Professional Ethics, Economics and Business Management|4
-S5|CS3AA|Elective||E
-S5|CS3BB|Elective (Specialization 1)||E
+S5|CS3AA|Elective (3/4 credits)||E
+S5|CS3BB|Elective (Specialization#1) (3/4 credits)||E
 S6|CS332|Artificial Intelligence|4
 S6|CS333|Distributed Computing|4
 S6|MG110|Innovation, Incubation and Entrepreneurship|4
-S6|CS3DD|Elective||E
-S6|CS3EE|Elective (Specialization 2)||E
+S6|CS3DD|Elective (3/4 credits)||E
+S6|CS3EE|Elective (Specialization#2) (3/4 credits)||E
 S7|CS431|Cyber Physical Systems|4
-S7|CS4AA|Elective||E
-S7|CS4BB|Elective||E
-S7|CS4CC|Elective (Specialization 3)||E
-S7|CS4DD|Elective (Specialization 4)||E
-S8|CSP08|Industrial Internship / Professional Experience|20|P
+S7|CS4AA|Elective (3/4 credits)||E
+S7|CS4BB|Elective (3/4 credits)||E
+S7|CS4CC|Elective (Specialization#3) (3/4 credits)||E
+S7|CS4DD|Elective (Specialization#4) (3/4 credits)||E
+S8|CSP08|Industrial Internship / Professional Experience|20
 POOL|CS351|Software Engineering
 POOL|CS352|Modern Cryptography
 POOL|CS353|Unmanned Aerial Vehicle Technology
@@ -58,7 +58,7 @@ POOL|CS458|Deep Learning
 POOL|CS460|Machine Learning for Security
 POOL|CS461|Natural Language Processing
 URL|https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-ECE-2023-24-Curriculum-First-Year-Syllabus.pdf
-BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023)
+BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023); elective slots carry "3/4" minimum credits in the scheme (3 or 4 depending on the elective chosen), so their credit is left blank
 B|ECE|B.Tech. Electronics and Communication Engineering
 S1|EC101|Semiconductor Physics and Devices|4
 S1|MA117|Mathematics-I|4
@@ -82,21 +82,21 @@ S4|EC206|Electromagnetic Waves|4
 S4|EC208|Digital Integrated Circuits|4
 S4|EC212|Digital Communication|4
 S5|EC301|Digital Signal Processing|4
-S5|-|Optional Core I||E
-S5|MG210|Professional Ethics, Economics and Business Management|4
-S5|-|Elective I||E
-S5|-|Elective (Specialization 1)||E
-S6|-|Optional Core II||E
-S6|-|Optional Core III||E
-S6|-|Elective II||E
-S6|-|Elective III||E
-S6|-|Elective (Specialization 2)||E
+S5|EC3AA|Optional Core (3/4 credits)||E
+S5|MG210|Professional Ethics, Economics, and Business Management|4
+S5|EC3BB|Elective (3/4 credits)||E
+S5|EC3CC|Elective (Specialization#1) (3/4 credits)||E
+S6|EC3EE|Optional Core (3/4 credits)||E
+S6|EC3FF|Optional Core (3/4 credits)||E
+S6|EC3GG|Elective (3/4 credits)||E
+S6|EC3HH|Elective (3/4 credits)||E
+S6|EC3II|Elective (Specialization#2) (3/4 credits)||E
 S7|EC401|UG Project|4
-S7|-|Optional Core IV||E
-S7|-|Elective IV||E
-S7|-|Elective (Specialization 3)||E
-S7|-|Elective (Specialization 4)||E
-S8|ECP08|Industrial Internship / Professional Experience|20|P
+S7|EC4AA|Optional Core (3/4 credits)||E
+S7|EC4BB|Elective (3/4 credits)||E
+S7|EC4CC|Elective (Specialization#3) (3/4 credits)||E
+S7|EC4DD|Elective (Specialization#4) (3/4 credits)||E
+S8|ECP08|Industrial Internship / Professional Experience|20
 POOL|EC351|Sensors and Transducers
 POOL|EC352|Neural Networks
 POOL|EC353|Multimedia Communication
@@ -130,7 +130,7 @@ POOL|EC464|VLSI Systems
 POOL|EC465|Deep Learning
 POOL|EC466|IoT and Applications
 URL|https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-CH-2023-24-Curriculum-First-Year-Syllabus.pdf
-BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023)
+BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023); elective slots carry "3/4" minimum credits in the scheme (3 or 4 depending on the elective chosen), so their credit is left blank
 B|CHE|B.Tech. Chemical Engineering
 S1|CH101|Introduction to Chemical Engineering|4
 S1|EG111|Energy and Environment in Chemical Engineering|4
@@ -148,31 +148,31 @@ S3|CH201|Mechanical Operations|5
 S3|CH203|Fluid Flow Operations|5
 S3|CH205|Heat Transfer Operations|5
 S3|CH207|Mass Transfer Operations-I|4
-S3|-|Elective||E
-S4|CH202|Chemical Engineering Thermodynamics-I|4
-S4|CH204|Mass Transfer Operations-II|5
+S3|CH2AA|Elective (3/4 credits)||E
+S4|CH202|Chemical Engineering Thermodynamics – I|4
+S4|CH204|Mass Transfer Operations – II|5
 S4|CH206|Chemical Reaction Engineering-I|5
 S4|MG210|Professional Ethics, Economics and Business Management|4
-S4|-|Elective||E
+S4|CH2BB|Elective (3/4 credits)||E
 S5|CH301|General Chemical Technology|5
-S5|CH303|Chemical Engineering Thermodynamics-II|4
-S5|CH305|Chemical Reaction Engineering-II|4
-S5|-|Elective||E
-S5|-|Elective (Specialization 1)||E
+S5|CH303|Chemical Engineering Thermodynamics – II|4
+S5|CH305|Chemical Reaction Engineering – II|4
+S5|CH3AA|Elective (3/4 credits)||E
+S5|CH3BB|Elective (Specialization#1) (3/4 credits)||E
 S5|CH307|Seminar|1
 S6|CH302|Instrumentation and Process Control|5
 S6|CH304|Process Equipment Design|4
 S6|CH306|Chemical Engineering Plant Design and Economics|3
-S6|-|Elective||E
-S6|-|Elective (Specialization 2)||E
+S6|CH3DD|Elective (3/4 credits)||E
+S6|CH3EE|Elective (Specialization#2) (3/4 credits)||E
 S6|CH308|Project-I|2
 S7|CH401|Process Modelling and Simulation|5
 S7|CH403|Elements of Transport Phenomena|4
-S7|MG110|Innovation, Incubation and Entrepreneurship|4
-S7|-|Elective (Specialization 3)||E
-S7|-|Elective (Specialization 4)||E
+S7|MG110|Innovation Incubation and Entrepreneurship|4
+S7|CH4AA|Elective (Specialization#3) (3/4 credits)||E
+S7|CH4BB|Elective (Specialization#4) (3/4 credits)||E
 S7|CH405|Project-II|2
-S8|CHP08|Industrial Internship / Professional Experience|20|P
+S8|CHP08|Industrial Internship / Professional Experience|20
 POOL|CH251|Introduction to Engineering Statistics
 POOL|CH252|Electrochemistry and Energy
 POOL|CH253|Computational Heat Transfer and Fluid Flow
@@ -196,7 +196,7 @@ POOL|CH452|Sustainability, Green Chemistry and Engineering
 POOL|CH453|Pharmaceutical Technology
 POOL|CH454|Computer Aided Design in Chemical Engineering
 URL|https://www.svnit.ac.in/web/department/civil/pdf/btech/B.%20Tech._Civil%20Engg_NEP_Scheme.pdf
-BATCH|NEP curriculum (58th Senate 31 May 2023, from 2023-24); semester 8 not listed in source
+BATCH|NEP curriculum (58th Senate 31 May 2023, from 2023-24); elective slots carry "3/4" minimum credits in the scheme (3 or 4 depending on the elective chosen), so their credit is left blank
 B|CE|B.Tech. Civil Engineering
 S1|CE101|Engineering Graphics|4
 S1|CE103|Surveying-I|5
@@ -213,27 +213,28 @@ S3|CE201|Hydraulic Engineering|5
 S3|CE203|Environmental Engineering|5
 S3|CE231|Building Planning|5
 S3|CE207|Surveying II|5
-S3|-|Elective 1||E
+S3|CE2AA|Elective 1 (3/4 credits)||E
 S4|CE202|Concrete Technology|4
 S4|CE204|Highway Materials & Construction|4
 S4|CE232|Soil Mechanics|5
 S4|CE206|Elementary Structural Mechanics|4
-S4|-|Elective 2||E
+S4|CE2BB|Elective 2 (3/4 credits)||E
 S5|CE301|Design of Steel Structures|4
 S5|CE303|Structural Analysis|5
 S5|CE305|Transport System Design|4
-S5|-|Elective 3||E
-S5|-|Elective 4 (Global Elective)||E
+S5|CE3AA|Elective 3 (3/4 credits)||E
+S5|CE3BB|Elective 4 (Global Elective) (3/4 credits)||E
 S6|CE331|Estimation & Cost Analysis|4
 S6|CE302|Water Resources Engineering|5
 S6|CE332|Design of Concrete Structures|5
-S6|-|Elective 5||E
-S6|-|Elective 6 (Global Elective)||E
+S6|CE3AA|Elective 5 (3/4 credits)||E
+S6|CE3BB|Elective 6 (Global Elective) (3/4 credits)||E
 S7|CE401|Construction Project Management|4
-S7|-|Elective 7|4
-S7|-|Elective 8|4
-S7|-|Elective 9|4
-S7|-|Elective 10|4
+S7|CE4AA|Elective 7|4
+S7|CE4BB|Elective 8|4
+S7|CE4CC|Elective 9|4
+S7|CE4DD|Elective 10|4
+S8|CEP08|Industrial Internship / Professional Experience|20
 POOL|CE2AA|Environmental Management
 POOL|CE2AA|Engineering Geology
 POOL|CE2AA|Airport Planning
@@ -252,7 +253,7 @@ POOL|CE2BB|Sustainable Building Planning
 POOL|CE2BB|Regional Planning
 POOL|CE2BB|Channel Hydraulics
 URL|https://www.svnit.ac.in/web/department/Electrical/pdf/btech/BTech-EE-2023-24-Curriculum-First-Year-Syllabus.pdf
-BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023)
+BATCH|2023-24 curriculum (NEP, 58th Senate 31 May 2023); elective slots carry "3/4" minimum credits in the scheme (3 or 4 depending on the elective chosen), so their credit is left blank
 B|EE|B.Tech. Electrical Engineering
 S1|EE101|Basic Electrical Engineering|5
 S1|ME110|Engineering Drawing|4
@@ -263,35 +264,34 @@ S2|EE102|Electrical Circuits|4
 S2|EC108|Electronics Devices and Circuits|4
 S2|CS110|Fundamentals of Computers and Programming|4
 S2|ME108|Applied Thermal Engineering|4
-S2|MA114|Mathematics II|4
+S2|MA114|Mathematics-II|4
 S2|HS120|Indian Value System and Social Consciousness|2
-S2|-|Electrical Workshop|
 S3|EE201|Electrical Machines I|5
 S3|EE203|Signals & Systems|4
-S3|EE231|Electromagnetic Theory|4
+S3|EE231|Electromagnetic theory|4
 S3|EC209|Digital Circuits|4
-S3|-|Elective||E
-S4|EE202|Electrical Machines-II|5
+S3|EE2AA|Elective (3/4 credits)||E
+S4|EE202|Electrical Machines – II|5
 S4|EE204|Elements of Power Systems|5
 S4|EE232|Numerical Methods and Applications to Electrical Engineering|5
 S4|MG210|Professional Ethics, Economics and Business Management|4
-S4|-|Elective||E
+S4|EE2BB|Elective (3/4 credits)||E
 S5|EE301|Control Systems|5
 S5|EE303|Power Electronic Converters|5
 S5|EE331|Power System Analysis|5
-S5|-|Elective||E
-S5|-|Elective (Specialization 1)||E
+S5|EE3AA|Elective (3/4 credits)||E
+S5|EE3BB|Elective (Specialization#1) (3/4 credits)||E
 S6|EE302|Electrical and Electronic Measurements|5
-S6|EE304|Microprocessors & Microcontrollers|5
+S6|EE304|Micro-processors & Micro-controllers|5
 S6|EE332|Electrical Machine Design|4
-S6|-|Elective||E
-S6|-|Elective (Specialization 2)||E
+S6|EE3DD|Elective (3/4 credits)||E
+S6|EE3EE|Elective (Specialization#2) (3/4 credits)||E
 S7|MG110|Innovation, Incubation and Entrepreneurship|4
-S7|-|Elective||E
-S7|-|Elective||E
-S7|-|Elective (Specialization 3)||E
-S7|-|Elective (Specialization 4)||E
-S8|EEP08|Industrial Internship / Professional Experience|20|P
+S7|EE4AA|Elective (3/4 credits)||E
+S7|EE4BB|Elective (3/4 credits)||E
+S7|EE4CC|Elective (Specialization#3) (3/4 credits)||E
+S7|EE4DD|Elective (Specialization#4) (3/4 credits)||E
+S8|EEP08|Industrial Internship / Professional Experience|20
 POOL|EE251|Forecasting and Planning Methods
 POOL|EE252|Renewable Energy Sources
 POOL|EE253|Modern Material for Electrical Engineering
@@ -336,7 +336,7 @@ POOL|EE483|High Voltage Engineering
 POOL|EE484|Optimal Control
 POOL|EE485|Advanced Industrial Instrumentation
 URL|https://www.svnit.ac.in/web/department/Mechanical/pdf/btech/Sheme%20and%20Syllabus%20DoME%201st%20Yr.pdf
-BATCH|NEP curriculum (2023-24 onward; batch year not printed in source); semester 8 not listed in source
+BATCH|NEP curriculum (2023-24 onward; batch year not printed in source); elective slots carry "3/4" minimum credits in the scheme (3 or 4 depending on the elective chosen), so their credit is left blank
 B|ME|B.Tech. Mechanical Engineering
 S1|ME101|Elements of Thermal and Fluid Systems|4
 S1|ME103|Engineering Mechanics|4
@@ -375,6 +375,7 @@ S7|-|Elective-VI|3
 S7|-|Elective-VII|3
 S7|-|Elective-VIII|3
 S7|ME405|Project|2
+S8|MEp05|Professional Experience|20|P
 POOL|ME251|Numerical Methods for Mechanical Engineers
 POOL|ME252|Energy and Exergy Analysis of Thermal System
 POOL|ME253|Maintenance and Safety Engineering

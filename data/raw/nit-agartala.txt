@@ -1,0 +1,553 @@
+COLLEGE|NIT Agartala
+URL|https://nita.ac.in/UG_Syllabus_New_122_CivilEng10086.pdf
+BATCH|Civil Engg UG syllabus 'New 122 credits (3rd-8th) w.e.f. 2019 onwards' (latest B.Tech scheme posted by the dept); S1-S2 = institute common first year (FinalSyllabus_1stYear_2021, 43 credits), Group I order shown (Group II swaps the S1/S2 courses); first-year codes vary by group so shown as '-'; total 43+122=165
+B|CE|B.Tech. Civil Engineering
+S1|-|Engineering Mathematics-I|3
+S1|-|Engineering Physics-I|3
+S1|-|Engineering Chemistry-I|3
+S1|-|Basic Electrical Engineering|3
+S1|-|Engineering Mechanics|4
+S1|-|Language (Professional Communication in English)|3
+S1|-|Engineering Chemistry Laboratory|1|L
+S1|-|Workshop Practice|1|L
+S1|-|Basic Electrical Engineering Laboratory|1|L
+S1|-|NSS/NCC|0|P
+S2|-|Engineering Mathematics-II|3
+S2|-|Engineering Physics-II|3
+S2|-|Engineering Chemistry-II|2
+S2|-|Basic Electronics|3
+S2|-|Disaster Management|2
+S2|-|Introduction to Programming|3
+S2|-|Engineering Physics Laboratory|1|L
+S2|-|Engineering Graphics|2|L
+S2|-|Computer Programing Laboratory|1|L
+S2|-|Basic Electronics Laboratory|1|L
+S3|UCE03B01|Mechanics of Solids|3
+S3|UCE03B02|Engineering Geology|3
+S3|UCE03B03|Mechanics of Fluid|3
+S3|UCE03B04|Value Education, Ethics and Environmental studies|3
+S3|UCE03C01|Mathematics - III|3
+S3|UCE03C02|Humanities-III|3
+S3|UCE03P01|Engineering Geology Laboratory|1|L
+S3|UCE03P02|Fluid mechanics Laboratory|1|L
+S3|UCE03P03|Civil Engineering Drawing|1.5|L
+S4|UCE04B01|Structural Analysis - I|3
+S4|UCE04B02|Design of Structures -I|3
+S4|UCE04B03|Data Structures and Numerical Methods|3
+S4|UCE04B04|Building Materials, Construction and Services|3
+S4|UCE04B05|Surveying|3
+S4|UCE04E01|H.S.S Elective|3|E
+S4|UCE04P01|Material Testing Laboratory|1|L
+S4|UCE04P02|Surveying Field works|2|L
+S4|UCE04P03|Computer Programming Laboratory|1|L
+S5|UCE05B01|Structural Analysis-II|3
+S5|UCE05B02|Design of Structures-II|3
+S5|UCE05B03|Water Resources Engineering -I|3
+S5|UCE05B04|Geotechnical Engineering-I|3
+S5|UCE05B05|Transportation Engineering-I|3
+S5|UCE05B06|Environmental Engineering -I|3
+S5|UCE05P01|Structural Engineering Laboratory -I|1|L
+S5|UCE05P02|Geotechnical Engineering Laboratory -I|1|L
+S5|UCE05P03|Transportation Engineering Laboratory -I|1|L
+S5|UCE05P04|Environmental Engineering Laboratory|1|L
+S6|UCE06B01|Civil Engineering Estimation, Costing and Specification|3
+S6|UCE06B02|Design of Structures - III|3
+S6|UCE06B03|Water Resources Engineering-II|3
+S6|UCE06B04|Geotechnical Engineering-II|3
+S6|UCE06B05|Transportation Engineering-II|3
+S6|UCE06B06|Environmental Engineering.-II|3
+S6|UCE06P01|Structural Engineering Laboratory –II|1|L
+S6|UCE06P02|Geotechnical Engineering Laboratory -II|1|L
+S6|UCE06P03|Transportation Engineering Laboratory -II|1|L
+S6|UCE06P04|Water Resources Engineering Laboratory|1|L
+S7|-|Departmental Elective –I|3|E
+POOL|UCE07E01|Reinforced Earth Structure
+POOL|UCE07E02|Alternative Building Materials
+POOL|UCE07E03|Pre Stressed Concrete Design
+POOL|UCE07E04|Advanced RCC Design
+POOL|UCE07E05|Ground Improvement Techniques
+POOL|UCE07E06|Environmental Geotechnique
+POOL|UCE07E07|Geotechnical Investigation and Practices
+POOL|UCE07E08|Sustainability Concept in Geotechnical Engineering
+S7|-|Departmental Elective –II|3|E
+POOL|UCE07E09|Water Resources Planning and Management
+POOL|UCE07E10|River Engineering and Flood Control
+POOL|UCE07E11|Design of Hydraulics Structures
+POOL|UCE07E12|Hydro Power Engineering
+POOL|UCE07E13|Industrial Pollution and Control
+POOL|UCE07E14|EIA and Auditing
+POOL|UCE07E15|Water and Wastewater Treatment Process I
+POOL|UCE07E16|Environmental Chemistry and Microbiology
+S7|-|Departmental Elective –III|3|E
+POOL|UCE07E17|Advanced Railway Engineering
+POOL|UCE07E18|Advanced Transportation Engineering
+POOL|UCE07E19|Hill Roads
+POOL|UCE07E20|Urban Transport Planning
+POOL|UCE07E21|Advanced Structural Analysis
+POOL|UCE07E22|Numerical Methods and Applications in Civil Engineering
+POOL|UCE07E23|Retrofitting and Rehabilitation of Structures
+POOL|UCE07E24|Masonry Structures
+S7|-|Open Elective|3|E
+POOL|UCE07E25|Disaster Management and mitigation
+POOL|UCE07E26|Sustainable Engineering
+POOL|UCE07E27|Air pollution and Noise pollution
+POOL|UCE07E28|Municipal Solid Waste Management
+POOL|UCE07E29|Rural Infrastructure Development
+POOL|UCE07E30|Satellite Digital Image Analysis
+POOL|UCE07E31|Civil Engineering Materials
+POOL|UCE07E32|Data Structures & Programming Methodology
+POOL|UCE07E33|Application of Machine Learning in Time-Series Analysis
+POOL|UCE07E34|Soft Computing
+S7|UCE07B01|Construction Planning and Management|3
+S7|UCE07P01|Structural Design and drawing|1.5|L
+S7|UCE07P02|Project-I|2|P
+S7|UCE07P03|Comprehensive Viva Voce|1|P
+S7|UCE07P04|Seminar|2|P
+S8|-|Departmental Elective –IV|3|E
+POOL|UCE08E01|Rock Mechanics & Tunnelling
+POOL|UCE08E02|Seismology and Seismic Design of Foundation
+POOL|UCE08E03|Geographic Information System and its Application
+POOL|UCE08E04|Foundation Design and Detailing
+POOL|UCE08E05|Stochastic Hydrology
+POOL|UCE08E06|Computational Hydraulics
+POOL|UCE08E07|Open Channel Flow and Sediment Transport
+POOL|UCE08E08|Ground Water Development and Management
+S8|-|Departmental Elective –V|3|E
+POOL|UCE08E09|Air and Water Quality Modelling
+POOL|UCE08E10|Global Warming and Climate Change
+POOL|UCE08E11|Environmental Planning and Management
+POOL|UCE08E12|Water and Wastewater Treatment Processes-II
+POOL|UCE08E13|Traffic Safety Engineering
+POOL|UCE08E14|Pavement Engineering
+POOL|UCE08E15|Advanced Airport Planning and Design
+POOL|UCE08E16|Pavement Materials and Construction
+S8|-|Departmental Elective –VI|3|E
+POOL|UCE08E17|Finite Element Method of Structural Analysis
+POOL|UCE08E18|Earthquake Resistant Design of Structures
+POOL|UCE08E19|Bridge Engineering
+POOL|UCE08E20|Geometric Design of Transportation Facilities
+POOL|UCE08E21|Foundation in Problematic Soil, Under Ground Construction and Retaining Structure
+POOL|UCE08E22|Applied Geomechanics
+POOL|UCE08E23|Environmental Quality and Pollution Monitoring Techniques
+POOL|UCE08E24|Rural Water Supply and Sanitation
+POOL|UCE08E25|Computational Methods in Hydrology
+POOL|UCE08E26|Water Shed Management
+S8|UCE08P01|Project: II|3|P
+S8|UCE08P02|Comprehensive Viva-voce|1|P
+URL|https://nita.ac.in/Syllabus_BTech_ME_165Credit_MechEng10094.pdf
+BATCH|B.Tech Mechanical Engineering syllabus, 165-credit scheme (latest posted by the dept; batch year not printed); S1-S2 = institute common first year (FinalSyllabus_1stYear_2021, 43 credits), Group I order shown; S8 shown for in-house project option (industry option: Industrial Project 10 + Project Seminar 2 + Comprehensive Viva 1)
+B|ME|B.Tech. Mechanical Engineering
+S1|-|Engineering Mathematics-I|3
+S1|-|Engineering Physics-I|3
+S1|-|Engineering Chemistry-I|3
+S1|-|Basic Electrical Engineering|3
+S1|-|Engineering Mechanics|4
+S1|-|Language (Professional Communication in English)|3
+S1|-|Engineering Chemistry Laboratory|1|L
+S1|-|Workshop Practice|1|L
+S1|-|Basic Electrical Engineering Laboratory|1|L
+S1|-|NSS/NCC|0|P
+S2|-|Engineering Mathematics-II|3
+S2|-|Engineering Physics-II|3
+S2|-|Engineering Chemistry-II|2
+S2|-|Basic Electronics|3
+S2|-|Disaster Management|2
+S2|-|Introduction to Programming|3
+S2|-|Engineering Physics Laboratory|1|L
+S2|-|Engineering Graphics|2|L
+S2|-|Computer Programing Laboratory|1|L
+S2|-|Basic Electronics Laboratory|1|L
+S3|UME03B07|Basic Engineering Thermodynamics|3
+S3|UME03B08|Engineering Materials|3
+S3|UME03B09|Fluid Mechanics-I|3
+S3|UME03C14|Mathematics-III|3
+S3|UME03C15|Applied Electrical and Electronics Engineering|3
+S3|UME03B10|Strength of Materials|3
+S3|UME03P14|M.E Lab-I(Applied Mechanics Lab)|1|L
+S3|UME03P15|M.E Lab-I(Strength of Materials Lab)|1|L
+S3|UME03P19|Applied Electrical &Electronics lab|1|L
+S3|UME03P16|M.E Lab-II(Machine Drawing Lab)|1|L
+S3|UME03P17|M.E Lab-II(Material Science Lab)|1|L
+S3|UME03P20|Professional Ethics|1|L
+S4|UME04C07|Applied Thermodynamics|3
+S4|UME04C08|Kinematics of Machine|3
+S4|UME04C09|Fluid Mechanics - II|3
+S4|UME04C10|Manufacturing Technology - I|3
+S4|UME04B15|Numerical Methods & Computer Programming|3
+S4|UME04C11|Design of Machine Elements - I|3
+S4|UME04P18|ME Lab - III (Primary Manufacturing Processes Laboratory)|1|L
+S4|UME04P19|ME Lab - III (Computer programming Laboratory)|1|L
+S4|UME04P20|ME Lab - IV (Fluid Mechanics Laboratory)|1|L
+S4|UME04P21|ME Lab - IV (Design of Machine Elements Laboratory)|1|L
+S4|UME04P22|Soft Skill Development|1|L
+S5|UME05C01|Heat & Mass Transfer|3
+S5|UME05C02|Design of Machine Elements-II|3
+S5|UME05C03|Manufacturing Technology - II|3
+S5|UME05C04|Fluid Machinery|3
+S5|UME05C06|Vibration and Control|3
+S5|UME05C05|Mechanical Measurement & Instrumentation|3
+S5|UME05P30|ME Lab - V (Vibration Laboratory)|1|L
+S5|UME05P31|ME Lab - V (Machine Design Laboratory)|1|L
+S5|UME05P32|ME Lab - VI (Mechanical Measurement & Instrumentation Laboratory)|1|L
+S5|UME05P33|ME Lab - VI (Machining & Machine Tool Laboratory)|1|L
+S5|UME05P28|ME Lab - VII (Heat & Mass Transfer Lab)|1|L
+S5|UME05P29|ME Lab - VII (Fluid Machinery Laboratory)|1|L
+S5|UME05P27|Minor Project -I|1|P
+S6|UME06C01|Dynamics of Machines|3
+S6|UME06C03|Advanced Manufacturing Processes|3
+S6|UME06C02|Refrigeration & Air Conditioning|3
+S6|UME06C04|I.C. Engines|3
+S6|UME06C06|Thermal Power Engineering|3
+S6|UME06C05|Industrial Engineering & Management|3
+S6|UME06B23|Environmental Engineering (Mandatory Course)|0
+S6|UME06P31|ME LAB-VII(Refrigeration & Ac Lab)|1|L
+S6|UME06P32|ME LAB-VII (Thermal Power Lab)|1|L
+S6|UME06P33|ME LAB-IX(Advanced Manufacturing Process Laboratory)|1|L
+S6|UME06P34|ME LAB IX(I.C Engines Laboratory)|1|L
+S6|UME06P30|Minor Project -II|1|P
+S6|-|Industrial Tour|0|P
+S7|-|Elective-I|3|E
+POOL|UME07E03|Power Plant Engineering
+POOL|UME07E04|Industrial Tribology
+S7|-|Elective-II|3|E
+POOL|UME07E05|Automobile Engineering
+POOL|UME07E06|Product design for manufacturability and assembly
+S7|UME07C82|Mechanical System Design & Industrial Automation|4
+S7|UME07B91|Entrepreneurship Development|1
+S7|-|Industrial Training & Seminar|1|P
+S7|UME07P102|Major Project- I|2|P
+S8|-|Elective-III|3|E
+POOL|UME08E51|Computational Fluid Dynamics
+POOL|UME08E52|Additive Manufacturing
+S8|-|Elective-IV|3|E
+POOL|UME08E53|Powder Metallurgy
+POOL|UME08E54|CAD and Geometric Modeling
+S8|-|Elective-V|3|E
+POOL|UME08E55|Advanced Machine Design
+POOL|UME08E56|Boundary Layer Theory
+S8|UME08P100|Viva-Voce|1|P
+S8|UME08P101|Major Project- II|3|P
+URL|https://nita.ac.in/ele_final_syl_btech_ElecEng10091.pdf
+BATCH|B.Tech Electrical Engineering syllabus (New Course) posted by the dept; first year 'already implemented by the academic section in 2018-19 session' (43 credits; Group I order shown); 165 credits total; table credits include integrated lab parts (e.g. 5.5 = 3L+1T+1.5P); no course codes printed; S8 shown for in-house option (industry option: Industrial Project 10 + Project Seminar 2 + Comprehensive Viva 1). Note: table gives Industrial Management 3 credits, its syllabus page says 2-0-0 / 2 credits
+B|EE|B.Tech. Electrical Engineering
+S1|-|Engineering Mathematics-I|3
+S1|-|Engineering Physics-I|3
+S1|-|Engineering Chemistry-I|3
+S1|-|Basic Electrical Engineering|3
+S1|-|Engineering Mechanics|4
+S1|-|Language (Professional Communication in English)|3
+S1|-|Engineering Chemistry Laboratory|1|L
+S1|-|Workshop Practice|1|L
+S1|-|Basic Electrical Engineering Laboratory|1|L
+S1|-|NSS/NCC|0|P
+S2|-|Engineering Mathematics-II|3
+S2|-|Engineering Physics-II|3
+S2|-|Engineering Chemistry-II|2
+S2|-|Basic Electronics|3
+S2|-|Disaster Management|2
+S2|-|Introduction to Programming|3
+S2|-|Engineering Physics Laboratory|1|L
+S2|-|Engineering Graphics|2|L
+S2|-|Computer Programing Laboratory|1|L
+S2|-|Basic Electronics Laboratory|1|L
+S3|-|Engineering Mathematics III|4
+S3|-|Electrical Measurement and Measuring Instruments|4
+S3|-|Network Analysis|5
+S3|-|Digital Electronics|4
+S3|-|Object Oriented Programming|3.5
+S3|-|Signals & Systems|3
+S3|-|Seminar (Soft Skilled based)|0|P
+S4|-|Electrical Machine-I|5.5
+S4|-|Power System I|4
+S4|-|Data Structure & Algorithm|3
+S4|-|Numerical Methods and Analysis|5
+S4|-|Analog Electronics|5
+S4|-|Elective-I|3|E
+POOL|-|Applied Thermodynamics
+POOL|-|Fluid Mechanics
+POOL|-|Strength of Materials
+POOL|-|Electrical Engineering Materials
+S4|-|Seminar (Soft Skilled based)|0|P
+S5|-|Electrical Machine-II|5.5
+S5|-|Power Electronics|5.5
+S5|-|Microprocessors and Microcontroller|4
+S5|-|Control System-I|5
+S5|-|Electromagnetic Field Theory|3
+S5|-|Seminar|1|P
+S6|-|Power System II|5.5
+S6|-|Digital Signal Processing|4
+S6|-|Industrial Instrumentation|5
+S6|-|Principle of Communication|4
+S6|-|Industrial Visit/ internship|0|P
+S6|-|Seminar|1|P
+S7|-|Electrical Drives|4.5
+S7|-|Engineering Economics|3
+S7|-|Elective II|3|E
+S7|-|Elective III|3|E
+S7|-|Project –I|2|P
+S7|-|Seminar|1|P
+S8|-|Industrial Management|3
+S8|-|Elective IV|3|E
+S8|-|Elective V|3|E
+S8|-|Grand Viva|1|P
+S8|-|Project –II|3|P
+POOL|-|Special Topics in Electrical Engineering I
+POOL|-|Special Topics in Electrical Engineering II
+POOL|-|Analysis and Control of Electrical Machines
+POOL|-|Power Plant Engineering
+POOL|-|Advanced Power Systems
+POOL|-|Process Control & Automation
+POOL|-|Opto-electronics Instrumentation
+POOL|-|High Voltage Engineering
+POOL|-|Electrical Machine Design
+POOL|-|Advanced Power Electronics
+POOL|-|Optical Engineering and Laser Instrumentation
+POOL|-|Renewable Energy Technology
+POOL|-|Solar Photovoltaic Systems
+POOL|-|Network Synthesis
+POOL|-|Embedded Systems
+POOL|-|Pulse Width Modulation Technique
+POOL|-|Power System Protection
+POOL|-|Smart Grid Fundamentals with Renewable Integration
+POOL|-|Artificial Intelligence and Expert System
+POOL|-|Advanced Control Systems
+URL|https://nita.ac.in/BTech_sylabus_ECE2021_ECE10092.pdf
+BATCH|Course Structure of B.Tech ECE (3rd to 8th Semester) from 2019-2020 Admission Batch Onwards; document prints combined credits like '4+1' (theory+lab) - shown here as their sum; no course codes printed; S1-S2 = institute common first year (43 credits, Group I order); 43+120=163; S8 shown for in-institute project option (industry option: Industrial Project 10 + Project Seminar 2 + Comprehensive Viva 1)
+B|ECE|B.Tech. Electronics & Communication Engineering
+S1|-|Engineering Mathematics-I|3
+S1|-|Engineering Physics-I|3
+S1|-|Engineering Chemistry-I|3
+S1|-|Basic Electrical Engineering|3
+S1|-|Engineering Mechanics|4
+S1|-|Language (Professional Communication in English)|3
+S1|-|Engineering Chemistry Laboratory|1|L
+S1|-|Workshop Practice|1|L
+S1|-|Basic Electrical Engineering Laboratory|1|L
+S1|-|NSS/NCC|0|P
+S2|-|Engineering Mathematics-II|3
+S2|-|Engineering Physics-II|3
+S2|-|Engineering Chemistry-II|2
+S2|-|Basic Electronics|3
+S2|-|Disaster Management|2
+S2|-|Introduction to Programming|3
+S2|-|Engineering Physics Laboratory|1|L
+S2|-|Engineering Graphics|2|L
+S2|-|Computer Programing Laboratory|1|L
+S2|-|Basic Electronics Laboratory|1|L
+S3|-|Mathematics III|3
+S3|-|Data Structures and Algorithms|4
+S3|-|Semiconductor Devices|5
+S3|-|Analog Electronic Circuits-I|4
+S3|-|Network Analysis and Synthesis|5
+S3|-|Signals & Systems|4
+S4|-|Engineering Economics & Accounts|3
+S4|-|Analog Electronic Circuits-II|4
+S4|-|Electromagnetic Theory & Antennas|5
+S4|-|Probability and Random processes|3
+S4|-|Digital Electronics|5
+S4|-|Control Systems|5
+S5|-|Industrial Management|3
+S5|-|Analog and Digital Communication|5
+S5|-|Electronic Instrumentation & Measurement|5
+S5|-|Digital Signal Processing|5
+S5|-|Microprocessors and Microcontroller|5
+S6|-|Microwave Engineering|5
+S6|-|Optical Fibre Communication|5
+S6|-|VLSI Technology|4
+S6|-|Information Theory & Coding|3
+S6|-|Data Communication Networks|4
+S7|-|Wireless Communication|4
+S7|-|Elective-I (Departmental)|3|E
+S7|-|Elective –II(Departmental/Open)|3|E
+S7|-|Project Preliminary|2|P
+S7|-|Industrial training and Seminar|1|P
+S8|-|Elective- IV(Departmental)|3|E
+S8|-|Elective-V (Departmental/Open)|3|E
+S8|-|Elective –VI (Departmental/Open)|3|E
+S8|-|Project|3|P
+S8|-|Comprehensive Viva|1|P
+POOL|-|Advanced Digital Systems
+POOL|-|Computer architecture
+POOL|-|Embedded System Design
+POOL|-|Advanced Semiconductor Devices
+POOL|-|Advanced Control System
+POOL|-|Low Power VLSI Circuits
+POOL|-|Industrial Electronics
+POOL|-|Detection and Estimation Theory
+POOL|-|Radar & Navigation Systems
+POOL|-|Smart Antenna
+POOL|-|RF Circuits & Systems
+POOL|-|Electronic System Design
+POOL|-|Wireless Networks
+POOL|-|Internet of Things
+POOL|-|Adaptive Signal Processing
+POOL|-|Digital Image Processing (Open Elective)
+POOL|-|Machine learning & Artificial Intelligence (Open Elective)
+POOL|-|Fuzzy Logic and Neural Network (Open Elective)
+POOL|-|Laser and Nonlinear Optics (Open Elective)
+POOL|-|Nano-Technology (Open Elective)
+POOL|-|Cryptography & Network security (Open Elective)
+POOL|-|Biomedical signal Processing (Open Elective)
+POOL|-|Operating Systems (Open Elective)
+POOL|-|Computational Electro magnetics (Open Elective)
+POOL|-|Digital Speech Processing (Open Elective)
+POOL|-|Object Oriented Programming (Open Elective)
+POOL|-|Robotics (Open Elective)
+POOL|-|Smart Grid Communication (Open Elective)
+POOL|-|VLSI for Wireless Communication (Open Elective)
+URL|https://nita.ac.in/Syllabus_Chemical_UG_ChemEng10089.pdf
+BATCH|Curriculum and Syllabus for B.Tech Chemical Engineering (scanned scheme, batch year not printed; 160 credits = 43 common first year + 117); codes printed as placeholders (e.g. UCH03BXX) shown as '-'; S1-S2 common first year (Group I order); S8 shown for in-house option (industry option: Comprehensive Viva 1 + Industrial Project 10 + Project Seminar 2)
+B|CHE|B.Tech. Chemical Engineering
+S1|-|Engineering Mathematics-I|3
+S1|-|Engineering Physics-I|3
+S1|-|Engineering Chemistry-I|3
+S1|-|Basic Electrical Engineering|3
+S1|-|Engineering Mechanics|4
+S1|-|Language (Professional Communication in English)|3
+S1|-|Engineering Chemistry Laboratory|1|L
+S1|-|Workshop Practice|1|L
+S1|-|Basic Electrical Engineering Laboratory|1|L
+S1|-|NSS/NCC|0|P
+S2|-|Engineering Mathematics-II|3
+S2|-|Engineering Physics-II|3
+S2|-|Engineering Chemistry-II|2
+S2|-|Basic Electronics|3
+S2|-|Disaster Management|2
+S2|-|Introduction to Programming|3
+S2|-|Engineering Physics Laboratory|1|L
+S2|-|Engineering Graphics|2|L
+S2|-|Computer Programing Laboratory|1|L
+S2|-|Basic Electronics Laboratory|1|L
+S3|-|Fluid Mechanics|3
+S3|-|Chemical Process Calculations|3
+S3|-|Chemical Engineering Thermodynamics I|3
+S3|-|Engineering Mathematics-III|3
+S3|-|Engineering Economics & Accountancy|3
+S3|-|Machine Design|3
+S3|-|Machine Drawing|1.5|L
+S3|-|Extra Academic Activities|0|P
+S4|-|Process Heat Transfer|4
+S4|-|Chemical Engineering Thermodynamics II|3
+S4|-|Mechanical Operation|3
+S4|-|Numerical Methods for Chemical Engineering|3
+S4|-|Principles of Management|3
+S4|-|Departmental Elective/Open Elective 1/ IT Course 1|3|E
+S4|-|Fluid Mechanics Laboratory|1.5|L
+S4|-|Numerical Methods Laboratory|1.5|L
+S4|-|Extra Academic Activities|0|P
+S5|-|Mass Transfer I|3
+S5|-|Chemical Reaction Engineering I|3
+S5|-|Process Dynamics & Instrumentation|3
+S5|-|Energy Sources and Utilization|3
+S5|-|Departmental Elective/Open Elective 2/ IT Course 2|3|E
+S5|UCH05P06|Mechanical Operations Laboratory|1.5|L
+S5|UCH05P07|Heat Transfer Laboratory|1.5|L
+S5|-|Energy sources and Utilization Laboratory|1.5|L
+S5|-|Extra Academic Activities|0|P
+S6|-|Mass Transfer II|3
+S6|-|Chemical Reaction Engineering II|3
+S6|-|Process Control|3
+S6|-|Chemical Process Technology|4
+S6|-|Project Engineering & Economics|4
+S6|-|Departmental Elective/Open Elective 3|3|E
+S6|-|Chemical Reaction Engineering Laboratory|1.5|L
+S6|-|Process Equipment Design & Drawing I|1.5|L
+S6|-|Mass Transfer Laboratory|1.5|L
+S6|-|Extra Academic Activities|0|P
+S7|-|Transport phenomena|3
+S7|-|Departmental Elective/Open Elective 4|3|E
+S7|-|Process Safety Engineering|3
+S7|-|Departmental Elective/Open Elective 5|3|E
+S7|-|Summer Training|1.5|P
+S7|-|Project I|2|P
+S7|-|Process Equipment Design & Drawing II|1.5|L
+S7|-|Process Control & Instrumentation Laboratory|1.5|L
+S8|UCH08E05|Departmental Elective/Open Elective 6|3|E
+S8|UCH08E06|Departmental Elective/Open Elective 7|3|E
+S8|UCH08E07|Departmental Elective/Open Elective 8|3|E
+S8|UCH08B20|Comprehensive Viva Voce|1|P
+S8|UCH08P20|Project-II|3|P
+POOL|-|Material Science & Engineering
+POOL|-|Polymer Processing Engineering
+POOL|-|Biochemical and Bioprocess Engineering
+POOL|-|Computational Fluid Dynamics
+POOL|-|Environmental Engineering
+POOL|-|Process Modeling, Simulation and Optimization
+POOL|-|Petroleum and Petrochemical Engineering
+POOL|-|Advanced Separation Processes
+POOL|-|Entrepreneurship and Management
+POOL|-|Systems Biology
+POOL|-|Advanced Heat Transfer
+POOL|-|Green Chemistry and Processes
+POOL|-|IT Course (from open learning sources/UG courses offered by CSE Dept NITA)
+POOL|-|Open Elective (from open learning sources/UG courses offered by other Depts of NITA)
+URL|https://nita.ac.in/BioDeptSyllabus_BTech_BioEng_June2019_BioEng10088.pdf
+BATCH|B.Tech Biotechnology & Biochemical Engineering curriculum (June 2019; 160 credits = 43 common first year + 117); no course codes printed; S1-S2 common first year (Group I order); elective option lists not extracted; S8 shown for in-house option (industry option: Industrial Project 10 + Project Seminar 2 + Comprehensive Viva 1)
+B|BT|B.Tech. Biotechnology & Biochemical Engineering
+S1|-|Engineering Mathematics-I|3
+S1|-|Engineering Physics-I|3
+S1|-|Engineering Chemistry-I|3
+S1|-|Basic Electrical Engineering|3
+S1|-|Engineering Mechanics|4
+S1|-|Language (Professional Communication in English)|3
+S1|-|Engineering Chemistry Laboratory|1|L
+S1|-|Workshop Practice|1|L
+S1|-|Basic Electrical Engineering Laboratory|1|L
+S1|-|NSS/NCC|0|P
+S2|-|Engineering Mathematics-II|3
+S2|-|Engineering Physics-II|3
+S2|-|Engineering Chemistry-II|2
+S2|-|Basic Electronics|3
+S2|-|Disaster Management|2
+S2|-|Introduction to Programming|3
+S2|-|Engineering Physics Laboratory|1|L
+S2|-|Engineering Graphics|2|L
+S2|-|Computer Programing Laboratory|1|L
+S2|-|Basic Electronics Laboratory|1|L
+S3|-|Biochemistry|3
+S3|-|Microbiology|3
+S3|-|Biochemical Reaction Engineering|3
+S3|-|Heat & Mass Transfer in Biological Systems|3
+S3|-|Engineering Mathematics-III|3
+S3|-|Engineering Economics and Accountancy|3
+S3|-|Biochemistry Laboratory|2|L
+S3|-|Microbiology Laboratory|1.5|L
+S3|-|Biochemical Reaction Engineering Laboratory|1.5|L
+S4|-|Molecular Biology & Genetics|3
+S4|-|Recombinant DNA Technology|3
+S4|-|Transport phenomena in Biological Systems|3
+S4|-|Bioprocess Engineering|3
+S4|-|Principles of Management and Managerial Economics|3
+S4|-|Recombinant DNA Technology Laboratory|1.5|L
+S4|-|Mass Transfer Laboratory|1.5|L
+S4|-|Fluid Mechanics Laboratory|1.5|L
+S4|-|Bioprocess Engineering laboratory|1.5|L
+S5|-|Immunology and Immunotechnology|3
+S5|-|Bioinformatics and Computational Biology|3
+S5|-|Downstream Processing|3
+S5|-|Biochemical Process Calculation|3
+S5|-|Departmental Elective-I|3|E
+S5|-|Departmental Elective-II|3|E
+S5|-|Bioinformatics and Computational Biology Laboratory|1.5|L
+S5|-|Heat Transfer Laboratory|1.5|L
+S6|-|Process Biotechnology|3
+S6|-|Bioprocess instrumentation & Control|3
+S6|-|Animal Biotechnology|3
+S6|-|Intellectual Property Right (IPR) (Non-credit Course)|0
+S6|-|Departmental Elective-III|3|E
+S6|-|Departmental Elective-IV|3|E
+S6|-|Departmental Elective-V|3|E
+S6|-|Downstream Processing Laboratory|1.5|L
+S6|-|Immunotechnology Laboratory|1.5|L
+S7|-|Environmental Biotechnology|3
+S7|-|Plant Biotechnology|3
+S7|-|Biophysical and Bioanalytical Techniques|3
+S7|-|Departmental Elective-VI|3|E
+S7|-|Open Elective-I|3|E
+S7|-|Project-I|2|P
+S7|-|Seminar|1|P
+S8|-|Departmental Elective-VII|3|E
+S8|-|Departmental Elective-VIII|3|E
+S8|-|Open Elective-II|3|E
+S8|-|Project-II|3|P
+S8|-|Comprehensive Viva|1|P

@@ -1,0 +1,757 @@
+COLLEGE|MNNIT Allahabad
+BATCH|NEP-2020 course structures (approved 2022-24, per department); minor/honours/research add-on courses not listed
+URL|https://www.mnnit.ac.in/images/newstories/2024/courses/B.Tech._Computer_Science__Engineering_Effective_for_the_batches_admitted_from_session_2022-23.pdf
+B|CSE|Computer Science and Engineering
+S1|CYN11502|Chemistry|4
+S1|MAN11101|Mathematics-I|4
+S1|HSN11600|English Language & Technical Communication|3
+S1|CSN11101|Computer Programming|3
+S1|CSN11102|Computer Organization|3
+S1|CS12105|Discrete Mathematics|2
+S1|-|Environment and Climate Change|2
+S1|EAN11700|Extra Academic Activity-A / B|2
+S2|PHN12502|Physics|4
+S2|MAN12106|Mathematics-II|4
+S2|CSN12601|Introducing to Artificial Intelligence and Machine Learning|3
+S2|CSN12401|Data Structures (Core Engineering Supporting Course)|3
+S2|CSN12101|Data Structures|3
+S2|CSN12602|Programming Paradigms|2
+S2|EAN12700|Extra Academic Activity-B / A|2
+S3|CSN13400|Analysis of Algorithms|5
+S3|CSN13401|Computer Architecture|4
+S3|CSN13600|Operation Research|3
+S3|CSN13101|Object Oriented Programming|3
+S3|CSN13402|Automata Theory|4
+S3|EAN13700|Extra Academic Activity-B-II|2
+S4|CSN14400|Microprocessors & Its Application|5
+S4|CSN14401|Operating System|5
+S4|CSN14101|Object Oriented Modelling|4
+S4|CSN14402|Compiler Construction|3
+S4|CSN14403|Artificial Intelligence|5
+S4|EAN14700|Extra Academic Activity-B-II|2
+S5|CSN15400|Computer Networks|5
+S5|CSN15401|Database Management System|5
+S5|CSN15402|Embedded Systems|5
+S5|CSN15101|Software Engineering & Project Management|4
+S5|-|Cryptography & Network Security|4
+S6|CSN16101|Wireless and Mobile Networks|4
+S6|CSN16102|Data Mining and Warehousing|5
+S6|CSN16400|Distributed Systems|5
+S6|CSN16250|Professional Elective-I|3
+S6|CSN16401|Professional Elective-II|3
+S7|CSN17101|Image Processing and Computer Vision|5
+S7|CSN17400|Formal Methods|4
+S7|CSN17600|Machine Learning with Python|4
+S7|CSN17250|Professional Elective-III|3
+S7|CSN17351|Mini Project|6
+S8|CSN18351|Industrial Training/Group Project/Research Projects|14
+URL|https://www.mnnit.ac.in/images/newstories/2024/courses/Signed%20NEP2020%20Curriculum_ECED%20Final_29.11.2023.pdf
+B|ECE|Electronics and Communication Engineering
+S1|-|Physics/Chemistry|4
+S1|-|Mathematics-I|4
+S1|-|Professional Communication / Introduction to Artificial Intelligence and Machine Learning|3
+S1|-|Basic Electronics|3
+S1|-|Digital Electronics|3
+S1|-|Electronics Workshop and Manufacturing Processes / CAD for Electronics|2
+S1|-|Environment and Climate Change (audit)|0
+S1|-|Extra Academic Activity-A / B|2
+S2|-|Chemistry/Physics|4
+S2|-|Mathematics-II|4
+S2|-|Introduction to Artificial Intelligence and Machine Learning / Professional Communication|3
+S2|-|Principles of Electronics Engineering|3
+S2|-|Principles of Communication Engineering|3
+S2|-|CAD for Electronics / Electronics Workshop and Manufacturing Processes|2
+S2|-|Extra Academic Activity-A / B|2
+S3|ECN13101|Electromagnetic Theory|3
+S3|ECN13102|Signals and Systems|3
+S3|CSN13404|Data Structures and Operating Systems|4
+S3|EEN13401|Networks and Systems|3
+S3|ECN13103|Microprocessor and Its Applications|4
+S3|ECN13104|Solid State Devices and Circuits|4
+S3|HSN13602|Business Economics|3
+S3|EAN13700|Extra Academic Activity-B-II|2
+S4|ECN14101|VLSI Technology|3
+S4|ECN14102|Digital Communication|4
+S4|EEN14401|Automatic Control Systems|4
+S4|ECN14103|Antenna and Wave Propagation|3
+S4|ECN14104|Microcontrollers and Embedded Systems|4
+S4|HSN14601|Management Concepts and Applications|3
+S4|EAN14700|Extra Academic Activity-B-II (Choice based Course)|2
+S5|ECN15101|Digital Signal Processing|5
+S5|ECN15102|Computer Architecture|3
+S5|ECN15103|Data Communication Networks|3
+S5|ECN15104|Electronic Circuit Design|5
+S5|ECN15105|Optical Communication|3
+S5|ECN15106|VLSI Design|4
+S5|-|Elective-I|3
+S6|ECN16101|Digital Image Processing|4
+S6|ECN16102|RF and Microwave Engineering|4
+S6|ECN16103|Semiconductor Devices and Modeling|3
+S6|HSN16XXX|Soft Skills and Personality Development|3
+S6|-|Elective-II|3
+S6|-|Elective-III|3
+S7|ECN17101|Mobile and Wireless Communication|4
+S7|ECN17102|Nano Electronics and Its Applications|3
+S7|-|Elective - IV|3
+S7|-|Elective-V|3
+S7|ECN17351|Project|4
+S8|ECN18351|Project/Internship|14
+POOL|ECN15250|Modern Radar Systems
+POOL|ECN15251|Multimedia Communication
+POOL|ECN15252|Advanced Microcontrollers
+POOL|ECN15253|Advanced Analog Design
+POOL|ECN15254|MEMS and Integrated Sensors
+POOL|ECN15255|Emerging Technologies, Devices and Applications
+POOL|ECN16250|Advanced Digital Transmission
+POOL|ECN16251|Satellite Communication
+POOL|ECN16252|Optical Wireless Communication
+POOL|ECN16253|VLSI for Signal Processing
+POOL|ECN16254|Adaptive Signal Processing
+POOL|ECN16255|Testing & Verification of VLSI Circuits
+POOL|ECN16256|VLSI Interconnects
+POOL|ECN16257|Design of Current Mode Circuits
+POOL|ECN16275|Wireless Communication Network
+POOL|ECN16276|Intelligent Communication Systems
+POOL|ECN16277|Two-dimensional Signals and Systems
+POOL|ECN16278|Mathematics for Signal Processing
+POOL|ECN16279|Switching Circuits and Finite Automata Theory
+POOL|ECN16280|VLSI Physical Design & Automation
+POOL|ECN16281|Low Power VLSI Design
+POOL|ECN16282|Optoelectronic Devices and Applications
+POOL|ECN17250|WDM Optical Networks
+POOL|ECN17251|Advanced Wireless Communication
+POOL|ECN17252|Advanced DSP Architecture
+POOL|ECN17253|Advanced Computer Architecture
+POOL|ECN17254|Mixed Mode VLSI Design
+POOL|ECN17255|RF IC Design
+POOL|ECN17256|Memory Design and Testing
+POOL|ECN17275|Adaptive and Smart Antenna
+POOL|ECN17276|Electromagnetic Interference and Compatibility
+POOL|ECN17277|Pattern Recognition and Analysis
+POOL|ECN17278|Signal Compression Techniques
+POOL|ECN17279|VLSI for IOT
+POOL|ECN17280|Organic Electronics
+POOL|ECN17281|Wearable Electronic Devices
+URL|https://www.mnnit.ac.in/images/newstories/2024/EED_UG_NEP_Courses_Update_on_July_2024.pdf
+B|EE|Electrical Engineering
+S1|CYN11501|Engineering Chemistry-I|4
+S1|MAN11101|Mathematics-I|4
+S1|HSN11600|Professional Communication|3
+S1|EEN11101|Essentials of Electrical Engineering|3
+S1|EEN11102|Electrical Measurement & Instrumentation|3
+S1|MEN11602|Workshop & Manufacturing Processes|2
+S1|IDN11600|Introduction to Environment and Climate Change|2
+S1|-|Extra Academic Activity-A / B|2
+S2|PHN12501|Engineering Physics-I|4
+S2|MAN12105|Mathematics-II|4
+S2|CSN12601|Introduction to Artificial Intelligence & Machine Learning|3
+S2|EEN12400|Core Engineering Supporting Course|3
+S2|EEN12101|Network Analysis|3
+S2|EEN12102|Electrical Workshop|2
+S2|EAN12700|Professional Ethics & Social Values|2
+S3|ECN13401|Analog & Digital Electronics|4
+S3|CSN13101|Data Structure & Operating System|3
+S3|EEN13101|Signals & Systems|4
+S3|HSN13602|Business Economics|3
+S3|-|Elective-I|4
+S3|EEN13102|Simulation Tools for Electrical Engineering|4
+S3|-|Extra Academic Activity|2
+S4|EEN14101|Electrical Machines-I|4
+S4|EEN14102|Control System-I|4
+S4|EEN14103|Power System-I|4
+S4|ECN14402|Computer Organization & Microcontrollers|4
+S4|-|Elective-II|4
+S4|-|Elective-III|4
+S4|HSN14601|Management Concept and Applications|3
+S4|-|Extra Academic Activity|2
+S5|EEN15101|Electrical Machines-II|4
+S5|EEN15102|Control System-II|4
+S5|EEN15103|Power System-II|4
+S5|EEN15104|Power Electronics|4
+S5|EEN15351|Industrial Training/Summer Internship/Group Project/Mini Project|2
+S5|-|Elective-IV|4
+S6|EEN16101|Electric Drives|4
+S6|EEN16102|Renewable Energy Sources and Distributed Generation|4
+S6|EEN16103|Advance Power Electronics|4
+S6|-|Elective-V|4
+S6|-|Elective-VI|4
+S7|EEN17351|Group Project|6
+S7|-|Elective-VII|4
+S7|-|Elective-VIII|4
+S7|EEN17352|Industrial Training/Internship/Summer Project|2
+S7|-|Managerial and Interpersonal Skills / MOOCs / Online|3
+S8|EEN18351|Entrepreneurship/Project/R&D Project/Industrial Placement|14
+POOL|EEN13250|Non-conventional Energy Resources
+POOL|AMN13250|Electrical Engineering Material & Devices
+POOL|CSN13251|Modern Computation Languages
+POOL|EEN14250|Utilization of Electrical Energy
+POOL|-|Analog & Digital Communications
+POOL|EEN14251|Advanced Instrumentation
+POOL|EEN14252|Network Synthesis
+POOL|EEN14253|Modelling & Simulation
+POOL|EEN14254|Modern Power Station Practice
+POOL|EEN14255|Power Plant Engineering
+POOL|EEN15250|Electrical System Design
+POOL|EEN15251|Digital Signal Processing
+POOL|EEN15252|Microprocessor & Applications
+POOL|EEN15253|Neural Network & Deep Learning
+POOL|EEN16250|Power Systems Dynamics & Control
+POOL|EEN16251|Introduction to Electricity Markets
+POOL|EEN16252|Industrial Instrumentation & Control
+POOL|EEN16253|Optimization Techniques
+POOL|EEN16254|Modern Electrical Machines
+POOL|EEN16255|Distribution System Engineering
+POOL|EEN16256|Advanced Semiconductor Devices
+POOL|EEN16257|Digital Design & VHDL
+POOL|EEN17250|Power System Protection & Switchgear
+POOL|EEN17251|Neuro-Fuzzy Control Systems
+POOL|EEN17252|Flexible AC Transmission Systems
+POOL|EEN17253|Power Quality
+URL|https://www.mnnit.ac.in/images/newstories/2024/courses/B._Tech_Mechanical_Engineering_Course_Structure_NEP-2020.pdf
+B|ME|Mechanical Engineering
+S1|CYN11502|Engineering Chemistry|4
+S1|MAN11101|Mathematics-I|4
+S1|HSN11600|Professional Communication|3
+S1|AMN11101|Materials Science and Engineering|3
+S1|MEN11101|Engineering Thermodynamics|3
+S1|MEN11602|Workshop and Manufacturing Processes|2
+S1|IDN11600|Environment and Climate Change|2
+S1|EAN12701|Extra Academic Activity-A|2
+S2|PHN12502|Engineering Physics|4
+S2|MAN12106|Mathematics-II|4
+S2|CSN12601|Introduction to Artificial Intelligence and Machine Learning|3
+S2|MAN12107|Computer based Numerical and Statistical Techniques|3
+S2|AMN12400|Engineering Mechanics|3
+S2|MEN12601|Engineering Graphics|2
+S2|EAN12700|Professional Ethics and Social Values|2
+S3|AMN13101|Mechanics of Materials|4
+S3|MEN13101|Energy Conversion Technologies|4
+S3|AMN13104|Fluid Mechanics and Hydraulic Machines|4
+S3|MEN13102|Heat and Mass Transfer|4
+S3|MEN13103|Industrial Engineering|3
+S3|EEN13200|Basic Electrical and Electronics|3
+S3|-|Extra Academic Activity|2
+S4|MEN14101|Computer Aided Geometrical Modelling|4
+S4|MEN14103|Manufacturing Science and Technology - I|4
+S4|HSN14601|Management Concepts and Applications|3
+S4|AMN13106|Kinematics and Dynamics of Machines|3
+S4|MEN14104|Metrology and Quality Engineering|3
+S4|MEN14102|Instrumentation and Process Control|4
+S4|-|Core Elective Course - 1|3
+S4|-|Extra Academic Activity|2
+S5|MEN15103|Design of Machine Elements|4
+S5|MEN15102|Computer Aided Manufacturing|4
+S5|MEN15104|Manufacturing Science and Technology - II|4
+S5|MEN15101|Automobile Engineering|3
+S5|-|Core Elective Course - 2|3
+S5|-|Core Elective Course - 3|3
+S6|MEN16102|Refrigeration and Air Conditioning|4
+S6|HSN16603|Soft Skill and Personality Development|3
+S6|MEN16101|Mechanical System Design|3
+S6|MEN16103|Robotics and Mechatronics|4
+S6|-|Core Elective Course - 4|3
+S6|-|Core Elective Course - 5|3
+S6|MEN16104|Colloquium|1
+S7|MEN17101|Renewable Energy|4
+S7|-|Core Elective - 6|3
+S7|-|Open Elective Course|3
+S7|HSN17602|Business Economics|3
+S7|MEN17351|Vocational Training / STTP|3
+S8|MEN18351|Major Project/Internship|14
+POOL|MEN14251|Design and Analysis of Experiments
+POOL|MEN14252|Modelling and Simulation in Engineering
+POOL|MEN14253|Noise and Vibration
+POOL|MEN14254|Optimization Methods in Engineering
+POOL|MEN14255|Quality Engineering
+POOL|MEN15251/MEN16251|Additive Manufacturing
+POOL|MEN15252/MEN16252|Advanced Automobile Engineering
+POOL|MEN15253/MEN16253|Advanced Machining Processes
+POOL|MEN15254/MEN16254|Automatic Control
+POOL|MEN15255/MEN16255|Computational Fluid Dynamics
+POOL|MEN15256/MEN16256|Concurrent Engineering
+POOL|MEN15257/MEN16257|Concurrent Engineering
+POOL|MEN15258/MEN16258|Condition Monitoring and Diagnostics
+POOL|MEN15259/MEN16259|Cryogenics
+POOL|MEN15260/MEN16260|Design against Fatigue and Fracture
+POOL|MEN15261/MEN16261|Design for Ergonomics
+POOL|MEN15262/MEN16262|Design for Manufacturing and Assembly
+POOL|MEN15263/MEN16263|Design of Robotic Systems
+POOL|MEN15264/MEN16264|Design of Transmission Elements
+POOL|MEN15265/MEN16265|Energy Management
+POOL|MEN15266/MEN16266|Failure Mode and Effect Analysis
+POOL|MEN15267/MEN16267|Finite Element Method in Engineering
+POOL|MEN15268/MEN16268|Forensic Engineering
+POOL|MEN15269/MEN16269|Industrial Safety and Reliability Engineering
+POOL|MEN15270/MEN16270|Industrial Tribology
+POOL|MEN15271/MEN16271|Machine Tool Design
+POOL|MEN15272/MEN16272|Mechanical Micromachining Technology
+POOL|MEN15273/MEN16273|Micro and Nano Manufacturing
+POOL|MEN15274/MEN16274|Non-Conventional Energy Sources
+POOL|MEN15275/MEN16275|Operations Research
+POOL|MEN15276/MEN16276|Product Life Cycle Management
+POOL|MEN15277/MEN16277|Production Planning and Control
+POOL|MEN15278/MEN16278|Supply Chain Management
+POOL|MEN15279/MEN16279|Surface Treatment and Characterization
+POOL|MEN17251|Advanced Automobile Engineering
+POOL|MEN17252|Alternative Fuel Technology
+POOL|MEN17253|Automotive Electronics
+POOL|MEN17254|Automotive Materials
+POOL|MEN17255|Automotive Safety
+POOL|MEN17256|Computer Integrated Manufacturing
+POOL|MEN17257|Design against Fatigue and Fracture
+POOL|MEN17258|Electric Vehicle Technology
+POOL|MEN17259|Energy Management
+POOL|MEN17260|Green Hydrogen and Alternative fuels
+POOL|MEN17261|Hybrid Electric and Fuel Cell Vehicles
+POOL|MEN17262|Industrial Automation
+POOL|MEN17263|Machine Learning
+POOL|MEN17264|Mechanics of Composite Materials
+POOL|MEN17265|Microelectromechanical systems (MEMS)
+POOL|MEN17266|Smart materials
+POOL|MEN17267|Solar Energy and applications
+POOL|MEN17268|Sustainable Engineering
+POOL|MEN17269|Sustainable Materials and Green Buildings
+POOL|MEN17270|Vehicle Maintenance
+POOL|MEN17271|Vehicle Management System
+POOL|MEN17401|Electrical Vehicles Technology
+POOL|MEN17402|Energy Management
+POOL|MEN17403|Non-Conventional Energy Sources
+POOL|MEN17404|Product Design and Development
+POOL|MEN17405|Quality Engineering
+POOL|MEN17406|Solar Photovoltaics
+POOL|MEN17407|Total Quality Management
+URL|https://www.mnnit.ac.in/images/newstories/2024/courses/B._Tech_Production__Industrial_Engineering_Course_Structure_NEP-2020.pdf
+B|PIE|Production and Industrial Engineering
+S1|CYN11504|Engineering Chemistry|4
+S1|MAN11101|Mathematics-I|4
+S1|HSN11600|Professional Communication|3
+S1|AMN11101|Materials Science and Engineering|3
+S1|PIN11101|Fluid and Thermal Engineering|3
+S1|MEN11601|Engineering Graphics|2
+S1|IDN11600|Environment and Climate Change|2
+S1|EAN11701|Extra Academic Activity-A|2
+S2|PHN12502|Engineering Physics|4
+S2|MAN12106|Mathematics-II|4
+S2|CSN12601|Introduction to Artificial Intelligence and Machine Learning|3
+S2|MAN12107|Computer based Numerical and Statistical Techniques|3
+S2|AMN12400|Engineering Mechanics|3
+S2|MEN12602|Workshop and Manufacturing Processes|2
+S2|EAN12700|Professional Ethics and Social Values|2
+S3|AMN13101|Mechanics of Materials|4
+S3|PIN13101|Industrial Engineering|4
+S3|AMN13106|Kinematics and Dynamics of Machines|3
+S3|EEN13200|Basic Electrical and Electronics|3
+S3|PIN13102|Instrumentation and Process Control|4
+S3|PIN13103|Operations Research|3
+S3|PIN13301|Fluid and Thermal Engineering Lab|1
+S3|-|Extra Academic Activity|2
+S4|PIN14101|Computer Aided Geometrical Modelling|4
+S4|PIN14103|Manufacturing Science and Technology - I|4
+S4|PIN14102|Machine Tools Engineering|4
+S4|PIN14105|Production and Operations Management|3
+S4|HSN14601|Management Concepts and Applications|3
+S4|PIN14104|Metrology and Quality Engineering|3
+S4|-|Core Elective Course-1|3
+S4|-|Extra Academic Activity|2
+S5|PIN15102|Design of Machine Elements|4
+S5|PIN15101|Computer Aided Manufacturing|4
+S5|PIN15103|Industry 4.0 and IOT|3
+S5|PIN15104|Manufacturing Science and Technology II|4
+S5|-|Core Elective Course-2|3
+S5|-|Core Elective Course-3|3
+S6|PIN16102|Advanced Machining Processes|4
+S6|HSN16603|Soft Skills and Personality Development|3
+S6|PIN16101|Additive Manufacturing|3
+S6|PIN16103|Product Design and Development|4
+S6|-|Core Elective Course-4|3
+S6|-|Core Elective Course-5|3
+S6|-|Colloquium|1
+S7|PIN17101|Supply Chain Management|3
+S7|-|Core Elective - 6|3
+S7|-|Open Elective Course|3
+S7|HSS17602|Business Economics|3
+S7|-|Vocational Training / STTP|3
+S8|-|Major Project/Internship|14
+POOL|PIN14251|Cryogenics
+POOL|PIN14252|Design and Analysis of Experiments
+POOL|PIN14253|Manufacturing of Non-Metallic Product
+POOL|PIN14254|Modelling and Simulation in Engineering
+POOL|PIN14255|Optimization Methods in Engineering
+POOL|PIN15251/PIN16251|Automatic Control
+POOL|PIN15252/PIN16252|Automobile Engineering
+POOL|PIN15253/PIN16253|Composite materials
+POOL|PIN15254/PIN16254|Computational Fluid Dynamics
+POOL|PIN15255/PIN16255|Concurrent Engineering
+POOL|PIN15256/PIN16256|Condition Monitoring and Diagnostics
+POOL|PIN15257/PIN16257|Design for Manufacturing and Assembly
+POOL|PIN15258/PIN16258|Energy Management
+POOL|PIN15259/PIN16259|Failure Mode and Effect Analysis
+POOL|PIN15260/PIN16260|Finite Element Method in Engineering
+POOL|PIN15261/PIN16261|Fracture Mechanics in Manufacturing
+POOL|PIN15262/PIN16262|Industrial Safety and Reliability Engineering
+POOL|PIN15263/PIN16263|Industrial Tribology
+POOL|PIN15264/PIN16264|Mechanical Micromachining Technology
+POOL|PIN15265/PIN16265|Micro and Nano Manufacturing
+POOL|PIN15266/PIN16266|Noise and Vibration
+POOL|PIN15267/PIN16267|Non-Conventional Energy Sources
+POOL|PIN15268/PIN16268|Precision Engineering
+POOL|PIN15269/PIN16269|Product Life Cycle Management
+POOL|PIN15270/PIN16270|Refrigeration and Air Conditioning
+POOL|PIN15271/PIN16271|Surface Treatment and Characterization
+POOL|PIN15272/PIN16272|Total Quality Management
+POOL|PIN17251|Advanced Automobile Engineering
+POOL|PIN17252|Alternative Fuel Technology
+POOL|PIN17253|Automotive Electronics
+POOL|PIN17254|Automotive Materials
+POOL|PIN17255|Automotive Safety
+POOL|PIN17256|Computer Integrated Manufacturing
+POOL|PIN17257|Design against Fatigue and Fracture
+POOL|PIN17258|Electric Vehicle Technology
+POOL|PIN17259|Energy Management
+POOL|PIN17260|Green Hydrogen and Alternative fuels
+POOL|PIN17261|Hybrid Electric and Fuel Cell Vehicles
+POOL|PIN17262|Industrial Automation
+POOL|PIN17263|Machine Learning
+POOL|PIN17264|Mechanics of Composite Materials
+POOL|PIN17265|Microelectromechanical systems (MEMS)
+POOL|PIN17266|Smart materials
+POOL|PIN17267|Solar Energy and applications
+POOL|PIN17268|Sustainable Engineering
+POOL|PIN17269|Sustainable Materials and Green Buildings
+POOL|PIN17270|Vehicle Maintenance
+POOL|PIN17271|Vehicle Management System
+URL|https://www.mnnit.ac.in/images/newstories/2024/courses/B.tech_Course_CurriculumNEP_CIVIL.pdf
+B|CE|Civil Engineering
+S1|-|Physics/Chemistry|4
+S1|-|Mathematics-I|4
+S1|-|Professional Communication|3
+S1|-|Building Engineering-I|3
+S1|-|Plumbing & Sanitation Systems|3
+S1|-|Engineering Graphics and 3D Modelling|2
+S1|-|Environment and Climate Change|2
+S1|-|Professional Ethics & Social Values|2
+S2|-|Chemistry/Physics|4
+S2|-|Mathematics-II|4
+S2|-|Introduction to AI and Machine Learning|3
+S2|-|Sustainable Urban Habitat / Introduction to Transportation Systems / Infrastructure Engineering|3
+S2|-|Building Engineering-II|3
+S2|-|Workshop & Manufacturing Processes|2
+S2|-|Extra Academic Activity|2
+S3|-|Management Concepts and Applications|3
+S3|-|Extra Academic Activity-B|2
+S3|-|Solid Mechanics|5
+S3|-|Concrete Technology & Construction Management|4
+S3|-|Fluid Mechanics & Hydraulic Machines|5
+S3|-|Engineering Geology|3
+S3|-|Surveying|5
+S4|-|Business Economics|3
+S4|-|Water Supply Engineering|4
+S4|-|Structural Analysis-I|4
+S4|-|Highway & Traffic Engineering|4
+S4|-|Geotechnical Engineering-I|4
+S4|-|Geoinformatics|4
+S4|-|Extra Academic Activity|2
+S5|-|Pavement Engineering & Management|4
+S5|-|Geotechnical Engineering-II|5
+S5|-|Waste Water Engineering|5
+S5|-|Concrete Structures-I|4
+S5|-|Irrigation Engineering|4
+S5|-|Structural Analysis-II|5
+S6|-|Steel Structures|5
+S6|-|Concrete Structures-II|4
+S6|-|Design of Hydraulic Structures|4
+S6|-|Software Applications in Civil Engineering|2
+S6|-|Engineering Hydrology|3
+S6|-|Professional Elective-I|3
+S6|-|Soft Skills and Personality Development|3
+S7|-|Railway & Airport Engineering|4
+S7|-|Earthquake Resistant Design|3
+S7|-|Professional Elective-II|3
+S8|-|Job Orientation / GP / Research|14
+URL|https://www.mnnit.ac.in/images/newstories/2026/Chem_Course/B.Tech._as_per_NEP_2020_28-1-26.pdf
+B|CHE|Chemical Engineering
+S1|PHN11501|Physics / Chemistry|4
+S1|MAN11101|Mathematics-I|4
+S1|HSN11501|English Language & Technical Communication / Introduction to AI and Machine Learning|3
+S1|CHN11101|Chemical Process Principles|3
+S1|CHN11102|Engineering Thermodynamics|3
+S1|MEN11501|Engineering Graphics / Workshop and Manufacturing Processes|2
+S1|IDN11600|Environment and Climate Change|2
+S1|EAN11701|Extra Academic Activity-A / B|2
+S2|PHN12501|Physics / Chemistry|4
+S2|MAN12101|Mathematics-II|4
+S2|CSN12601|Introduction to AI and Machine Learning / English Language & Technical Communication|3
+S2|AMN12401|Material Science and Engineering|3
+S2|AMN12501|Fluid Flow Operations|4
+S2|MEN12501|Engineering Graphics / Workshop and Manufacturing Processes|2
+S2|EAN12701|Extra Academic Activity-B / A|2
+S3|CHN13103|Chemical Engineering Thermodynamics|4
+S3|CHN13104|Heat Transfer Operations|5
+S3|CHN13105|Fluid Particle Mechanics and Mechanical Operations|5
+S3|MAN13101|Numerical Methods and Statistical Techniques|3
+S3|HSN13101|Management Concepts and Applications|3
+S3|EAN13701|Sports/NCC/NSS/Music/Yoga/Dance/Arts|2
+S4|CHN14106|Environmental Pollution Monitoring and Control|5
+S4|CHN14107|Mass Transfer Operations-I|5
+S4|CHN14108|Chemical Reaction Engineering-I|5
+S4|CHN14109|Process Dynamics & Control|5
+S4|HSN14101|Business Economics (or from HSS pool)|3
+S4|EAN14701|Sports/NCC/NSS/Music/Yoga/Dance/Arts|2
+S5|CHN15110|Mass Transfer Operations-II|5
+S5|CHN15111|Heterogenous Reaction Engineering|5
+S5|CHN15112|Chemical Technology|4
+S5|CHN15250|5th Sem Pool Elective|3
+S5|CHN15250|5th Sem Pool Elective|3
+S6|CHN16113|Transport Phenomena|4
+S6|CHN16114|Process Equipment Design|4
+S6|CHN16300|Computer Aided Process Engineering Lab|2
+S6|CHN16260|6th Sem Pool Elective|3
+S6|CHN16260|6th Sem Pool Elective|3
+S6|CHN16260|6th Sem Pool Elective|3
+S7|CHN17115|Plant Design and Economics|4
+S7|CHN17116|Hazards and Safety in Process Industry|3
+S7|CHN17270|7th Sem Pool Elective|3
+S7|CHN17351|Minor Project|6
+S8|CHN18352|Industrial Training / Major Group Project / Entrepreneurship|16
+POOL|CHN15250|Food Technology & Engineering
+POOL|CHN15251|Process Instrumentation and Measurement
+POOL|CHN15253|Bioenergy Engineering
+POOL|CHN15254|Petroleum Refining and Petrochemicals
+POOL|CHN15255|Industrial Corrosion & Surface Coating
+POOL|CHN15256|Upstream Hydrocarbon Engineering
+POOL|CHN15257|Introduction To Nanoscience And Nanotechnology
+POOL|CHN15258|Lifecycle Assessment & EIA
+POOL|CHN16260|Fertilizer Technology
+POOL|CHN16261|Two Phase Flow and Heat Transfer
+POOL|CHN16262|Industrial Catalysis
+POOL|CHN16263|Advances in Fluidization Engineering
+POOL|CHN16264|Polymer Science and Technology
+POOL|CHN16265|Green Hydrogen and Fuel Cells
+POOL|CHN16266|Introduction To Electrochemical Engineering
+POOL|CHN16267|Solid Waste Management
+POOL|CHN16268|Introduction to Biochemical Engineering
+POOL|CHN16269|Nanomaterials for Energy & Environment
+POOL|CHN17270|Process Modelling and Simulation
+POOL|CHN17271|Process Integration
+POOL|CHN17272|Plantwide Control
+POOL|CHN17274|Introduction To Biochemical Engineering
+POOL|CHN17275|Fluid Flow and Heat Transfer in Microchannel
+POOL|CHN17276|Solar Photovoltaic Energy Systems
+POOL|CHN17277|Biorefinery engineering
+POOL|CHN17278|Biomass Conversion Technologies
+POOL|CHN17279|Green Processes and Product Design
+POOL|CHN16270|Bioprocess And Biosystems Engineering
+POOL|CHN15259|Energy Resources, Economics and Sustainability
+URL|https://www.mnnit.ac.in/images/newstories/2025/biotech/BTech-_Cirriculum_Biotechnology_with_course_code_final.pdf
+B|BT|Biotechnology
+S1|-|Physics/Chemistry|4
+S1|-|Mathematics-I|4
+S1|-|English Language and Technical Communication / Introduction to AI and Machine Learning|3
+S1|BTN11101|Basics of Bio-manufacturing|3
+S1|BTN11102|Introductory Cell and Molecular Biology|3
+S1|-|Engineering Graphics / Workshop and Manufacturing Processes|2
+S1|-|Introduction to Environment and Climate Change|2
+S2|-|Physics/Chemistry|4
+S2|-|Mathematics-II|4
+S2|-|English Language and Technical Communication / Introduction to AI and Machine Learning|3
+S2|BTN12400|Fundamentals of Biotechnology|3
+S2|BTN12101|Biosafety and Bioethics|3
+S2|-|Engineering Graphics / Workshop and Manufacturing Processes|2
+S2|-|Introduction to Environment and Climate Change|2
+S3|BTN13101|Microbiology|4
+S3|BTN13102|Biochemistry|4
+S3|BTN13103|Fundamentals of Biochemical Engineering|3
+S3|MA****|Biostatistics|4
+S3|-|Core Elective CEL 1|3
+S3|HS****|Course offered by HSS department|3
+S3|-|Extra Academic Activity|2
+S4|BTN14101|Bioprocess Engineering|4
+S4|BTN14102|Immunology|4
+S4|BTN14103|Advanced Cell and Molecular Biology|3
+S4|AM****|Biomaterials Science and Engineering|4
+S4|-|Core Elective CEL 2|3
+S4|-|Core Elective CEL 3|3
+S5|BTN15101|Bioinformatics|4
+S5|BTN15102|Microbial Technology|4
+S5|BTN15103|Genetic Engineering|4
+S5|-|Core Elective CEL 4|3
+S5|-|Core Elective CEL 5|3
+S5|-|Extra Academic Activity|2
+S6|BTN16101|Plant Biotechnology|4
+S6|BTN16102|Molecular and Cell Diagnostics|3
+S6|BTN16103|Animal Biotechnology and Cell Culture Technology|4
+S6|-|Core Elective CEL 6|3
+S6|-|Core Elective CEL 7|3
+S6|-|Core Elective CEL 8|3
+S6|-|Core Elective CEL 9|3
+S7|BTN17101|Quality Assurance & Regulatory Affairs|3
+S7|BTN17102|Biomanufacturing (agri, environment and food related microbial products)|4
+S7|BTN17103|Biomanufacturing (Medical, Pharmaceutical related microbial products)|4
+S7|-|Core Elective CEL 10|3
+S7|BTN17351|Mini Project|4
+S8|BTN18352|Major Project / Industrial Training|14
+POOL|BTN13250|Biophysics & Structural Biology
+POOL|BTN13251|Genetics and evolution
+POOL|BTN14250|Enzyme Technology
+POOL|BTN14251|Food Biotechnology
+POOL|BTN14252|IPR & Ethics (Open for Minor)
+POOL|BTN14253|Instrumentation in Biotech
+POOL|BTN15250|Bioreactor & Plant design
+POOL|BTN15251|Environmental Biotechnology
+POOL|BTN15252|Nano-biotechnology
+POOL|BTN15253|Pharmaceutical biotechnology
+POOL|BTN16250|Drug design & delivery
+POOL|BTN16251|Stem Cells and tissue engineering
+POOL|BTN16252|Human physiology & metabolic disorder
+POOL|BTN16253|Bioresource management & Sustainable development
+POOL|BTN16254|Downstream Processing (Open for Minor)
+POOL|BTN16255|Microbiome in health (Open for Minor)
+POOL|BTN16256|Modern Agricultural Biotechnology
+POOL|BTN16257|Emerging Infectious Diseases
+POOL|BTN16258|Algal Biotechnology
+POOL|BTN16800|MOOC course on biotechnology related subjects (student choice) https://onlinecourses.nptel.ac.in/
+POOL|BTN16259|Health & nutrition (Open for Minor)
+POOL|BTN16260|Metabolic engineering & synthetic biology
+POOL|BTN17800|MOOC course on biotechnology related subjects (student choice)
+POOL|BTN17250|Startup, Biobusiness & Bio-Entrepreneurship (Open for Minor)
+URL|https://www.mnnit.ac.in/images/newstories/2024/Course_Structure_and_Curriculum_of_B.Tech._in_Materials_Engineering.pdf
+B|MME|Materials Engineering
+S1|PHN11502|Engineering Physics-II / Engineering Chemistry-II|4
+S1|MAN11101|Mathematics-I|4
+S1|HSN11600|Professional Communication / Introduction to AI and Machine Learning|3
+S1|AMN11103|Introduction to Materials Engineering|3
+S1|AMN11102|Engineering Mechanics|4
+S1|MEN11602|Workshop and Manufacturing Processes / Engineering Graphics|2
+S1|IDN11600|Introduction to Environmental and Climate Change|2
+S1|-|Extra Academic Activity-A / B|2
+S2|CYN12502|Engineering Chemistry-II / Engineering Physics-II|4
+S2|MAN12106|Mathematics-II|4
+S2|CSN12601|Introduction to AI and Machine Learning / Professional Communication|3
+S2|AMN12103|Metallurgical Thermodynamics and Kinetics|4
+S2|AMN12102|Fluids Mechanics|3
+S2|MEN12602|Engineering Graphics / Workshop and Manufacturing Processes|2
+S2|-|Extra Academic Activity-A / B|2
+S3|AMN13111|Phase Diagrams and Phase Transformation|4
+S3|AMN13101|Mechanics of Materials|4
+S3|AMN13112|Extractive Metallurgy|3
+S3|AMN13113|Polymer Science and Engineering|4
+S3|EEN*****|Basic Electrical and Electronics|3
+S3|HSN13601|Management Concepts and Application / Business Economics|3
+S3|-|Extra Academic Activity|2
+S4|AMN14102|Applied Mathematics and Computation|4
+S4|AMN14109|Ceramic Engineering|3
+S4|AMN14110|Electrical, Electronic and Magnetic Materials|3
+S4|AMN14111|Mechanical Behaviour of Materials|4
+S4|AMN14112|Characterization of Materials|4
+S4|-|Extra Academic Activity|2
+S5|AMN15106|Materials Selection and Design|4
+S5|AMN15107|Nano-materials|4
+S5|AMN15108|Advances in Materials Application|3
+S5|AMN15109|Composite Materials|3
+S5|-|Core Elective Course - 1|3
+S5|-|Core Elective Course - 2|3
+S5|AMN15351|Group Project/Research Project-I|2
+S6|AMN16104|Introduction to Computational Materials Science|4
+S6|AMN16105|Materials in Services|4
+S6|-|Core Elective Course - 3|4
+S6|-|Core Elective Course - 4|3
+S6|-|Core Elective Course - 5|3
+S6|HSN16603|Soft Skills and Personality Development|3
+S6|AMN16351|Group Project/Research Project-II|2
+S7|AMN17102|Modelling and Simulation in Materials Processes|3
+S7|AMN17103|Machine Learning in Materials Science|4
+S7|-|Core Elective Course - 6|4
+S7|-|Core Elective Course - 7|3
+S7|-|Core Elective Course - 8|3
+S7|AMN17351|Group Project/Research Project-III|4
+S8|AMN18351|Industrial Training / Group Project|14
+POOL|AMN15255|High Temperature Materials
+POOL|AMN15256|Ferroelectric Materials
+POOL|AMN15257|Energy Materials
+POOL|AMN15258|Smart Materials and Systems
+POOL|AMN15259|Materials for Nuclear Applications
+POOL|AMN15260|Electronic Ceramics
+POOL|AMN15261|Automotive and Aerospace Materials
+POOL|AMN15262|Biomaterials
+POOL|AMN16250|Finite Element Method
+POOL|AMN16251|Optimization Methods in Engineering
+POOL|AMN16252|Non-Destructive Testing
+POOL|AMN16253|Electroacoustic Transducers
+POOL|AMN16254|MEMS and Bio-MEMS
+POOL|AMN16255|Plasma Technology
+POOL|AMN16256|Fatigue and Fracture of Materials
+POOL|AMN16257|Continuum Damage Mechanics
+POOL|AMN16258|Physical Chemistry of Steels
+POOL|AMN17255|Advanced Manufacturing
+POOL|AMN17256|Thin-films and Applications
+POOL|AMN17257|Powder Metallurgy
+POOL|AMN17258|Corrosion Science and Engineering
+POOL|AMN17259|Tribology
+POOL|AMN17260|Life Cycle Assessment
+POOL|AMN17261|Critical Minerals and Supply Chain of Materials
+POOL|AMN17262|Nano-Fluids
+POOL|AMN17263|Carbon Nanotubes and Nanostructures
+POOL|AMN17264|Alternate Routes to Steel Manufacturing
+URL|https://www.mnnit.ac.in/images/newstories/2024/Course_Structure_and_Curriculum_of_B.Tech._Engineering_and_Computational_Mechanics.pdf
+B|ECM|Engineering and Computational Mechanics
+S1|CYN11502|Engineering Chemistry-II / Physics-I|4
+S1|MAN11101|Mathematics-I|4
+S1|HSN11600|Professional Communication / Introduction to AI and Machine Learning|3
+S1|AMN11101|Materials Science and Engineering|3
+S1|AMN11102|Engineering Mechanics|4
+S1|CHN11102|Engineering Thermodynamics|3
+S1|-|Extra Academic Activity-A / B|2
+S2|PHN12501|Engineering Chemistry-II / Physics-I|4
+S2|MAN12107|Mathematics-II|4
+S2|CSN12601|Professional Communication / Introduction to AI and Machine Learning|3
+S2|CSN12401|Data Structures / Introduction to Simulation Tools / Engineering Innovation and Design / Introduction to Engineering|3
+S2|AMN12102|Fluid Mechanics|3
+S2|MEN12102|Engineering Graphics|2
+S2|CHN12400|Environment and Climate Change|2
+S2|-|Extra Academic Activity-A / B|2
+S3|MAN13103|Linear Algebra and Discrete Mathematics|4
+S3|AMN13107|Mechanics of Solids|3
+S3|AMN13108|Biology for Engineers|3
+S3|AMN13109|Thermo-Fluids Engineering|4
+S3|AMN13105|Data Sciences and Machine Learning in Mechanics|4
+S3|AMN13110|Engineering Analysis and Design|3
+S3|-|Management Concepts and Application / Business Economics|3
+S3|-|Extra Academic Activity|2
+S4|AMN14102|Applied Mathematics and Computation|4
+S4|-|Analysis of Algorithms|4
+S4|AMN14105|Advanced Mechanics of Solids|4
+S4|AMN14106|Advanced Fluid Mechanics|3
+S4|AMN14107|Biomechanics|3
+S4|AMN14108|Dynamics of Mechanical Systems|3
+S4|-|Management Concepts and Application / Business Economics|3
+S4|-|Extra Academic Activity|2
+S5|AMN15102|Continuum Mechanics and Constitutive Modeling|4
+S5|AMN15103|Finite Element Methods|4
+S5|AMN15300|Tinkering Lab|3
+S5|AMN15104|Compressible Flow and Computations|3
+S5|AMN15105|Design and Analysis of Experiments|3
+S5|-|Core Elective-I|3
+S5|-|Extra Academic Activity|2
+S6|AMN16351|Group Project|3
+S6|AMN16101|Computational Fluid Dynamics|4
+S6|AMN16102|Mathematics for Geometrical Modeling|4
+S6|AMN16103|Engineering Vibrations|3
+S6|-|Core Elective-II / MOOC|3
+S6|-|Soft Skill and Personality Development|3
+S6|-|Extra Academic Activity|2
+S7|AMN17352|Group Project/Research Project|3
+S7|AMN17101|Digital Image Processing|4
+S7|-|Core Elective-III|3
+S7|-|Core Elective-IV / MOOC|3
+S7|-|Extra Academic Activity|2
+S8|AMN18353|Industrial Training/Major Project|14
+POOL|-|Optimization-I
+POOL|-|Mechanical Behaviour of Materials
+POOL|-|Aerodynamics
+POOL|-|Mechanical System Design
+POOL|-|Structural Mechanics
+POOL|-|Optimization-II
+POOL|-|Soft Robotics
+POOL|-|Characterization of Materials
+POOL|-|Product Design and Development
+POOL|-|Bio-Fluid Dynamics

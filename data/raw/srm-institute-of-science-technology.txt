@@ -1,0 +1,695 @@
+COLLEGE|SRM Institute of Science & Technology, Kattankulathur
+BATCH|B.Tech Curriculum, Regulations 2021
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/computer-science-and-engineering-curriculum-2021.pdf
+B|CSE|Computer Science and Engineering
+S1|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S1|21GNH101J|Philosophy of Engineering|2
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21CYB101J|Chemistry|5
+S1|21BTB102T|Introduction to Computational Biology|2
+S1|21CSS101J|Programming for Problem Solving|4
+S1|21MES101L|Basic Civil and Mechanical Workshop|2
+S1|21PDM101L/21GNM101L|Professional Skills and Practices / Physical and Mental Health using Yoga|0
+S1|21GNM102L/21GNM103L/21GNM104L|National Service Scheme / National Cadet Corps / National Sports Organization|0
+S2|21LEH101T|Communicative English|3
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21PYB102J|Semiconductor Physics and Computational Methods|5
+S2|21MES102L|Engineering Graphics and Design|2
+S2|21EES101T|Electrical and Electronics Engineering|4
+S2|21CSC101T|Object Oriented Design and Programming|3
+S2|21CYM101T|Environmental Science|0
+S2|21PDM102L|General Aptitude|0
+S2|21LEM101T|Constitution of India|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21DCS201P|Design Thinking and Methodology|3
+S3|21CSS201T|Computer Organization and Architecture|4
+S3|21CSC201J|Data Structures and Algorithms|4
+S3|21CSC202J|Operating Systems|4
+S3|21CSC203P|Advanced Programming Practice|4
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S4|21MAB204T|Probability and Queueing Theory|4
+S4|21CSC204J|Design and Analysis of Algorithms|4
+S4|21CSC205P|Database Management Systems|4
+S4|21CSC206T|Artificial Intelligence|3
+S4|-|Professional Elective-I|3
+S4|21PDH209T|Social Engineering|2
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S4|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S5|21MAB302T|Discrete Mathematics|4
+S5|21CSC301T|Formal Language and Automata|3
+S5|21CSC302J|Computer Networks|4
+S5|21CSC305P|Machine Learning|3
+S5|-|Professional Elective – II|3
+S5|-|Open Elective – I|3
+S5|21GNP301L|Community Connect|1
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S6|21CSS303T|Data Science|2
+S6|21CSC303J|Software Engineering and Project Management|3
+S6|21CSC304J|Compiler Design|3
+S6|-|Professional Elective – III|3
+S6|-|Professional Elective – IV|3
+S6|-|Open Elective – II|3
+S6|21CSP302L/21CSP303T|Project / MOOC|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|-|Professional Elective – V|3
+S7|-|Professional Elective – VI|3
+S7|-|Professional Elective – VII|3
+S7|-|Professional Elective – VIII|3
+S7|-|Open Elective –III|3
+S8|21CSP401L|Major Project (or 21CSP402L Major Project [10 cr] + 21CSP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/electronics-and-communication-engineering-curriculum-2021.pdf
+B|ECE|Electronics and Communication Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB101J|Physics: Electromagnetic Theory, Quantum Mechanics, Waves and Optics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21ECC101J|Electronic System and PCB Design|3
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTB103T|Biology|2
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21PDH209T|Social Engineering|2
+S3|21CSS201T|Computer Organization and Architecture|4
+S3|21ECC201T|Solid State Devices|3
+S3|21ECC203T|Digital Logic Design|3
+S3|21ECC205T|Electromagnetic Theory and Interference|3
+S3|21ECC211L|Devices and Digital IC Laboratory|2
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S4|21MAB203T|Probability and Stochastic Processes|4
+S4|21ECC202T|Analog and Linear Electronic Circuits|3
+S4|21ECC204T|Signal Processing|3
+S4|21ECC222L|Analog and Linear Electronic Circuits Laboratory|2
+S4|21CSC206T|Artificial Intelligence|3
+S4|-|Professional Elective-I|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S5|21MAB302T|Discrete Mathematics|4
+S5|21ECC301P|Microprocessor, Microcontroller, and Interfacing Techniques|4
+S5|21ECC303T|VLSI Design and Technology|3
+S5|21ECC311L|VLSI Design Laboratory|2
+S5|-|Professional Elective – II|3
+S5|-|Open Elective – I|3
+S5|21GNP301L|Community Connect|1
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S6|21CSS303T|Data Science|2
+S6|21ECC302T|Analog and Digital Communication|3
+S6|21ECC304T|Microwave and Optical Communication|3
+S6|21ECC322L|Communication Laboratory|2
+S6|-|Professional Elective – III|3
+S6|-|Professional Elective – IV|3
+S6|-|Open Elective – II|3
+S6|21ECP302L/21ECP303T|Project / MOOC|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|21ECC401T|Wireless Communication and Antenna 2 Systems|3
+S7|21ECC402P|Computer Communication and Network Security|3
+S7|-|Professional Elective – V|3
+S7|-|Professional Elective – VI|3
+S7|-|Open Elective –III|3
+S8|21ECP401L|Major Project (or 21ECP402L Major Project [10 cr] + 21ECP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/electrical-and-electronics-engineering-curriculum-2021.pdf
+B|EEE|Electrical and Electronics Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB101J|Physics: Electromagnetic Theory, Quantum Mechanics, Waves and Optics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21EEC101J|Electric Circuits|3
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTB103T|Biology|2
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21MAB209T|Transforms and Computational Techniques|4
+S3|21PDH209T|Social Engineering|2
+S3|21ASS101T|Applied Engineering Mechanics|3
+S3|21EEC201J|Analog Electronics|4
+S3|21EEC202T|Electromagnetic Theory|3
+S3|21EEC203J|Electrical Machines - I|3
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S4|21MAB301T|Probability and Statistics|4
+S4|21EEC204J|Digital System Design|4
+S4|21EEC205J|Electrical Machines - II|3
+S4|21CSC206T|Artificial Intelligence|3
+S4|21EEC206J|Control Systems|3
+S4|21EEC207J|Sensors and Instruments|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S5|21MAB302T|Discrete Mathematics|4
+S5|21EEC301J|Power Electronics|4
+S5|21EEC302T|Digital Signal Processing|3
+S5|21EEC303T|Power System - I|3
+S5|-|Professional Elective – I|3
+S5|-|Open Elective – I|3
+S5|21GNP301L|Community Connect|1
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S6|21CSS303T|Data Science|2
+S6|21EEC304J|Power System - II|4
+S6|21EEC305P|Microcontroller|3
+S6|-|Professional Elective – II|3
+S6|-|Professional Elective – III|3
+S6|-|Open Elective – II|3
+S6|21EEP302L/21EEP303T|Project / MOOC|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|-|Professional Elective – IV|3
+S7|-|Professional Elective – V|3
+S7|-|Professional Elective – VI|3
+S7|-|Professional Elective – VII|3
+S7|-|Open Elective – III|3
+S8|21EEP401L|Major Project (or 21EEP402L Major Project [10 cr] + 21EEP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/electronics-and-instrumentation-engineering-curriculum-2021.pdf
+B|EIE|Electronics and Instrumentation Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB101J|Physics: Electromagnetic Theory, Quantum Mechanics, Waves and Optics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21EIC101J|Sensors and Actuators|4
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTB103T|Biology|2
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21EIC201J|Digital Principles and System Design|4
+S3|21EIC202T|Electrical and Electronic Measurements and Instrumentation|3
+S3|21EIC203J|Electronics for Analog Signal Processing|4
+S3|21PDH209T|Social Engineering|2
+S3|21EIS204T|Industrial Data Communication|3
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S4|21MAB203T|Probability and Stochastic Processes|4
+S4|21CSC206T|Artificial Intelligence|3
+S4|21EIC205J|Analog Integrated Circuits|4
+S4|21EIC206J|Control Systems Design and Analysis|4
+S4|-|Professional Elective-I|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S5|21EIC301P|Embedded System Design|4
+S5|21EIC302J|Process Control|4
+S5|21EIC303T|Discrete Time Signal Processing|3
+S5|21EIC304T|Industrial Instrumentation|3
+S5|-|Professional Elective – II|3
+S5|-|Open Elective – I|3
+S5|21GNP301L|Community Connect|1
+S5|18PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S6|21CSS303T|Data Science|2
+S6|21EIC305J|Industrial Process Automation Systems|4
+S6|21EIC306J|Instrumentation System Design|3
+S6|-|Professional Elective-III|3
+S6|-|Professional Elective-IV|3
+S6|-|Open Elective-II|3
+S6|21EIP302L/21EIP303T|P roject / MOOC|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|21EIC401J|Image Processing|3
+S7|21EIC402J|Power Electronics and its Applications|3
+S7|-|Professional Elective-V|3
+S7|-|Professional Elective-VI|3
+S7|-|Open Elective-III|3
+S8|21EIP401L|Major Project (or 21EIP402L Major Project [10 cr] + 21EIP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/mechanical-engineering-curriculum-2021.pdf
+B|ME|Mechanical Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB101J|Physics: Electromagnetic Theory, Quantum Mechanics, Waves and Optics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21MES101T|Engineering Mechanics|4
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTB103T|Biology|2
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21MEC201T|Engineering Thermodynamics|3
+S3|21MEC202T|Mechanics of Solids|4
+S3|21MEC203T|Engineering Materials and Metallurgy|3
+S3|21MEC204T|Manufacturing Processes and Metrology|3
+S3|21MEC201L|Manufacturing Processes and Metrology Laboratory|1
+S3|21MEC202L|Material Testing Laboratory|1
+S3|21PDH209T|Social Engineering|2
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S4|21MAB202T|Numerical Methods|4
+S4|21CSC206T|Artificial Intelligence|3
+S4|21MEC205T|Fluid Mechanics and Machinery|3
+S4|21MEC206T|Kinematics and Dynamics of Machines|3
+S4|-|Professional Elective – I|3
+S4|21MEC203L|Machine Dynamics Laboratory|1
+S4|21MEC204L|Fluid Dynamics Laboratory|1
+S4|21MEC205L|Mechanical Modeling and Assembly|2
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S5|21MAB301T|Probability and Statistics|4
+S5|21MEC301T|Thermal Systems Engineering|4
+S5|21MEC301P|Design of Mechanical Systems|3
+S5|21MEC302T|Sensors and Control Systems|3
+S5|-|Professional Elective – II|3
+S5|-|Open Elective – I|3
+S5|21MEC301L|Thermal Power Systems Laboratory|1
+S5|21MEC302L|Automation and Control Systems Laboratory|1
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S5|21GNP301L|Community Connect|1
+S6|21CSS303T|Data Science|2
+S6|21MEC301J|Heat and Mass Transfer|4
+S6|21MEC302J|Finite Element Methods|4
+S6|21MEC303T|Industry 4.0|3
+S6|-|Professional Elective – III|3
+S6|21MEP302L/21MEP303T|Project / MOOC|3
+S6|-|Open Elective – II|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|-|Professional Elective – IV|3
+S7|-|Professional Elective – V|3
+S7|-|Open Elective – III|3
+S8|21MEP401L|Major Project (or 21MEP402L Major Project [10 cr] + 21MEP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/mechatronics-engineering-curriculum-2021.pdf
+B|MT|Mechatronics Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB104J|Physics :Mechanics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21MHC101P|Elements of Mechatronics systems|3
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTB103T|Biology|2
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21MHC201T|Electrical Actuators and Drives|3
+S3|21MHC202J|Analog and Digital Electronics|3
+S3|21MHC203J|Fluid power system and Automation|3
+S3|21PDH209T|Social Engineering|2
+S3|21MHS201T|Thermodynamics and Heat Transfer|3
+S3|21MHC204L|Electrical Actuators and Drives Laboratory|1
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S4|21MAB202T|Numerical methods|4
+S4|21CSC206T|Artificial Intelligence|3
+S4|21MHC205T|Microcontroller and Embedded Systems|3
+S4|21MHC206T|Mechanics of Solids and Fluids|3
+S4|21MHC207L|Microcontroller and Embedded Systems Laboratory|1
+S4|21MHC208L|Mechanics of Solids and Fluids Laboratory|1
+S4|21MHC209T|Project Management and Industrial Practices|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|-|Professional Elective – I|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S5|21MAB301T|Probability and Statistics|4
+S5|21MHC301T|System Dynamics and Control|3
+S5|21MHC303J|Measurement, Sensors and Interfaces|3
+S5|21MHC302J|Design and Analysis of Machine Elements|3
+S5|-|Professional Elective – II|3
+S5|-|Open Elective – I|3
+S5|21MHC304L|Modelling and Control Laboratory|1
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S5|21GNP301L|Community Connect|1
+S6|21CSS303T|Data Science|2
+S6|21MHC305J|Manufacturing Processes|3
+S6|21MHC306T|Kinematic Analysis and Dynamics of Mechanisms|3
+S6|21MHC307P|Model Based Systems Engineering|3
+S6|-|Professional Elective – III|3
+S6|21MHP302L/21MHP303T|Project / MOOC|3
+S6|-|Open Elective – II|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioural Psychology|3
+S7|-|Professional Elective – IV|3
+S7|-|Professional Elective – V|3
+S7|-|Professional Elective – VI|3
+S7|-|Professional Elective – VII|3
+S7|-|Open Elective – III|3
+S8|21MHP401L|Major Project (or 21MHP402L Major Project [10 cr] + 21MHP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/automobile-engineering-curriculum-2021.pdf
+B|AUTO|Automobile Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB101J|Physics: Electromagnetic Theory, Quantum Mechanics, Waves and Optics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21AUS101L|Artifact Dissection Lab|1
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21BTB103T|Biology|2
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21MES101T|Engineering Mechanics|4
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21MEC202T|Mechanics of Solids|4
+S3|21MEC203T|Engineering Materials and Metallurgy|3
+S3|21AUC201T|Applied Thermal Engineering|3
+S3|21AUC203J|Manufacturing Technology for Automotive Engineers|3
+S3|21PDH209T|Social Engineering|2
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S3|21MEC202L|Material Testing Laboratory|1
+S4|21MAB202T|Numerical Methods|4
+S4|21CSC206T|Artificial Intelligence|3
+S4|21MEC205T|Fluid Mechanics and Machinery|3
+S4|21AUC202J|Automotive Engines|3
+S4|-|Professional Elective – I|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S4|21MEC204L|Fluid Dynamics Laboratory|1
+S5|21MAB301T|Probability and Statistics|4
+S5|21MEC206T|Kinematics and Dynamics of Machines|3
+S5|21AUC301T|CAD Analysis for Automotive Engineers|3
+S5|21AUC302J|Vehicular Structures and Driveline Systems|3
+S5|-|Professional Elective – II|3
+S5|-|Open Elective – I|3
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S5|21AUC301L|Design of Automotive Systems Laboratory|1
+S5|21GNP301L|Community Connect|1
+S6|21CSS303T|Data Science|2
+S6|21AUC303J|Automotive Electrical and Electronic Systems|3
+S6|21AUC304J|Finite Element Analysis|4
+S6|-|Professional Elective – III|3
+S6|-|Professional Elective – IV|3
+S6|21AUP302L/21AUP303T|Project / MOOC|3
+S6|-|Open Elective – II|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|21AUC401J|Vehicle Dynamics|3
+S7|21AUC402J|Vehicle Maintenance|3
+S7|-|Professional Elective – V|3
+S7|-|Professional Elective – VI|3
+S7|-|Open Elective – III|3
+S8|21AUP401L|Major Project (or 21AUP402L Major Project [10 cr] + 21AUP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/civil-engineering-curriculum-2021.pdf
+B|CE|Civil Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB104J|Physics : Mechanics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21CEC101T|Building Materials in the Built Environment|3
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTB103T|Biology|2
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21CEC201T|Hydro Mechanics and Hydraulic Engineering|3
+S3|21CEC201L|Fluid Mechanics and Machinery Laboratory|1
+S3|21CEC202T|Engineering Surveying|3
+S3|21CEC202L|Surveying Laboratory|1
+S3|21CEC203T|Environmental Engineering and Design|3
+S3|21CEC203L|Environmental Engineering Laboratory|1
+S3|21PDH209T|Social Engineering|2
+S3|21CES201T|Mechanics of Structures|3
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S4|21CEB201J|Applied Geology|4
+S4|21CSC206T|Artificial Intelligence|3
+S4|21CEC204T|Structural Engineering Design-I|3
+S4|21CEC204L|Concrete Technology and Strength of Materials Laboratory|1
+S4|21CEC205T|Geomechanics|3
+S4|21CEC205L|Geomechanics Laboratory|1
+S4|21CEC206T|Irrigation and Water Resources Engineering|3
+S4|21CEC207T|Concrete Technology and Special Concrete|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S5|21MAB301T|Probability and Statistics|4
+S5|21CEC301T|Structural Analysis|3
+S5|21CEC301L|Computer-Aided Civil Engineering Laboratory|1
+S5|21CEC302T|Structural Engineering Design-II|3
+S5|21CEC303T|Transportation Engineering|3
+S5|21CEC303L|Transportation Engineering Laboratory|1
+S5|-|Professional Elective – I|3
+S5|-|Open Elective – I|3
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S5|21GNP301L|Community Connect|1
+S6|21CSS303T|Data Science|2
+S6|21CEC304T|Construction Engineering and 2 Management|3
+S6|-|Professional Elective – II|3
+S6|-|Professional Elective – III|3
+S6|21CEP302L/21CEP303T|Project / MOOC|3
+S6|-|Open Elective – II|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|-|Professional Elective – IV|3
+S7|-|Professional Elective – V|3
+S7|-|Professional Elective – VI|3
+S7|-|Professional Elective – VII|3
+S7|-|Open Elective – III|3
+S8|21CEP401L|Major Project (or 21CEP402L Major Project [10 cr] + 21CEP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/chemical-engineering-curriculum-2021.pdf
+B|CHE|Chemical Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB101J|Physics: Electromagnetic Theory, Quantum Mechanics, Waves and Optics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21CHC101J|Physical and Analytical Chemistry|3
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTB103T|Biology|2
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21CHC202T|Chemical Process Calculations|4
+S3|21CHC203J|Mechanical Operations|3
+S3|21CHC204J|Chemical Engineering Fluid Mechanics|3
+S3|21PDH209T|Social Engineering|2
+S3|21CHS201T|Introduction to Chemical Engineering|3
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S4|21MAB202T|Numerical Methods|4
+S4|21CSC206T|Artificial Intelligence|3
+S4|21CHC205J|Heat Transfer|4
+S4|21CHC206T|Chemical Process Technology|3
+S4|-|Professional Elective – I|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S5|21CHC301T|Chemical Engineering 2 Thermodynamics|4
+S5|21CHC302J|Mass Transfer Applications|4
+S5|21CHS303J|Computational Methods in Chemical Engineering|3
+S5|21CHC304J|Chemical Reaction Engineering|4
+S5|-|Open Elective – I|3
+S5|-|Professional Elective – II|3
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S5|21GNP301L|Community Connect|1
+S6|21CSS303T|Data Science|2
+S6|21CHC305J|Process Dynamics, Control and Instrumentation|3
+S6|21CHC306T|Transport Phenomena|3
+S6|21CHC307J|Process Modeling and Simulation|3
+S6|-|Professional Elective – III|3
+S6|-|Professional Elective – IV|3
+S6|21CHP303T/21CHP302L|MOOC / Project|3
+S6|-|Open Elective – II|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|21CHC401J|Process Equipment Design and Drawing|3
+S7|21CHC402T|Process Economics and Project Management|3
+S7|-|Professional Elective – V|3
+S7|-|Professional Elective – VI|3
+S7|-|Open Elective – III|3
+S8|21CHP401L|Major Project (or 21CHP402L Major Project [10 cr] + 21CHP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/biotechnology-curriculum-2021.pdf
+B|BT|Biotechnology
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB101J|Physics: Electromagnetic Theory, Quantum Mechanics, Waves and Optics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T/21LEH108T|Chinese / French / German / Japanese / Korean / Spanish / Russian|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21BTB105T|Cell Biology|2
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTC101T|Biochemistry|3
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L/21GNM102L/21GNM103L/21GNM104L|General Aptitude / Physical and Mental Health using Yoga / National Service Scheme / National Cadet Corps / National Sports Organization|0
+S3|21CHS251T|Basic Chemical Engineering|3
+S3|21PDH209T|Social Engineering|2
+S3|21BTC201L|Biochemistry Laboratory|2
+S3|21BTC202T|Microbiology|3
+S3|21BTC203L|Cell and Microbiology Laboratory|2
+S3|21BTC204T|Bioprocess Principles|3
+S3|21BTC205L|Bioprocess Principles Laboratory|2
+S3|21BTC206T|Genetics and Cytogenetics|3
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values-II: Understanding Harmony and Ethical Human Conduct|3
+S4|21CHS252J|Chemical Engineering Principles|4
+S4|21CSC206T|Artificial Intelligence|3
+S4|21BTC207T|Molecular Biology|3
+S4|21BTC208L|Molecular Biology Laboratory|2
+S4|21BTC209T|Bioprocess Engineering|3
+S4|21BTC210L|Bioprocess Engineering Laboratory|2
+S4|-|Professional Elective – I|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S5|21MAB303T|Biostatistics for Biotechnologists|4
+S5|21BTC301J|Gene Manipulation and Genomics|4
+S5|21BTC302J|Immunology|4
+S5|21BTC303T|Protein Engineering|3
+S5|-|Professional Elective – II|3
+S5|-|Open Elective – I|3
+S5|21GNP301L|Community Connect|1
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S6|21CSS303T|Data Science|2
+S6|21BTC304T|Animal Biotechnology|3
+S6|21BTC305L|Animal Biotechnology Laboratory|2
+S6|21BTC306T|Plant Biotechnology|3
+S6|-|Professional Elective – III|3
+S6|-|Open Elective – II|3
+S6|21BTP302L/21BTP303T|Project / MOOC|3
+S6|21LEM302T|Indian Traditional Knowledge|0
+S6|21PDM302L|Employability Skills and Practices|0
+S7|21BTC401L|Plant Biotechnology Laboratory|2
+S7|21BTC402J|Bio Separation Technology|4
+S7|-|Professional Elective – IV|3
+S7|-|Professional Elective – V|3
+S7|-|Open Elective – III|3
+S7|21GNH401T|Behavioral Psychology|3
+S7|21BTM191T|Bioethics and IPR|0
+S8|21BTP401L|Major Project (or 21BTP402L Major Project [10 cr] + 21BTP403L Internship [5 cr])|15
+URL|https://webstor.srmist.edu.in/web_assets/downloads/2025/biomedical-engineering-curriculum-2021.pdf
+B|BME|Biomedical Engineering
+S1|21LEH101T|Communicative English|3
+S1|21MAB101T|Calculus and Linear Algebra|4
+S1|21PYB101J|Physics: Electromagnetic Theory, Quantum Mechanics, Waves and Optics|5
+S1|21MES102L|Engineering Graphics and Design|2
+S1|21EES101T|Electrical and Electronics Engineering|4
+S1|21BMC101J|Biomedical Sensors|3
+S1|21CYM101T|Environmental Science|0
+S1|21PDM101L|Professional Skills and Practices|0
+S1|21LEM101T|Constitution of India|0
+S2|21LEH102T/21LEH103T/21LEH104T/21LEH105T/21LEH106T/21LEH107T|Chinese / French / German / Japanese / Korean / Spanish|3
+S2|21GNH101J|Philosophy of Engineering|2
+S2|21MAB102T|Advanced Calculus and Complex Analysis|4
+S2|21CYB101J|Chemistry|5
+S2|21CSS101J|Programming for Problem Solving|4
+S2|21BTB104T|Biology-Human Physiology and Anatomy|2
+S2|21MES101L|Basic Civil and Mechanical Workshop|2
+S2|21PDM102L/21GNM101L|General Aptitude / Physical and Mental Health using Yoga|0
+S2|21GNM102L/21GNM103L/21GNM104L|NSS / NCC / NSO|0
+S3|21MAB201T|Transforms and Boundary Value Problems|4
+S3|21BMC202T|Biomedical Signals and Systems|3
+S3|21BMC203J|Electric and Electronic Circuits|4
+S3|21BMC204J|Digital Logic for Medical Systems|3
+S3|21PDH201T|Social Engineering|2
+S3|21PYS202T|Medical Physics|3
+S3|21LEM201T|Professional Ethics|0
+S3|21PDM201L|Verbal Reasoning|0
+S3|21LEM202T|Universal Human Values– Understanding Harmony and Ethical Human Conduct|3
+S4|21MAB202T|Numerical Methods|4
+S4|21CSE206T|Artificial Intelligence|3
+S4|21BMC205J|Integrated Circuit Design for Bioinstrumentation|3
+S4|21BMC206J|Biomedical Instrumentation|4
+S4|21BMC207J|Biomaterials and Tissue Interaction|3
+S4|-|Professional Elective – I|3
+S4|21DCS201P|Design Thinking and Methodology|3
+S4|21PDM202L|Critical and Creative Thinking Skills|0
+S5|21MAB301T|Probability and Statistics|4
+S5|21BMC301J|Biomedical Signal Processing|4
+S5|21BMC302J|Microcontrollers and its Application in Medicine|4
+S5|21BMC303T|Principles of Medical Imaging|3
+S5|-|Professional Elective – II|3
+S5|-|Open Elective – I|3
+S5|21PDM301L|Analytical and Logical Thinking Skills|0
+S5|21LEM301T|Indian Art Form|0
+S5|21GNP301L|Community Connect|1
+S6|21CSS303T|Data Science|2
+S6|21BMC304J|Medical Image Processing|3
+S6|21BMC305T|Biocontrol Systems|3
+S6|-|Professional Elective – III|3
+S6|-|Professional Elective – IV|3
+S6|21BMP303T/21BMP302L|MOOC / Project|3
+S6|-|Open Elective – II|3
+S6|21PDM302L|Employability Skills and Practices|0
+S6|21LEM302T|Indian Traditional Knowledge|0
+S7|21GNH401T|Behavioral Psychology|3
+S7|-|Professional Elective – V|3
+S7|-|Professional Elective – VI|3
+S7|21BMC401J|Biomechanics|3
+S7|21BMC402J|Biomedical Equipments for Clinical Applications|3
+S7|-|Open Elective – III|3
+S8|21BMP401L|Major Project (or 21BMP402L/21BMP403L Major Project / Internship)|15
