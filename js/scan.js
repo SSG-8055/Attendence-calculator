@@ -3,7 +3,7 @@
 // slot we couldn't read. Every detected class is shown for review before saving.
 import { ALIASES } from "./assistant.js";
 
-const OCR_URL = "https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.esm.min.js";
+const OCR_URL = "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.esm.min.js";
 const DAY_RE = /^(mon|tue|tues|wed|thu|thur|thurs|fri|sat|sun)(day|nesday|sday|urday|rsday)?[.:,]?$/i;
 const DAY_NUM = { sun: 0, mon: 1, tue: 2, wed: 3, thu: 4, fri: 5, sat: 6 };
 const NOISE = /^(lunch|break|recess|free|library|lib|sports|tea|-+|—|\||\/)$/i;
