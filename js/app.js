@@ -3,6 +3,7 @@ import { BRANCH_LIST, getSubjects, KIND_LABEL } from "./data/curriculum.js";
 import { load, save, makeSubject, uid, validateImport, defaultState } from "./store.js";
 import { pct, fmtPct, canSkip, mustAttend, band, outlook, countScheduled, todayISO, addDays, effectiveAttended, net } from "./calc.js";
 import { answer, SUGGESTIONS } from "./assistant.js";
+import { playIntro } from "./intro.js";
 import { ACCOUNT, initAccount, scheduleSync, openAuth, accountSectionHTML, bindAccountSection, accountChipHTML } from "./account.js";
 
 let S = load();
@@ -151,42 +152,16 @@ function streak() {
 
 // ---------- intro ----------
 function intro(first) {
-  const el = $("#intro");
-  el.hidden = false;
-  el.innerHTML = `
-    <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
-    <div class="intro-inner">
-      <div class="intro-ring">${ring(0, 75, 180, 12, false)}<div class="intro-count">0<span>%</span></div></div>
-      <h1 class="intro-title">${"Bunkwise".split("").map((c, i) => `<span style="animation-delay:${0.6 + i * 0.06}s">${c}</span>`).join("")}</h1>
-      <p class="intro-tag">Know exactly when you can skip, and when you really can't.</p>
-      <ul class="intro-points">
-        <li style="animation-delay:1.5s">📚 Subject-wise + net attendance for B.Tech</li>
-        <li style="animation-delay:1.7s">🔔 Alerts before you slip under 75%</li>
-        <li style="animation-delay:1.9s">🤖 Buddy answers only from your real numbers</li>
-      </ul>
-      <button class="btn primary big intro-go" style="animation-delay:2.2s">${first ? "Let's set you up" : "Open my dashboard"} →</button>
-      ${first ? `<p class="intro-login">Already have an account? <button class="link" id="intro-login">Log in</button></p>` : ""}
-      <p class="intro-foot">Works without an account. Sign up anytime to save your data.</p>
-    </div>`;
-  const fg = $(".ring-fg", el);
-  const c = Number(fg.style.getPropertyValue("--c"));
-  const target = first ? 75 : Math.round(net(S.subjects, S.settings).percent ?? 75);
-  const start = performance.now();
-  const dur = 1400;
-  const step = (now) => {
-    const t = Math.min(1, (now - start) / dur);
-    const e = 1 - Math.pow(1 - t, 3);
-    const v = target * e;
-    fg.setAttribute("stroke-dashoffset", c - (v / 100) * c);
-    $(".intro-count", el).innerHTML = `${Math.round(v)}<span>%</span>`;
-    if (t < 1) requestAnimationFrame(step);
-  };
-  requestAnimationFrame(step);
-  const close = () => { el.classList.add("out"); setTimeout(() => { el.hidden = true; el.classList.remove("out"); }, 600); };
-  $(".intro-go", el).onclick = () => { close(); if (first) onboarding(); };
-  const il = $("#intro-login", el);
-  if (il) il.onclick = (e) => { e.stopPropagation(); close(); onboarding(); openAuth("login"); };
-  if (!first) { el.onclick = close; setTimeout(() => { if (!el.hidden) close(); }, 3600); }
+  const n = first ? null : net(S.subjects, S.settings);
+  const sample = { attended: 39, held: 48 };
+  playIntro($("#intro"), {
+    first,
+    attended: n && n.total ? n.attended : sample.attended,
+    held: n && n.total ? n.total : sample.held,
+    required: S.settings.required || 75,
+    onGo: () => { if (first) onboarding(); },
+    onLogin: () => { onboarding(); openAuth("login"); },
+  });
 }
 
 // ---------- onboarding ----------
@@ -368,7 +343,17 @@ function drawOnboarding() {
 
 // ---------- views ----------
 let VIEW = "home";
-function go(v) { VIEW = v; location.hash = v; render(); window.scrollTo({ top: 0, behavior: "smooth" }); }
+function go(v) {
+  const swap = () => { VIEW = v; location.hash = v; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+  if (document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.startViewTransition(swap); else swap();
+}
+// soft spotlight on cards follows the pointer
+document.addEventListener("pointermove", (e) => {
+  const c = e.target.closest?.(".panel, .sub-card");
+  if (!c) return;
+  const r = c.getBoundingClientRect();
+  c.style.setProperty("--mx", `${e.clientX - r.left}px`); c.style.setProperty("--my", `${e.clientY - r.top}px`);
+}, { passive: true });
 
 function subjectCard(s) {
   const a = effectiveAttended(s, S.settings), r = reqOf(s), p = pct(a, s.total);
