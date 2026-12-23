@@ -1,6 +1,6 @@
 COLLEGE|IIIT Delhi
 URL|https://iiitd.ac.in/sites/default/files/docs/education/2024/2024-May-BTech(CSE)-Regulations.pdf
-BATCH|B.Tech (CSE) Regulations, May 2024 (2019 batch onwards; first year only, later semesters are flexible/indicative)
+BATCH|B.Tech (CSE) Regulations, May 2024 (semesters 1-2 per the first-year table for 2019 batch onwards; semesters 3-5 core courses per the indicative table for 2020 batch onwards, which prints no per-course credits; semesters 6-8 have no prescribed courses; 156 credits to graduate)
 B|CSE|B.Tech. Computer Science and Engineering
 S1|-|Introduction to Programming|4
 S1|-|Digital Circuits|4
@@ -12,3 +12,15 @@ S2|-|Basic Electronics|4
 S2|-|Probability and Statistics|4
 S2|-|Computer Organization|4
 S2|-|SSH Elective|4|E
+S3|-|Advanced Programming|
+S3|-|Operating Systems|
+S3|-|Discrete Structures / Discrete Mathematics|
+S3|-|Math 3 / Signals & Systems / Embedded Logic Design slot||E
+S3|-|SSH Elective||E
+S4|-|Fundamentals of Database Management Systems|
+S4|-|Practical Bioinformatics / Prototyping Interactive Systems / Theory of Computation||E
+S4|-|Algorithm Design and Analysis|
+S4|-|Math 4 / Graph Theory slot||E
+S5|-|Computer Networks|
+S5|-|Technical Communication|
+S5|-|Environmental Sciences|

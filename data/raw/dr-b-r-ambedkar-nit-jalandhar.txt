@@ -1,73 +1,993 @@
 COLLEGE|Dr B R Ambedkar NIT Jalandhar
-URL|https://v1.nitj.ac.in/nitj_files/links/BTech(ME)Curriculum-2022-26_Batch_22745.pdf
-BATCH|2022-26 batch curriculum
+URL|https://nitj.ac.in/files/1765276908389-B.Tech%20CSE.pdf
+BATCH|2023 batch onwards
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MAFC0101|Mathematics-I|4
+S1|ICFC0101|Elements of Electrical and Electronics Engineering|3
+S1|CSDC0101|Digital Circuits and Logic Design|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|IDFC0101|Environmental Sciences|3
+S1|ICFC0131|Electrical and Electronics Lab|1|L
+S1|CSFC0131|Computer Programming Lab|1|L
+S1|HMFC0131|English Communication Lab|1|L
+S1|IDFC0131|Environmental Sciences Lab|1|L
+S1|-|Foundation Elective-1|1|E
+S2|MAFC0102|Mathematics-II|4
+S2|PHFC0104|Applied Physics|3
+S2|ITFC0101|Problem Solving using Python|2
+S2|CSDC0102|Discrete Structures|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|PHFC0134|Applied Physics Lab|1|L
+S2|ITFC0131|Python Lab|1|L
+S2|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S2|-|Foundation Elective-2|1|E
+S3|CSDC0201|Data Structures and Algorithms|3
+S3|CSDC0203|Object Oriented Programming|3
+S3|CSDC0205|Computer Organization and Architecture|3
+S3|CSDC0207|Data Visualization for Product Design|4
+S3|CSDC0209|Probability and Statistics|4
+S3|HMDC0201|Business Economics and Financial Accounting|3
+S3|CSDC0231|Data Structures and Algorithms Laboratory|2|L
+S3|CSDC0233|Object Oriented Programming Laboratory|1|L
+S3|CSDC0235|Computer Organization and Architecture Laboratory|1|L
+S3|CSDC0237|Data Visualization for Product Design Laboratory|1|L
+S4|CSDC0202|Database Management Systems|3
+S4|CSDC0204|Design and Analysis of Algorithms|3
+S4|CSDC0206|Computer Networks|3
+S4|CSDC0208|Formal Language and Automata Theory|4
+S4|ECDC0214|Microprocessor and Microcontroller|3
+S4|-|Foundation Elective|1|E
+S4|CSDC0232|Database Management Systems Laboratory|1|L
+S4|CSDC0234|Design and Analysis of Algorithms Laboratory|2|L
+S4|CSDC0236|Computer Networks Laboratory|1|L
+S4|ECDC0244|Microprocessor and Microcontroller Laboratory|1|L
+S5|CSDC0301|Artificial Intelligence|3
+S5|CSDC0303|Compiler Design|3
+S5|CSDC0305|Operating Systems|3
+S5|CSDC0307|Data Mining and Analytics|3
+S5|-|Department Elective – I/ Generic Elective - I|3|E
+S5|CSDC0333|Compiler Design Laboratory|1|L
+S5|CSDC0335|Operating Systems Laboratory|1|L
+S5|CSDC0337|Data Mining and Analytics Laboratory|1|L
+S5|CSTR0300|Industrial Practical Training (after 4thSem)|2|P
+S5|CSPR0301|Project-1 (Phase-I)|2|P
+S6|CSDC0302|Computer Graphics and Image Processing|3
+S6|CSDC0304|Information Security Systems|3
+S6|CSDC0306|Machine Learning|3
+S6|CSDC0308|Software Engineering|3
+S6|-|Department Elective – 2/ Generic Elective - 2|3|E
+S6|CSDC0332|Computer Graphics and Image Processing Laboratory|1|L
+S6|CSDC0334|Information Security System Laboratory|1|L
+S6|CSDC0336|Machine Learning Laboratory|1|L
+S6|CSDC0338|Software Engineering Laboratory|1|L
+S6|CSPR0302|Project-1 (Phase-II)|2|P
+S7|-|Department Elective – 3/ Generic Elective|3|E
+S7|-|Department Elective – 4/ Generic Elective|3|E
+S7|-|Department Elective – 5/ Generic Elective|3|E
+S7|CSTR0400|Industrial Practical Training (after 6th Sem)|3|P
+S7|CSPR0401|Project-2|4|P
+S8|-|Department Elective – 6/ Generic Elective|3|E
+S8|-|Department Elective – 7/ Generic Elective|3|E
+S8|-|Department Elective – 8/ Generic Elective|3|E
+S8|CSPR0402|Project-2|4|P
+URL|https://nitj.ac.in/files/1765277266670-B.Tech%20DSE.pdf
+BATCH|2023 batch onwards
+B|DS|B.Tech. Data Science and Engineering
+S1|MAFC0101|Mathematics-I|4
+S1|ICFC0101|Elements of Electrical and Electronics Engineering|3
+S1|CSDC0101|Digital Circuits and Logic Design|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|IDFC0101|Environmental Sciences|3
+S1|ICFC0131|Electrical and Electronics Lab|1|L
+S1|CSFC0131|Computer Programming Lab|1|L
+S1|HMFC0131|English Communication Lab|1|L
+S1|IDFC0131|Environmental Sciences Lab|1|L
+S1|-|Foundation Elective-1|1|E
+S2|MAFC0102|Mathematics-II|4
+S2|PHFC0104|Applied Physics|3
+S2|ITFC0101|Problem Solving using Python|2
+S2|CSDC0102|Discrete Structures|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|PHFC0134|Applied Physics Lab|1|L
+S2|ITFC0131|Python Lab|1|L
+S2|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S2|-|Foundation Elective-2|1|E
+S3|CSDC0201|Data Structures and Algorithms|3
+S3|CSDC0203|Object Oriented Programming|3
+S3|CSDC0205|Computer Organization and Architecture|3
+S3|CSDC0207|Data Visualization for Product Design|4
+S3|CSDC0211|Mathematical Foundation for Data Science - I|4
+S3|HMDC0201|Business Economics and Financial Accounting|3
+S3|CSDC0231|Data Structures and Algorithms Laboratory|2|L
+S3|CSDC0233|Object Oriented Programming Laboratory|1|L
+S3|CSDC0235|Computer Organization and Architecture Laboratory|1|L
+S3|CSDC0237|Data Visualization for Product Design Laboratory|1|L
+S4|CSDC0202|Database Management Systems|3
+S4|CSDC0204|Design and Analysis of Algorithms|3
+S4|CSDC0206|Computer Networks|3
+S4|CSDC0210|Natural Language Processing|3
+S4|CSDC0212|Mathematical Foundation for Data Science - II|4
+S4|-|Foundation Elective|1|E
+S4|CSDC0232|Database Management Systems Laboratory|1|L
+S4|CSDC0234|Design and Analysis of Algorithms Laboratory|2|L
+S4|CSDC0236|Computer Networks Laboratory|1|L
+S4|CSDC0240|Natural Language Processing Laboratory|1|L
+S5|CSDC0301|Artificial Intelligence|3
+S5|CSDC0305|Operating Systems|3
+S5|CSDC0307|Data Mining and Analytics|3
+S5|CSDC0309|Computer Vision|3
+S5|-|Department Elective – I/ Generic Elective - I|3|E
+S5|CSDC0335|Operating Systems Laboratory|1|L
+S5|CSDC0337|Data Mining and Analytics Laboratory|1|L
+S5|CSDC0339|Computer Vision Laboratory|1|L
+S5|CSTR0300|Industrial Practical Training (after 4thSem)|2|P
+S5|CSPR0301|Project-1 (Phase-I)|2|P
+S6|CSDC0304|Information Security Systems|3
+S6|CSDC0306|Machine Learning|3
+S6|CSDC0308|Software Engineering|3
+S6|CSDC0310|Deep Learning|3
+S6|-|Department Elective – 2/ Generic Elective - 2|3|E
+S6|CSDC0334|Information Security System Laboratory|1|L
+S6|CSDC0336|Machine Learning Laboratory|1|L
+S6|CSDC0338|Software Engineering Laboratory|1|L
+S6|CSDC0340|Deep Learning Laboratory|1|L
+S6|CSPR0302|Project-1 (Phase-II)|2|P
+S7|-|Department Elective – 3/ Generic Elective|3|E
+S7|-|Department Elective – 4/ Generic Elective|3|E
+S7|-|Department Elective – 5/ Generic Elective|3|E
+S7|CSTR0400|Industrial Practical Training (after 6th Sem)|3|P
+S7|CSPR0401|Project-2|4|P
+S8|-|Department Elective – 6/ Generic Elective|3|E
+S8|-|Department Elective – 7/ Generic Elective|3|E
+S8|-|Department Elective – 8/ GenericElective|3|E
+S8|CSPR0402|Project-2|4|P
+URL|https://nitj.ac.in/files/1784547832301-ECE%20Curriculum%202025%20onwards.pdf
+BATCH|2025 batch onwards
+B|ECE|B.Tech. Electronics and Communication Engineering
+S1|MAFC0101|Mathematics-I|4
+S1|PHFC0103|Applied Physics|3
+S1|ECDC0101|Circuit Theory|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|IDFC0101|Environmental Sciences|3
+S1|PHFC0133|Applied Physics (Lab)|1|L
+S1|CSFC0131|Computer Programming Lab|1|L
+S1|HMFC0131|English Communication Lab|1|L
+S1|IDFC0131|Environmental Sciences Lab|1|L
+S1|-|Foundation Elective-1|1|E
+S2|MAFC0102|Mathematics-II|4
+S2|EEFC0102|Basic Electrical Sciences|3
+S2|ITFC0101|Problem Solving using Python|2
+S2|ECDC0102|Basic Electronics|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|EEFC0132|Basic Electrical Sciences (Lab)|1|L
+S2|ITFC0131|Problem Solving using Python Lab|1|L
+S2|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S2|-|Foundation Elective-2|1|E
+S3|ECDC0201|Electromagnetic Field Theory and Transmission Lines|4
+S3|ECDC0203|Electronic Devices and Circuits with Product Design|3
+S3|ECDC0205|Digital Electronics|3
+S3|ECDC0207|Signals and Systems|4
+S3|ECDC0209|Analog Communication|2
+S3|CSDC0201|Data Structures and Algorithms|3
+S3|CSDC0261|Data Structures Laboratory|1|L
+S3|ECDC0233|Electronic Devices and Circuits Laboratory|1|L
+S3|ECDC0235|Digital Electronics Laboratory|1|L
+S4|CSDC0202|Data Base Management System|3
+S4|ECDC0204|Analog Integrated Circuits|3
+S4|ECDC0206|Digital Communication Systems|3
+S4|ECDC0208|VLSI Circuit Design|3
+S4|ECDC0210|Probability and Stochastic Process|4
+S4|ECDC0234|Analog Integrated Circuits Laboratory|1|L
+S4|ECDC0236|Analog and Digital Communication Laboratory|1|L
+S4|ECDC0238|VLSI Laboratory I|1|L
+S4|CSDC0232|Database Management System Laboratory|1|L
+S4|ECFE|Universal Human Values FE-3|1
+S5|ECDC0301|Antenna and Wave Propagation|3
+S5|ECDC0303|Advanced Microprocessor and Peripherals|3
+S5|ECDC0305|Data Communication Networks and Internet of Things|3
+S5|ECDC0307|Digital Signal Processing|3
+S5|ECDC0321|Quantum Communication|3
+S5|-|Elective 1|3|E
+S5|ECDC0331|Antenna Design Laboratory|1|L
+S5|ECDC0333|Advanced Microprocessor and Peripherals Laboratory|1|L
+S5|ECDC0335|Data Communication Networks and IoT Laboratory|1|L
+S5|ECDC0337|Digital Signal Processing Laboratory|1|L
+S5|-|Project 1 (Phase-I)|2|P
+S5|-|Industrial training|2
+S6|ECDC0302|Microwave Engineering|3
+S6|ECDC0304|Digital Design with HDL|3
+S6|ECDC0306|Control System|3
+S6|ECDC0308|Advanced Mobile Communication|3
+S6|-|Elective-2|3|E
+S6|ECDC0332|Microwave Engg. Laboratory|1|L
+S6|ECDC0334|Digital Design with HDL Laboratory|1|L
+S6|ECDC0338|Advanced Mobile Communication Laboratory|1|L
+S6|ECDC0336a/ECDC0336b|BSP Laboratory /Image Processing Laboratory|1|L
+S6|-|Project1(Phase II)|2|P
+S7|-|Elective 3|3|E
+S7|-|Elective 4|3|E
+S7|-|Elective 5|3|E
+S7|-|Training (during summer break)|3|P
+S7|-|Project|4|P
+S8|-|Elective 6|3|E
+S8|-|Elective 7|3|E
+S8|-|Elective 8|3|E
+S8|-|Project|4|P
+URL|https://nitj.ac.in/files/1784547891810-EVE%20Curriculum%202025%20onwards.pdf
+BATCH|2025 batch onwards
+B|VLSI|B.Tech. Electronics and VLSI Engineering
+S1|MAFC0101|Mathematics-I|4
+S1|PHFC0103|Applied Physics|3
+S1|ECDC0101|Circuit Theory|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|IDFC0101|Environmental Sciences|3
+S1|PHFC0133|Applied Physics (Lab)|1|L
+S1|CSFC0131|Computer Programming Lab|1|L
+S1|HMFC0131|English Communication Lab|1|L
+S1|IDFC0131|Environmental Sciences Lab|1|L
+S1|-|Foundation Elective-1|1|E
+S2|MAFC0102|Mathematics-II|4
+S2|EEFC0102|Basic Electrical Sciences|3
+S2|ITFC0101|Problem Solving using Python|2
+S2|ECDC0102|Basic Electronics|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|EEFC0132|Basic Electrical Sciences (Lab)|1|L
+S2|ITFC0131|Problem Solving using Python Lab|1|L
+S2|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S2|-|Foundation Elective-2|1|E
+S3|ECDC0201|Electromagnetic Field Theory and Transmission Lines|4
+S3|ECDC0203|Electronic Devices and Circuits with Product Design|3
+S3|ECDC0205|Digital Electronics|3
+S3|ECDC0207|Signals and Systems|4
+S3|ECDC0211|Analog and Digital Communication|3
+S3|CSDC0201|Data Structures and algorithms|3
+S3|CSDC0261|Data Structures Laboratory|1|L
+S3|ECDC0233|Electronic Devices and Circuits Laboratory|1|L
+S3|ECDC0235|Digital Electronics Laboratory|1|L
+S4|CSDC0202|Data Base Management System|3
+S4|ECDC0204|Analog Integrated Circuits|3
+S4|ECDC0212|Low Power VLSI Design|2
+S4|ECDC0208|VLSI Circuit Design|3
+S4|ECDC0216|Computer Organization and System Architecture|3
+S4|ECDC0234|Analog Integrated Circuits Laboratory|1|L
+S4|ECDC0236|Analog and Digital Communication Laboratory|1|L
+S4|ECDC0238|VLSI Laboratory I|1|L
+S4|CSDC0232|Data Base Management System Laboratory|1|L
+S4|ECFE|Universal Human Values FE-3|1
+S5|ECDC0311|CMOS Analog IC Design|3
+S5|ECDC0303|Advanced Microprocessor and Peripherals|3
+S5|ECDC0305|Data Communication Networks and Internet of Things|3
+S5|ECDC0307|Digital Signal Processing|4
+S5|ECDC0313|IC Technology|2
+S5|-|Elective 1|3|E
+S5|ECDC0339|VLSI Laboratory-II|1|L
+S5|ECDC0333|Advanced Microprocessor and Peripherals Laboratory|1|L
+S5|ECDC0335|Data Communication Networks and IoT Laboratory|1|L
+S5|ECDC0337|Digital Signal Processing Laboratory|1|L
+S5|-|Project 1 (Phase-I)|2|P
+S5|-|Industrial training|2
+S6|ECDC0312|VLSI Testing|3
+S6|ECDC0304|Digital Design with HDL|3
+S6|ECDC0306|Control System|3
+S6|ECDC0314|Quantum Materials and Devices|3
+S6|ECDC0310|Semiconductor Device Characterizations|2
+S6|-|Elective-2|3|E
+S6|ECDC0342|Semiconductor Device Characterizations Laboratory|1|L
+S6|ECDC0334|Digital Design with HDL Laboratory|1|L
+S6|ECDC0340|Quantum Device and Fabrication Laboratory|1|L
+S6|-|Project 1(Phase II)|2|P
+S7|-|Elective 3|3|E
+S7|-|Elective 4|3|E
+S7|-|Elective 5|3|E
+S7|-|Training (during summer break)|3|P
+S7|-|Project|4|P
+S8|-|Elective 6|3|E
+S8|-|Elective 7|3|E
+S8|-|Elective 8|3|E
+S8|-|Project|4|P
+URL|https://nitj.ac.in/files/1784184205265-Curriculum%20Scheme_B.Tech-EE_1st%20-%208th%20Sem_2026-Batch%20Onward.pdf
+BATCH|2026 batch onwards
+B|EE|B.Tech. Electrical Engineering
+S1|MAFC0102|Mathematics-II|4
+S1|PHFC0105|Applied Physics for Electrical Engineering (Foundation Course-1)|3
+S1|EEDC0101|Basic Electrical Engineering (Department Core-1)|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|IDFC0101|Environmental Sciences|3
+S1|PHFC0135|Applied Physics Lab for Electrical Engineering|1|L
+S1|CSFC0131|Computer Programming Laboratory|1|L
+S1|HMFC0131|English Communication Laboratory|1|L
+S1|IDFC0131|Environmental Sciences Laboratory|1|L
+S1|-|Foundation Elective-1|1|E
+S2|MAFC0101|Applied Mathematics-I|4
+S2|MEFC0102|Elements of Mechanical Engineering|3
+S2|ITFC0101|Problem Solving with Python|2
+S2|EEDC0102|EMF Theory|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|MEFC0132|Elements of Mechanical Engineering Lab|1|L
+S2|ITFC0131|Problem Solving with Python Laboratory|1|L
+S2|WPFC0100|Product Realization through Manufacturing Processes (Workshop Practice)|2
+S2|-|Foundation Elective-2|1|E
+S3|EEDC0203|Circuit Theory (Department Core-3)|3
+S3|EEDC0205|Electrical Machines-I (Department Core-4)|3
+S3|ECDC0215|Electronic Devices and Analog Integrated Circuits (Other Department Core)|3
+S3|CSDC0201|Data Structures and Algorithms (Other Department Core)|3
+S3|EEDC0207|Digital Electronics (Department Core-5)|3
+S3|EEDC0209|Measurements and Instrumentation (Department Core-6)|3
+S3|EEDC0233|Measurements and Circuits Laboratory (DC-3 Lab)|1|L
+S3|EEDC0235|Electrical Machines-I Laboratory (DC-4 Lab)|1|L
+S3|ECDC0245|Analog and Digital Electronic Circuit Laboratory (DC-5 Lab)|1|L
+S3|CSDC0261|Data Structures Laboratory (DC-6 Lab)|1|L
+S4|MCDC0206|Mathematics for Electrical Engineering (Other Department Core) - Fixed Credits|4
+S4|EEDC0204|Power Electronics (Department Core-7)|3
+S4|EEDC0206|Introduction to Machine Learning (Department Core-8)|2
+S4|EEDC0208|Electrical Machines- II (Department Core-9)|4
+S4|EEDC0210|Generation of Electric Power (Department Core-10)|3
+S4|ITDC0212|Fundamentals of Software Development (Other Department Core)|2
+S4|EEDC0234|Power Electronics Laboratory (DC-7 Lab)|1|L
+S4|EEDC0236|Machine Learning Laboratory (DC-8 Lab)|1|L
+S4|EEDC0238|Electrical Machines-II Laboratory (DC-9 Lab)|1|L
+S4|PDFE0204|Professional Ethics (Foundation Elective**-3) - Fixed Credits|1|E
+S5|HMDC0303/HMDC0305/HMDC0307|Economics for Engineers / Human Resource Management / Entrepreneurship Development and Management (Other Department Core)|3
+S5|EEDC0311|Transmission and Distribution of Electric Power (Department Core-11)|3
+S5|EEDC0313|Control System Engineering (Department Core-12)|3
+S5|EEDC0315|Digital Signal Processing (Department Core-13)|3
+S5|EEDC0317|Microprocessors and Interfacing (Department Core-14)|3
+S5|-|(Department Elective-1/Generic Elective*) - Fixed Credits|3|E
+S5|EEDC0343|Control System Laboratory (DC-12 Lab)|1|L
+S5|EEDC0345|Digital Signal Processing Laboratory (DC-13 Lab)|1|L
+S5|EEDC0347|Microprocessors and Interfacing Laboratory (DC-14 Lab)|1|L
+S5|EEPR0301|Project-1 (Phase-I)/Minor Project - Fixed Credits|2|P
+S5|EETR0325|Industrial Training (After 4th semester) - Fixed Credits|2|P
+S6|EEDC0312|Power System Analysis (Department Core-15)|4
+S6|EEDC0314|High Voltage Engineering (Department Core-16)|3
+S6|EEDC0316|Switchgear and Protection (Department Core-17)|3
+S6|EEDC0318|Electric Drives (Department Core-18)|3
+S6|-|(Department Elective-2/ Generic Elective*) – Fixed Credits|3|E
+S6|EEDC0342|Power System Laboratory (DC-15 Lab)|1|L
+S6|EEDC0344|High Voltage Engineering Laboratory (DC-16 Lab)|1|L
+S6|EEDC0348|Electric Drives Laboratory (DC-18 Lab)|1|L
+S6|EEPR0302|Project-1 (Phase-II )/ Minor Project - Fixed Credits|2|P
+S6|-|Industrial Lectures (minimum 4)|0
+S7|-|(Department Elective-3/ Generic Elective*)|3|E
+S7|-|(Department Elective-4/ Generic Elective*)|3|E
+S7|-|(Department Elective-5/ Generic Elective*)|3|E
+S7|EETR0400|Industrial Training (After 6th Semester)|3|P
+S7|EEPR0401|Project-2 (Phase-I)|4|P
+S7|-|Industrial Lectures (minimum 4)|0
+S8|-|(Department Elective-6/ Generic Elective*)|3|E
+S8|-|(Department Elective-7/ Generic Elective*)|3|E
+S8|-|(Department Elective-8/ Generic Elective*)|3|E
+S8|EEPR0402|Project-2 (Phase-I)|4|P
+URL|https://nitj.ac.in/files/1779869043111-Syllabus_ME_2025%20Batch%20Onwards.pdf
+BATCH|2025 batch onwards (Semester V rows add up to 30 credits although the document prints a total of 24)
 B|ME|B.Tech. Mechanical Engineering
-S1|PHCI-101|Applied Physics-A|4
-S1|MECI-101|Elements of Mechanical Engineering|4
-S1|CSCI-101|Computer Programming|3
-S1|MACI-101|Applied Mathematics-I|4
-S1|HMCI-101|Management, Principles & Practices|3
-S1|MECI-102|Engineering Graphics and CADD|3|L
-S1|PHCI-102|Applied Physics-A Lab|1
-S1|CSCI-102|Computer Programming Lab|1
-S2|CYCI-101|Applied Chemistry-A|4
-S2|MACI-102|Applied Mathematics-II|4
-S2|ICCI-101|Basic Electrical Science|4
-S2|HMCI-102|English Communication & Report Writing|3
-S2|IPCI-101|Manufacturing Processes|2
-S2|IPCI-102|Product Realization Through Manufacturing Laboratory|2
-S2|HMCI-103|English Communication Lab|1
-S2|CYCI-103|Applied Chemistry-A Lab|1
-S2|CYCI-104|Environmental Studies|3
-S3|MEPC-201|Strength of Materials|4
-S3|MEPC-203|Theory of Machines|4
-S3|MEPC-205|Machine Drawing|4
-S3|MEPC-207|Applied Thermodynamics-I|4
-S3|MEPC-209|Material Science and Metallurgy|3
-S3|MEPC-211|Fluid Mechanics-I|4
-S3|MEPC-213|Strength of Material and Material Characterization Lab|1
-S4|MEPC-202|Applied Thermodynamics-II|4
-S4|MEPC-204|Dynamics of Machines|4
-S4|MEPC-206|Mechanics of Deformable Bodies|4
-S4|MEPC-208|Production Processes|3
-S4|MEPC-210|Fluid Mechanics-II|4
-S4|MACI-201|Mathematics-III|4
-S4|MEPC-214|Production Processes Lab|1
-S5|MEPC-301|Design of Machine Elements-I|3
-S5|MEPC-303|Heat Transfer|3
-S5|MEPC-305|Internal Combustion Engines and Emission Control|3
-S5|MEPC-309|Mechatronics|3
-S5|MEPC-319|Computer Aided Design (CAD)|3
-S5|HMCI-202|Entrepreneurship Development and Management|3
-S5|MEPC-323|Applied Thermal and e-Mobility Engineering Laboratory|1
-S5|MEPC-313|Design of Machine Elements-I Lab|1
-S5|MEPC-315|Heat Transfer Lab|1
-S5|MEPC-321|Computer Aided Design (CAD) Lab|1
-S5|MECI-300|Minor Project, Phase-I|0|P
-S6|MEPC-302|Fluid Machinery|3
-S6|MEPC-304|Industrial Automation|3
-S6|-|Open Elective-I|3
-S6|-|Programme Elective-I|3
-S6|MEPC-306|Design of Machine Elements-II|3
-S6|MEPC-307|Mechanical Measurement & Metrology|3
-S6|MEPC-310|Fluid Mechanics and Fluid Machinery Lab|1
-S6|MEPC-312|Industrial Automation & Mechatronics Lab|1
-S6|MEPC-314|Design of Machine Elements-II Lab|1
-S6|MEPC-317|Mechanical Measurement & Metrology Lab|1
-S6|MECI-300|Minor Project, Phase-II|2|P
-S7|MEPC-401|Refrigeration and Air Conditioning|3
-S7|MEPC-403|Vibrations and Control|3
-S7|-|Programme Elective-II|3
-S7|-|Programme Elective-III|3
-S7|-|Open Elective-II|3
-S7|MECI-411|Industrial Lecture|1|P
-S7|MECI-400|Major Project (Phase-I)|0|P
-S7|MEPC-405|Refrigeration and Air Conditioning Lab|1
-S7|MEPC-407|Vibrations and Control Lab|1
-S7|MECI-413|Industrial Practical Training|2|P
-S8|-|Programme Elective-IV|3
-S8|-|Programme Elective-V|3
-S8|-|Programme Elective-VI|3
-S8|-|Programme Elective-VII|3
-S8|-|Open Elective-III|3
-S8|MECI-400|Major Project (Phase-II)|4|P
+S1|MAFC0102|Mathematics-II|4
+S1|IPDC0101|Engineering Graphics and Computer Aided Drafting|4
+S1|MEDC0101|Basic Thermodynamics|4
+S1|ITFC0101|Problem Solving using Python|2
+S1|HMFC0102|Management Principles and Indian Constitutional Values|3
+S1|ITFC0131|Problem Solving with Python Laboratory|1|L
+S1|WPFC0100|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S1|-|FE-1|1
+S2|MAFC0101|Mathematics-I|4
+S2|ICFC0102|Elements of Electrical and Electronics Engineering|3
+S2|-|Design Thinking for Industrial Innovation|4
+S2|MEDC0102|Engineering Mechanics of Solids|4
+S2|HMFC0101|English Communication and Report Writing|2
+S2|ICFC0132|Elements of Electrical and Electronics Engineering Lab|1|L
+S2|CYFC0101|Environmental Sciences|3
+S2|HMFC0131|English Communication Lab|1|L
+S2|CYFC0131|Environmental Sciences Lab|1|L
+S2|-|FE-2|1
+S3|MEDC0201|Mechanics of Materials|4
+S3|MEDC0203|Theory of Machines|3
+S3|MEDC0205|Computer Aided Machine Drawing|3
+S3|MEDC0207|Applied Thermodynamics|4
+S3|MEDC0209|Materials Science for Engineers|2
+S3|MEDC0211|Fluid Mechanics|4
+S3|MEDC0231|Strength of Material and Material Characterization Lab|1|L
+S3|MEDC0233|Fluid Mechanics Laboratory|1|L
+S4|MEDC0202|I C Engines and Gas Turbine|3
+S4|MEDC0204|Basics of Mechanical Design|4
+S4|MEDC0206|Manufacturing Technology|2
+S4|MEDC0208|Fluid Flow Analysis|4
+S4|MEDC0210|Materials Engineering & Technology|2
+S4|MEDC0212|Dynamics of Machines|2
+S4|MEDC0214|Numerical Methods in Mechanical Engineering|2
+S4|MEDC0232|Applied Thermal Engineering Lab|1|L
+S4|MEDC0234|Manufacturing Technology Lab|1|L
+S4|MEDC0236|Computational Lab in Mechanical Engineering|1|L
+S4|-|FE-3|1
+S4|MEIL0201|Industrial Lectures|0
+S5|MEDC0301|Design of Machine Elements|3
+S5|MEDC0303|Heat Transfer|3
+S5|MEDC0305|Mechatronics|3
+S5|MEDC0307|Mechanical Measurements|2
+S5|MEDC0309|Industrial Hydraulics and Pneumatics|2
+S5|-|DE|3|E
+S5|-|DE|3|E
+S5|-|DE|3|E
+S5|MEDC0335|Computer-Aided Machine Design & Simulation Lab|2|L
+S5|MEDC0337|Heat Transfer Lab|1|L
+S5|MEDC0339|Industrial Automation and Mechatronics Lab|1|L
+S5|MEPR0301|Minor Project, Phase-I (Engineering Innovation & Design Project)|2|P
+S5|METR0300|Industrial Training (After 4th Semester)|2|P
+S5|MEIL0301|Industrial Lectures|0
+S6|MEDC0302|Automobile Engineering|2
+S6|MEDC0304|Refrigeration and Air Conditioning|3
+S6|MEDC0306|Turbo Machinery|2
+S6|MEDC0308|Advanced Manufacturing Technology|3
+S6|MEDC0310|Vibrations & Control|3
+S6|-|DE|3|E
+S6|MEDC0338|Vibration and Control Lab|1|L
+S6|MEDC0340|Automobile Engineering Lab|1|L
+S6|MEDC0342|Refrigeration and Air Conditioning Lab|1|L
+S6|MEPR0302|Minor Project, Phase-II (Engineering Innovation & Design Project)|2|P
+S7|-|DE|3|E
+S7|-|DE|3|E
+S7|-|DE|3|E
+S7|METR0400|Industrial Training|3|P
+S7|MEPR0401|Project 2|4|P
+S8|-|Departmental Elective (DE)|3|E
+S8|-|Departmental Elective (DE)|3|E
+S8|-|Departmental Elective (DE)|3|E
+S8|MEPR0402|Project 2|4|P
+URL|https://nitj.ac.in/files/1772096340807-1752560293906--NEP-Civil%20Engg%201-8-Scheme%20(14.07.25)%20(1)%20(1)%20(1).pdf
+BATCH|July 2024 onwards
+B|CE|B.Tech. Civil Engineering
+S1|MAFC0102|Mathematics-II|4
+S1|IPFC0101|Engineering Graphics and CAD|4
+S1|ITFC0101|Problem Solving using Python|2
+S1|CEDC0101|Building Construction|4
+S1|HMFC0102|Management principles Indian Constitutional Values|3
+S1|ITFC0131|Python Lab|1|L
+S1|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S1|-|FE-2|1
+S2|MAFC0101|Mathematics-I|4
+S2|MEFC0101|Element of Mechanical Engineering|3
+S2|CEDC0102|Strength of Materials|4
+S2|CSFC0101|Computer Programming|3
+S2|HMFC0101|English Communication and Report Writing|2
+S2|IDFC0101|Environmental Sciences|3
+S2|XXFC132|Element of Mechanical Engineering Lab|1|L
+S2|CSFC0131|Computer Programming Lab|1|L
+S2|HMFC0131|English Communication Lab|1|L
+S2|IDFC0131|Environmental Sciences Lab|1|L
+S2|-|FE-1|1
+S3|CEDC0201|Department Core-3 (Mathematics-III)|4
+S3|CEDC0203|Department Core-4|3
+S3|CEDC0205|Department Core-5 Concrete Technology|3
+S3|CEDC0207|Department Core-6|3
+S3|CEDC0209|Department Core-7 Rock Mechanics & Engineering Geology|3
+S3|CEDC0211|Department Core-8|3
+S3|CEDC0233|Department Core-4 Lab Surveying Lab|1|L
+S3|CEDC0235|Department Core-5 Lab|1|L
+S3|CEDC0237|Department Core-6 Lab Fluid Mechanics Lab|1|L
+S4|CEDC0202|Department Core-9 Structural Analysis I|4
+S4|CEDC0204|Department Core-10|3
+S4|CEDC0206|Department Core-11 Irrigation and Water Resources Engineering|3
+S4|CEDC0208|Department Core-12|3
+S4|CEDC0210|Department Core-13 Soil Mechanics|4
+S4|CEDC0212|Department Core-14|3
+S4|CEDC0234|Department Core-10 Lab Water & Waste WaterTesting Lab|1|L
+S4|CEDC0238|Department Core-12 Lab|1|L
+S4|CEDC0240|Department Core-13 Lab Soil Mechanics Lab|1|L
+S4|-|FE-3|1
+S5|CEDC0301|Department Core-15 Design of Concrete Structures I|4
+S5|CEDC0303|Department Core-16|4
+S5|CEDC0305|Department Core-17 Highways and Traffic Engineering|3
+S5|CEDC0307|Department Core-18|3
+S5|-|*Department Elective-1/ Generic Elective|3|E
+S5|CEDC0335|Department Core-17 Lab|1|L
+S5|CEDC0337|Department Core-18 Lab Structural Analysis Lab|1|L
+S5|CEPR0301|Project-1 (Phase-I)|2|P
+S5|CETR0300|Industrial Training (After 4th Semester)|2|P
+S6|CEDC0302|HM Course/Department Core-18 Construction Project Management|4|P
+S6|CEDC0304|Department Core-19|3
+S6|CEDC0306|Department Core-20 Seismic Analysis and Design of Structures|4
+S6|CEDC0308|Department Core-21|3
+S6|-|*Department Elective-2/ Generic Elective - 2|3|E
+S6|CEDC0334|Department Core-19 Lab|1|L
+S6|CEDC0338|Department Core-21 Lab Foundation Engineering and Geosynthetics Lab|1|L
+S6|CEPR0302|Project-1 (Phase-II)|2|P
+S7|-|Department Elective-3/ Generic Elective|3|E
+S7|-|Department Elective-4/ Generic Elective|3|E
+S7|-|Department Elective-5/ Generic Elective|3|E
+S7|CETR0400|Industrial Training (After 6th Semester)|3|P
+S7|CEPR0401|Project-2|4|P
+S8|-|Department Elective-6/ Generic Elective|3|E
+S8|-|Department Elective-7/ Generic Elective|3|E
+S8|-|Department Elective-8/ Generic Elective|3|E
+S8|CEPR0402|Project-2|4|P
+URL|https://nitj.ac.in/files/1769459532159-scanned%20copy%20Btech%20new%20curriculum%202023%20onwards.pdf
+BATCH|2023 batch onwards
+B|CHE|B.Tech. Chemical Engineering
+S1|MAFC0102|Mathematics-II|4
+S1|PHFC0101|Applied Physics for Chemical Engineering|3
+S1|ITFC0101|Problem Solving using Python|2
+S1|CHDC0101|Chemical Process Calculations|4
+S1|HMFC0102|Management Principles and Indian Constitutional Values|3
+S1|PHFC0131|Applied Physics Lab for Chemical Engineering|1|L
+S1|ITFC0131|Python Lab|1|L
+S1|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S1|-|Foundation Elective-2|1|E
+S2|MAFC0101|Mathematics-I|4
+S2|CYFC0104|Applied Chemistry FC-1 (Chemical Engineering)|3
+S2|CHDC0102|Industrial Pollution Abatement|4
+S2|CSFC0101|Computer Programming|3
+S2|HMFC0101|English Communication and Report Writing|2
+S2|IDFC0101|Environmental Sciences|3
+S2|CYFC0133|Applied Chemistry Laboratory|1|L
+S2|CSFC0131|Computer Programming Lab|1|L
+S2|HMFC0131|English Communication Lab|1|L
+S2|IDFC0131|Environmental Sciences Lab|1|L
+S2|-|Foundation Elective-1|1|E
+S3|MCDC0201|Mathematics-III|4
+S3|CHDC0201|Fluid Mechanics|4
+S3|CHDC0203|Mechanical Operations|4
+S3|CHDC0205|Chemical Technology-I|3
+S3|CHDC0207|Material Science for Chemical Engineers|3
+S3|CHDC0231|Fluid Mechanics Lab|1|L
+S3|CHDC0233|Mechanical Operations Lab|1|L
+S3|CHDC0235|Chemical Technology Lab|1|L
+S4|PDFE0103|Value Education and Professional Ethics|1
+S4|CHDC0202|Heat Transfer|4
+S4|CHDC0204|Chemical Reaction Engineering-I|4
+S4|CHDC0206|Energy Technology|3
+S4|CHDC0208|Chemical Engineering Thermodynamics|4
+S4|CHDC0210|Mass Transfer-I|4
+S4|CHDC0232|Heat Transfer Lab|1|L
+S4|CHDC0234|Chemical Reaction Engineering Lab|1|L
+S4|CHDC0236|Energy Technology Lab|1|L
+S5|CHDC0301|Chemical Reaction Engineering-II|3
+S5|CHDC0303|Mass Transfer-II|4
+S5|CHDC0305|Chemical Process Control and Artificial Intelligence|4
+S5|CHDC0307|Chemical Technology-II|3
+S5|-|DE-1/GE-1|3|E
+S5|CHDC0333|Mass Transfer Lab|1|L
+S5|CHDC0335|Chemical Process Control Lab|1|L
+S5|CHPR0301|Project 1 (Phase-I)|2|P
+S5|CHTR0300|Industrial Training (After 4th Semester)|2|P
+S6|CHDC0302|Transport Phenomenon|4
+S6|CHDC0304|Process Equipment Design|3
+S6|CHDC0306|Modelling and Simulation|3
+S6|CHDC0308|Industrial Safety and Hazards Management|3
+S6|CHDC0310|Process Engineering and Economics|3
+S6|-|DE-2/GE-2|3|E
+S6|CHDC0336|Modelling and Simulation Lab|1|L
+S6|CHDC0340|Industrial Pollution Abatement Lab|1|L
+S6|CHPR0302|Project 1 (Phase-II)|2|P
+S7|-|DE-3/GE-3|3|E
+S7|-|DE-4/GE-4|3|E
+S7|-|DE-5/GE-5|3|E
+S7|CHPR0401|Project 2|4|P
+S7|CHTR0400|Industrial Training (After 6th Semester)|3|P
+S8|-|DE-6/GE-6|3|E
+S8|-|DE-7/GE-7|3|E
+S8|-|DE-8/GE-8|3|E
+S8|CHPR0402|Project 2|4|P
+URL|https://nitj.ac.in/files/1765773325313-B.Tech%202023__.pdf
+BATCH|2023 batch onwards
+B|IT|B.Tech. Information Technology
+S1|MAFC0101|Mathematics-I|4
+S1|EEFC0101|Basics of Electrical Engineering|3
+S1|ITDC0101|Probability and Computing|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|IDFC0101|Environmental Sciences|3
+S1|EEFC0131|Basics of Electrical Engineering Lab|1|L
+S1|CSFC0131|Computer Programming Lab|1|L
+S1|HMFC0131|English Communication Lab|1|L
+S1|IDFC0101|Environmental Sciences Lab|1|L
+S1|-|Foundation Elective-1|1|E
+S2|MAFC0102|Mathematics-II|4
+S2|IPFC0101|Engineering Graphics and CAD|4
+S2|ITFC0101|Problem-Solving using Python|2
+S2|ITDC0102|Introduction to Digital Circuits and Communications|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|ITFC0131|Problem-Solving using Python Lab|1|L
+S2|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practice)|2
+S2|-|Foundation Elective-2|1|E
+S3|ITDC0201|Object Oriented Programming|3
+S3|ITDC0203|Data Structures|3
+S3|ITDC0205|Web Technologies|3
+S3|ITDC0207|Database Management Systems|3
+S3|ITDC0209|Computer System Architecture|4
+S3|ITDC0211|Discrete Structures|3
+S3|ITDC0231|Object Oriented Programming Lab|1|L
+S3|ITDC0233|Data Structures Lab|1|L
+S3|ITDC0235|Web Technologies Lab|1|L
+S3|ITDC0237|Database Management Systems Lab|1|L
+S4|ITDC0202|Design and Analysis of Algorithms|3
+S4|ITDC0204|Operating System|3
+S4|ITDC0206|Software Engineering|3
+S4|ITDC0208|Computer Networks|3
+S4|ITDC0210|Formal Language and Automata Theory|4
+S4|ITFE0202|Competitive Programming (FE-III)|1
+S4|ITDC0232|Design and Analysis of Algorithms Lab|1|L
+S4|ITDC0234|Operating System Lab|1|L
+S4|ITDC0236|Software Engineering Lab|1|L
+S4|ITDC0238|Computer Networks Lab|1|L
+S5|ITDC0301|Object Oriented Modeling and Design using UML|3
+S5|ITDC0303|Java Programming|3
+S5|ITDC0305|Artificial Intelligence|3
+S5|ITDC0307|Cryptography and Network Security|3
+S5|-|Department Elective-I|3|E
+S5|ITDC0333|Java Programming Lab|1|L
+S5|ITDC0335|Artificial Intelligence Lab|1|L
+S5|ITDC0337|Cryptography and Network Security Lab|1|L
+S5|ITTR0300|Industrial Training (After 4th Sem.)|2|P
+S5|ITPR0301|Project-1 (Phase-I)|2|P
+S6|ITDC0302|Distributed System and Cloud Computing|3
+S6|ITDC0304|Full Stack Web Development|3
+S6|ITDC0306|Big Data Analytics|3
+S6|ITDC0308|Machine Learning|3
+S6|-|Department Elective-II|3|E
+S6|-|Generic Elective -I|3|E
+S6|ITDC0332|Distributed System and Cloud Computing Lab|1|L
+S6|ITDC0334|Full Stack Web Development Lab|1|L
+S6|ITDC0336|Big Data Analytics Lab|1|L
+S6|ITDC0338|Machine Learning Lab|1|L
+S6|ITPR0302|Project-1 (Phase-II)|2|P
+S7|-|Department Elective-III|3|E
+S7|-|Department Elective-IV|3|E
+S7|ITGE0451|Generic Elective-II|3|E
+S7|ITTR0400|Industrial Training (After 6th Sem.)|3|P
+S7|ITPR0401|Project-2|4|P
+S8|-|Department Elective-V|3|E
+S8|-|Department Elective-VI|3|E
+S8|-|Generic Elective-III|3|E
+S8|ITPR0402|Project-22|4|P
+URL|https://nitj.ac.in/files/1785409930966-Syllabus_Biotechnology%202023%20Batch%20onwards.pdf
+BATCH|2023 batch onwards
+B|BT|B.Tech. Biotechnology
+S1|MAFC0101|Mathematics-I|4
+S1|CYFC0103|Applied Chemistry|3
+S1|BTDC0101|Introduction to Biotechnology|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|CYFC0101|Environmental Sciences|3
+S1|CYFC0133|Applied Chemistry Lab|1|L
+S1|CSFC0131|Computer Programming Lab|1|L
+S1|HMFC0131|English Communication Lab|1|L
+S1|IDFC0131|Environmental Sciences Lab|1|L
+S1|-|Foundation Elective-1|1|E
+S2|MAFC0102|Mathematics-II|4
+S2|PHFC0102|Applied Physics|3
+S2|ITFC0101|Problem Solving using Python|2
+S2|BTDC0102|Bioprocess Calculation|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|PHFC0132|Applied Physics Lab|1|L
+S2|ITFC0131|Python Lab|1|L
+S2|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S2|-|Foundation Elective-2|1|E
+S3|BTDC-0201|Microbiology|3
+S3|BTDC-0203|Biochemistry|3
+S3|BTDC-0205|Cell and Molecular Biology|3
+S3|BTDC-0207|Bioprocess Engineering|4
+S3|MCDC-0204|Statistics and Probability|4
+S3|CHDC-0281|Fluid and Particles Mechanics|3
+S3|BTDC-0231|Microbiology Laboratory|2|L
+S3|BTDC-0233|Biochemistry Laboratory|1|L
+S4|BTDC-0202|Genetic Engineering|3
+S4|BTDC-0204|Bioprocess Equipment Design and Economics|3
+S4|BTDC-0206|Enzyme Engineering and Technology|3
+S4|BTDC-0208|Industrial Biotechnology|3
+S4|CHDC-0282|Heat and Mass Transfer|3
+S4|CSDC-0203|Object Oriented Programming|3
+S4|BTDC-0232|Molecular Biology & Genetic Engineering Laboratory|1|L
+S4|BTDC-0234|Bioprocess Engineering Laboratory|2|L
+S4|CSDC-0233|Object-Oriented Programming Lab|1|L
+S4|-|FE-3|1
+S5|BTDC-0301|Animal and Plant Tissue Culture|3
+S5|BTDC-0303|Separation Methods in Biotechnology|3
+S5|BTDC-0305|Immunology|3
+S5|BTDC-0307|Food Process Biotechnology|3
+S5|-|DE - I|3|E
+S5|BTDC-0331|Cell and Tissue Culture Laboratory|2|L
+S5|BTDC-0333|Separation Process Laboratory|2|L
+S5|BTDC-0335|Immunology Laboratory|1|L
+S5|BTTR-0300|Industrial Practical Training (After IV semester, Evaluation: V semester)|2|P
+S5|BTPR-0301|Minor Project, Phase-I|2|P
+S6|BTDC-0302|Bioinformatics|3
+S6|BTDC-0304|Biological Waste Treatment|3
+S6|BTDC-0306|Analytical Methods in Biotechnology|3
+S6|BTDC-0308|Protein Engineering|3
+S6|-|DE – II|3|E
+S6|BTDC-0332|Bioinformatics Laboratory|1|L
+S6|BTDC-0334|Biological waste treatment Laboratory|2|L
+S6|BTPR-0302|Minor Project, Phase-II|2|P
+S7|-|Department Elective-III|3|E
+S7|-|Department Elective-IV|3|E
+S7|-|Generic Elective - 1|3|E
+S7|BTTR-0400|Industrial Training (After 6th Sem.)|3|P
+S7|BTPR-0401|Project-2, Phase-1|4|P
+S8|-|Department Elective-V|3|E
+S8|-|Department Elective-VI|3|E
+S8|-|Generic Elective- 2|3|E
+S8|BTPR-0402|Project-2, Phase-2|4|P
+URL|https://nitj.ac.in/files/1766076936871-B.Tech%20Curriculum%20IPE%20for%202025%20Admission%20Batch%20Onwards.pdf
+BATCH|2025 batch onwards
+B|PIE|B.Tech. Industrial and Production Engineering
+S1|MAFC0102|Mathematics-II|4
+S1|MEFC0101|Elements of Mechanical Engineering|3
+S1|ITFC0101|Problem Solving using Python|2
+S1|IPDC0101|Engineering Graphics and Computer Aided Drafting|4
+S1|HMFC0102|Management Principles Indian Constitutional Values|3
+S1|MEFC0131|Elements of Mechanical Engineering Lab|1|L
+S1|ITFC0131|Python Lab|1|L
+S1|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S1|-|FE-2|1
+S2|MAFC0101|Mathematics-I|4
+S2|ECFC0102|Basic Electronics|3
+S2|IPDC0102|Manufacturing Processes|4
+S2|CSFC0101|Computer Programming|3
+S2|HMFC0101|English Communication and Report Writing|2
+S2|IDFC0101|Environmental Sciences|3
+S2|ECFC132|Basic Electronics Lab|1|L
+S2|CSFC0131|Computer Programming Lab|1|L
+S2|HMFC0131|English Communication Lab|1|L
+S2|IDFC0131|Environmental Sciences Lab|1|L
+S2|-|FE-1|1
+S3|IPDC0201|Machine Drawing & CAD|3
+S3|IPDC0203|Production Planning and Control|3
+S3|IPDC0205|Mechanics of Materials|4
+S3|IPDC0207|Material Science and Metallurgy|3
+S3|IPDC0209|Statistics|3
+S3|IPDC0211|Manufacturing Technology-I|3
+S3|IPDC0231|Strength of Materials Lab|1|L
+S3|IPDC0233|Manufacturing Technology-I Lab|1|L
+S3|IPDC0235|Material Science and Metallurgy-Lab|1|L
+S4|IPDC0202|Data Analytics|3
+S4|IPDC0204|Mechanical Measurements and Metrology|3
+S4|IPDC0206|Theory of Machines|3
+S4|IPDC0208|Industrial Automation|3
+S4|IPDC0210|Manufacturing Technology -II|3
+S4|IPDC0212|Design of Machine Elements|3
+S4|IPDC0232|Mechanical Measurements and Metrology Lab|1|L
+S4|IPDC0234|Industrial Automation & Mechatronics Lab|1|L
+S4|IPDC0238|Manufacturing Technology-II Lab|1|L
+S4|-|FE-3|1
+S5|IPDC0301|Work Study and Ergonomics|3
+S5|IPDC0303|Quality Management|3
+S5|IPDC0305|Operations Research|3
+S5|IPDC0307|Materials Management|3
+S5|IPDC0309|Smart Manufacturing|3
+S5|-|*DE/GE-01|3|E
+S5|IPDC0331|Work Study and Ergonomics Lab|1|L
+S5|IPDC0333|Operations Research and Quality Control Lab|1|L
+S5|IPPR0301|Project 1 (Phase-I)|2|P
+S5|IPTR0300|Industrial Training (After 4th Semester)|2|P
+S6|IPDC0302|Facilities Planning and Design|3
+S6|IPDC0304|Supply Chain Management|3
+S6|IPDC0306|Modelling & Simulation|3
+S6|IPDC0308|Project Management|3
+S6|IPDC0312|Computer Integrated Manufacturing & Robotics|3
+S6|-|*DE/GE-02|3|E
+S6|IPDC0332|Simulation and Supply Chain Lab|1|L
+S6|IPDC0334|CIM & Robotics Lab|1|L
+S6|IPPR0302|Project-1 (Phase-II)|2|P
+S7|-|*DE/GE-03|3|E
+S7|-|*DE/GE-04|3|E
+S7|-|*DE/GE-05|3|E
+S7|IPTR0400|Industrial Training (After 6th Semester)|3|P
+S7|IPPR0401|Project-2 (Phase-I)|4|P
+S8|-|*DE/GE-06|3|E
+S8|-|*DE/GE-07|3|E
+S8|-|*DE/GE-08|3|E
+S8|IPPR0402|Project-2 (Phase-II)|4|P
+URL|https://nitj.ac.in/files/1786620861787-UG-2026_10April2026_v3.pdf
+BATCH|July 2026 onwards
+B|IN|B.Tech. Instrumentation and Control Engineering
+S1|MAFC0101|Mathematics-I|4
+S1|PHFC0107|Applied Physics for Instrumentation and Control Engineering|3
+S1|ICDC0111|Basics of Instrumentation and Control|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|IDFC0101|Environmental Sciences|3
+S1|PHFC0137|Applied Physics Lab for Instrumentation and Control Engineering|1|L
+S1|CSFC0131|Computer Programming Laboratory|1|L
+S1|HMFC0131|English Communication Laboratory|1|L
+S1|IDFC0131|Environmental Sciences Laboratory|1|L
+S1|PDFE0101/0102/0103|NCC/NSS/ Community Service Engagement with NGO|1
+S2|MAFC0102|Mathematics-II|4
+S2|MEFC0102|Elements of Mechanical Engineering|3
+S2|ITFC0101|Problem Solving with Python|2
+S2|ICDC0112|Circuit Theory|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|MEFC0132|Elements of Mechanical Engineering Laboratory|1|L
+S2|ITFC0131|Problem Solving with Python Laboratory|1|L
+S2|WPFC0100|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S2|-|Foundation Elective|1|E
+S3|ICDC0211|Electrical Machines|4
+S3|CSDC0203|Data Structure and Algorithms|3
+S3|ICDC0215|Sensors and Transducers|3
+S3|ICDC0217|Digital Electronics|3
+S3|MCDC0203|Probability and Statistics|3
+S3|ICDC0245|Sensors and Transducers Laboratory|1|L
+S3|ICDC0247|Analog and Digital Electronics|2
+S3|-|Circuit Theory Laboratory|1|L
+S4|ICDC0212|Electrical and Electronic Measurements|4
+S4|ICDC0214|Signals and Systems|3
+S4|ICDC0216|Control Systems - I|4
+S4|ICDC0218|Industrial Measurement Systems|3
+S4|ICDC0220|Analog Electronics|3
+S4|PDFE0218|Value Education, Ethics and Stress Management|1
+S4|ICDC0242|Industrial Instrumentation Laboratory|1|L
+S4|ICDC0244|Signals & Systems Laboratory|1|L
+S4|ICDC0246|Control System Engineering Laboratory|1|L
+S5|ICDC0311|Microprocessors and Embedded Systems|3
+S5|ICDC0313|Control Systems – II|4
+S5|ICDC0315|Analytical Instrumentation|3
+S5|ICDC0317|Process Dynamics and Control|4
+S5|-|DE-1/GE-1|3|E
+S5|ICDC0341|Microprocessors and Embedded Systems Laboratory|1|L
+S5|-|Analytical Instrumentation|1
+S5|ICDC0349|Process Control Laboratory|1|L
+S5|ICTR0300|Industrial Practical Training (after 4th Sem)|2|P
+S5|ICPR0301|Project-1 (Phase-I)|2|P
+S6|ICDC0312|Industrial Automation and Robotics|3
+S6|ICDC0314|Data Acquisition and Telemetry|3
+S6|ICDC0316|Logic and Distributed Control Systems|3
+S6|ICDC0318|Artificial Intelligence in Instrumentation|3
+S6|ICDC0320|Biomedical Instrumentation|3
+S6|-|DE-2/GE-2|3|E
+S6|ICDC0344|Industrial Automation and Robotics Laboratory|1|L
+S6|ICDC0346|Data Acquisition and Telemetry Laboratory|1|L
+S6|ICDC0348|Logic and Distributed Control Systems Laboratory|1|L
+S6|ICDC0350|Biomedical Instrumentation Laboratory|1|L
+S6|ICDC0352|Simulation Laboratory|1|L
+S6|ICPR0302|Project-1 (Phase-II)|2|P
+S7|-|DE-3/GE-3|3|E
+S7|-|DE-4/GE-4|3|E
+S7|-|DE-5/GE-5|3|E
+S7|ICTR0400|Industrial Practical Training (after 6th Sem)|3|P
+S7|ICPR0401|Project-2 (Phase-I)|4|P
+S8|-|DE-6/GE-6|3|E
+S8|-|DE-7/GE-7|3|E
+S8|-|DE-8/GE-8|3|E
+S8|ICPR0402|Project-2 (Phase-II)|4|P
+URL|https://nitj.ac.in/files/1766468531147-2023.pdf
+BATCH|July 2023 onwards
+B|TT|B.Tech. Textile Technology
+S1|MAFC0102|Mathematics-II|4
+S1|MEFC0103|Introduction to Mechanical Engineering|3
+S1|ITFC0101|Problem Solving using Python|2
+S1|TTDC0101|Fundamentals of Textile Machines and Processes|4
+S1|HMFC0102|Management Principles and Indian Constitutional Values|3
+S1|MEFC0133|Introduction to Mechanical Engineering Laboratory|1|L
+S1|ITFC0131|Python Laboratory|1|L
+S1|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practices)|2
+S1|-|Foundation Elective-2|1|E
+S2|MAFC0101|Mathematics-I|4
+S2|ECFC0102|Elements of Electronics Engineering|3
+S2|TTDC0102|Natural Fibers|4
+S2|CSFC0101|Computer Programming|3
+S2|HMFC0101|English Communication and Report Writing|2
+S2|IDFC0101|Environmental Sciences|3
+S2|ECFC0132|Elements of Electronics Engineering Laboratory|1|L
+S2|CSFC0131|Computer Programming Laboratory|1|L
+S2|HMFC0131|English Communication Laboratory|1|L
+S2|IDFC0131|Environmental Sciences Laboratory|1|L
+S2|-|Foundation Elective-1|1|E
+S3|TTDC0201|Manmade Fibers|3
+S3|TTDC0203|Yarn Formation-I|3
+S3|TTDC0205|Preparatory and Basic Fabric Formation|3
+S3|TTDC0207|Preparatory and Coloration of Textiles|3
+S3|TTDC0209|Fabric Structure and Design Analysis|3
+S3|TTDC0211|Properties of Fibers|3
+S3|TTDC0233|Yarn Formation Laboratory-I|1|L
+S3|TTDC0235|Fabric Formation Laboratory-I|1|L
+S3|TTDC0237|Textile Chemical Processing Laboratory-I|2|L
+S4|TTDC0202|Yarn Formation-II|3
+S4|TTDC0204|Fabric Formation Systems|3
+S4|TTDC0206|Printing and Finishing|3
+S4|TTDC0208|Knitting Technology|3
+S4|TTDC0210|Statistical Quality Control in Textile|4
+S4|TTDC0232|Yarn Formation Laboratory-II|1|L
+S4|TTDC0234|Fabric Formation Laboratory-II|1|L
+S4|TTDC0236|Textile Chemical Processing Laboratory-II|2|L
+S4|TTDC0238|Knitting Technology Laboratory|1|L
+S4|PDFE0203|Organizational Behavior (Foundation Elective-3)|1|E
+S5|TTDC0301|Textile Testing|3
+S5|TTDC0303|Theory of Textile Structure|4
+S5|TTDC0305|Nonwoven Technology|3
+S5|TTDC0307|Sustainable Textile Technologies|3
+S5|TTDC0309|Process Control in Textiles|3
+S5|-|Program Elective-1/ Generic Elective-1|3|E
+S5|TTDC0331|Textile Testing Laboratory|1|L
+S5|TTTR0300|Industrial Training (After 4th Sem)|2|P
+S5|TTPR0301|Project-1 (Phase-I)|2|P
+S6|HMDC0302|Entrepreneurship Development and Management|3
+S6|TTDC0302|Garment Manufacturing Technologies|3
+S6|TTDC0304|Technical Textiles|3
+S6|TTDC0306|Industrial Textiles|3
+S6|TTDC0308|Mill Management and Maintenance|3
+S6|-|Program Elective-2/ Generic Elective-2|3|E
+S6|TTDC0332|Garment Manufacturing Laboratory|1|L
+S6|TTDC0334|Data Analysis Laboratory|1|L
+S6|TTPR0302|Project-1 (Phase-II)|2|P
+S7|-|Program Elective-3/ Generic Elective-3|3|E
+S7|-|Program Elective-4/ Generic Elective-4|3|E
+S7|-|Program Elective-5/ Generic Elective-5|3|E
+S7|TTTR0400|Industrial Training (After 6th Sem)|3|P
+S7|TTPR0401|Project-2|4|P
+S8|-|Program Elective-6/ Generic Elective-6|3|E
+S8|-|Program Elective-7/ Generic Elective-7|3|E
+S8|-|Program Elective-8/ Generic Elective-8|3|E
+S8|TTPR0402|Project-22|4|P
+URL|https://nitj.ac.in/files/1767071831583-Final%20Syllabus%20B%20Tech_2025_3rd_8th.pdf
+BATCH|2025 batch scheme
+B|MNC|B.Tech. Mathematics and Computing
+S1|MAFC0101|Mathematics-I|4
+S1|PHFC0105|Applied Physics|3
+S1|MADC0101|Real and Complex Analysis|4
+S1|CSFC0101|Computer Programming|3
+S1|HMFC0101|English Communication and Report Writing|2
+S1|IDFC0101|Environmental Sciences|3
+S1|PHFC0135|Applied Physics Lab|1|L
+S1|CSFC0131|Computer Programming Lab|1|L
+S1|HMFC0131|English Communication Lab|1|L
+S1|IDFC0131|Environmental Sciences Lab|1|L
+S1|-|Foundation Elective-1|1|E
+S2|MAFC0102|Mathematics-II|4
+S2|EEFC0102|Basic Electrical Sciences|3
+S2|ITFC0101|Problem Solving using Python|2
+S2|MADC0102|Linear Algebra|4
+S2|HMFC0102|Management Principles and Indian Constitutional Values|3
+S2|EEFC0132|Basic Electrical Sciences (Lab)|1|L
+S2|ITFC0131|Python Lab|1|L
+S2|WPFC0131|Product Realization through Manufacturing Processes (Workshop Practice)|2
+S2|-|Foundation Elective-2|1|E
+S3|MCDC0201|Scientific Computing|3
+S3|MCDC0203|Fundamentals of Object Oriented Programming|3
+S3|MCDC0205|Probability and Statistics|3
+S3|MCDC0207|Data Structure and Algorithms|3
+S3|MCDC0209|Modern Algebra & Number Theory|4
+S3|MCDC0211|Optimization Techniques|3
+S3|MCDC0231|Data Structure and Algorithms Lab|1|L
+S3|MCDC0233|Fundamentals of Object Oriented Programming Lab|1|L
+S3|MCDC0235|Scientific Computing Lab|1|L
+S4|HMDC0201|Business Economics and Financial Accounting|3
+S4|MCDC0202|Matrix Computation|3
+S4|MCDC0204|Discrete Mathematics|3
+S4|MCDC0206|Statistical Learning|3
+S4|MCDC0208|Advanced Algorithms|3
+S4|MCDC0210|Data Base Management Systems|3
+S4|MCDC0232|Matrix Computation Lab|1|L
+S4|MCDC0236|Data Base Management Systems Lab|1|L
+S4|MCDC0238|Statistical Learning Lab|1|L
+S4|-|FE-3|1
+S5|MCDC0301|Optimization for Data Science|3
+S5|MCDC0303|Network Science|3
+S5|MCDC0305|Neural Networks and Applications|3
+S5|-|(DE-1/GE-1)|3|E
+S5|MCDC0307|Stochastic Calculus for Finance|3
+S5|MCDC0309|Mathematical Image Analysis|3
+S5|MCDC0331|Optimization for Data Science Lab|1|L
+S5|MCDC0333|Neural Networks and Applications Lab|1|L
+S5|MCTR0300|Industrial Training|2|P
+S5|MCPR0301|Project-1 (Phase-I)|2|P
+S6|MCDC0302|Machine Learning & Cloud Computing|3
+S6|MCDC0304|Statistical Natural Language Processing|3
+S6|MCDC0306|Computational Finance|3
+S6|MCDC0308|Cryptography|3
+S6|MCDC0310|Time Series Analysis and Forecasting|3
+S6|-|DE-2/GE-2|3|E
+S6|MCDC0332|Computational Finance Lab|1|L
+S6|MCDC0334|Time Series Analysis and Forecasting Lab|1|L
+S6|MCPR0302|Project-1 (Phase-II)|2|P
+S7|-|DE-3/GE|3|E
+S7|-|DE-4/GE|3|E
+S7|-|DE-5/GE|3|E
+S7|MCTR0400|Industrial Training after 6th Semester|3|P
+S7|MCPR0401|Project-2 (Phase-1)|4|P
+S8|-|DE-6/GE|3|E
+S8|-|DE-7/GE|3|E
+S8|-|DE-8/GE|3|E
+S8|MCPR0402|Project-2 (Phase-2)|4|P

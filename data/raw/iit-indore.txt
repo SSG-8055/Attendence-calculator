@@ -1,6 +1,6 @@
 COLLEGE|IIT Indore
 URL|https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf
-BATCH|Batch admitted in and after AY 2023-24 (UG curriculum document dated 20.07.2024)
+BATCH|Batch admitted in and after AY 2023-24. Department curriculum files at academic.iiti.ac.in/app/course_curriculum_list_ug (Sem III onwards, tables 'from AY 2024-25/2025-26/2026-27'); first year from the UG curriculum document dated 20.07.2024. Half-semester and P/NP courses as printed (P/NP courses omitted).
 B|CSE|B.Tech. Computer Science and Engineering
 S1|EE 101|Basic Electrical Engineering|2
 S1|ME 101|Engineering Mechanics|2
@@ -61,10 +61,9 @@ S6|CS 354N|Computational Intelligence Lab|1.5
 S6|-|Department Elective IV|3
 S6|-|Department Elective V|3
 S6|-|Institute Elective III|3
-S7|-|Course-V for Minor Program|2|E
-S7|CS 493N|B.Tech Project (BTP)|16|P
-S7|CS 495|Internship - I|1|P
-S7|CS 497|Internship - II|1|P
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
 S8|-|Department Elective VI|3
 S8|-|Department Elective VII|3
 S8|-|Institute Elective IV|3
@@ -119,21 +118,21 @@ S5|EE 313|Communication Systems Theory|3
 S5|EE 305|Electromagnetic Waves|3
 S5|EE 315|Power Systems|3
 S5|EE 317|Digital Signal Processing|3
-S5|EE 351N|Microprocessors and Digital Systems Design Lab|1
+S5|EE 353|Microprocessors and Digital Systems Design Lab|1
 S5|-|Department Elective III|3
 S5|-|Institute Open Elective II|3
 S6|-|Course-IV for Minor Program|3|E
 S6|EE 302|Control Systems|3
 S6|EE 306|Digital Communications|3
 S6|EE 310|VLSI Systems and Technology|3
-S6|EE 352N|Control Systems Lab|1.5
+S6|EE 352|Control Systems Lab|1.5
 S6|EE 356N|Communications Lab|1
 S6|-|Department Elective IV|3
 S6|-|Department Elective V|3
 S6|-|Institute Open Elective III|3
-S7|-|Course-V for Minor Program|2|E
-S7|-|Internship I / II|2|P
-S7|EE 493N|B.Tech Project (BTP)|16|P
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
 S8|-|Department Elective VI|3
 S8|-|Department Elective VII|3
 S8|-|Institute Elective IV|3
@@ -179,30 +178,31 @@ S4|ChE 204|Chemical Reaction Engineering|3
 S4|ChE 206|Separation Processes|3
 S4|-|Department Elective II|3
 S4|-|Institute Elective I|3
-S4|ChE 256|Computational Chemical Engineering Lab-1|1.5
+S4|ChE 258|Computational Chemical Engineering Lab-1|1.5
 S4|ChE 254|Reaction Engineering Lab|1
 S4|ChE 252|Fluid Mechanics Lab|1
 S5|-|Course-III, Minor Program|3|E
-S5|-|Process Modeling|3|T
-S5|-|Fluid Particle Systems|3|T
-S5|-|Biochemical Engineering|3|T
-S5|-|Chemical Process Synthesis and Simulation|3|T
+S5|ChE 301|Process Modeling|3
+S5|ChE 303|Fluid Particle Systems|3
+S5|ChE 305|Biochemical Engineering|3
+S5|ChE 307|Process Dynamics and Control|3
+S5|ChE 351|Bioprocessing Lab|1
+S5|ChE 353|Unit Operations Lab|1
 S5|-|Department Elective-3|3
 S5|-|Institute Open Elective-2|3
-S5|-|Bioprocessing Lab|1
-S5|-|Unit Operations Lab|1
-S6|-|Computer-Aided Process Equipment Design|3|T
-S6|-|Process Dynamics, Instrumentation & Control|3|T
-S6|-|Chemical Process Technology and Intensification|3|T
-S6|-|Plant Design and Economics|3|T
+S6|-|Course-IV, Minor Program|3|E
+S6|ChE 302|Computer-Aided Process Equipment Design|3
+S6|ChE 304|Chemical Process Synthesis and Simulation|3
+S6|ChE 306|Chemical Process Technology and Intensification|3
+S6|ChE 308|Plant Design and Economics|3
+S6|ChE 354|Process Control Lab|1
+S6|ChE 356|Computer-Aided Chemical Engineering Lab-2|1
 S6|-|Department Elective-4|3
 S6|-|Department Elective-5|3
 S6|-|Institute Open Elective-3|3
-S6|-|Process Control Lab|1
-S6|-|Computer-Aided Chemical Engineering Lab-2|1
-S7|CHE 493|B.Tech Project|16|P
-S7|-|Internship-I|1|P
-S7|-|Internship-II|1|P
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
 S8|-|Department Elective-6|3
 S8|-|Department Elective-7|3
 S8|-|Institute Open Elective-4|3
@@ -267,10 +267,9 @@ S6|MA 354|Computational Intelligence Lab|1.5
 S6|-|Department Elective IV|3
 S6|-|Department Elective V|3
 S6|-|Institute Elective III|3
-S7|-|Course-V for Minor Program|2|E
-S7|MA 493|B.Tech Project (BTP)|16|P
-S7|MA 495|Internship - I|1|P
-S7|MA 497|Internship - II|1|P
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
 S8|-|Department Elective VI|3
 S8|-|Department Elective VII|3
 S8|-|Institute Elective IV|3
@@ -338,9 +337,9 @@ S6|PH 356|Spectroscopy Lab|1.5
 S6|-|Department Elective IV|3
 S6|-|Department Elective V|3
 S6|-|Institute Elective III|3
-S7|PH 493|B.Tech Project (BTP)|16|P
-S7|-|Internship-I|1|P
-S7|-|Internship-II|1|P
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
 S8|-|Departmental Elective VI|3
 S8|-|Departmental Elective VII|3
 S8|-|Open Elective IV|3
@@ -391,9 +390,9 @@ S4|-|Department Elective II|3
 S4|-|Institute Elective I|3
 S5|-|Course-III for Minor Program|3|E
 S5|AA 307|Space Systems - Orbits and Payloads|3
-S5|AA 309|Detectors for Space - I|3
+S5|AA 309|Space Instrument Design|3
 S5|AA 311|Statistical Physics and Radiative Transfer|3
-S5|AA 313|Fluid Dynamics|2
+S5|AA 313|Fluid Dynamics|3
 S5|AA 315|Data Analytics and Visualization for Space|3
 S5|-|Departmental Elective III|3
 S5|-|Institute Open Elective II|3
@@ -405,11 +404,295 @@ S6|AA 304|Radiowave Propagation & Antenna Applications|3
 S6|-|Departmental Elective IV|3
 S6|-|Departmental Elective V|3
 S6|-|Institute Open Elective III|3
-S7|AA 499|B.Tech Project (BTP)|16|P
-S7|-|Internship 1|1|P
-S7|-|Internship 2|1|P
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
 S8|-|Departmental Elective VI|3
 S8|-|Departmental Elective VII|3
 S8|-|Institute Open Elective IV|3
 S8|-|Institute Open Elective V|3
 S8|-|Institute Open Elective VI|3
+B|ME|B.Tech. Mechanical Engineering|https://academic.iiti.ac.in/app/course_curriculum_list_ug
+S1|EE 101|Basic Electrical Engineering|2
+S1|ME 101|Engineering Mechanics|2
+S1|PH 107|Basics of Physics|3
+S1|PH 157|Physics Lab-I|1|L
+S1|MA 101N|Calculus-I (Half Semester)|2
+S1|MA 103N|Calculus-II (Half Semester)|2
+S1|HS 109|Language and Composition|2
+S1|-|Flexible Elective (HSS)|1|E
+S1|IC 152|Makerspace|4|L
+S1|CS 103|Computer Programming|2
+S1|IC 151|Computer Programming Lab|1.5|L
+S2|BSE 102|Biosciences|3
+S2|MA 102N|Linear Algebra (Half Semester)|1.5
+S2|MA 104N|Differential Equations-I (Half Semester)|1.5
+S2|ES 102|Environmental Studies: Scientific and Engineering Aspects (Half Semester)|1.5
+S2|HS 102|Environmental Studies: Social Aspects (Half Semester)|1.5
+S2|HS 104|Fundamentals of Economics|2
+S2|CH 105|Chemistry|3
+S2|CH 155|Chemistry Lab|1|L
+S2|-|Flexible Elective I|1|E
+S2|-|Flexible Elective II|1|E
+S2|-|Flexible Elective (HSS)|1|E
+S3|-|Course-I for Minor Program|3|E
+S3|MA 205|Complex Analysis (Half Semester)|2
+S3|MA 207|Differential Equations-II (Half Semester)|2
+S3|ME 203N|Fluid Mechanics|3
+S3|ME 205N|Materials Science and Engineering (Half Semester)|1.5
+S3|ME 207|Principles of Industrial Engineering|3
+S3|ME 201N|Solid Mechanics|3
+S3|ME 209|Thermodynamics|3
+S3|ME 251N|Solid Mechanics Lab|1|L
+S3|-|Department Elective I|3
+S4|-|Course-II for Minor Program|3|E
+S4|MA 204N|Numerical Methods|3
+S4|ME 204N|Fluid Machinery|2
+S4|ME 202N|Strength of Materials|3
+S4|ME 208|Theory of Manufacturing Processes|3
+S4|ME 214|Introduction to Additive Manufacturing (Half Semester)|1.5
+S4|ME 256|Computer Aided Machine Drawing|2
+S4|ME 254N|Fluid Mechanics and Machinery Lab|1|L
+S4|ME 258N|Manufacturing Processes Lab|1|L
+S4|-|Department Elective II|3
+S4|-|Institute Elective I|3
+S5|-|Course-III for Minor Program|3|E
+S5|ME 301N|Heat Transfer|3
+S5|ME 309|Instrumentation and Control Systems|2
+S5|ME 311|Introduction to Robotics (Half Semester)|1.5
+S5|ME 305|Machining Science and Metrology|3
+S5|ME 351N|Heat Transfer Lab|1|L
+S5|ME 357|Instrumentation & Control Systems Lab|1.5|L
+S5|ME 355|Machining Science and Metrology Lab|1|L
+S5|ME 313|Introduction to Finite Element Methods (Half Semester)|1.5
+S5|-|Department Elective III|3
+S5|-|Institute Elective II|3
+S6|-|Course-IV for Minor Program|3|E
+S6|ME 302|Applied Thermodynamics|3
+S6|ME 310|Design of Machine Elements|3
+S6|ME 312|Introduction to Computational Fluid Dynamics (Half Semester)|1.5
+S6|ME 314|Kinematics & Dynamics of Machines|3
+S6|ME 352N|Applied Thermodynamics Lab|1|L
+S6|ME 356|Kinematics & Dynamics of Machines Lab|1|L
+S6|-|Department Elective IV|3
+S6|-|Department Elective V|3
+S6|-|Institute Elective III|3
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
+S8|-|Department Elective VI|3
+S8|-|Department Elective VII|3
+S8|-|Institute Elective IV|3
+S8|-|Institute Elective V|3
+S8|-|Institute Elective VI|3
+B|CE|B.Tech. Civil Engineering|https://academic.iiti.ac.in/app/course_curriculum_list_ug
+S1|EE 101|Basic Electrical Engineering|2
+S1|ME 101|Engineering Mechanics|2
+S1|PH 107|Basics of Physics|3
+S1|PH 157|Physics Lab-I|1|L
+S1|MA 101N|Calculus-I (Half Semester)|2
+S1|MA 103N|Calculus-II (Half Semester)|2
+S1|HS 109|Language and Composition|2
+S1|-|Flexible Elective (HSS)|1|E
+S1|IC 152|Makerspace|4|L
+S1|CS 103|Computer Programming|2
+S1|IC 151|Computer Programming Lab|1.5|L
+S2|BSE 102|Biosciences|3
+S2|MA 102N|Linear Algebra (Half Semester)|1.5
+S2|MA 104N|Differential Equations-I (Half Semester)|1.5
+S2|ES 102|Environmental Studies: Scientific and Engineering Aspects (Half Semester)|1.5
+S2|HS 102|Environmental Studies: Social Aspects (Half Semester)|1.5
+S2|HS 104|Fundamentals of Economics|2
+S2|CH 105|Chemistry|3
+S2|CH 155|Chemistry Lab|1|L
+S2|-|Flexible Elective I|1|E
+S2|-|Flexible Elective II|1|E
+S2|-|Flexible Elective (HSS)|1|E
+S3|-|Course-I for Minor Program|3|E
+S3|MA 205|Complex Analysis (Half Semester)|2
+S3|MA 207|Differential Equations-II (Half Semester)|2
+S3|CE 205|Strength of Materials|3
+S3|CE 203N|Fluid Mechanics|3
+S3|CE 253N|Fluid Mechanics Lab|1.5|L
+S3|CE 207|Building Materials|3
+S3|CE 209|Surveying|3
+S3|CE 255|Strength of Materials Lab|1|L
+S3|CE 259|Surveying Lab|1|L
+S3|-|Department Elective I|3
+S4|-|Course-II for Minor Program|3|E
+S4|MA 204N|Numerical Methods|3
+S4|CE 210|Structural Analysis-I|3
+S4|CE 212|Soil Mechanics-I|3
+S4|CE 214|Engineering Geology|3
+S4|CE 252|Soil Mechanics Lab I|1|L
+S4|CE 218|Environmental Engineering|3
+S4|CE 258|Environmental Engineering Lab|1|L
+S4|-|Department Elective II|3
+S4|-|Institute Elective I|3
+S5|-|Course-III for Minor Program|3|E
+S5|CE 311|Structural Analysis-II|3
+S5|CE 321|Soil Mechanics-II|3
+S5|CE 313|Transportation Engineering|3
+S5|CE 315|Design of Reinforced Concrete Structures|3
+S5|CE 365|Structural Analysis Lab|1|L
+S5|CE 354|Soil Mechanics Lab-II|1|L
+S5|CE 363|Transportation Engineering Lab|1|L
+S5|-|Department Elective (DE-III)|3
+S5|-|Institute Elective-II|3
+S6|-|Course-IV for Minor Program|3|E
+S6|CE 312|Design of Steel Structures|3
+S6|CE 320|Engineering Hydrology|3
+S6|CE 356|Computer Aided Design and Drawing Lab|2|L
+S6|CE 314|Introduction to Finite Element Methods|3
+S6|-|Department Elective (DE-IV)|3
+S6|-|Department Elective (DE-V)|3
+S6|-|Institute Elective-III|3
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|CE 493N|B.Tech Project (BTP)|16|P
+S7|CE 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
+S8|-|Department Elective (DE-6)|3
+S8|-|Department Elective (DE-7)|3
+S8|-|Institute Open Elective IV|3
+S8|-|Institute Open Elective V|3
+S8|-|Institute Open Elective VI|3
+B|MME|B.Tech. Metallurgical Engineering and Materials Science|https://academic.iiti.ac.in/app/course_curriculum_list_ug
+S1|EE 101|Basic Electrical Engineering|2
+S1|ME 101|Engineering Mechanics|2
+S1|PH 107|Basics of Physics|3
+S1|PH 157|Physics Lab-I|1|L
+S1|MA 101N|Calculus-I (Half Semester)|2
+S1|MA 103N|Calculus-II (Half Semester)|2
+S1|HS 109|Language and Composition|2
+S1|-|Flexible Elective (HSS)|1|E
+S1|IC 152|Makerspace|4|L
+S1|CS 103|Computer Programming|2
+S1|IC 151|Computer Programming Lab|1.5|L
+S2|BSE 102|Biosciences|3
+S2|MA 102N|Linear Algebra (Half Semester)|1.5
+S2|MA 104N|Differential Equations-I (Half Semester)|1.5
+S2|ES 102|Environmental Studies: Scientific and Engineering Aspects (Half Semester)|1.5
+S2|HS 102|Environmental Studies: Social Aspects (Half Semester)|1.5
+S2|HS 104|Fundamentals of Economics|2
+S2|CH 105|Chemistry|3
+S2|CH 155|Chemistry Lab|1|L
+S2|-|Flexible Elective I|1|E
+S2|-|Flexible Elective II|1|E
+S2|-|Flexible Elective (HSS)|1|E
+S3|-|Course-I for Minor Program|3|E
+S3|MA 205|Complex Analysis (Half Semester)|2
+S3|MA 207|Differential Equations-II (Half Semester)|2
+S3|MM 209|Structure of Materials|1.5
+S3|MM 211|Physics of Materials|1.5
+S3|MM 215|Mechanical Behaviour of Materials|3
+S3|MM 217|Transport Phenomena|3
+S3|MM 219|Thermodynamics of Materials|3
+S3|MM 257|Metallography Lab|1|L
+S3|MM 255|Mechanical Behaviour of Materials Lab|1|L
+S3|-|Department Elective I|3
+S4|-|Course-II for Minor Program|3|E
+S4|MA 204N|Numerical Methods|3
+S4|MM 212|Casting and Welding Technology (Half Semester)|1.5
+S4|MM 210|Powder Metallurgy and Additive Manufacturing (Half Semester)|1.5
+S4|MM 208|Theory of Metal Forming|3
+S4|MM 216|Physical Metallurgy|3
+S4|MM 214|Materials Characterization|3
+S4|MM 252|Casting and Welding Technology Lab|1|L
+S4|MM 258N|Metal Forming Lab|1|L
+S4|-|Department Elective II|3
+S4|-|Institute Elective I|3
+S5|-|Course-III for Minor Program|3|E
+S5|MM 309N|Computational Methods for Materials|3
+S5|MM 305N|Iron and Steel Making|3
+S5|MM 311|Optical and Magnetic Properties of Materials (Half Semester)|1.5
+S5|MM 313|Non-ferrous Extractive Metallurgy|3
+S5|MM 315|Polymer and Composites|3
+S5|MM 353|Computational Methods for Materials Lab|1|L
+S5|MM 355|Polymer and Composites Lab|1|L
+S5|-|Department Elective III|3
+S5|-|Institute Elective II|3
+S6|-|Course-IV for Minor Program|3|E
+S6|MM 312|Electrochemistry and Corrosion Engineering|3
+S6|MM 314|Semiconductor Materials and Devices|3
+S6|MM 316|Microstructure Engineering of Alloys|3
+S6|MM 356|Electrochemistry and Corrosion Engineering Lab|1|L
+S6|MM 358|Semiconductor and Thin Films Lab|2|L
+S6|-|Institute Elective III|3
+S6|-|Department Elective IV|3
+S6|-|Department Elective V|3
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
+S8|-|Department Elective VI|3
+S8|-|Department Elective VII|3
+S8|-|Institute Elective IV|3
+S8|-|Institute Elective V|3
+S8|-|Institute Elective VI|3
+B|BME|B.Tech. Biomedical Engineering and Data Science|https://academic.iiti.ac.in/app/course_curriculum_list_ug
+S1|EE 101|Basic Electrical Engineering|2
+S1|ME 101|Engineering Mechanics|2
+S1|PH 107|Basics of Physics|3
+S1|PH 157|Physics Lab-I|1|L
+S1|MA 101N|Calculus-I (Half Semester)|2
+S1|MA 103N|Calculus-II (Half Semester)|2
+S1|HS 109|Language and Composition|2
+S1|-|Flexible Elective (HSS)|1|E
+S1|IC 152|Makerspace|4|L
+S1|CS 103|Computer Programming|2
+S1|IC 151|Computer Programming Lab|1.5|L
+S2|BSE 102|Biosciences|3
+S2|MA 102N|Linear Algebra (Half Semester)|1.5
+S2|MA 104N|Differential Equations-I (Half Semester)|1.5
+S2|ES 102|Environmental Studies: Scientific and Engineering Aspects (Half Semester)|1.5
+S2|HS 102|Environmental Studies: Social Aspects (Half Semester)|1.5
+S2|HS 104|Fundamentals of Economics|2
+S2|CH 105|Chemistry|3
+S2|CH 155|Chemistry Lab|1|L
+S2|-|Flexible Elective I|1|E
+S2|-|Flexible Elective II|1|E
+S2|-|Flexible Elective (HSS)|1|E
+S3|-|Course-I for Minor Program|3|E
+S3|MA 207|Differential Equations-II (Half Semester)|2
+S3|BSE 209|Human Anatomy and Physiology|3
+S3|BSE 211|Biostatistics|2
+S3|BSE 213|Medical Electronics|3
+S3|BSE 203|Data Structures and Algorithms|3
+S3|BSE 207|Database and Information Systems|3
+S3|BSE 253|Data Structures and Algorithms Lab|1.5|L
+S3|BSE 257|Database and Information Systems Lab|1.5|L
+S3|-|Department Elective I|3
+S4|-|Course-II for Minor Program|3|E
+S4|MA 204N|Numerical Methods|3
+S4|BSE 206|Molecular and Cellular Biochemistry|3
+S4|BSE 208|Biomedical Data Science|3
+S4|BSE 204|Design and Analysis of Algorithms|3
+S4|BSE 256|Molecular and Cellular Biochemistry Lab|1.5|L
+S4|BSE 254|Design and Analysis of Algorithms Lab|1.5|L
+S4|-|Department Elective II|3
+S4|-|Institute Elective-I|3
+S5|-|Course-III for Minor Program|3|E
+S5|-|Signals and Systems in Biomedical Engineering|3
+S5|-|Bioinformatics and Genomic Data Science|3
+S5|-|Molecular Biology and Genetic Engineering|3
+S5|-|Biomedical Devices and Instruments|3
+S5|-|Biomedical Devices and Instruments Lab|1.5|L
+S5|-|Molecular Biology and Genetic Engineering Lab|1.5|L
+S5|-|Department Elective III|3
+S5|-|Institute Elective II|3
+S6|-|Course-IV for Minor Program|3|E
+S6|-|Transport Phenomena in Biomedical Engineering|3
+S6|-|Design Principles of Medical Devices|2
+S6|-|Biomaterials and Tissue Engineering|3
+S6|-|Principles of Biomedical Signal Processing|3
+S6|-|Biomaterials and Tissue Engineering Lab|1.5|L
+S6|-|Biomedical Signal Processing Lab|1.5|L
+S6|-|Departmental Elective IV|3
+S6|-|Departmental Elective V|3
+S6|-|Institute Elective III|3
+S7|-|Course-V for Minor Program (project/field study/white paper/domain comprehension/lab course)|2|E
+S7|ZZ 493N|B.Tech Project (BTP)|16|P
+S7|ZZ 495|Internship (or Professional/Societal-Connect basket course)|1.5|P
+S8|-|Department Elective VI|3
+S8|-|Department Elective VII|3
+S8|-|Institute Elective IV|3
+S8|-|Institute Elective V|3
+S8|-|Institute Elective VI|3

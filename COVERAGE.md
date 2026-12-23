@@ -2,7 +2,7 @@
 
 Every list below was read from the college's own published curriculum, with credits as printed there. An elective slot shows no credits when the college lets each option carry different credits. Colleges and branches not listed here fall back to the standard B.Tech list, which students can edit.
 
-**95 colleges, 584 branch lists.**
+**95 colleges, 652 branch lists.**
 
 | College | Branch | Semesters | Source |
 |---|---|---|---|
@@ -36,7 +36,7 @@ Every list below was read from the college's own published curriculum, with cred
 | BIT Mesra | B.Tech. Electrical and Electronics Engineering | 1–8 | [NEP-2020 curriculum, effective from 2024-2025](https://bitmesra.ac.in/UploadedDocuments/admineee/files/EEE_full_course_structure_and_syllabus_Aug_Sept_15_09_2025.pdf) |
 | IIEST Shibpur | B.Tech. Computer Science and Technology | 1–8 | [New UG curriculum 2020 (2019-20 session onward); semesters 3-8 credits from the CST dep...](https://www.iiests.ac.in/ckfinder/userfiles/files/NEW_BTechCourseStructure_Final_July_2020(1).pdf) |
 | IIEST Shibpur | B.Tech. Electronics and Telecommunication Engineering | 1–8 | [New UG curriculum 2020 (Senate approved 21](https://www.iiests.ac.in/ckfinder/userfiles/files/ETC-UG-CourseSyllabus-July2020.pdf) |
-| IIEST Shibpur | B.Tech. Electrical Engineering | 1–4 | [New UG curriculum 2020 (Senate approved 21](https://www.iiests.ac.in/ckfinder/userfiles/files/UG%20Course%20Structure%20_Final_21102020.pdf) |
+| IIEST Shibpur | B.Tech. Electrical Engineering | 1–8 | [B](https://www.iiests.ac.in/ckfinder/userfiles/files/course_structure_EE_2526/EE_UG_NEP-2020_Course_Structure_Syllabus_AY2025-26.pdf) |
 | JNU School of Engineering | B.Tech. Computer Science & Engineering | 1–8 | [B](https://soe.jnu.ac.in/sites/default/files/2026-02/btech_course_structure_2024_onwards.pdf) |
 | JNU School of Engineering | B.Tech. Electronics & Communication Engineering | 1–8 | [B](https://soe.jnu.ac.in/sites/default/files/2026-02/btech_course_structure_2024_onwards.pdf) |
 | Punjab Engineering College (PEC), Chandigarh | Electronics and Communication Engineering | 1–8 | [2023 batch onwards](https://pec.ac.in/sites/default/files/2024-11/ece_2023.pdf) |
@@ -54,14 +54,20 @@ Every list below was read from the college's own published curriculum, with cred
 | IIIT Allahabad | Electronics and Communication Engineering | 1–8 | [NEP-2020 based B](https://www.iiita.ac.in/media/264) |
 | IIIT Bangalore | B.Tech. Computer Science and Engineering | 1–8 | [2024-2028 batch curriculum](https://www.iiitb.ac.in/includefiles/userfiles/files/CSE%20Curriculum%20Documnet%202024-2028.pdf) |
 | IIIT Bangalore | B.Tech. Electronics and Communication Engineering | 1–8 | [B](https://www.iiitb.ac.in/includefiles/userfiles/files/BTechECECurriculumDocument.pdf) |
-| IIIT Delhi | B.Tech. Computer Science and Engineering | 1–2 | [B](https://iiitd.ac.in/sites/default/files/docs/education/2024/2024-May-BTech(CSE)-Regulations.pdf) |
+| IIIT Delhi | B.Tech. Computer Science and Engineering | 1–5 | [B](https://iiitd.ac.in/sites/default/files/docs/education/2024/2024-May-BTech(CSE)-Regulations.pdf) |
 | IIIT Dharwad | B.Tech. Data Science and Artificial Intelligence | 1–8 | [Curricula dated 16 May 2023 (the only B](https://iiitdwd.ac.in/docs/Curricula_16May23.pdf) |
 | IIIT Dharwad | B.Tech. Computer Science and Engineering | 1–8 | [Curricula dated 16 May 2023 (the only B](https://iiitdwd.ac.in/docs/Curricula_16May23.pdf) |
 | IIIT Dharwad | B.Tech. Electronics and Communication Engineering | 1–8 | [Curricula dated 16 May 2023 (the only B](https://iiitdwd.ac.in/docs/Curricula_16May23.pdf) |
 | IIIT Guwahati | B.Tech. Computer Science and Engineering | 1–8 | [CSE B](https://www.iiitg.ac.in/cse-btech-curriculum-for-2022-batch-onwards.html) |
 | IIIT Guwahati | B.Tech. Electronics and Communication Engineering | 1–8 | [ECE undergraduate curriculum as on iiitg](https://www.iiitg.ac.in/ece-undergraduate-curriculum.html) |
-| IIIT Hyderabad | B.Tech in Computer Science and Engineering | 1–8 | [2018 curriculum (V2), page updated Sep 2021](https://www.iiit.ac.in/academics/curriculum/undergraduate/cse/) |
-| IIIT Hyderabad | B.Tech in Electronics and Communication Engineering | 1–8 | [2018 curriculum (V2)](https://www.iiit.ac.in/academics/curriculum/undergraduate/ece/) |
+| IIIT Hyderabad | B.Tech in Computer Science and Engineering | 1–8 | [2018 curriculum (V2), still current on iiit](https://www.iiit.ac.in/curriculum-cse/) |
+| IIIT Hyderabad | B.Tech in Electronics and Communication Engineering | 1–8 | [2018 curriculum (V2)](https://www.iiit.ac.in/curriculum-ece/) |
+| IIIT Hyderabad | B.Tech in CSE and MS by Research in CSE (Dual Degree) | 1–8 | [Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included](https://www.iiit.ac.in/curriculum-csd/) |
+| IIIT Hyderabad | B.Tech in ECE and MS by Research in ECE (Dual Degree) | 1–8 | [Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included](https://www.iiit.ac.in/ecd-curriculum/) |
+| IIIT Hyderabad | B.Tech in CS and MS by Research in Computational Linguistics (Dual Degree) | 1–8 | [Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included](https://www.iiit.ac.in/cld-curriculum/) |
+| IIIT Hyderabad | B.Tech in CS and MS by Research in Computational Natural Sciences (Dual Degree) | 1–8 | [Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included](https://www.iiit.ac.in/curriculum-cnd/) |
+| IIIT Hyderabad | B.Tech in CS and MS by Research in Computing and Human Sciences (Dual Degree) | 1–8 | [Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included](https://www.iiit.ac.in/chd-curriculum/) |
+| IIIT Hyderabad | B.Tech in CS and MS by Research in Geospatial Technology (Dual Degree) | 1–8 | [Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included](https://www.iiit.ac.in/cgd-curriculum/) |
 | IIIT Kalyani | B.Tech. Computer Science and Engineering | 1–8 | [CSE Course Structure with Syllabus, Batch 2024-2025 onwards (updated June 2026)](https://iiitkalyani.ac.in/api/serve/2026/06/16/CSE_Course_Structure__with_Syllabus_Batch2024-2025_onwards_Updated_June2026_-1.pdf) |
 | IIIT Kalyani | B.Tech. Electronics and Communication Engineering | 1–8 | [ECE Course Structure with Syllabus, 2024-25 onwards (updated June 2026)](https://iiitkalyani.ac.in/api/serve/2026/06/16/ECE___Course_Structure__with_Syllabus__24-25_updated_June_2026-1.pdf) |
 | IIIT Kota | B.Tech. Computer Science and Engineering | 1–8 | [Revised syllabi B](https://cdn.iiitkota.ac.in/curriculum/BTECH CSE 2024-25 (1).pdf) |
@@ -102,11 +108,22 @@ Every list below was read from the college's own published curriculum, with cred
 | IIT Bhilai | B.Tech. Materials Science and Metallurgical Engineering | 1–8 | [IIT Bhilai Courses of Study (October 2026 edition, official PDF), B](https://www.iitbhilai.ac.in/index.php?pid=new_schedule_programs) |
 | IIT Bhilai | B.Tech. Mechanical Engineering | 1–8 | [IIT Bhilai Courses of Study (October 2026 edition, official PDF), B](https://www.iitbhilai.ac.in/index.php?pid=new_schedule_programs) |
 | IIT Bhilai | B.Tech. Mechatronics Engineering | 1–8 | [IIT Bhilai Courses of Study (October 2026 edition, official PDF), B](https://www.iitbhilai.ac.in/index.php?pid=new_schedule_programs) |
-| IIT (BHU) Varanasi | B.Tech. Computer Science and Engineering | 1–8 | [UG Course Structure for CSE (2024-25 onwards) - latest CSE scheme published on iitbhu](https://iitbhu.ac.in/contents/cse/doc/cse_btech_course_2024-25.pdf) |
-| IIT (BHU) Varanasi | B.Tech. Electronics Engineering | 1–8 | [UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elec...](https://www.iitbhu.ac.in/sites/default/files/ece/doc/ece_final_ug_courses.pdf) |
-| IIT (BHU) Varanasi | B.Tech. Electrical Engineering | 1–8 | [UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elec...](https://iitbhu.ac.in/sites/default/files/eee/doc/eee_btech_course.pdf) |
-| IIT (BHU) Varanasi | B.Tech. Mechanical Engineering | 1–8 | [UG Course Structure 2025-26 (semester VI is the internship semester; optional B](https://www.iitbhu.ac.in/sites/default/files/mec/doc/mec_btech_2025-26.pdf) |
-| IIT (BHU) Varanasi | B.Tech. Civil Engineering | 1–8 | [UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elec...](https://www.iitbhu.ac.in/contents/civ/doc/civ_ug_course.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Ceramic Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/cer/doc/cer_syllabus_btech.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Chemical Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/che/doc/che_course_structure_2025-26.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Civil Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/civ/doc/civ_ug_course.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Computer Science and Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/contents/cse/doc/cse_ug_25-26.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Electrical Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/eee/doc/eee_btech_course.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Electronics Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/ece/doc/ece_final_ug_courses.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Mechanical Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/mec/doc/mec_btech_2025-26.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Metallurgical Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/met/doc/met_ug.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Mining Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/min/doc/min_btech_coursce.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Pharmaceutical Engineering and Technology | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/phe/doc/btech_phe_course.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Materials Science and Technology | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/mst/doc/mst_idd_prog_2025_25.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Biochemical Engineering | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/bce/doc/bce_idd_2025_26.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Bioengineering (Biomedical Engineering) | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/bme/doc/bme_idd_course.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Engineering Physics | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/phy/doc/btech_course_physics_2025-26.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Mathematics and Computing | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/contents/mat/doc/corurse_btech.pdf) |
+| IIT (BHU) Varanasi | B.Tech. Industrial Chemistry | 1–8 | [UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 Eng...](https://www.iitbhu.ac.in/sites/default/files/chy/doc/chy_course_idd.pdf) |
 | IIT Bhubaneswar | B.Tech. Computer Science and Engineering | 1–4 | [B](https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Computer-Science-and-Engineering-2025.pdf) |
 | IIT Bhubaneswar | B.Tech. Electrical Engineering | 1–4 | [B](https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Electrical-Engineering-2025.pdf) |
 | IIT Bhubaneswar | B.Tech. Electronics and Communication Engineering | 1–4 | [B](https://www.iitbbs.ac.in/wp-content/uploads/2025/08/B.Tech-1st-Year-Curriculum-Electronics-and-Communication-Engineering-2025.pdf) |
@@ -121,14 +138,31 @@ Every list below was read from the college's own published curriculum, with cred
 | IIT Bombay | B.Tech. Chemical Engineering | 1–8 | [2023 batch onwards curriculum; optional B](http://www.che.iitb.ac.in/old/sites/default/files/basicpagefiles/UG%20Curriculum_2023%20_merged-1.pdf) |
 | IIT Bombay | B.Tech. Aerospace Engineering | 1–8 | [2023 batch curriculum; optional B](https://www.aero.iitb.ac.in/pdf/docs/Curriculum_AE_UGDD_2023Batch_20260619.pdf) |
 | IIT Bombay | B.Tech. Energy Engineering (Dept. of Energy Science and Engineering) | 1–8 | [2023 batch curriculum; optional B](https://www.ese.iitb.ac.in/sites/default/files/DESE_BTech_Curriculum_2023.pdf) |
-| IIT Delhi | B.Tech. Computer Science and Engineering (CS1) | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
-| IIT Delhi | B.Tech. Electrical Engineering (EE1) | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
-| IIT Delhi | B.Tech. Electrical Engineering (Power and Automation) (EE3) | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
-| IIT Delhi | B.Tech. Civil Engineering (CE1) | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
-| IIT Delhi | B.Tech. Chemical Engineering (CH1) | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
-| IIT Delhi | B.Tech. Materials Engineering (MS1) | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
-| IIT Delhi | B.Tech. Biochemical Engineering and Biotechnology (BB1) | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
-| IIT Delhi | B.Tech. Engineering and Computational Mechanics (AM1) | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
+| IIT Bombay | B.Tech. Metallurgical Engineering and Materials Science | 1–8 | [Current curriculum on the MEMS department page (261 credits); Honours and PG electives ...](https://www.mems.iitb.ac.in/Curiculum/) |
+| IIT Bombay | B.Tech. Engineering Physics | 1–8 | [2023 batch onwards (Physics handbook August 2026); Honours/DDP courses not listed](http://www.phy.iitb.ac.in/sites/default/files/2026-08/handbook_physics_August_2026_final.pdf) |
+| IIT Delhi | B.Tech. Computer Science and Engineering (CS1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=CS1) |
+| IIT Delhi | B.Tech. Electrical Engineering (EE1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=EE1) |
+| IIT Delhi | B.Tech. Electrical Engineering (Power and Automation) (EE3) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=EE3) |
+| IIT Delhi | B.Tech. Mechanical Engineering (ME1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=ME1) |
+| IIT Delhi | B.Tech. Civil Engineering (CE1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=CE1) |
+| IIT Delhi | B.Tech. Chemical Engineering (CH1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=CH1) |
+| IIT Delhi | B.Tech. Materials Engineering (MS1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=MS1) |
+| IIT Delhi | B.Tech. Biochemical Engineering and Biotechnology (BB1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=BB1) |
+| IIT Delhi | B.Tech. Engineering and Computational Mechanics (AM1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=AM1) |
+| IIT Delhi | B.Tech. Mathematics and Computing (MT1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=MT1) |
+| IIT Delhi | B.Tech. Engineering Physics (PH1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=PH1) |
+| IIT Delhi | B.Tech. Textile and Fibre Engineering (TT1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=TT1) |
+| IIT Delhi | B.Tech. Energy Engineering (ES1) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=ES1) |
+| IIT Delhi | B.Tech. Production and Industrial Engineering (ME2) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=ME2) |
+| IIT Delhi | B.Tech. in Design (DD2) | 1–8 | [New curriculum, 2025 admission onwards (curriculum](https://curriculum.iitd.ac.in/view_program.php?program_code=DD2) |
+| IIT Delhi | B.Tech. Computer Science and Engineering (CS1) - 2024 and earlier batches | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
+| IIT Delhi | B.Tech. Electrical Engineering (EE1) - 2024 and earlier batches | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
+| IIT Delhi | B.Tech. Electrical Engineering (Power and Automation) (EE3) - 2024 and earlier batches | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
+| IIT Delhi | B.Tech. Civil Engineering (CE1) - 2024 and earlier batches | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
+| IIT Delhi | B.Tech. Chemical Engineering (CH1) - 2024 and earlier batches | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
+| IIT Delhi | B.Tech. Materials Engineering (MS1) - 2024 and earlier batches | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
+| IIT Delhi | B.Tech. Biochemical Engineering and Biotechnology (BB1) - 2024 and earlier batches | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
+| IIT Delhi | B.Tech. Engineering and Computational Mechanics (AM1) - 2024 and earlier batches | 1–8 | [Courses of Study 2024-25 (programme structures)](https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf) |
 | IIT Dharwad | B.Tech. Computer Science and Engineering | 1–8 | [B](https://www.iitdh.ac.in/sites/default/files/2025-11/Computer%20Science%20and%20Engineering%202024.pdf) |
 | IIT Dharwad | B.Tech. Electrical and Electronics Engineering | 1–8 | [B](https://www.iitdh.ac.in/sites/default/files/2025-11/Electrical%20and%20Electronics%20Engineering-%202024.pdf) |
 | IIT Dharwad | B.Tech. Electronics and Communication Engineering | 1–8 | [B](https://www.iitdh.ac.in/sites/default/files/2025-12/ECE%202024%20INDEX.pdf) |
@@ -158,14 +192,25 @@ Every list below was read from the college's own published curriculum, with cred
 | IIT Guwahati | Chemical Science and Technology | 1–8 | [July 2018 onwards course structure](https://iitg.ac.in/acad/CourseStructure/Btech2018/CST.htm) |
 | IIT Guwahati | Engineering Physics | 1–8 | [July 2018 onwards course structure](https://iitg.ac.in/acad/CourseStructure/Btech2018/EPH.htm) |
 | IIT Guwahati | Mathematics and Computing | 1–8 | [July 2018 onwards course structure](https://iitg.ac.in/acad/CourseStructure/Btech2018/MC.htm) |
+| IIT Guwahati | Data Science and Artificial Intelligence | 1–8 | [Students admitted 2021 to 2024 (2025 onwards follow a revised curriculum)](https://www.iitg.ac.in/dsai/dsai_btech_courses.html) |
 | IIT Hyderabad | B.Tech. Electrical Engineering | 1–8 | [Students admitted from 2024-25 onwards](https://ee.iith.ac.in/Academics/btechee.html) |
 | IIT Hyderabad | B.Tech. Mathematics and Computing | 1–8 | [B](https://math.iith.ac.in/pdfs/MnC%202024%20Curriculum%20-%20final%20version%20July%2002,%202024.pdf) |
-| IIT Indore | B.Tech. Computer Science and Engineering | 1–8 | [Batch admitted in and after AY 2023-24 (UG curriculum document dated 20](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
-| IIT Indore | B.Tech. Electrical Engineering | 1–8 | [Batch admitted in and after AY 2023-24 (UG curriculum document dated 20](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
-| IIT Indore | B.Tech. Chemical Engineering | 1–8 | [Batch admitted in and after AY 2023-24 (UG curriculum document dated 20](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
-| IIT Indore | B.Tech. Mathematics and Computing | 1–8 | [Batch admitted in and after AY 2023-24 (UG curriculum document dated 20](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
-| IIT Indore | B.Tech. Engineering Physics | 1–8 | [Batch admitted in and after AY 2023-24 (UG curriculum document dated 20](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
-| IIT Indore | B.Tech. Space Science and Engineering | 1–8 | [Batch admitted in and after AY 2023-24 (UG curriculum document dated 20](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
+| IIT Hyderabad | B.Tech. Chemical Engineering | 1–8 | [Department curriculum page (current)](https://che.iith.ac.in/academics/curriculum) |
+| IIT Hyderabad | B.Tech. Artificial Intelligence | 1–8 | [Curriculum for 2026 batch (B](https://ai.iith.ac.in/btech-curriculum/index.html) |
+| IIT Hyderabad | B.Tech. Computer Science and Engineering | 1–8 | [2020 batch curriculum (latest B](https://cse.iith.ac.in/academics/curriculum.html) |
+| IIT Hyderabad | B.Tech. Civil Engineering | 1–8 | [2023 batch onwards](https://civil.iith.ac.in/academics/programs/btech) |
+| IIT Hyderabad | B.Tech. Mechanical Engineering | 1–8 | [Curriculum 2026; floating electives of each year are listed in the second semester of t...](https://mae.iith.ac.in/files/2026/Curriculum-2026.pdf) |
+| IIT Hyderabad | B.Tech. Engineering Physics | 1–8 | [2024 batch onwards (June 2025 version)](https://physics.iith.ac.in/assets/docs/Btech/EP_2024_onwards_06_2025.pdf) |
+| IIT Indore | B.Tech. Computer Science and Engineering | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
+| IIT Indore | B.Tech. Electrical Engineering | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
+| IIT Indore | B.Tech. Chemical Engineering | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
+| IIT Indore | B.Tech. Mathematics and Computing | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
+| IIT Indore | B.Tech. Engineering Physics | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
+| IIT Indore | B.Tech. Space Science and Engineering | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/New_student/2024/2024-July-UG-Rules+Policies+Curriculum+Syllabi-of-Courses%20dated%2020.07.2024%20-%20Copy.pdf) |
+| IIT Indore | B.Tech. Mechanical Engineering | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/app/course_curriculum_list_ug) |
+| IIT Indore | B.Tech. Civil Engineering | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/app/course_curriculum_list_ug) |
+| IIT Indore | B.Tech. Metallurgical Engineering and Materials Science | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/app/course_curriculum_list_ug) |
+| IIT Indore | B.Tech. Biomedical Engineering and Data Science | 1–8 | [Batch admitted in and after AY 2023-24](https://academic.iiti.ac.in/app/course_curriculum_list_ug) |
 | IIT (ISM) Dhanbad | B.Tech. Chemical Engineering | 1–8 | [NEP-based B](https://people1.iitism.ac.in/~download/Course%20Structure/UG/CHE.pdf) |
 | IIT (ISM) Dhanbad | B.Tech. Civil Engineering | 1–8 | [NEP-based B](https://people1.iitism.ac.in/~download/Course%20Structure/UG/CIV.pdf) |
 | IIT (ISM) Dhanbad | B.Tech. Computer Science and Engineering | 1–8 | [NEP-based B](https://people1.iitism.ac.in/~download/Course%20Structure/UG/CSE.pdf) |
@@ -207,7 +252,7 @@ Every list below was read from the college's own published curriculum, with cred
 | IIT Kharagpur | B.Tech. (Hons.) Ocean Engineering and Naval Architecture | 1–8 | [New UG curricula 2024 (ERP curriculum page, curr_type NEW; applies to 2024 batch onward)](https://erp.iitkgp.ac.in/ERPWebServices/curricula/CurriculaSubjectsList.jsp?stuType=UG&splCode=NA&curr_type=NEW) |
 | IIT Madras | Computer Science & Engineering | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
 | IIT Madras | Data Science & Artificial Intelligence | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
-| IIT Madras | Electrical Engineering | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
+| IIT Madras | Electrical Engineering | 1–8 | [2024 batch curriculum (EE revision of July 2026)](https://ee.iitm.ac.in/assets/documents/2024-btech-DD-EE-Curriculum-July2026.pdf) |
 | IIT Madras | Mechanical Engineering | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
 | IIT Madras | Civil Engineering | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
 | IIT Madras | Chemical Engineering | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
@@ -216,6 +261,8 @@ Every list below was read from the college's own published curriculum, with cred
 | IIT Madras | Engineering Physics | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
 | IIT Madras | Biological Engineering | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
 | IIT Madras | Naval Architecture and Ocean Engineering | 1–8 | [2024 batch curriculum](https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf) |
+| IIT Madras | Computational Engineering and Mechanics | 1–8 | [Programme started AY 2025-26 (department programme page)](https://apm.iitm.ac.in/programs/undergraduate/btech-cem/) |
+| IIT Madras | Instrumentation and Biomedical Engineering | 1–8 | [Programme started AY 2025-26 (department programme page)](https://apm.iitm.ac.in/programs/undergraduate/btech-ibme/) |
 | IIT Mandi | B.Tech. Bioengineering | 1–8 | [IIT Mandi B](https://iitmandi.ac.in/pdf/admissions/UG%20curriculum%20-%20jul%202024.pdf) |
 | IIT Mandi | B.Tech. Civil Engineering | 1–8 | [IIT Mandi B](https://iitmandi.ac.in/pdf/admissions/UG%20curriculum%20-%20jul%202024.pdf) |
 | IIT Mandi | B.Tech. Computer Science and Engineering | 1–8 | [IIT Mandi B](https://iitmandi.ac.in/pdf/admissions/UG%20curriculum%20-%20jul%202024.pdf) |
@@ -252,6 +299,7 @@ Every list below was read from the college's own published curriculum, with cred
 | IIT Roorkee | B.Tech. Production & Industrial Engineering | 1–8 | [New UG curriculum (acad](https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/ME/IN_stucture.pdf) |
 | IIT Roorkee | B.Tech. Engineering Physics | 1–8 | [New UG curriculum (acad](https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/EPH/EPH_stucture.pdf) |
 | IIT Roorkee | B.Tech. Data Science and Artificial Intelligence | 1–8 | [New UG curriculum (acad](https://acad.iitr.ac.in/Varsity/Academic_Programmes/UG_New/MFS/Structure_BTech_DS_AI.pdf) |
+| IIT Roorkee | B.Tech. Energy Engineering | 1–8 | [From academic session 2024-25 (Senate 99th meeting, 03](https://iitr.ac.in/Academics/static/Notifications/UG%20Notifications/99.11_BTech_Energy_Engg.pdf) |
 | IIT Ropar | B.Tech. Artificial Intelligence & Data Engineering | 1–8 | [UG Handbook of Information AY 2025-26, sequence of courses for basic B](https://iitrpr.ac.in/downloads/sites/default/files/academic/Handbook%20of%20Information%20AY%202025-26.pdf) |
 | IIT Ropar | B.Tech. Chemical Engineering | 1–8 | [UG Handbook of Information AY 2025-26, sequence of courses for basic B](https://iitrpr.ac.in/downloads/sites/default/files/academic/Handbook%20of%20Information%20AY%202025-26.pdf) |
 | IIT Ropar | B.Tech. Civil Engineering | 1–8 | [UG Handbook of Information AY 2025-26, sequence of courses for basic B](https://iitrpr.ac.in/downloads/sites/default/files/academic/Handbook%20of%20Information%20AY%202025-26.pdf) |
@@ -269,7 +317,20 @@ Every list below was read from the college's own published curriculum, with cred
 | IIT Tirupati | Civil Engineering | 1–8 | [Curriculum 2023 batch onwards](https://files.iittp.ac.in/pdfs/curriculum/2024/CEE_CURRICULUM_05.03.2024.pdf) |
 | IIT Tirupati | Chemical Engineering | 1–8 | [Curriculum 2023 batch onwards](https://files.iittp.ac.in/pdfs/curriculum/2024/CH.pdf) |
 | IIT Tirupati | Engineering Physics | 1–8 | [Curriculum 2024 batch onwards](https://files.iittp.ac.in/pdfs/curriculum/2024/EP.pdf) |
-| Dr B R Ambedkar NIT Jalandhar | B.Tech. Mechanical Engineering | 1–8 | [2022-26 batch curriculum](https://v1.nitj.ac.in/nitj_files/links/BTech(ME)Curriculum-2022-26_Batch_22745.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Computer Science and Engineering | 1–8 | [2023 batch onwards](https://nitj.ac.in/files/1765276908389-B.Tech%20CSE.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Data Science and Engineering | 1–8 | [2023 batch onwards](https://nitj.ac.in/files/1765277266670-B.Tech%20DSE.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Electronics and Communication Engineering | 1–8 | [2025 batch onwards](https://nitj.ac.in/files/1784547832301-ECE%20Curriculum%202025%20onwards.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Electronics and VLSI Engineering | 1–8 | [2025 batch onwards](https://nitj.ac.in/files/1784547891810-EVE%20Curriculum%202025%20onwards.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Electrical Engineering | 1–8 | [2026 batch onwards](https://nitj.ac.in/files/1784184205265-Curriculum%20Scheme_B.Tech-EE_1st%20-%208th%20Sem_2026-Batch%20Onward.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Mechanical Engineering | 1–8 | [2025 batch onwards (Semester V rows add up to 30 credits although the document prints a...](https://nitj.ac.in/files/1779869043111-Syllabus_ME_2025%20Batch%20Onwards.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Civil Engineering | 1–8 | [July 2024 onwards](https://nitj.ac.in/files/1772096340807-1752560293906--NEP-Civil%20Engg%201-8-Scheme%20(14.07.25)%20(1)%20(1)%20(1).pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Chemical Engineering | 1–8 | [2023 batch onwards](https://nitj.ac.in/files/1769459532159-scanned%20copy%20Btech%20new%20curriculum%202023%20onwards.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Information Technology | 1–8 | [2023 batch onwards](https://nitj.ac.in/files/1765773325313-B.Tech%202023__.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Biotechnology | 1–8 | [2023 batch onwards](https://nitj.ac.in/files/1785409930966-Syllabus_Biotechnology%202023%20Batch%20onwards.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Industrial and Production Engineering | 1–8 | [2025 batch onwards](https://nitj.ac.in/files/1766076936871-B.Tech%20Curriculum%20IPE%20for%202025%20Admission%20Batch%20Onwards.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Instrumentation and Control Engineering | 1–8 | [July 2026 onwards](https://nitj.ac.in/files/1786620861787-UG-2026_10April2026_v3.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Textile Technology | 1–8 | [July 2023 onwards](https://nitj.ac.in/files/1766468531147-2023.pdf) |
+| Dr B R Ambedkar NIT Jalandhar | B.Tech. Mathematics and Computing | 1–8 | [2025 batch scheme](https://nitj.ac.in/files/1767071831583-Final%20Syllabus%20B%20Tech_2025_3rd_8th.pdf) |
 | MANIT Bhopal | B.Tech. Materials and Metallurgical Engineering | 1–8 | [2024 admitted batch onwards (MME scheme document dated 27](https://www.manit.ac.in/sites/default/files/documents/B.Tech_Scheme_27.05.25.pdf) |
 | MANIT Bhopal | B.Tech. Electronics and Communication Engineering | 1–8 | [2024 admitted batch onwards; semesters 1-2 = common 2024-25 first-year scheme (NEW UG I...](https://www.manit.ac.in/sites/default/files/documents/new%20scheme%20(2).pdf) |
 | MANIT Bhopal | B.Tech. Computer Science and Engineering | 1–8 | [2024 admitted batch onwards; semesters 1-2 = common 2024-25 first-year scheme (NEW UG I...](https://www.manit.ac.in/sites/default/files/documents/B.Tech%20CSE%20Scheme%202024.pdf) |
@@ -316,7 +377,7 @@ Every list below was read from the college's own published curriculum, with cred
 | NIT Arunachal Pradesh | Civil Engineering | 1–8 | [NEP 2020 course curricula, students admitted 2025-26 onwards (department syllabus files...](https://api.nitap.ac.in/nitap/documents/YX4VFGaYWnhreMbHNcuJe9U8tV14dYip/1779885578867-2025-syllabus-compressed.pdf) |
 | NIT Arunachal Pradesh | Biotechnology (Biosciences and Bioengineering) | 1–8 | [NEP 2020 course curricula, students admitted 2025-26 onwards (department syllabus files...](https://api.nitap.ac.in/nitap/documents/0HP3h8wquQQk7ES3ItEgXBVCoCs2m3fM/1777384093051-Full_syllabus_as_per_NITPDC.all.pdf) |
 | NIT Arunachal Pradesh | Chemical Engineering | 1–8 | [NEP 2020 course curricula, students admitted 2025-26 onwards (department syllabus files...](https://api.nitap.ac.in/nitap/documents/cmmolj8y000002lohcozhhuty/1773847334401-CHE_BTECH.pdf) |
-| NIT Calicut | Computer Science and Engineering | 1–8 | [2023 curriculum (2023 admission onwards)](https://minerva.nitc.ac.in/sites/default/files/B.TechCSECurriculumFinal2023-ForWeb-30-05-2024.pdf) |
+| NIT Calicut | Computer Science and Engineering | 1–8 | [2023 curriculum (2023 admission onwards), revised version of April 2026](https://nitc.ac.in/imgserver/uploads/attachments/Ed__c2c521f8-58d3-4b67-b456-3ee6ed2dcdc3_.pdf) |
 | NIT Calicut | Electronics and Communication Engineering | 1–8 | [2023 curriculum (2023 admission onwards)](https://nitc.ac.in/imgserver/uploads/attachments/2023-onwards-eced-btech-syllabus-date-2024-01-20_88358b52-e6dd-49ce-8979-688b6bf8f7e1_0.pdf) |
 | NIT Calicut | Electrical and Electronics Engineering | 1–8 | [2023 curriculum (2023 admission onwards)](https://depcent.nitc.ac.in/electrical/pdf/ug/B.Tech_EEE_Syllabus_2023_Scheme.pdf) |
 | NIT Calicut | Mechanical Engineering | 1–8 | [2023 curriculum (2023 admission onwards); optional Minor Course slots omitted](https://nitc.ac.in/imgserver/uploads/attachments/Ed__b23d31e1-823a-495d-bdc8-fa8e6361c3e4_.pdf) |
@@ -326,6 +387,7 @@ Every list below was read from the college's own published curriculum, with cred
 | NIT Calicut | Civil Engineering | 1–8 | [2023 curriculum; optional Minor Course slots omitted; Building Technology / Engineering...](https://nitc.ac.in/imgserver/uploads/attachments/Ed__6510a4c3-ecea-470a-812c-b0e6f1b52dd3_.pdf) |
 | NIT Calicut | Biotechnology | 1–8 | [2023 curriculum (2023 admission onwards); optional Minor Course slots omitted](https://nitc.ac.in/imgserver/uploads/attachments/Ed__414277de-634c-445a-b2a7-5d6f546541dc_.pdf) |
 | NIT Calicut | Materials Science and Engineering | 1–8 | [2023 curriculum (2023 admission onwards)](https://nitc.ac.in/imgserver/uploads/attachments/Ed__2560f49e-6fb9-4d92-a3a2-968ac55dc3e7_.pdf) |
+| NIT Calicut | Energy Engineering | 1–8 | [Applicable from 2025; optional Minor Course slots omitted](https://nitc.ac.in/imgserver/uploads/attachments/Ed__ba765386-5626-4a96-b79d-6a58b54478f7_.pdf) |
 | NIT Delhi | B.Tech. Computer Science and Engineering | 1–8 | [B](https://old.nitdelhi.ac.in/wp-content/uploads/2025/07/B.-Tech-CSE-Scheme-and-Syllabus_1.pdf) |
 | NIT Delhi | B.Tech. Electronics and Communication Engineering | 1–8 | [2025-26 onwards](https://old.nitdelhi.ac.in/wp-content/uploads/2026/01/B_TECH_ECE_2025_2026_ONWARDS.pdf) |
 | NIT Delhi | B.Tech. Electrical Engineering | 1–8 | [B](https://nitdelhi.ac.in/wp-content/uploads/2025/07/B.Tech-EE-2022-onwards.pdf) |
@@ -377,7 +439,7 @@ Every list below was read from the college's own published curriculum, with cred
 | NIT Kurukshetra | B.Tech. Computer Science and Engineering | 1–8 | [Scheme for B](https://nitkkr.ac.in/wp-content/uploads/2024/07/Scheme-and-Syllabus-of-B.Tech-Computer-Science-and-Engineering.pdf) |
 | NIT Manipur | Computer Science and Engineering | 1–8 | [CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards](https://nitmanipur.ac.in/UP_FILES_29-07-2026_B-Tech-NEP-Course-Structure-2024-onwards_CSE55.pdf) |
 | NIT Manipur | Electronics and Communication Engineering | 1–8 | [CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards](https://nitmanipur.ac.in/UP_FILES_09-09-2025_NEP-ECE-BTech-syllabus-2024_ECE77.pdf) |
-| NIT Manipur | Electrical Engineering | 3–8 | [CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards](https://nitmanipur.ac.in/ELECTRICAL%20ENGINEERING/V2_B.Tech_Syllabus_2022.pdf) |
+| NIT Manipur | Electrical Engineering | 1–8 | [CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards](https://nitmanipur.ac.in/ELECTRICAL%20ENGINEERING/V2_B.Tech_Syllabus_2022.pdf) |
 | NIT Manipur | Mechanical Engineering | 1–8 | [CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards](https://nitmanipur.ac.in/UP_FILES_06-02-2026_Final-Curriculum-Syllabus-ME-Department-2024-Onwards_ME99.pdf) |
 | NIT Manipur | Civil Engineering | 1–8 | [CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards](https://nitmanipur.ac.in/Civil-Curriculum-2024-new.pdf) |
 | NIT Meghalaya | B.Tech. Computer Science & Engineering | 1–8 | [UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onwar...](https://www.nitm.ac.in/nitmeghalaya/ckfinder/userfiles/files/CS%20Curriculum%20Structure%20and%20Syllabus-%202024%20(%20as%20per%20NEP%20).pdf) |
@@ -385,12 +447,12 @@ Every list below was read from the college's own published curriculum, with cred
 | NIT Meghalaya | B.Tech. Electronics & Communication Engineering | 1–8 | [UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onwar...](https://archive.nitm.ac.in/download/EC_Curriculum_NEP2024.pdf) |
 | NIT Meghalaya | B.Tech. Electrical & Electronics Engineering | 1–8 | [UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onwar...](https://archive.nitm.ac.in/nitmeghalaya/ckfinder/userfiles/files/Detailed%20B_Tech%20(EEE)%20Curriculum%20and%20Syllabi%20wef%202024-25%20(in%20view%20of%20NEP%202020).pdf) |
 | NIT Meghalaya | B.Tech. Mechanical Engineering | 1–8 | [UG Curriculum with effect from AY 2024-25 in view of NEP2020 (2024 admitted batch onwar...](https://archive.nitm.ac.in/nitmeghalaya/ckfinder/userfiles/files/ME%20Curriculum%20Structure%20and%20syllabus.pdf) |
-| NIT Mizoram | Computer Science and Engineering | 1–2 | [CSE, ECE, EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf) |
-| NIT Mizoram | Electronics and Communication Engineering | 1–2 | [CSE, ECE, EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf) |
-| NIT Mizoram | Electrical Engineering | 1–2 | [CSE, ECE, EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf) |
-| NIT Mizoram | Mechanical Engineering | 1–2 | [CSE, ECE, EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf) |
-| NIT Mizoram | Civil Engineering | 1–2 | [CSE, ECE, EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf) |
-| NIT Mizoram | Chemical Science and Technology | 1–8 | [CSE, ECE, EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/06/DEPTUP_FILES_30-05-2025_Course-Structure_BTech-CST_Chemistry18.pdf) |
+| NIT Mizoram | Computer Science and Engineering | 1–8 | [B](https://nitmz.ac.in/wp-content/uploads/2026/11/BTECH-CSE-UG-COURSE-STRUCTURE-SYLLABUS.pdf) |
+| NIT Mizoram | Electronics and Communication Engineering | 1–8 | [B](https://nitmz.ac.in/wp-content/uploads/2026/12/NIT_Mizoram_ECE_BTech_Syllabus_2026.pdf) |
+| NIT Mizoram | Electrical Engineering | 1–2 | [EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf) |
+| NIT Mizoram | Mechanical Engineering | 1–2 | [EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf) |
+| NIT Mizoram | Civil Engineering | 1–2 | [EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B](https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf) |
+| NIT Mizoram | Chemical Science and Technology | 1–8 | [Chemical Science and Technology: full course structure for batch 2025-26 onwards](https://nitmz.ac.in/wp-content/uploads/2025/06/DEPTUP_FILES_30-05-2025_Course-Structure_BTech-CST_Chemistry18.pdf) |
 | NIT Patna | B.Tech. Computer Science and Engineering | 1–8 | [Current B](https://www.nitp.ac.in/Department/CSE/syllabus/btech) |
 | NIT Puducherry | Computer Science and Engineering | 1–8 | [B](https://www.nitpy.ac.in/assets/docs/academics/curriculum/BTECH2022CSE.pdf) |
 | NIT Puducherry | Electronics and Communication Engineering | 1–8 | [B](https://www.nitpy.ac.in/assets/docs/academics/curriculum/BTECH2022ECE.pdf) |
@@ -406,7 +468,7 @@ Every list below was read from the college's own published curriculum, with cred
 | NIT Raipur | Chemical Engineering | 1–8 | [CBCS scheme (first year 24+24 credits; semesters V-VIII per 49th Senate modification / ...](https://www.nitrr.ac.in/syllabus.php) |
 | NIT Raipur | Biotechnology | 1–8 | [CBCS scheme (first year 24+24 credits; semesters V-VIII per 49th Senate modification / ...](https://www.nitrr.ac.in/syllabus.php) |
 | NIT Raipur | Biomedical Engineering | 1–8 | [CBCS scheme (first year 24+24 credits; semesters V-VIII per 49th Senate modification / ...](https://www.nitrr.ac.in/syllabus.php) |
-| NIT Raipur | Metallurgical Engineering | 1, 2, 5, 6, 7, 8 | [CBCS scheme (first year 24+24 credits; semesters V-VIII per 49th Senate modification / ...](https://www.nitrr.ac.in/syllabus.php) |
+| NIT Raipur | Metallurgical Engineering | 1–8 | [CBCS scheme (first year 24+24 credits; semesters V-VIII per 49th Senate modification / ...](https://www.nitrr.ac.in/syllabus.php) |
 | NIT Rourkela | Electronics and Communication Engineering | 1–8 | [Current B](https://www.nitrkl.ac.in/Academic/Curriculum/?id=10) |
 | NIT Rourkela | Computer Science and Engineering | 1–8 | [Current B](https://www.nitrkl.ac.in/Academic/Curriculum/?id=8) |
 | NIT Rourkela | Electrical Engineering | 1–8 | [Current B](https://www.nitrkl.ac.in/Academic/Curriculum/?id=12) |
@@ -435,21 +497,27 @@ Every list below was read from the college's own published curriculum, with cred
 | NIT Srinagar | B.Tech. Mechanical Engineering | 1–8 | [Academic curriculum and course scheme for B](https://www.nitsri.ac.in/Department/Mechanical%20Engineering/NIT_Sri_Mech_Syllabus_2023_onwards.pdf) |
 | NIT Srinagar | B.Tech. Computer Science & Engineering | 1–8 | [B](https://nitsri.ac.in/Department/Computer%20Science%20&%20Engineering/Syllabus_2023Batch_Updated_19Aug2024_pdf.pdf) |
 | NIT Srinagar | B.Tech. Electronics & Communication Engineering | 1–8 | [B](https://nitsri.ac.in/department/Electronics%20&%20Communication%20Engineering/Scheme_07July_2025_website.pdf) |
-| NIT Tiruchirappalli | Electronics and Communication Engineering | 1–8 | [2023 curriculum](https://www.nitt.edu/home/academics/curriculum/B.Tech-EC-2023.pdf) |
-| NIT Tiruchirappalli | Electrical and Electronics Engineering | 1–8 | [2023 curriculum](https://www.nitt.edu/home/academics/curriculum/B.Tech-EE-2023-v2.pdf) |
-| NIT Tiruchirappalli | Chemical Engineering | 1–8 | [2023-2024 curriculum](https://www.nitt.edu/home/academics/curriculum/B.Tech.%20Chemical%20Engg%20Curriculam%20and%20Syllabus_(2023%20-2024%20).pdf) |
-| NIT Tiruchirappalli | Metallurgical and Materials Engineering | 1–8 | [2023-24 curriculum](https://www.nitt.edu/home/academics/curriculum/B.Tech._MME_2023-24_Curriculum%20and%20Syllabus.pdf) |
-| NIT Tiruchirappalli | Civil Engineering | 1–8 | [2019 curriculum (linked for 2023 batch on NITT curriculum page)](https://www.nitt.edu/home/academics/curriculum/B.Tech-CE-2019_v3.pdf) |
-| NIT Tiruchirappalli | Mechanical Engineering | 1–8 | [2019 curriculum (linked for 2023 batch on NITT curriculum page)](https://www.nitt.edu/home/academics/curriculum/B.Tech-ME-2019.pdf) |
-| NIT Tiruchirappalli | Instrumentation and Control Engineering | 1–8 | [2020 curriculum (linked for 2023 batch on NITT curriculum page)](https://www.nitt.edu/home/academics/curriculum/B.Tech-ICE-2020.pdf) |
-| NIT Tiruchirappalli | Production Engineering | 1–8 | [2019-20 curriculum (linked for 2023 batch on NITT curriculum page)](https://www.nitt.edu/home/academics/curriculum/B.Tech-PR-2020.pdf) |
-| NIT Tiruchirappalli | Computer Science and Engineering | 1–8 | [2023 curriculum](https://www.nitt.edu/home/academics/curriculum/B.Tech-CSE-2023.pdf) |
-| NIT Warangal | Computer Science and Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://nitw.ac.in/api/static/files/1_B.Tech_Computer_Science_and_Engineering-Curriculum-new-2024-25_2024-7-19-15-40-32.pdf) |
-| NIT Warangal | Electronics and Communication Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://nitw.ac.in/api/static/files/1_B.Tech_Electronics_and_Communication_Engineering-Curriculum-new-2024-25_2024-7-19-15-43-2.pdf) |
-| NIT Warangal | Electrical and Electronics Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://nitw.ac.in/api/static/files/B.Tech_Electrical_and_Electronics_Engineering-Curriculum-new-2024-25_2024-7-19-15-44-57.pdf) |
-| NIT Warangal | Mechanical Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://nitw.ac.in/api/static/files/B.Tech_Mechanical_Engineering-Curriculum-new-2024-25_2024-7-19-15-47-3.pdf) |
-| NIT Warangal | Metallurgical and Materials Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://nitw.ac.in/api/static/files/B.Tech_MME_2024_2024-7-8-20-11-30.pdf) |
-| NIT Warangal | Biotechnology | 1–8 | [Curriculum effective from AY 2024-25](https://nitw.ac.in/api/static/files/B.Tech_Biotechnology-Curriculum-new-2024-25_2024-7-19-15-36-41.pdf) |
+| NIT Tiruchirappalli | Electronics and Communication Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/ECE_UG_Curriculum%20Framework_Guidelines%20and%20Syllabus_(2024-2028).pdf) |
+| NIT Tiruchirappalli | Electrical and Electronics Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/B.Tech-EE-2024.pdf) |
+| NIT Tiruchirappalli | Chemical Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/UG_Curriculum%20and%20Syllabus_Chemical%20Engineering.pdf) |
+| NIT Tiruchirappalli | Metallurgical and Materials Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/B.Tech-MME-2024.pdf) |
+| NIT Tiruchirappalli | Civil Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/Civil%20Engineering_UG_Curriculum%20and%20Syllabus_2024-25.pdf) |
+| NIT Tiruchirappalli | Mechanical Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/UG_Mechanical%20Engineering_Curriculum-2025-26.pdf) |
+| NIT Tiruchirappalli | Instrumentation and Control Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/B.Tech._ICE_(2024-2028)_Curriculum.pdf) |
+| NIT Tiruchirappalli | Production Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/B.Tech.%20Prod.%20Engg.%20Curriculum%20Structure%20and%20Syllabii_2024-25.pdf) |
+| NIT Tiruchirappalli | Computer Science and Engineering | 1–8 | [Flexible Curriculum 2024 (NEP 2020), students admitted 2024-25 onwards; 2023 and earlie...](https://www.nitt.edu/home/academics/curriculum/Curriculum%20and%20Syllabus%20_CSE_Feb%202025.pdf) |
+| NIT Warangal | Computer Science and Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://www.nitw.ac.in/media/media_library/files/1_B.Tech_Computer_Science_and_Engineering-Curriculum-new-2024-25_2024-7-19-15-40-32.pdf) |
+| NIT Warangal | Electronics and Communication Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://www.nitw.ac.in/media/media_library/files/1_B.Tech_Electronics_and_Communication_Engineering-Curriculum-new-2024-25_2024-7-19-15-43-2.pdf) |
+| NIT Warangal | Electrical and Electronics Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://www.nitw.ac.in/media/media_library/files/B.Tech_Electrical_and_Electronics_Engineering-Curriculum-new-2024-25_2024-7-19-15-44-57.pdf) |
+| NIT Warangal | Mechanical Engineering | 1–8 | [Curriculum effective from AY 2024-25 (revised document)](https://www.nitw.ac.in/media/media_library/files/CURRICULUM_%26_SYLLABI_B.Tech.MECHANICAL_ENGINEERING__Revised_2026-1-5-16-54-18.pdf) |
+| NIT Warangal | Metallurgical and Materials Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://www.nitw.ac.in/media/media_library/files/B.Tech_Metallurgical_and_Materials_Engineering-Curriculum-new-2024-25_2024-7-19-15-48-4.pdf) |
+| NIT Warangal | Biotechnology | 1–8 | [Curriculum effective from AY 2024-25](https://www.nitw.ac.in/media/media_library/files/B.Tech_Biotechnology-Curriculum-new-2024-25_2024-7-19-15-36-41.pdf) |
+| NIT Warangal | Civil Engineering | 1–8 | [Curriculum effective from AY 2024-25](https://www.nitw.ac.in/media/media_library/files/B.Tech_Civil_Engineering-Curriculum-new-2024-25_2024-7-19-15-39-22.pdf) |
+| NIT Warangal | Chemical Engineering | 1–8 | [Curriculum effective from AY 2024-25 (curriculum book 24](https://www.nitw.ac.in/media/media_library/files/B.Tech_Chemical_Curriculum_Book_24082025_2025-8-29-9-58-19.pdf) |
+| NIT Warangal | Computer Science and Engineering (Artificial Intelligence & Data Science) | 1–8 | [Curriculum effective from AY 2024-25](https://www.nitw.ac.in/media/media_library/files/2_B.Tech_Computer_Science_and_Engineering_(AI%26DS)-Curriculum-new-2024-25_2024-7-19-15-41-56.pdf) |
+| NIT Warangal | Mathematics and Computing | 1–8 | [Curriculum effective from AY 2025-26](https://www.nitw.ac.in/media/media_library/files/B.Tech-MathComp-10-July-2025_2025-7-16-15-52-42.pdf) |
+| NIT Warangal | Electronics and Communication Engineering (VLSI Design and Technology) | 1–8 | [Curriculum effective from AY 2024-25](https://www.nitw.ac.in/media/media_library/files/2_B.Tech_Electronics_and_Communication_Engineering_(VLSIDT)-Curriculum-new-2024-25_2024-7-19-15-43-53.pdf) |
+| NIT Warangal | Electrical and Electronics Engineering (Electric Mobility) | 1–8 | [Curriculum effective from AY 2026-27](https://www.nitw.ac.in/media/media_library/files/ee_ElectricMobility_2026-8-20-19-32-8.pdf) |
 | SVNIT Surat | B.Tech. Computer Science and Engineering | 1–8 | [2023-24 curriculum (NEP, 58th Senate 31 May 2023); elective slots carry "3/4" minimum c...](https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-CSE-2023-24-Curriculum-First-Year-Syllabus.pdf) |
 | SVNIT Surat | B.Tech. Electronics and Communication Engineering | 1–8 | [2023-24 curriculum (NEP, 58th Senate 31 May 2023); elective slots carry "3/4" minimum c...](https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-ECE-2023-24-Curriculum-First-Year-Syllabus.pdf) |
 | SVNIT Surat | B.Tech. Chemical Engineering | 1–8 | [2023-24 curriculum (NEP, 58th Senate 31 May 2023); elective slots carry "3/4" minimum c...](https://www.svnit.ac.in/Data/Notice/2023/June/curriculum/BTech-CH-2023-24-Curriculum-First-Year-Syllabus.pdf) |

@@ -1,6 +1,6 @@
 COLLEGE|NIT Calicut
-URL|https://minerva.nitc.ac.in/sites/default/files/B.TechCSECurriculumFinal2023-ForWeb-30-05-2024.pdf
-BATCH|2023 curriculum (2023 admission onwards)
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__c2c521f8-58d3-4b67-b456-3ee6ed2dcdc3_.pdf
+BATCH|2023 curriculum (2023 admission onwards), revised version of April 2026
 B|CSE|Computer Science and Engineering
 S1|MA1002E|Mathematics I|3
 S1|MS1001E|Professional Communication|3
@@ -48,6 +48,7 @@ S7|CS4098E|Project / Programme Elective 1|3|P
 S8|CS4099E|Project / Programme Elective 2 / Programme Elective 3|6|P
 S8|-|Open Elective 7|3|E
 S8|-|Open Elective 8|3|E
+S8|CS4096E|Activity Credits (Minimum of 80 Points)|4
 POOL|CS4021E|Logic for Computer Science
 POOL|CS4022E|Program Analysis
 POOL|CS4023E|Formal Semantics
@@ -155,6 +156,7 @@ S7|-|Open Elective 6|3|E
 S7|-|Open Elective 7|3|E
 S8|EC4092E|Project / Internship / Program Elective 3 & Program Elective 4|6|P
 S8|-|Open Elective 8|3|E
+S8|EC4099E|Activity Credits (Minimum of 80 Points)|4
 POOL|EC2021E|Object Oriented Programming
 POOL|EC2022E|Data Structures
 POOL|EC2023E|Foundations of Data Science
@@ -283,10 +285,9 @@ S7|-|Open Elective IV|3|E
 S7|-|Open Elective V|3|E
 S7|EE4091E|Summer Internship|2|P
 S7|EE4092E|Project|3|P
-S8|EE4093E|Project (or EE4094E Internship)|6|P
-S8|-|Programme Elective II|3|E
-S8|-|Programme Elective III|3|E
+S8|EE4093E|Project (or EE4094E Internship, or Programme Electives II and III)|6|P
 S8|-|Open Elective VI|3|E
+S8|EE4095E|Activity Credits (Minimum of 80 Points)|4
 POOL|EE2021E|Python Programming and Applications
 POOL|EE2022E|Introduction to C Programming
 POOL|EE3021E|Digital Control Systems
@@ -674,9 +675,8 @@ S7|-|Open Elective - 7|3
 S7|-|Open Elective - 8|3
 S7|BT4091E|Internship|2|P
 S7|BT4092E|Project - Part II|3|P
-S8|BT4093E|Project - Part III|6|P
-S8|-|Programme Elective - 3|3
-S8|-|Programme Elective - 4|3
+S8|BT4093E|Project Part III (or Programme Electives 3 and 4)|6|P
+S8|-|Activity Credits (Minimum of 80 Points)|4
 URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__2560f49e-6fb9-4d92-a3a2-968ac55dc3e7_.pdf
 BATCH|2023 curriculum (2023 admission onwards)
 B|MME|Materials Science and Engineering
@@ -727,4 +727,57 @@ S7|-|Open Elective - 8|3
 S7|MT4091E|Summer Internship|2|P
 S7|MT4092E|Project Part II / Internship|3|P
 S8|MT4093E|Project Part III / Internship / Programme Elective 4 & Programme Elective 5|6|P
+S8|-|Activity Credits (Minimum of 80 Points)|4
+URL|https://nitc.ac.in/imgserver/uploads/attachments/Ed__ba765386-5626-4a96-b79d-6a58b54478f7_.pdf
+BATCH|Applicable from 2025; optional Minor Course slots omitted
+B|ENERGY|Energy Engineering
+S1|MA1001E|Mathematics I|3
+S1|CY1007E|Chemistry for Energy Engineering|3
+S1|PH1001E|Physics of Materials|3
+S1|MS1001E|Professional Communication|3
+S1|CH1101E|Material and Energy Balance for Energy Engineering|3
+S1|CH1103E|Basic Electrical Sciences|3
+S2|MA1011E|Mathematics II|3
+S2|CH1001E|Professional Ethics|1
+S2|CH1102E|Fundamentals of Momentum, Heat and Mass Transfer|4
+S2|CH1004E|Introduction to Computing|3
+S2|ME1401E|Engineering Mechanics|3
+S2|CH1104E|Energy and Sustainability|3
+S2|EE1093E|Electrical Engineering Laboratory|2|L
+S3|-|Mathematics III|3
+S3|CH2101E|Thermodynamics of Energy Conversion|3
+S3|CH2102E|Electrochemical Energy Systems|4
+S3|CH2103E|Electrical Energy Systems|3
+S3|-|HM Elective 1|3|E
+S3|-|Open Elective 1|3|E
+S3|CH2191E|Momentum, Heat and Mass Transfer Laboratory|2|L
+S4|-|Mathematics IV|3
+S4|CH2104E|Energy Storage|3
+S4|CH2105E|Renewable Energy Systems Design|4
+S4|-|Programme Elective 1|3|E
+S4|-|Digital Automation Elective 1|3|E
+S4|-|Entrepreneurship / Innovation Elective|3|E
+S4|CH2192E|Renewable Energy Laboratory|2|L
+S5|CH3101E|Control and Instrumentation|3
+S5|CH3033E|Hydrogen Production and Storage|3
+S5|CH3102E|Bioenergy|3
+S5|-|Open Elective 2|3|E
+S5|-|Programme Elective 2|3|E
+S5|-|HM Elective 2|3|E
+S5|CH3191E|Energy Technology Laboratory|2|L
+S6|CH3103E|Energy Economics and Auditing|3
+S6|CH3104E|Carbon Capture, Utilization and Sequestration|3
+S6|-|Programme Elective 3|3|E
+S6|-|Open Elective 3|3|E
+S6|-|Digital Automation Elective 2|3|E
+S6|-|HM Elective 3|3|E
+S6|CH3192E|Project Part I|3|P
+S7|-|Open Elective 4|3|E
+S7|-|Open Elective 5|3|E
+S7|-|Open Elective 6|3|E
+S7|-|Open Elective 7|3|E
+S7|-|Open Elective 8|3|E
+S7|CH4191E|Summer Internship|2|P
+S7|CH4192E|Project Part II / Internship / Programme Elective|3|P
+S8|CH4195E|Project Part III / Internship / Programme Electives|6|P
 S8|-|Activity Credits (Minimum of 80 Points)|4

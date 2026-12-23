@@ -313,3 +313,104 @@ S8|-|Flexible Elective 4|6|E
 S8|-|Flexible Elective 5|6|E
 S8|-|STEM Elective 2|6|E
 S8|-|BTP 2 / Department Electives 5 and 6|12|E
+URL|https://www.mems.iitb.ac.in/Curiculum/
+BATCH|Current curriculum on the MEMS department page (261 credits); Honours and PG electives not listed
+B|MME|B.Tech. Metallurgical Engineering and Materials Science
+S1|CH 111|Chemistry|8
+S1|CS 101|Computer Programming|6
+S1|GC 101|Gender Sensitization Course|0
+S1|HSS/IDC/ENT|Introduction to HASMED|8
+S1|MA 105|Calculus|8
+S1|NOCS 01|NCC/NSS/NSO|0
+S1|PH 117|Physics Lab|3
+S2|CH 117|Chemistry Lab|3
+S2|MA 110|Linear Algebra and Differential Equations|8
+S2|MM 105|It’s a Materials World!|6
+S2|MS 101|Makerspace|8
+S2|NOCS 02|NCC/NSS/NSO|0
+S2|PH 110|Introduction to Classical and Quantum Physics|8
+S3|MM 219|Structure of Materials|6
+S3|MM 223|Thermodynamics of Materials|6
+S3|BB 101|Biology|6
+S3|MM 221|Sensors and Measurements Lab|4
+S3|MM 225|AI and Data Science|6
+S3|EC 101|Economics|6
+S4|MM 210|Numerical Methods for Materials Engineering|6
+S4|MM 218|Process Kinetics and Transport|6
+S4|MM 222|Electrochemistry and its Applications|6
+S4|MM 220|Computation Lab|3
+S4|MM 224|Electrochemistry and Corrosion Lab|3
+S4|DE 250|Design Thinking|6
+S4|HS 250 & ES 250|Environmental Studies|6
+S5|-||6
+S5|MM 329|Diffusion and Phase Transformations|6
+S5|MM 331|Mechanical Behaviour of Materials|6
+S5|MM 333|Electronic, Magnetic and Optical Properties of Materials|6
+S5|MM 335|Alloy Processing and Characterization Lab|4
+S5|MM 337|Processing and Characterization of Non-metallic Materials (Lab)|3
+S6|MM 324|Introduction to Polymers|6
+S6|-|Thin Films Processing and Characterization Lab|4
+S6|-|Department Elective 1|6
+S6|-|Department Elective 2|6
+S6|-|HASMED Elective|6
+S6|-|STEM Elective|6
+S7|-|Department Elective 3|6
+S7|-|BTP 1 or One Equivalent Elective Courses|6
+S7|-|STEM Elective|6
+S7|-|Flexible Elective|6
+S7|-|Flexible Elective|6
+S8|-|BTP 2 or Two Equivalent Elective Courses|12
+S8|-|Flexible Elective|6
+S8|-|Flexible Elective|6
+S8|-|Flexible Elective|6
+URL|http://www.phy.iitb.ac.in/sites/default/files/2026-08/handbook_physics_August_2026_final.pdf
+BATCH|2023 batch onwards (Physics handbook August 2026); Honours/DDP courses not listed
+B|EP|B.Tech. Engineering Physics
+S1|BB 101|Biology|6
+S1|MS 101|Makerspace|8
+S1|MA 105|Calculus|8
+S1|PH 109|Fundamental Themes in Physics (DIC 1)|6
+S1|CH 117|Chemistry Lab|3|L
+S1|NOCS 01|NCC/NSS/NSO|0
+S1|GC 101|Gender Sensitization Course|0
+S2|CS 101|Computer Programming|6
+S2|MA 110|Linear Algebra and Differential Equations|8
+S2|PH 110|Introduction to Classical Physics and Quantum Mechanics|8
+S2|HSS/IDC/ENT|Introduction to HASMED|8
+S2|PH 117|Physics Lab|3|L
+S2|NOCS 02|NCC/NSS/NSO|0
+S3|EC 101|Economics|6
+S3|PH 113|Oscillations and Waves (DIC-2, Part-I) (Half Semester)|3
+S3|PH 114|Thermal Physics (DIC-2, Part-II) (Half Semester)|3
+S3|PH 217|Classical Mechanics|6
+S3|PH 223|Complex Analysis and Integral Transforms|6
+S3|PH 227|AI and Data Science|6
+S3|PH 221|Analog Electronics|6|L
+S4|PH 216|Statistical Mechanics|6
+S4|PH 225|Quantum Mechanics I|6
+S4|DE 250|Design Thinking and Innovation|6
+S4|PH 312|Electromagnetic Theory|8
+S4|PH 222|Digital Electronics and Microprocessors (lecture + lab)|6|L
+S4|PH 232|General Physics Lab|3|L
+S5|ES 250 & HS 250|Environmental Science|6
+S5|PH 307|Introduction to Numerical Analysis|6
+S5|PH 309|Quantum Mechanics II|8
+S5|PH 436|Introduction to Condensed Matter Physics|6
+S5|PH 446|Solid State Physics + Nuclear Physics Lab|3|L
+S5|-|HASMED Elective 1|6|E
+S6|PH 314|Molecular Spectroscopy and Optical Physics|8
+S6|PH 447|Optics + Spectroscopy Lab|3|L
+S6|-|STEM Elective 1|6|E
+S6|-|Department Elective 1|6|E
+S6|-|HASMED Elective 2|6|E
+S6|-|BTP I or Equivalent Elective|6|E
+S7|-|BTP II or Equivalent Elective|6|E
+S7|-|Department Elective 2|6|E
+S7|-|STEM Elective 2|6|E
+S7|-|Flexible Elective 1|6|E
+S7|-|Flexible Elective 2|6|E
+S8|-|BTP III or Equivalent Elective|6|E
+S8|-|Flexible Elective 3|6|E
+S8|-|Flexible Elective 4|6|E
+S8|-|Flexible Elective 5|6|E
+S8|-|Department Elective 3|6|E

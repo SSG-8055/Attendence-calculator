@@ -4,6 +4,7 @@ import { load, save, makeSubject, uid, validateImport, defaultState } from "./st
 import { pct, fmtPct, canSkip, mustAttend, band, outlook, countScheduled, todayISO, addDays, effectiveAttended, net } from "./calc.js";
 import { answer, SUGGESTIONS } from "./assistant.js";
 import { playIntro } from "./intro.js";
+import { openScan } from "./scan.js";
 import { ACCOUNT, initAccount, scheduleSync, openAuth, accountSectionHTML, bindAccountSection, accountChipHTML } from "./account.js";
 
 let S = load();
@@ -241,7 +242,7 @@ function obStepHTML() {
       ${chosen.map((p, i) => `<div class="att-row"><span>${esc(p.name)}</span><input class="input slim" type="number" min="0" data-x="${i}" value="${p.x ?? ""}" placeholder="${OB.mode === "percent" ? "e.g. 82.5" : "e.g. 18"}"><input class="input slim" type="number" min="0" data-t="${i}" value="${p.t ?? ""}" placeholder="e.g. 22"></div>`).join("")}</div>
       ${OB.mode === "percent" ? `<p class="hint">From a percentage we work out the nearest whole number of classes. We'll mark those subjects as estimated.</p>` : ""}`}`;
   }
-  return `<div class="ob-card"><div class="ob-steps">${dots}</div><div class="ob-body">${body}</div>
+  return `<div class="ob-card"><button class="theme-toggle ob-theme" type="button" aria-label="Toggle dark and light mode"><span class="tt-sun">☀️</span><span class="tt-moon">🌙</span></button><div class="ob-steps">${dots}</div><div class="ob-body">${body}</div>
     <div class="ob-nav"><button class="btn ghost" id="ob-back" ${OB.step === 0 ? "disabled" : ""}>Back</button><button class="btn primary" id="ob-next">${OB.step === 4 ? "Finish 🚀" : "Next"}</button></div>
     <p class="ob-err" id="ob-err"></p></div>`;
 }
@@ -418,7 +419,7 @@ function viewHome() {
 }
 
 function viewSubjects() {
-  return `<section class="panel"><div class="panel-head"><h2>Edit subjects</h2><button class="btn primary sm" id="add-sub">+ Add subject</button></div>
+  return `<section class="panel"><div class="panel-head"><h2>Edit subjects</h2><div class="row gap"><button class="btn sm" id="scan-sub">📷 From timetable photo</button><button class="btn primary sm" id="add-sub">+ Add subject</button></div></div>
   <p class="muted">Fix any number here. "Leave" is approved medical or duty leave; it only counts as present if you turn that on in Settings.</p>
   <div class="edit-list">${S.subjects.map((s) => `<div class="edit-row" data-id="${s.id}">
     <input type="color" value="${s.color}" data-f="color" aria-label="colour">
@@ -437,7 +438,8 @@ function viewSubjects() {
 function viewTimetable() {
   const opts = S.subjects.map((s) => `<option value="${s.id}">${esc(s.name)}</option>`).join("");
   const rem = remaining();
-  return `<section class="panel"><h2>🗓️ Weekly timetable</h2>
+  return `<section class="panel scan-cta"><div><h2>📷 Got a photo of your timetable?</h2><p class="muted">Snap it or upload a screenshot. We read the classes, match them to your subjects and fill the week for you. You check everything before it's saved.</p></div><button class="btn primary" id="scan-open">Scan timetable</button></section>
+  <section class="panel"><h2>🗓️ Weekly timetable</h2>
     <p class="muted">Add each class slot once per week (two lectures on Monday = add it twice). This powers the Today list, "can I bunk Friday?" and the semester forecast.</p>
     <div class="tt-grid">${WEEK_ORDER.map((d) => `<div class="tt-day"><h3>${DAYS[d]}</h3>
       <div class="tt-slots">${(S.timetable[d] || []).map((id, i) => { const s = S.subjects.find((x) => x.id === id); return s ? `<span class="tt-chip" style="--accent:${s.color}">${esc(s.short || s.name)}<button data-ttdel="${d}:${i}" aria-label="remove">×</button></span>` : ""; }).join("")}</div>
@@ -452,6 +454,37 @@ function viewTimetable() {
     <div class="chips">${S.settings.holidays.slice().sort().map((h) => `<span class="chip on">${h}<button data-holdel="${h}" aria-label="remove">×</button></span>`).join("") || `<span class="muted">None added</span>`}</div>
     ${rem ? `<p class="hint">Classes left after today: ${S.subjects.map((s) => `${esc(s.short || s.name)} <b>${rem[s.id] || 0}</b>`).join(" · ")}</p>` : ""}
   </section>`;
+}
+
+async function startScan() {
+  let official = [];
+  const p = S.profile;
+  if (p.collegeId && p.branchId) {
+    const cur = await loadCurriculum(p.collegeId);
+    const br = cur?.branches?.[p.branchId];
+    if (br) official = (br.sems[String(p.semester)] || []).filter((x) => x.kind !== "E" || !/elective|slot|basket/i.test(x.name));
+  }
+  openScan({
+    subjects: S.subjects, official,
+    onApply: ({ slots, mode }) => {
+      const made = new Map();
+      const tt = mode === "replace" ? { 0: [], 1: [], 2: [], 3: [], 4: [], 5: [], 6: [] } : S.timetable;
+      let added = 0;
+      for (const sl of slots) {
+        let id = sl.subjectId;
+        if (!id) {
+          const key = (sl.create.code || sl.create.name).toLowerCase();
+          const existing = S.subjects.find((x) => (x.code && x.code.toLowerCase() === key) || x.name.toLowerCase() === sl.create.name.toLowerCase());
+          if (existing) id = existing.id;
+          else if (made.has(key)) id = made.get(key);
+          else { const ns = makeSubject(sl.create, S.subjects.length); S.subjects.push(ns); made.set(key, ns.id); id = ns.id; added++; }
+        }
+        (tt[sl.day] ||= []).push(id);
+      }
+      S.timetable = tt; persist(); render();
+      toast(`Timetable saved${added ? `, with ${added} new subject${added > 1 ? "s" : ""}` : ""}. Edit anything from Subjects or here.`, "good");
+    },
+  });
 }
 
 function viewPlanner() {
@@ -555,8 +588,20 @@ function renderChip() {
   $$("[data-go]", slot).forEach((b) => (b.onclick = () => go(b.dataset.go)));
 }
 
-function render() {
+function applyTheme() {
   document.documentElement.dataset.theme = S.settings.theme;
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.content = S.settings.theme === "light" ? "#f5f6ff" : "#0b0a1a";
+  $$(".theme-toggle").forEach((b) => { b.setAttribute("aria-pressed", S.settings.theme === "light"); b.title = S.settings.theme === "light" ? "Switch to dark mode" : "Switch to light mode"; });
+}
+function toggleTheme() {
+  const swap = () => { S.settings.theme = S.settings.theme === "light" ? "dark" : "light"; persist(); applyTheme(); if (VIEW === "settings" && S.onboarded) render(); };
+  if (document.startViewTransition && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.startViewTransition(swap); else swap();
+}
+document.addEventListener("click", (e) => { if (e.target.closest(".theme-toggle")) toggleTheme(); });
+
+function render() {
+  applyTheme();
   renderChip();
   if (!S.onboarded) return;
   if (!VIEWS[VIEW]) VIEW = "home";
@@ -597,10 +642,12 @@ function bind() {
       for (const d in S.timetable) S.timetable[d] = S.timetable[d].filter((id) => id !== s.id);
       persist(); render();
     }));
+    $("#scan-sub").onclick = startScan;
     $("#add-sub").onclick = () => { S.subjects.push(makeSubject({ name: "New subject" }, S.subjects.length)); persist(); render(); $$(".edit-row input[data-f=name]").pop().select(); };
   }
 
   if (VIEW === "timetable") {
+    $("#scan-open").onclick = startScan;
     $$("[data-ttadd]").forEach((sel) => (sel.onchange = () => { if (!sel.value) return; S.timetable[sel.dataset.ttadd].push(sel.value); persist(); render(); }));
     $$("[data-ttdel]").forEach((b) => (b.onclick = () => { const [d, i] = b.dataset.ttdel.split(":"); S.timetable[d].splice(Number(i), 1); persist(); render(); }));
     $("#sem-end").onchange = (e) => { S.settings.semEnd = e.target.value; persist(); render(); };

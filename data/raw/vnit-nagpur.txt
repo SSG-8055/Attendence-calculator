@@ -1,6 +1,6 @@
 COLLEGE|VNIT Nagpur
 URL|https://vnit.ac.in/engineering/mech/wp-content/uploads/2026/08/B.-Tech.-Mechanical-Engg.-Course-Book_updated-14-aug-2026.pdf
-BATCH|Admitted 2025-26 onwards (course book updated Aug 2026)
+BATCH|Admitted 2025-26 onwards (course book updated Aug 2026). S7 MED406 Semester Long Internship (6) is an alternative in the book and not listed as a row
 B|ME|B.Tech. Mechanical Engineering
 S1|CHLA101|Chemical Science for Materials and Energy Systems|3
 S1|MALA103|Calculus and Differential Equations|4
@@ -57,10 +57,13 @@ S7|-|Departmental Elective|3
 S7|-|Departmental Elective|3
 S7|-|Departmental Elective|3
 S7|-|Departmental Elective|3
+S7|-|Departmental Elective Laboratory (0-0-2)|1|L
+S7|-|Departmental Elective Laboratory (0-0-2)|1|L
 S8|MED402|Project Phase-II|3
 S8|-|Departmental Elective|3
 S8|-|Departmental Elective|3
 S8|-|Departmental Elective|3
+S8|-|Departmental Elective Laboratory (0-0-2)|1|L
 S8|-|Open Elective|3
 POOL|MEL317|Mobile Robotics
 POOL|MEL402|Surface Engineering

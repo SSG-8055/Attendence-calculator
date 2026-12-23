@@ -47,6 +47,7 @@ S7|-|Free Electives|6
 S8|-|Department Electives|9
 S8|-|Ethics and Values|1
 S8|-|Free Electives|6
+POOL|EP1108|Modern Physics
 POOL|CY1010|Environmental Chemistry
 POOL|MA1230|Series of Functions
 POOL|MA2130|Complex Variables
@@ -139,3 +140,338 @@ S8|-|MA Electives|6
 S8|-|MA Computational Electives|3
 S8|-|Free Electives|3
 S8|MA4715|Credited Research Project - III (Optional)|3|P
+URL|https://che.iith.ac.in/academics/curriculum
+BATCH|Department curriculum page (current)
+B|CHE|B.Tech. Chemical Engineering
+S1|EP1108|Modern Physics|2
+S1|CY1010/CY1018|Environmental Chemistry|2
+S1|MA1110|Calculus-I|1
+S1|MA1220|Calculus-II|1
+S1|CH1120|Applied Chemistry|2
+S1|BT1010|Introduction to Life Sciences|1
+S1|ID1063|Introduction to Programming|3
+S1|CH1110|Introduction to Chemical Engineering|2
+S1|LA1760|Communication Skills|2
+S2|CY1031|Chemistry Lab|2
+S2|MA1140|Elementary Linear Algebra|1
+S2|MA1150|Differential Equations|1
+S2|CH1131|Applied Chemistry Lab|1
+S2|ID1054|Digital Fabrication|2
+S2|CH1140|Thermodynamic Laws & Phase Transitions|3
+S2|CH1130|Chemical Process Calculations|2
+S2|-|LA/CA|3
+S3|CH2110|Biological Engineering|3
+S3|CH2120|Numerical Methods|3
+S3|CH2130|Transport Phenomena|3
+S3|CH2140|Chemical Engineering Thermodynamics|3
+S3|CH2150|Applied Mathematics in Chemical Engineering|3
+S3|-|LA/CA|2
+S4|EP1031|Physics Lab|2
+S4|ID1050|Artificial Intelligence|1
+S4|EE1102|Basic Electrical Engineering|3
+S4|CH2160|Materials Science for Chemical Engineers|2
+S4|CH2170|Chemical Reaction Engineering-I|3
+S4|CH2180|Heat Transfer|3
+S4|CH2190|Fluid Mechanics|3
+S4|-|LA/CA|2
+S5|CH3110|Mass Transfer – I|3
+S5|CH3120|Mechanical Operations|3
+S5|CH3130|Chemical Technology|2
+S5|CH3140|Chemical Reaction Engineering-II|3
+S5|CH3121|HT & FM Lab|2
+S5|-|Dept. Electives|6
+S6|CH3150|Mass Transfer – II|2
+S6|CH3160|Process Control|3
+S6|CH3131|MUO and CRE Lab|2
+S6|-|Dept. Elective|6
+S6|-|Free Electives-I|4
+S7|CH4112|Process Design and Economics|3
+S7|CH4111|Process Simulation Lab|2
+S7|CH4121|MT and Control Lab|2
+S7|-|Dept. Electives|3
+S7|-|Free Elective-II|3
+S8|CH4140|Process Intensification|1
+S8|ID4006|Ethics and Values|1
+S8|-|Dept. Electives|3
+S8|-|Free Electives-III|6
+URL|https://ai.iith.ac.in/btech-curriculum/index.html
+BATCH|Curriculum for 2026 batch (B.Tech (2026) tab)
+B|AIDS|B.Tech. Artificial Intelligence
+S1|MA1110|Calculus I|1
+S2|MA1150|Differential Equations|1
+S1|MA1220|Calculus II|1
+S2|MA1230|Series of Functions|1
+S1|-|Science Basket (See below)|2|E
+S2|AI1020|Intro to AI|3
+S1|ID1063|Programming|3
+S2|AI1110|Probability and Random Variables|3
+S1|AI1000|Matrix Theory|3
+S2|AI1233|Optimization - I|3
+S1|CS1010|Discrete Math for Computer Science|3
+S2|AI1013|Programming for AI|2
+S1|BT1010|Introduction to Life Sciences|1
+S2|-|LA/CA Elective|2|E
+S1|LA1760|Communication Skills|2
+S3|ID2230|Data Structures & Applications|3
+S4|CS2443|Algorithms|3
+S3|MA2150|Introduction to Metric Spaces|1
+S4|AI2100|Deep Learning|3
+S3|MA3060|Numerical Analysis|3
+S4|EE2101|Control Systems|3
+S3|AI2000|Foundations of ML|3
+S4|AI2113|Optimization - II|3
+S3|CS3550|DBMS - I|1
+S4|-|LA/CA Electives|1|E
+S3|-|Science Basket (See below)|2|E
+S4|AI3013|AI for Humanity|3
+S3|EE1206|Linear Systems and Signal Processing|3
+S3|AI2200|Concentration Inequalities|1
+S5|AI3000|Reinforcement Learning|3
+S6|-|Free Electives|3|E
+S5|AI4000|Robotics|3
+S6|AI3703|Natural Language Processing|3
+S5|AI3005|AI Project|3
+S6|AI3603|Computer Vision|3
+S5|-|LA/CA Electives|1|E
+S6|MA2570|Applied Statistics|3
+S5|-|AI Elective (See Baskets below)|3|E
+S6|-|LA/CA Elective|1|E
+S5|-|Free Electives|3|E
+S6|-|AI Elective|3|E
+S7|-|AI Electives (see baskets)|9|E
+S8|-|AI Electives (see baskets)|15|E
+S7|-|Internship||P
+S8|-|Ethics and Values|1
+S7|-|LA/CA Elective|1|E
+S7|-|Free Elective|6|E
+URL|https://cse.iith.ac.in/academics/curriculum.html
+BATCH|2020 batch curriculum (latest B.Tech CSE curriculum linked by the department)
+B|CSE|B.Tech. Computer Science and Engineering
+S1|MA1110|Calculus 1|1
+S2|EE1102|Basic Electrical Engineering|3
+S1|MA1220|Calculus 2|1
+S2|ID1054|Digital Fabrication|2
+S1|EP1108|Modern Physics|2
+S2|EP1031|Physics Lab|2
+S1|CY1018|Environmental Chemistry|2
+S2|CS1023|Software Development Fundamentals|3
+S1|BT1010|Life Sciences (BO)|1
+S2|-|LA/CA|1
+S1|ID1063|Intro to Programming|3
+S2|AI1103|Probability & Random variables (AI)|2
+S1|LA1760|Communication Skills|2
+S2|ID1050|Artificial Intelligence|1
+S1|CS1010|Discrete Maths|3
+S1|CS1000|Intro to Computing|1
+S3|CS2233|Data Structures|5
+S4|CS2030|Theory of Computation|3
+S3|CS2323|C. Architecture|2
+S4|CS3523|Operating Systems 2|3
+S3|CS3510|Operating Systems 1|1
+S4|CS2443|Algorithms|3
+S3|MA2120|Transform Techniques|1
+S4|CS3320|Compilers 1|1
+S3|MA4020|Linear Algebra|3
+S4|MA2140|Intro to Statistics|1
+S3|EE1202|Digital Circuits|3
+S4|-|LA/CA|1
+S3|CS3550|DBMS-1|1
+S4|CS3563|DBMS-2|3
+S4|-|Intro to Entrepreneurship|1
+S5|CS3530|Computer Networks|4
+S6|CS4443|SWE|3
+S5|CS3423|Compilers-2|3
+S6|-|Dept Electives|9
+S5|CS3390|Foundations-ML|3
+S6|-|LA/CA|1
+S5|-|LA/CA|2
+S6|-|Free Electives|3
+S5|-|Personality Development|1
+S5|-|Free Electives|3
+S7|-|Dept Electives|12
+S7|-|Free Electives|1
+S8|-|Dept Electives|9
+S7|-|LA/CA|2
+S8|-|Free Electives|6
+S8|-|LA/CA|1
+URL|https://civil.iith.ac.in/academics/programs/btech
+BATCH|2023 batch onwards
+B|CE|B.Tech. Civil Engineering
+S1|MA1110|Calculus I|1
+S1|MA1220|Calculus II|1
+S1|EP1108|Modern Physics|2
+S1|CY1010|Environmental Chemistry|2
+S1|BT1010|Introduction to Life Sciences|1
+S1|ID1063|Introduction to Programming|3
+S1|ID1171|Fabrication Lab-I|2
+S1|ID1041|Engineering Drawing|2
+S1|LA1760|English Communication|2
+S2|MA1140|Elementary Linear Algebra|1
+S2|MA1150|Differential Equations|1
+S2|CY1031|Chemistry Laboratory|2
+S2|ME2120|Thermodynamics|3
+S2|EE1102|Basic Electrical Engineering|3
+S2|ID1054|Digital Fabrication|2
+S2|ME1020|Engineering Mechanics|3
+S2|CE1100|Construction Materials|3
+S2|-|Liberal/Creative Arts|1
+S3|MA2110|Introduction to Probability|1
+S3|MA2120|Transform Techniques|1
+S3|CE2420|Fluid Mechanics|3
+S3|CE2130|Mechanics of Solids and Structures|3
+S3|CE2510|Environmental Systems Engineering I|3
+S3|CE2121|Construction Materials Lab|2
+S3|CE2920|Surveying|3
+S3|CE2900|Construction Management|2
+S3|CE2600|Introduction to Sustainability in Civil Engineering|1
+S4|MA2140|Introduction to Statistics|1
+S4|MA2130|Complex Variables|1
+S4|CE2111|Structural Mechanics Lab|2
+S4|CE2140|Structural Analysis|3
+S4|CE2300|Geotechnical Engineering|3
+S4|CE2301|Geotechnical Engineering Lab|2
+S4|CE2520|Environmental Systems Engineering II|3
+S4|CE2410|Hydraulic Engineering|3
+S5|CE3330|Foundation Engineering|3
+S5|CE3212|Reinforced Concrete Design|3
+S5|CE3400|Engineering Hydrology|2
+S5|CE3401|Hydraulic Engineering Lab|1
+S5|CE3511|Environmental Engineering lab|2
+S5|CE3411|Fluid Mechanics Lab|1
+S5|CE3242|Structural Steel Design|3
+S5|CE3820|Highway Design and Materials|2
+S5|CE3821|Highway Materials Lab|1
+S6|-|Dept. Electives / Internship / Project|6|E
+S6|-|Free Electives|6
+S6|-|Liberal/Creative Arts|2
+S6|ID1050|Artificial Intelligence|1
+S7|-|Dept. elective/Project|3
+S7|CE4400|Water Resources Engineering|2
+S7|CE4840|Traffic Engineering and Planning|2
+S7|CE4841|Traffic Engineering Lab|2
+S7|CE4830|Railway and Airport Engineering|1
+S7|-|Liberal/Creative Arts|2
+S8|-|Free Electives|7
+S8|-|Ethics and Values|1
+S8|-|Liberal/Creative Arts|2
+URL|https://mae.iith.ac.in/files/2026/Curriculum-2026.pdf
+BATCH|Curriculum 2026; floating electives of each year are listed in the second semester of that year
+B|ME|B.Tech. Mechanical Engineering
+S1|ID1041|Engg. Drawing|2
+S1|ID1063|Introduction to Programming|3
+S1|ID1171|Fabrication Lab - 1|2
+S1|BT1010|Introduction to Life Sciences|1
+S1|EP1108|Modern Physics|2
+S1|-|Calculus I + Calculus II (MA1110 + MA1220) or Maths for Physics (EP1118)|2
+S1|ME1060|Introduction to Mechanical Systems|3
+S1|LA1760|Communication Skills|2
+S2|ID1054|Digital Fabrication|2
+S2|ME1080|Introduction to Engg. Materials|2
+S2|ID1091|Fabrication Lab - 2|2
+S2|EP1031|Physics Lab|2
+S2|MA1140|Elementary Linear Algebra|1
+S2|ME1070|Differential Equations for Mechanical Engineers|3
+S2|ME2120|Thermodynamics|3
+S2|ME1013|Art of Electronics|3
+S2|-|LA/CA/EM/HST/CA Electives|1|E
+S3|ME2010|AI/ML for Mechanical Systems|3
+S3|MA2110|Probability|1
+S3|ME2131|Solid Mechanics Lab - 1|1
+S3|ME2151|Fluid Mechanics Lab - 1|1
+S3|ME2130|Solid Mechanics - 1|2
+S3|ME2150|Fluid Mechanics - 1|2
+S3|ME2230|Manufacturing Science - 1|3
+S3|ME2253|Sensors and Signal Analysis|3
+S3|CY1010|Environmental Chemistry|2
+S4|ME2141|Solid Mechanics Lab - 2|1
+S4|ME2161|Fluid Mechanics Lab - 2|1
+S4|ME2210|Dynamics: Theory and Computations|3
+S4|ME2140|Solid Mechanics - 2|2
+S4|ME2160|Fluid Mechanics - 2|2
+S4|ME3010|Manufacturing Science - 2|3
+S4|ME3110|Heat Transfer and Rate Processes|3
+S4|-|Free Electives (floating, Sem 3-4)|3|E
+S4|-|LA/CA Electives (floating, Sem 3-4)|1|E
+S5|ME3441|Heat Transfer Lab|1
+S5|ME3465|Manufacturing Lab|1
+S5|ME2220|Kinematics and Dynamics of Machinery|3
+S5|ME3480|Computer Aided Design and Manufacturing|3
+S5|ME4010|Control Systems|2
+S5|ME3183|A Practical Introduction to FEM|3
+S6|-|Free Electives|3|E
+S6|-|Dept. Electives|3|E
+S6|ME3351|Automation Lab|1
+S6|ME3361|Controls Lab|1
+S6|ME3371|Dynamics Lab|1
+S6|ME3171|Design of Machine Elements: Lab|1
+S6|ME3170|Design of Machine Elements|3
+S6|-|LA/CA Electives (floating, Sem 5-6)|2|E
+S6|-|Dept. Electives (floating, Sem 5-6)|3|E
+S6|-|Free Electives (floating, Sem 5-6)|3|E
+S7|ME3200|Systems Thinking|1
+S7|ME4063|Product Design & Realization|3
+S7|ME3240|Industrial Engg. and Operations Research|2
+S7|ME3250|Industrial Internet of Things (IIoT)|1
+S7|ME3193|A Practical Introduction to CFD|3
+S8|ID4006|Ethics and Values|1
+S8|-|Free Electives (floating, Sem 7-8)|4|E
+S8|-|LA/CA Electives (floating, Sem 7-8)|3|E
+S8|-|Dept. Electives (floating, Sem 7-8)|5|E
+URL|https://physics.iith.ac.in/assets/docs/Btech/EP_2024_onwards_06_2025.pdf
+BATCH|2024 batch onwards (June 2025 version)
+B|EP|B.Tech. Engineering Physics
+S1|MA1110|Calculus-I|1
+S1|MA1220|Calculus-II|1
+S1|EP1108|Modern Physics|2
+S1|CY1018|Environmental Chemistry|2
+S1|LA1760|English Communication|2
+S1|ID1063|Introduction to Programming|3
+S1|EP1128|Basic Electric Circuits|2
+S1|EP1118|Maths for Physics|2
+S1|BT1010|Introduction to Life Science|1
+S2|MA1140|Elementary Linear Algebra|1
+S2|MA1150|Differential Equations|1
+S2|ID1054|Digital Fabrication|2
+S2|ID1050/AI3217|Introduction to AI|1
+S2|EP1031|EP Lab-I|2
+S2|EP1208|Electricity and Magnetism|2
+S2|-|Free Elective|3
+S2|-|LA/CA Elective|3
+S2|EM3020|Introduction to Entrepreneurship|1
+S3|ID2230|Data Structures and Applications|3
+S3|EP2041|EP Lab-II|2
+S3|MA2110|Introduction to Probability|1
+S3|EE1201|Digital Circuits|3
+S3|EP2108|Special Relativity|2
+S3|EP2118|Analog Electronics|2
+S3|EP4210|Computational Physics|3
+S3|EP2100|Classical Mechanics|3
+S3|EP2130|Mathematical Physics|2
+S4|MA2140|Introduction to Statistics|1
+S4|EP2228|Fluid Dynamics|2
+S4|EP3208|Advanced Mathematical Physics|3
+S4|EP2200|Thermodynamics|3
+S4|EP3100|Quantum Mechanics-I|3
+S4|CY1031|Chemistry Lab|2
+S4|EP3220|Optics and Photonics|3
+S4|-|LA Elective|3
+S5|EP3200|Solid State Physics|3
+S5|EP3210|Quantum Mechanics-II|3
+S5|EP3110|Electrodynamics|3
+S5|EP3120|Statistical Mechanics|3
+S5|EP4071|EP Lab-III|2
+S5|EP3230|Atomic and Molecular Physics|3
+S6|-|Free Electives|4
+S6|EP4200|Electronic Device Physics|2
+S6|EP3105|Project I|3
+S6|-|Elective-I|3
+S6|EP5101|EP Lab-IV|2
+S7|EP4108|Nuclear Physics|2
+S7|EP4710|Particle Physics|3
+S7|-|Elective-II / Project-II|3
+S7|EP5201|EP Lab-V|2
+S7|EE1206|Linear Systems & Signal Processing|3
+S7|-|Free Elective|3
+S8|-|Elective-III|3
+S8|-|Free Elective|2
+S8|-|LA Course|3

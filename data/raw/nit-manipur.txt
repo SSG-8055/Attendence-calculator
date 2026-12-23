@@ -1,6 +1,6 @@
 COLLEGE|NIT Manipur
 URL|https://nitmanipur.ac.in/
-BATCH|CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards. EE: 2022 B.Tech syllabus, which covers semesters III-VIII only and uses a different credit scale (a 3-hour theory course = 6 credits, about 32-39 per semester). Optional diploma-exit minor projects are not counted.
+BATCH|CSE, ECE, ME, CE: NEP curricula applicable from 2024 onwards. EE: semesters III-VIII from the 2022 EE B.Tech syllabus; semesters I-II from the institute common first year printed in 'Syllabus for B.Tech. (CSE) 2018 onward' (nitmanipur.ac.in/AcademicNotice/14022020_B.TECH_New_syllabus_Updated_2018.pdf), Group II order (the Group I semester-II table lists code EE101 twice). EE uses a different credit scale (a 3-hour theory course = 6 credits, about 32-39 per semester). Optional diploma-exit minor projects are not counted.
 B|CSE|Computer Science and Engineering|https://nitmanipur.ac.in/UP_FILES_29-07-2026_B-Tech-NEP-Course-Structure-2024-onwards_CSE55.pdf
 S1|CH1101|Engineering Chemistry|4
 S1|ME1101|Engineering Mechanics|4
@@ -177,6 +177,24 @@ POOL|EC4856|Machine Learning and Pattern Recognition
 POOL|EC4857|Biophotonics
 POOL|EC4858|Hardware Description Languague
 B|EE|Electrical Engineering|https://nitmanipur.ac.in/ELECTRICAL%20ENGINEERING/V2_B.Tech_Syllabus_2022.pdf
+S1|CS101|Introduction to Computing|6
+S1|EE101|Basic Electrical & Electronics Sciences|8
+S1|MA101|Mathematics - I|6
+S1|PH101|Physics - I|6
+S1|CE101|Environmental Studies|4
+S1|CS111|Computing Laboratory|4|L
+S1|PH111/ME111|Physics Laboratory/Workshop|3|L
+S1|EE111|Basic Electrical & Electronics Sciences laboratory|3|L
+S1|SA 101|NCC/NSS/NSO1|0
+S2|CH101|Chemistry|6
+S2|ME101|Engineering Mechanics|8
+S2|MA102|Mathematics - II|6
+S2|EC101|Basic Electronics Engineering|6
+S2|HS101|Communication Skills|4
+S2|CH111|Chemistry Laboratory|2|L
+S2|ME111/PH111|Workshop/Physics Laboratory|3|L
+S2|ME112|Engineering Drawing|5
+S2|SA102|NCC/NSS/NSO II|0
 S3|EE201|Network Analysis|6
 S3|EE203|Semiconductor Devices and Circuits|6
 S3|EE205|Analog Circuits|6

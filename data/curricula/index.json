@@ -86,7 +86,20 @@
 "MNC": "B.Tech Mathematics and Computing"
 },
 "nit-dr-b-r-ambedkar-nit-jalandhar": {
-"ME": "B.Tech. Mechanical Engineering"
+"CSE": "B.Tech. Computer Science and Engineering",
+"DS": "B.Tech. Data Science and Engineering",
+"ECE": "B.Tech. Electronics and Communication Engineering",
+"VLSI": "B.Tech. Electronics and VLSI Engineering",
+"EE": "B.Tech. Electrical Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CE": "B.Tech. Civil Engineering",
+"CHE": "B.Tech. Chemical Engineering",
+"IT": "B.Tech. Information Technology",
+"BT": "B.Tech. Biotechnology",
+"PIE": "B.Tech. Industrial and Production Engineering",
+"IN": "B.Tech. Instrumentation and Control Engineering",
+"TT": "B.Tech. Textile Technology",
+"MNC": "B.Tech. Mathematics and Computing"
 },
 "top-state-private-delhi-technological-university-dtu": {
 "ECE": "Electronics & Communication Engineering",
@@ -138,7 +151,13 @@
 },
 "iiit-iiit-hyderabad": {
 "CSE": "B.Tech in Computer Science and Engineering",
-"ECE": "B.Tech in Electronics and Communication Engineering"
+"ECE": "B.Tech in Electronics and Communication Engineering",
+"CSD": "B.Tech in CSE and MS by Research in CSE (Dual Degree)",
+"ECD": "B.Tech in ECE and MS by Research in ECE (Dual Degree)",
+"CLD": "B.Tech in CS and MS by Research in Computational Linguistics (Dual Degree)",
+"CND": "B.Tech in CS and MS by Research in Computational Natural Sciences (Dual Degree)",
+"CHD": "B.Tech in CS and MS by Research in Computing and Human Sciences (Dual Degree)",
+"CGD": "B.Tech in CS and MS by Research in Geospatial Technology (Dual Degree)"
 },
 "iiit-iiit-kalyani": {
 "CSE": "B.Tech. Computer Science and Engineering",
@@ -203,11 +222,22 @@
 "MECH": "B.Tech. Mechatronics Engineering"
 },
 "iit-iit-bhu-varanasi": {
+"CER": "B.Tech. Ceramic Engineering",
+"CHE": "B.Tech. Chemical Engineering",
+"CE": "B.Tech. Civil Engineering",
 "CSE": "B.Tech. Computer Science and Engineering",
-"ECE": "B.Tech. Electronics Engineering",
 "EE": "B.Tech. Electrical Engineering",
+"ECE": "B.Tech. Electronics Engineering",
 "ME": "B.Tech. Mechanical Engineering",
-"CE": "B.Tech. Civil Engineering"
+"MET": "B.Tech. Metallurgical Engineering",
+"MIN": "B.Tech. Mining Engineering",
+"PHE": "B.Tech. Pharmaceutical Engineering and Technology",
+"MST": "B.Tech. Materials Science and Technology",
+"BCE": "B.Tech. Biochemical Engineering",
+"BME": "B.Tech. Bioengineering (Biomedical Engineering)",
+"EP": "B.Tech. Engineering Physics",
+"MNC": "B.Tech. Mathematics and Computing",
+"IC": "B.Tech. Industrial Chemistry"
 },
 "iit-iit-bhubaneswar": {
 "CSE": "B.Tech. Computer Science and Engineering",
@@ -225,17 +255,34 @@
 "ME": "B.Tech. Mechanical Engineering",
 "CHE": "B.Tech. Chemical Engineering",
 "AE": "B.Tech. Aerospace Engineering",
-"ENERGY": "B.Tech. Energy Engineering (Dept. of Energy Science and Engineering)"
+"ENERGY": "B.Tech. Energy Engineering (Dept. of Energy Science and Engineering)",
+"MME": "B.Tech. Metallurgical Engineering and Materials Science",
+"EP": "B.Tech. Engineering Physics"
 },
 "iit-iit-delhi": {
 "CSE": "B.Tech. Computer Science and Engineering (CS1)",
 "EE": "B.Tech. Electrical Engineering (EE1)",
 "EE_PA": "B.Tech. Electrical Engineering (Power and Automation) (EE3)",
+"ME": "B.Tech. Mechanical Engineering (ME1)",
 "CE": "B.Tech. Civil Engineering (CE1)",
 "CHE": "B.Tech. Chemical Engineering (CH1)",
 "MME": "B.Tech. Materials Engineering (MS1)",
 "BT": "B.Tech. Biochemical Engineering and Biotechnology (BB1)",
-"ECM": "B.Tech. Engineering and Computational Mechanics (AM1)"
+"ECM": "B.Tech. Engineering and Computational Mechanics (AM1)",
+"MNC": "B.Tech. Mathematics and Computing (MT1)",
+"EP": "B.Tech. Engineering Physics (PH1)",
+"TXT": "B.Tech. Textile and Fibre Engineering (TT1)",
+"ENERGY": "B.Tech. Energy Engineering (ES1)",
+"PIE": "B.Tech. Production and Industrial Engineering (ME2)",
+"DES": "B.Tech. in Design (DD2)",
+"CSE_2024": "B.Tech. Computer Science and Engineering (CS1) - 2024 and earlier batches",
+"EE_2024": "B.Tech. Electrical Engineering (EE1) - 2024 and earlier batches",
+"EE_PA_2024": "B.Tech. Electrical Engineering (Power and Automation) (EE3) - 2024 and earlier batches",
+"CE_2024": "B.Tech. Civil Engineering (CE1) - 2024 and earlier batches",
+"CHE_2024": "B.Tech. Chemical Engineering (CH1) - 2024 and earlier batches",
+"MME_2024": "B.Tech. Materials Engineering (MS1) - 2024 and earlier batches",
+"BT_2024": "B.Tech. Biochemical Engineering and Biotechnology (BB1) - 2024 and earlier batches",
+"ECM_2024": "B.Tech. Engineering and Computational Mechanics (AM1) - 2024 and earlier batches"
 },
 "iit-iit-dharwad": {
 "CSE": "B.Tech. Computer Science and Engineering",
@@ -272,11 +319,18 @@
 "BT": "Biosciences and Bioengineering",
 "CST": "Chemical Science and Technology",
 "EP": "Engineering Physics",
-"MNC": "Mathematics and Computing"
+"MNC": "Mathematics and Computing",
+"AIDS": "Data Science and Artificial Intelligence"
 },
 "iit-iit-hyderabad": {
 "EE": "B.Tech. Electrical Engineering",
-"MNC": "B.Tech. Mathematics and Computing"
+"MNC": "B.Tech. Mathematics and Computing",
+"CHE": "B.Tech. Chemical Engineering",
+"AIDS": "B.Tech. Artificial Intelligence",
+"CSE": "B.Tech. Computer Science and Engineering",
+"CE": "B.Tech. Civil Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"EP": "B.Tech. Engineering Physics"
 },
 "iit-iit-indore": {
 "CSE": "B.Tech. Computer Science and Engineering",
@@ -284,7 +338,11 @@
 "CHE": "B.Tech. Chemical Engineering",
 "MNC": "B.Tech. Mathematics and Computing",
 "EP": "B.Tech. Engineering Physics",
-"SSE": "B.Tech. Space Science and Engineering"
+"SSE": "B.Tech. Space Science and Engineering",
+"ME": "B.Tech. Mechanical Engineering",
+"CE": "B.Tech. Civil Engineering",
+"MME": "B.Tech. Metallurgical Engineering and Materials Science",
+"BME": "B.Tech. Biomedical Engineering and Data Science"
 },
 "iit-iit-ism-dhanbad": {
 "CHE": "B.Tech. Chemical Engineering",
@@ -344,7 +402,9 @@
 "MME": "Metallurgical and Materials Engineering",
 "EP": "Engineering Physics",
 "BT": "Biological Engineering",
-"NAOE": "Naval Architecture and Ocean Engineering"
+"NAOE": "Naval Architecture and Ocean Engineering",
+"CEM": "Computational Engineering and Mechanics",
+"IBME": "Instrumentation and Biomedical Engineering"
 },
 "iit-iit-mandi": {
 "BT": "B.Tech. Bioengineering",
@@ -388,7 +448,8 @@
 "MME": "B.Tech. Metallurgical & Materials Engineering",
 "PIE": "B.Tech. Production & Industrial Engineering",
 "EP": "B.Tech. Engineering Physics",
-"AIDS": "B.Tech. Data Science and Artificial Intelligence"
+"AIDS": "B.Tech. Data Science and Artificial Intelligence",
+"ENERGY": "B.Tech. Energy Engineering"
 },
 "iit-iit-ropar": {
 "AIDE": "B.Tech. Artificial Intelligence & Data Engineering",
@@ -527,7 +588,8 @@
 "EP": "Engineering Physics",
 "CE": "Civil Engineering",
 "BT": "Biotechnology",
-"MME": "Materials Science and Engineering"
+"MME": "Materials Science and Engineering",
+"ENERGY": "Energy Engineering"
 },
 "nit-nit-delhi": {
 "CSE": "B.Tech. Computer Science and Engineering",
@@ -689,7 +751,13 @@
 "EE": "Electrical and Electronics Engineering",
 "ME": "Mechanical Engineering",
 "MME": "Metallurgical and Materials Engineering",
-"BT": "Biotechnology"
+"BT": "Biotechnology",
+"CE": "Civil Engineering",
+"CHE": "Chemical Engineering",
+"AIDS": "Computer Science and Engineering (Artificial Intelligence & Data Science)",
+"MNC": "Mathematics and Computing",
+"VLSI": "Electronics and Communication Engineering (VLSI Design and Technology)",
+"EV": "Electrical and Electronics Engineering (Electric Mobility)"
 },
 "gfti-punjab-engineering-college-pec-chandigarh": {
 "ECE": "Electronics and Communication Engineering",

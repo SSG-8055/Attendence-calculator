@@ -163,39 +163,81 @@ POOL|ET4221|Green Communications
 POOL|ET4222|Sensors and Actuators for Electronic Systems
 POOL|ET4223|Smart Antennas
 POOL|ET4261|Satellite Communication
-BATCH|New UG curriculum 2020 (Senate approved 21.10.2020); ONLY semesters 1-4 are published course-wise in this document; the EE NEP-2020 (AY 2025-26) course-structure PDF linked from the site could not be downloaded, so semesters 5-8 are omitted
+URL|https://www.iiests.ac.in/ckfinder/userfiles/files/course_structure_EE_2526/EE_UG_NEP-2020_Course_Structure_Syllabus_AY2025-26.pdf
+BATCH|B.Tech (Four Years) EE, NEP 2020 course structure, AY 2025-26; printed programme total 167. The printed semester-2 total is 24 but its listed rows add to 32 (inconsistency in the document). Read from a cached copy of the official PDF (the live link returned 404).
 B|EE|B.Tech. Electrical Engineering
-S1|MA1101|Mathematics - I|4
-S1|PH1101|Physics|4
-S1|EE1101|Basic Electrical Engineering|4
-S1|CE1101|Ecology & Environment|3
-S1|HU1102|Sociology & Professional Ethics|3
-S1|PH1171|Physics Lab|2
-S1|EE1171|Basic Electrical Engineering Laboratory|2
-S1|WS1171|Workshop|2
-S2|MA1201|Mathematics - II|4
-S2|CH1201|Chemistry|3
-S2|CS1201|Introduction To Computing|3
-S2|AM1201|Mechanics|4
-S2|HU1201|Professional Communication In English|3
-S2|CH1271|Chemistry Lab|2
-S2|CS1271|Computer Lab|2
-S2|AM1271|Drawing|3|L
-S3|-|Mathematics - III|3
-S3|EE2101|Electrical And Electronic Measurements|3
-S3|EE2102|Electrical Machines - I|4
-S3|EE2103|Classical Electrodynamics|4
-S3|EE2104|Signals And Systems|4
-S3|EE2171|Measurement Laboratory|2
-S3|EE2172|Electrical Machines Laboratory - I|2
-S3|EE2173|Numerical Simulation And Application Tools Laboratory|2
-S3|EE2191|Mini Project - I|2|P
-S4|EE2201|Electrical Machines - II|4
-S4|EE2202|Network Theory|4
-S4|EE2203|Analog Electronics|3
-S4|EE2204|Control Systems - I|4
-S4|EE2205|Digital Electronics|3
-S4|EE2271|Electrical Machines Laboratory - II|2
-S4|EE2272|Digital Electronics And Analog Electronics Laboratory|2
-S4|EE2273|Laboratory On Network Theory|2
-S4|EE2291|Mini Project - II|2|P
+S1|MA1101N|Engineering Mathematics - I|4
+S1|CH1101N|Engineering Chemistry|3
+S1|EE1101N|Basic Electrical Engineering|3
+S1|ET1101N|Basic Electronics|3
+S1|HU1101N|Well-being and Happiness|2
+S1|HU1102N|Professional Communication in English|3
+S1|WS1171N|Workshop|2|L
+S1|EE1171N|Basic Electrical Engineering Laboratory|2|L
+S1|CS1171N|Computer Programming Practices Lab|2|L
+S2|MA1201N|Engineering Mathematics - II|4
+S2|PH1201N|Engineering Physics|3
+S2|EE1201N|Basic Electrical Engineering|3
+S2|AM1201N|Engineering Mechanics|3
+S2|EE1202N|Signals and Systems (for ET)|3
+S2|CS1201N|Introduction to AI and ML|3
+S2|CE1101N|Energy, Environment and Climate Change|2
+S2|EE1203N|Digital and Analog Electronics|3
+S2|AM1271N|Engineering Graphics|2|L
+S2|EE1271N|Basic Electrical Engineering Laboratory|2|L
+S2|PH1271N|Physics Lab|2|L
+S2|EE1272N|Introduction to Labs of the Department|2|L
+S3|MA2101N|Mathematics - III|3
+S3|EE2101N|Signals and Systems|3
+S3|EE2102N|Engineering Electrodynamics|3
+S3|EE2103N|Electrical Machines - I|4
+S3|EE2104N|Network Theory|3
+S3|EE2171N|Digital and Analog Electronics Lab and Projects|2|L
+S3|EE2172N|Electrical Machines - I Lab|2|L
+S3|EE2173N|Networks and Circuit Theory Lab and Projects|2|L
+S4|EE2201N|Electrical Machines - II|4
+S4|EE2202N|Power Systems - I|3
+S4|EE2203N|Control Systems - I|3
+S4|EE2204N|Electrical and Electronic Measurements|3
+S4|-|Open Elective - 1|3
+S4|EE2271N|Electrical Machines - II Lab|2|L
+S4|EE2272N|Measurements Lab and Projects|2|L
+S4|EE2273N|Programming and Numerical Computing in Electrical Engineering|2|L
+S4|EE2274N|Power Systems Design and Machine Design|2|L
+S5|EE3101N|Power Systems - II|3
+S5|EE3102N|Control Systems - II|3
+S5|EE3103N|Power Electronics|3
+S5|EE3104N|Power Systems Protection|3
+S5|-|Open Elective - 2|3
+S5|EE3171N|Power Systems Lab|2|L
+S5|EE3172N|Control Systems Lab and Design|2|L
+S5|EE3173N|Power System Protection Lab and Renewable Energy Lab|2|L
+S6|EE3201N|Microcontrollers and Embedded Systems|3
+S6|EE3202N|Transducers and Instrumentation|3
+S6|-|Program Specific Elective - 1|3|E
+S6|-|Sociology & Professional Ethics|3
+S6|-|Open Elective - 3|3
+S6|EE3271N|Microcontroller and Embedded Systems Lab|2|L
+S6|EE3272N|Transducers and Instrumentation Lab and Design|2|L
+S6|EE3273N|Power Electronics Lab and Design|2|L
+S6|EE3274N|Elective 1 Sessional|2|L
+S7|EE4101N|Industrial Drives and Automation|3
+S7|-|Program Specific Elective - 2|3|E
+S7|-|Finance, Economics and Management for Engineers|3
+S7|-|Open Elective - 4|3
+S7|EE4171N|Drives and Automation Lab and Projects|2|L
+S7|EE4172N|Elective 2 Sessional|2|L
+S8|EE4201N|Open Elective - 5|3
+S8|EE4271N|One Semester Internship / Project|8|P
+S8|EE4272N|Grand Viva|2|P
+POOL|EE3221N|High Voltage Engineering
+POOL|EE3222N|New and Renewable Energy
+POOL|EE3223N|Soft Computing and Intelligent Systems
+POOL|EE3224N|Electrical Estimation and Costing
+POOL|EE3225N|Advanced Topics in Control and Estimation
+POOL|EE4121N|Digital Communication in Electrical Systems
+POOL|EE4122N|Power Generation Economics and Reliability Analysis
+POOL|EE4123N|Electronic System Design
+POOL|EE4124N|Computer Networking and Programming Techniques for Electrical Applications
+POOL|EE4125N|Electric Vehicle
+POOL|EE4126N|Autonomous Navigation for Unmanned Vehicle

@@ -1,6 +1,6 @@
 // Offline cache so the app opens without internet.
-const CACHE = "bunkwise-v4";
-const FILES = ["./", "index.html", "css/styles.css", "js/app.js", "js/calc.js", "js/store.js", "js/assistant.js", "js/account.js", "js/intro.js", "js/data/colleges.js", "js/data/curriculum.js", "assets/icon.svg", "manifest.webmanifest", "data/curricula/index.json"];
+const CACHE = "bunkwise-v5";
+const FILES = ["./", "index.html", "css/styles.css", "js/app.js", "js/calc.js", "js/store.js", "js/assistant.js", "js/account.js", "js/intro.js", "js/scan.js", "js/data/colleges.js", "js/data/curriculum.js", "assets/icon.svg", "manifest.webmanifest", "data/curricula/index.json"];
 
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener("activate", (e) => {

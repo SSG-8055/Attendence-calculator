@@ -1,6 +1,6 @@
 COLLEGE|IIIT Hyderabad
-URL|https://www.iiit.ac.in/academics/curriculum/undergraduate/cse/
-BATCH|2018 curriculum (V2), page updated Sep 2021
+URL|https://www.iiit.ac.in/curriculum-cse/
+BATCH|2018 curriculum (V2), still current on iiit.ac.in Dec 2026
 B|CSE|B.Tech in Computer Science and Engineering
 S1|MA5.101|Discrete Structures|4
 S1|CS0.101|Computer Programming|5
@@ -52,7 +52,7 @@ S8|-|HS Elective 3|4|E
 S8|-|Open Elective 5|4|E
 S8|-|Ethics-2|2
 S8|-|Science Elective 2|4|E
-URL|https://www.iiit.ac.in/academics/curriculum/undergraduate/ece/
+URL|https://www.iiit.ac.in/curriculum-ece/
 BATCH|2018 curriculum (V2)
 B|ECE|B.Tech in Electronics and Communication Engineering
 S1|EC5.101|Networks, Signals and Systems|4
@@ -102,3 +102,352 @@ S8|-|Open Elective 5|4|E
 S8|-|Science Elective 2|4|E
 S8|-|Ethics-2|2
 S8|-|HSS Elective 3|4|E
+URL|https://www.iiit.ac.in/curriculum-csd/
+BATCH|Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included
+B|CSD|B.Tech in CSE and MS by Research in CSE (Dual Degree)
+S1|MA5.101|Discrete Structures|4
+S1|CS0.101|Computer Programming|5
+S1|MA4.101|Real Analysis|4
+S1|EC2.101|Digital Systems and Microcontrollers|5
+S1|OC2.101|Arts-1|2
+S1|OC1.101|Sports-1|1
+S1|OC3.101|Value Education-1|2
+S2|MA2.101|Linear Algebra|4
+S2|CS3.303|Introduction to IoT|3
+S2|CS1.201|Data Structures and Algorithms|5
+S2|CS6.201|Introduction to Software Systems|2
+S2|CS2.201|Computer Systems Organization|4
+S2|OC1.102|Sports-2|1
+S2|OC2.102|Arts-2|2
+S3|MA6.101|Probability and Statistics|4
+S3|CS4.301|Data and Applicatons|2
+S3|CS1.302|Automata Theory|2
+S3|CS1.301|Algorithm Analysis and Design|4
+S3|CS3.301|Operating Systems and Networks|4
+S3|SC1.110|Science -1|4
+S3|EC3.202|Embedded Systems Workshop|3
+S3|OC1.103|Sports-3|1
+S4|CSx.3nn|Theory/Foundation Breadth Elective – 1|2|E
+S4|CSx.3nn|Theory/Foundation Breadth Elective – 2|2|E
+S4|CSx.3nn|Theory/Foundation Breadth Elective – 3|2|E
+S4|CS6.301|Design and Analysis of Software Systems|4
+S4|CS7.301|Machine, Data and Learning|4
+S4|SCI.111|Science 2|4
+S4|HS8.102|Intro to Human Sciences|4
+S4|OC1.104|Sports-4|1
+S4|OC3.102|Value Education-2|2
+S5|-|Bouquet Course – 1|4
+S5|-|Science Elective – 1|4|E
+S5|-|HS Elective-1|4|E
+S5|-|Open Elective-1|4|E
+S5|-|Stream Elective-1|4|E
+S5|CS9.302|Honours-1|2
+S6|-|Stream Elective-2|4|E
+S6|-|Bouquet Course – 2|4
+S6|-|Bouquet Course – 3|4
+S6|-|HS Elective-2|4|E
+S6|-|Open Elective-2|4|E
+S6|CS9.303|Honours-2|2
+S7|-|Stream Elective-3|4|E
+S7|-|Open Elective-3|4|E
+S7|-|Bouquet Course – 4|4
+S7|-|Open Elective-4|4|E
+S7|-|Ethics-1|2
+S7|CS9.402|Honours-3|2
+S8|-|Bouquet Course – 5|4
+S8|-|HS Elective-3|4|E
+S8|-|Open Elective-5|4|E
+S8|-|Ethics-2|2
+S8|-|Science Elective –2|4|E
+S8|CS9.403|Honours-4|2
+URL|https://www.iiit.ac.in/ecd-curriculum/
+BATCH|Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included
+B|ECD|B.Tech in ECE and MS by Research in ECE (Dual Degree)
+S1|EC5.101|Networks, Signals and Systems|4
+S1|MA4.101|Real Analysis|4
+S1|EC2.101|Digital Systems and Microcontrollers (DSM)|5
+S1|CS0.101|Computer Programming|5
+S1|EC2.102|Electronic Workshop-1|2
+S1|OC2.101|Arts-1|2
+S1|OC1.101|Sports-1|1
+S1|OC3.101|Value Education-1|2
+S2|CS1.201|Data Structures and Algorithms|5
+S2|MA2.101|Linear Algebra|4
+S2|EC2.103|Analog Electronic Circuits|5
+S2|EC5.102|Information and Communication|4
+S2|CS1.102|Sports-2|1
+S2|CS2.102|Arts-2|2
+S3|MA6.102|Probability and Random Processes|4
+S3|EC5.201|Signal Processing|5
+S3|EC5.202|Systems Thinking (Commn, bio, neuro)|4
+S3|EC6.201|VLSI Design|4
+S3|SC1.110|Science-1|4
+S3|CS1.103|Sports-3|1
+S4|EC5.203|Communication Theory|4
+S4|-|Stream Foundation-1|4
+S4|EC2.202|Electronic Workshop-2|4
+S4|HS8.102|Intro to Human Sciences|4
+S4|EC6.202|Intro to Processer Architecture|2
+S4|OC1.104|Sports-4|1
+S4|OC3.102|Value Education-2|2
+S5|-|Stream Foundation-2|4
+S5|-|Stream Elective-1|4|E
+S5|-|Maths Elective|4|E
+S5|-|Open Elective-1|4|E
+S5|-|HSS Elective-1|4|E
+S5|EC9.302|Honours-1|2
+S6|-|Open Elective-2|4|E
+S6|SC1.111|Science-2|4
+S6|-|Stream Elective-2|4|E
+S6|EC9.303|Honours-2|2
+S6|-|HSS Elective-2|4|E
+S6|-|Stream Elective-3|4|E
+S7|-|Stream Elective-4|4|E
+S7|-|Open Elective-3|4|E
+S7|-|Science Elective - 1|4|E
+S7|EC9.402|Honours-3|2
+S7|-|Ethics-1|2
+S7|-|Stream Elective-5|4|E
+S8|-|Elective-4|4|E
+S8|-|Elective-5|4|E
+S8|-|Science Elective - 2|4|E
+S8|-|Stream Elective-6|4|E
+S8|-|HSS Elective-3|4|E
+S8|-|Ethics-2|2
+S8|EC9.403|Honours-4|2
+URL|https://www.iiit.ac.in/cld-curriculum/
+BATCH|Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included
+B|CLD|B.Tech in CS and MS by Research in Computational Linguistics (Dual Degree)
+S1|MA5.101|Discrete Structures|4
+S1|CL1.101|Intro to Linguistics-1:Phontics, Phonology, Morphology and Syntax|4
+S1|CS0.101|Computer Programming|5
+S1|EC2.101|Digital Systems and Microcontroller|5
+S1|OC2.101|Arts-1|2
+S1|OC1.101|Sports-1|1
+S1|OC3.101|Value Education-1|2
+S2|MA2.101|Linear Algebra|4
+S2|CL1.102|Introduction to Linguistics-2: Semantics, Discourse and Pragmatics|4
+S2|CL3.101|Computational Linguistics-1: Comp phon, morphology and sentence parsing|4
+S2|CS1.201|Data Structures and Algorithms|5
+S2|CS6.201|Introduction to Software Systems|2
+S2|CS2.201|Computer Systems Organization|4
+S2|OC1.102|Sports-2|1
+S2|OC2.102|Arts-2|2
+S3|MA6.101|Probability and Statistics|4
+S3|CS2.203|Language and Society|4
+S3|CL3.202|Computational Linguistics-2: Comp Semantics and Discourse parsing|4
+S3|CS1.301|Algorithm Analysis and Design|4
+S3|CS1.302|Automata Theory|2
+S3|CS4.301|Data and Applications|2
+S3|OC1.103|Sports-3|1
+S4|CS7.303|Digital Signal Analysis|2
+S4|CSL1.204|Language Typology and Universals|4
+S4|CS7.401|Introduction Natural Language Processing|4
+S4|CS6.301|Design and Analysis of Software Systems|4
+S4|CS7.301|Machine, Data and Learning|4
+S4|HS8.102|Introduction to Human Sciences|4
+S4|OC1.104|Sports-4|1
+S4|OC3.102|Value Education-2|2
+S5|CL9.302|Honours-1|2
+S5|CS7.501|Advance NLP|4
+S5|CS2.201|Operating Systems and Networks|4
+S5|-|CS Elective-1|4|E
+S5|-|Science-1|4
+S5|-|HSS Elective - 1|4|E
+S6|CL9.303|Honours-2|2
+S6|-|CL Stream-1|4
+S6|-|CS Elective-2|4|E
+S6|-|Open Elective - 1|4|E
+S6|-|Science – 2|4
+S6|-|HSS Elective – 2|4|E
+S7|CL9.402|Honours-3|2
+S7|-|CL Stream-2|4
+S7|-|CL Stream-3|4
+S7|-|Ethics-1|2
+S7|-|CS Elective-3|4|E
+S7|-|Open Elective-2|4|E
+S8|CL9.403|Honours-4|2
+S8|-|Maths Elective|4|E
+S8|-|Ethics-2|2
+S8|-|CL Stream-4|2
+S8|-|CS Elective-4|4|E
+S8|-|Open Elective – 3|4|E
+URL|https://www.iiit.ac.in/curriculum-cnd/
+BATCH|Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included
+B|CND|B.Tech in CS and MS by Research in Computational Natural Sciences (Dual Degree)
+S1|MA5.101|Discrete Structures|4
+S1|MA4.101|Real Analysis|4
+S1|SC4.101|Computing in Sciences-1|2
+S1|CS0.101|Computer Programming|5
+S1|EC2.101|Digital Systems & Microcontrollers|5
+S1|OC2.101|Arts-1|2
+S1|OC1.101|Sports-1|1
+S1|OC3.101|Value Education-1|2
+S2|MA2.101|Linear Algebra|4
+S2|SC1.102|Classical Mechanics|2
+S2|SC1.101|Electrodynamics|2
+S2|SC2.101|General & Structural Chemistry|4
+S2|SC4.102|Computing in Sciences-2|2
+S2|CS1.201|Data Structures & Algorithms|5
+S2|CS6.201|Introduction to Software Systems|2
+S2|OC1.102|Sports-2|1
+S2|OC2.102|Arts-2|2
+S3|MA6.102|Probability and Random Processes|4
+S3|SC1.203|Quantum Mechanics|4
+S3|SC3.101|Introduction to Biology|4
+S3|SC4.110|Science Lab - 1|2
+S3|CS1.302|Automata Theory|2
+S3|CS4.301|Data and Applications|2
+S3|CS1.301|Algorithm Analysis and Design|4
+S3|OC1.103|Sports-3|1
+S4|CS2.201|Computer Systems Organization|4
+S4|CS7.301|Machine, Data and Learning|4
+S4|CS6.301|Design & Analysis of Software Systems|4
+S4|SC1.204|Thermodynamics|2
+S4|SC1.205|Statistical Mechanics|2
+S4|SC2.203|Biomolecular Structures|2
+S4|SC2.202|Organic Chemistry|2
+S4|SC4.111|Science Lab-2|2
+S4|OC1.104|Sports-4|1
+S4|OC3.102|Value Education-2|2
+S5|CS3.301|Operating Systems and Networks|4
+S5|-|CS elective - 1|4
+S5|SC2.304|Spectroscopy|2
+S5|SC2.305|Chemical Kinetics|2
+S5|SC3.202|Bioinformatics|2
+S5|SC3.203|Systems Biology|2
+S5|SC9.302|CNS Honors - 1|2
+S5|SC9.600|CCNSB seminar - 1|0
+S6|-|CNS elective - 1|4
+S6|-|CNS elective - 2|4
+S6|-|CS elective - 2|4
+S6|HS8.102|Introduction to Human Sciences|4
+S6|SC9.600|CCNSB seminar - 2|0
+S6|SC9.303|CNS Honors - 2|2
+S7|-|CNS elective - 3|4
+S7|-|CS elective - 3|4
+S7|-|CS elective - 4|4
+S7|-|Ethics-1|2
+S7|SC9.402|CNS Honors - 3|2
+S7|SC9.600|CCNSB seminar - 3|0
+S8|-|CNS elective - 4|4
+S8|-|CNS elective - 5|4
+S8|-|CS elective - 5|4
+S8|-|HSS elective - 1|4
+S8|-|Ethics-2|2
+S8|SC9.403|CNS Honors - 4|2
+S8|SC9.600|CCNSB seminar - 4|0
+URL|https://www.iiit.ac.in/chd-curriculum/
+BATCH|Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included
+B|CHD|B.Tech in CS and MS by Research in Computing and Human Sciences (Dual Degree)
+S1|MA5.101|Discrete Structures|4
+S1|HS8.101|Making of the Contemporary World|4
+S1|CS0.101|Computer Programming|5
+S1|EC2.101|Digital Systems and Microcontroller|5
+S1|HS7.101|Human Sciences Lab-1|2
+S1|OC2.101|Arts-1|2
+S1|OC1.101|Sports-1|1
+S1|OC3.101|Value Education-1|2
+S2|MA2.101|Linear Algebra|4
+S2|HS4.102|Making of Contemporary India|4
+S2|HS0.201|Thinking & Knowing in the Human Sciences - I|4
+S2|CS1.201|Data Structures and Algorithms|5
+S2|CS6.201|Introduction to Software Systems|2
+S2|OC1.102|Sports-2|1
+S2|OC2.102|Arts-2|2
+S3|MA6.101|Probability and Statistics|4
+S3|HS0.202|Thinking and Knowing in the Human Sciences - II|4
+S3|HS0.301|Classical Text Readings - I|4
+S3|CS1.301|Algorithm Analysis and Design|4
+S3|CS4.301|Data and Applications|2
+S3|CS1.302|Automata Theory|2
+S3|OC1.103|Sports-3|1
+S4|CS2.201|Computer Systems Organization|4
+S4|HS0.302|Research Methods in Human Sciences|4
+S4|HS7.301|Science Technology Society|4
+S4|-|Human Sciences Elective - 1|2|E
+S4|CS6.301|Design and Analysis of Software Systems|4
+S4|CS7.301|Machine, Data and Learning|4
+S4|OC1.104|Sports-4|1
+S4|OC3.102|Value Education-2|2
+S5|HS9.302|Honours-1|2
+S5|CS2.201|Operating Systems and Networks|4
+S5|HS0.303|Applied Ethics|4
+S5|-|CS Elective-1|4|E
+S5|SC1.110|Science -1|4
+S5|-|Human Sciences Elective - 2|4|E
+S6|HS9.303|Honours-2|2
+S6|-|CS Elective-2|4|E
+S6|-|CS Elective-3|4|E
+S6|-|Open Elective-1|4|E
+S6|SC1.111|Science-2|4
+S6|-|Human Sciences Elective - 3|4|E
+S7|HS9.402|Honours-3|2
+S7|-|Human Sciences Elective - 4|4|E
+S7|-|Human Sciences Elective - 5|4|E
+S7|-|Maths Elective|4|E
+S7|-|CS Elective-4|4|E
+S7|-|Open Elective-3|4|E
+S8|HS9.403|Honours-4|2
+S8|-|Human Sciences Elective - 6|4|E
+S8|-|Classical Text Readings – II|4
+S8|-|CS Elective-5|4|E
+S8|-|Open Elective – 4|4|E
+URL|https://www.iiit.ac.in/cgd-curriculum/
+BATCH|Current page curriculum (fetched Dec 2026); 5th-year thesis semesters not included
+B|CGD|B.Tech in CS and MS by Research in Geospatial Technology (Dual Degree)
+S1|MA1.101|Discrete Structures|4
+S1|CS0.101|Computer Programming|5
+S1|EC2.101|Digital Systems and Microcontroller|5
+S1|-|Spatial Thinking and Practice (Surveying , Geodesy, Photogrammetry)|4
+S1|OC1.101|Arts-1|2
+S1|OC2.101|Sports-1|1
+S1|OC3.101|Value Education-1|2
+S2|MA3.101|Linear Algebra|4
+S2|CS3.303|Introduction to IoT|3
+S2|CS1.201|Data Structures and Algorithms|5
+S2|CS6.201|Introduction to Software Systems|2
+S2|CS2.201|Computer Systems Organization|4
+S2|-|Intro to Spatial Sciences with a Lab|2
+S2|OC2.102|Sports-2|1
+S2|OC1.102|Arts-2|2
+S3|MA6.101|Probability and Statistics|4
+S3|CS4.301|Data and Applicatons|2
+S3|CS1.302|Automata Theory|2
+S3|CS1.301|Algorithm Analysis and Design|4
+S3|CS3.301|Operating Systems and Networks|4
+S3|CS4.408|Spatial Informatics|4
+S3|EC3.202|Embedded Systems Workshop|3
+S3|OC1.103|Sports-3|1
+S4|CS9.440|Remote Sensing|4
+S4|-|Geospatial for Sustainable Development (Project based)|4
+S4|CS7.301|Machine, Data and Learning|4
+S4|CSx.3nn|Theory/Foundation Breadth Elective – 2|2|E
+S4|CS6.301|Design and Analysis of Software Systems|4
+S4|HS8.102|Introduction to Human Sciences|4
+S4|OC2.104|Sports-4|1
+S4|OC3.102|Value Education-2|2
+S5|-|Honours-1|2
+S5|CS7.404|Digital Image porcessing (Foundation Breadth)|4
+S5|MA2.101|Real Analysis|4
+S5|-|WebGIS and Geospatial Standards|4
+S5|-|CG Stream-1|4
+S5|SC1.110|Science-1|4
+S6|-|Honours-2|2
+S6|CSx.3nn|Theory/Foundation Breadth Elective – 2|2|E
+S6|SC1.111|Science-2|4
+S6|-|HSS Elective - 1|4|E
+S6|-|CS/Bouquet Elective-1|4|E
+S6|-|CG Stream-2|4
+S7|-|Honours-3|2
+S7|-|CG Stream-3|4
+S7|-|Open Elective-1|4|E
+S7|-|CS Bouquet/Elective-2|4|E
+S7|-|Science Elective-1|4|E
+S7|-|Basics of Ethics|2
+S8|-|Honours-4|2
+S8|-|Open Elective-2|4|E
+S8|-|CG Steram-4|4
+S8|-|Science Elective-2|4|E
+S8|-|HSS Elective - 2|4|E
+S8|-|Ethics-2|2

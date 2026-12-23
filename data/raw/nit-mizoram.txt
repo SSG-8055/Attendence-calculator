@@ -1,7 +1,9 @@
 COLLEGE|NIT Mizoram
 URL|https://nitmz.ac.in/academics/academic-curricula/
-BATCH|CSE, ECE, EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B.Tech Regulations, March 2023). Chemical Science and Technology: full course structure for batch 2025-26 onwards.
-B|CSE|Computer Science and Engineering|https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf
+BATCH|EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B.Tech Regulations, March 2023). Chemical Science and Technology: full course structure for batch 2025-26 onwards.
+URL|https://nitmz.ac.in/wp-content/uploads/2026/11/BTECH-CSE-UG-COURSE-STRUCTURE-SYLLABUS.pdf
+BATCH|B.Tech CSE, 2024-25 batch onwards (semesters 3-8); semesters 1-2 are the common first year of the B.Tech Regulations, March 2023
+B|CSE|Computer Science and Engineering|https://nitmz.ac.in/wp-content/uploads/2026/11/BTECH-CSE-UG-COURSE-STRUCTURE-SYLLABUS.pdf
 S1|MAL1101|Engineering Mathematics – I|4
 S1|CHL1101|Engineering Chemistry|3
 S1|HUL1101|Communicative English|2
@@ -22,27 +24,143 @@ S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
 S2|MEP1202|Engineering Drawing|2
 S2|MEP1203|Workshop|1.5|L
 S2|ECA1201|Extracurricular Activity|0
-B|ECE|Electronics and Communication Engineering|https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf
-S1|MAL1101|Engineering Mathematics – I|4
-S1|CHL1101|Engineering Chemistry|3
-S1|HUL1101|Communicative English|2
-S1|MEL1101|Engineering Mechanics|3
-S1|EEL1101|Basic Electrical Engineering|3
-S1|OBE1101|Outcome Base Education (Audit)|0
-S1|CHP1101|Engineering Chemistry Laboratory|1.5|L
-S1|HUP1101|Language Laboratory|1|L
-S1|MEP1101|Engineering Mechanics Laboratory|1.5|L
-S1|EEP1101|Basic Electrical Engineering Laboratory|1.5|L
-S2|MAL1202|Engineering Mathematics – II|4
-S2|PHL1201|Engineering Physics|3
-S2|HUL1202|Social Science|2
-S2|CSL1201|Introduction to Computer Programming|3
-S2|ECL1201|Basic Electronics Engineering|3
-S2|PHP1201|Engineering Physics Laboratory|1.5|L
-S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
-S2|MEP1202|Engineering Drawing|2
-S2|MEP1203|Workshop|1.5|L
-S2|ECA1201|Extracurricular Activity|0
+S3|CSL 1301|Data Structures|3
+S3|CSL 1302|Object Oriented Programming|3
+S3|MAL 1302|Linear Algebra and Applications|3
+S3|ECL 1302|Digital Logic Design|3
+S3|ECL 1303|Signals and Systems|3
+S3|-|HSS/Management/Environmental Science|3
+S3|CSP 1301|Data Structures Laboratory|1.5|L
+S3|CSP 1303|Object Oriented Programming Laboratory|1.5|L
+S3|ECP 1302|Digital Logic Design Laboratory|1|L
+S4|CSL 1401|Computer Organization and Architecture|3
+S4|CSL 1402|Design and Analysis of Algorithms|3
+S4|CSL 1403|Database Management System|3
+S4|CSL 1404|Discrete Mathematics|3
+S4|MAL 1404|Probability Theory and Stochastic Processes|3
+S4|MAL 1409|Nonlinear Optimization: Theory & Algorithms|3
+S4|CSP 1401|Computer Organization and Architecture Laboratory|1.5|L
+S4|CSP 1404|Systems Programming Laboratory|1.5|L
+S4|CSP 1405|Embedded Systems Laboratory|1.5|L
+S4|CSP 1403|Database Management System Laboratory|1.5|L
+S5|CSL 1501|Computer Networks|3
+S5|CSL 1502|Operating Systems|3
+S5|ECL 1502|Microprocessors and Microcontrollers|3
+S5|CSL 1506|Artificial Intelligence|3
+S5|CSL 1503|Theory of Computation|3
+S5|-|Open Elective|3
+S5|CSP 1501|Computer Networks Laboratory|1.5|L
+S5|CSP 1502|Operating Systems Laboratory|1.5|L
+S5|ECL 1502|Microprocessors and Microcontrollers Laboratory|1.5|L
+S6|CSL 1601|Principles of Compiler Design|3
+S6|CSL 1602|Software Engineering|3
+S6|CSL 1603|Computer Graphics|3
+S6|CSL 1605|Machine Learning|3
+S6|-|HSS/Management|3
+S6|CSP 1601|Compiler Design Laboratory|1.5|L
+S6|CSP 1602|Software Engineering Laboratory|1.5|L
+S6|CSP 1603|Computer Graphics Laboratory|1.5|L
+S6|CSP 1605|Machine Learning Laboratory|1.5|L
+S7|-|Elective - I|3
+S7|-|Elective - II|3
+S7|CSD 1701|Project Phase-I|5
+S7|CSS 1701|Industrial Training and Seminar|1
+S8|CHL 1805|Environmental Science and Energy|2
+S8|-|Open Elective|3
+S8|CSD 1802|Project Phase -II|10
+S8|CSG 1801|Grand Viva|1
+S8|CSS 1801|Seminar|1
+URL|https://nitmz.ac.in/wp-content/uploads/2026/12/NIT_Mizoram_ECE_BTech_Syllabus_2026.pdf
+BATCH|B.Tech ECE course structure, batch 2026-27 onwards (all 8 semesters; total 166 credits)
+B|ECE|Electronics and Communication Engineering|https://nitmz.ac.in/wp-content/uploads/2026/12/NIT_Mizoram_ECE_BTech_Syllabus_2026.pdf
+S1|HUL 1101|Communicative English|3
+S1|MCL 1101|Engineering Mathematics I|3
+S1|CHL 1101|Engineering Chemistry|3
+S1|EEL 1101|Basic Electrical Engineering|3
+S1|MEL 1101|Engineering Mechanics|3
+S1|CSL 1101|Introduction to Computer Programming|3
+S1|CSP 1101|Introduction to Computer Programming Laboratory|1.5|L
+S1|CHP 1101|Engineering Chemistry Laboratory|1.5|L
+S1|EEP 1101|Basic Electrical Engineering Laboratory|1.5|L
+S1|MEP 1101|Engineering Mechanics Laboratory|1.5|L
+S1|HUP 1101|Language Laboratory|1|L
+S2|ECL 1201|Basic Electronics Engineering|3
+S2|HUL 1201|Indian Knowledge System|1
+S2|HUL 1202|Social Science & Ethics|2
+S2|MCL 1201|Engineering Mathematics II|3
+S2|MCL 1202|Artificial Intelligence and Data Visualization|3
+S2|PHL 1201|Engineering Physics|3
+S2|MEL 1201|Engineering Graphics|3
+S2|HUL 1203|OBE & Standardization|1
+S2|PHP 1201|Engineering Physics Laboratory|1.5|L
+S2|MEP 1201|Engineering Workshop|1.5|L
+S2|HUP 1201|Extracurricular Activity (NCC/NSS)|0|L
+S3|ECL 1301|Solid State Devices|3
+S3|ECL 1302|Digital Logic Design|3
+S3|ECL 1303|Signals and Systems|3
+S3|ECL 1304|Network Theory|4
+S3|CSL 1301|Data Structures|3
+S3|ECP 1302|Digital Logic Design Laboratory|1.5|L
+S3|CSP 1301|Data Structures Laboratory|1.5|L
+S4|ECL 1401|Analog Circuits|4
+S4|ECL 1402|Analog Communication|3
+S4|ECL 1403|Electromagnetic Theory|3
+S4|CSL 1401|Computer Organization and Architecture|3
+S4|MCL 1404|Probability Theory and Stochastic Processes|3
+S4|ECP 1401|Analog Circuits Laboratory|1.5|L
+S4|ECP 1402|Analog Communication Laboratory|1.5|L
+S4|CSP 1401|Computer Organization and Architecture Lab|1.5|L
+S5|ECL 1501|Digital Signal Processing|3
+S5|ECL 1502|Microprocessors and Microcontrollers|3
+S5|ECL 1503|Fundamentals of VLSI Design|3
+S5|ECL 1504|Control Systems|3
+S5|CSL 1501|Computer Networks|3
+S5|CSL/ECL/EEL 15XX|Open Elective – I/NPTEL|3
+S5|ECP 1501|Digital Signal Processing Laboratory|1.5|L
+S5|ECP 1502|Microprocessors and Microcontrollers Laboratory|1.5|L
+S5|ECP 1503|VLSI Design Laboratory|1.5|L
+S6|ECL 1601|Digital Communication|3
+S6|ECL 1602|Linear Integrated Circuits|3
+S6|ECL 1603|RF & Microwave Engineering|3
+S6|-|Open Elective – II/NPTEL|3
+S6|HUL 1601|Managerial Economics|3
+S6|ECP 1601|Digital Communication Laboratory|1.5|L
+S6|ECP 1602|Linear Integrated Circuits Laboratory|1.5|L
+S6|ECP 1603|RF & Microwave Engineering Laboratory|1.5|L
+S6|ECD 1601|Mini Project|3
+S7|ECL 17XX|Open Elective – III/Program Elective – I|3
+S7|ECL 17XX|Program Elective – II|3
+S7|ECL 17XX|Program Elective – III|3
+S7|CIRL 1701|Sustainability Engineering|3
+S7|ECD 1701|Project – I|6
+S7|ECD 1702|Industrial Training/Internship|2
+S8|CIRL 1801|Life Skills (Jeevan Kaushal) (Swayam Plus)|2
+S8|CIRL 1802|Employability Skills (Job Ready) (Swayam Plus)|2
+S8|ECD 1801|Project – II/Industrial Internship|9
+S8|ECD 1802|Grand Viva|1.5
+POOL|ECL 1X05|Information Theory and Coding
+POOL|ECL 1X06|Nanoelectronic Semiconductor Devices
+POOL|ECL 1X07|CAD for VLSI
+POOL|ECL 1X08|Satellite Communication
+POOL|ECL 1X09|VHDL Modelling
+POOL|ECL 1X10|Advanced Wireless and 5G Technologies
+POOL|ECL 1X11|Low power VLSI Design
+POOL|ECL 1X12|Antenna Engineering
+POOL|ECL 1X13|Radar Communication
+POOL|ECL 1X14|Sensors and Instrumentation
+POOL|ECL 1X15|Digital Image Processing
+POOL|ECL 1X16|Foundations of MEMS
+POOL|ECL 1X17|Numerical Techniques in Electromagnetics
+POOL|ECL 1X18|Physics of Nanoscale FET
+POOL|ECL 1X19|Semiconductor Process Technology
+POOL|ECL 1X20|Detection and Estimation Theory
+POOL|ECL 1X21|Wireless Communication
+POOL|ECL 1X22|Semiconductor Materials and Systems
+POOL|ECL 1X23|Optoelectronic Devices
+POOL|ECL 1X24|5G and Beyond Communications
+POOL|ECL 1X25|Wireless Sensor Networks
+URL|https://nitmz.ac.in/academics/academic-curricula/
+BATCH|EE, ME, CE: only the common 1st and 2nd semester curriculum is available (B.Tech Regulations, March 2023).
 B|EE|Electrical Engineering|https://nitmz.ac.in/wp-content/uploads/2025/02/B.Tech_Regulations_March_2023.pdf
 S1|MAL1101|Engineering Mathematics – I|4
 S1|CHL1101|Engineering Chemistry|3
@@ -106,6 +224,7 @@ S2|CSP1201|Introduction to Computer Programming Laboratory|1.5|L
 S2|MEP1202|Engineering Drawing|2
 S2|MEP1203|Workshop|1.5|L
 S2|ECA1201|Extracurricular Activity|0
+BATCH|Chemical Science and Technology: full course structure for batch 2025-26 onwards.
 B|CHST|Chemical Science and Technology|https://nitmz.ac.in/wp-content/uploads/2025/06/DEPTUP_FILES_30-05-2025_Course-Structure_BTech-CST_Chemistry18.pdf
 S1|HUL1101|Communicative English|2
 S1|MAL1101|Engineering Mathematics I|4

@@ -400,3 +400,45 @@ select.input { appearance: none; background-image: linear-gradient(45deg, transp
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
 }
+
+/* ---------- theme toggle (every page) ---------- */
+.top-right { display: flex; align-items: center; gap: 0.6rem; }
+.theme-toggle { position: relative; width: 58px; height: 30px; border-radius: 999px; border: 1px solid var(--card-b); background: var(--card); padding: 0; flex: none;
+  display: flex; align-items: center; justify-content: space-between; padding: 0 7px; font-size: 0.85rem; transition: background 0.3s, border-color 0.3s; }
+.theme-toggle::before { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--accent2)); box-shadow: 0 4px 14px -4px rgba(124, 92, 255, 0.8); transition: transform 0.45s cubic-bezier(0.3, 1.4, 0.4, 1); }
+[data-theme="light"] .theme-toggle::before { transform: translateX(28px); background: linear-gradient(135deg, #fbbf24, #fb923c); box-shadow: 0 4px 14px -4px rgba(251, 146, 60, 0.8); }
+.theme-toggle span { position: relative; z-index: 1; line-height: 1; transition: opacity 0.3s, transform 0.45s; }
+.theme-toggle .tt-moon { opacity: 1; } .theme-toggle .tt-sun { opacity: 0.45; transform: scale(0.8); }
+[data-theme="light"] .theme-toggle .tt-sun { opacity: 1; transform: none; } [data-theme="light"] .theme-toggle .tt-moon { opacity: 0.45; transform: scale(0.8); }
+.theme-toggle:hover { border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
+.ob-card { position: relative; }
+.ob-theme { position: absolute; top: 14px; right: 14px; }
+html { transition: background-color 0.4s; }
+[data-theme="light"] .bg-grid::after { opacity: 0.25; }
+[data-theme="light"] .sheet, [data-theme="light"] .auth { background: rgba(40, 40, 90, 0.28); }
+
+/* ---------- timetable scan ---------- */
+.scan-cta { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  background: linear-gradient(135deg, rgba(124, 92, 255, 0.16), rgba(34, 211, 238, 0.08)), var(--card); }
+.scan-cta h2 { margin-bottom: 0.2rem; } .scan-cta p { margin: 0; max-width: 46rem; }
+.scan-card { width: min(640px, 100%); }
+.scan-drop { display: grid; justify-items: center; gap: 0.25rem; padding: 1.6rem; border: 2px dashed color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 18px; cursor: pointer; text-align: center;
+  background: color-mix(in srgb, var(--accent) 6%, transparent); transition: 0.25s; margin-top: 0.6rem; }
+.scan-drop:hover, .scan-drop.on { background: color-mix(in srgb, var(--accent) 14%, transparent); transform: translateY(-2px); }
+.scan-drop small { color: var(--muted); } .scan-ico { font-size: 1.6rem; }
+.scan-prog { position: relative; border-radius: 16px; overflow: hidden; max-height: 240px; margin-top: 0.8rem; }
+.scan-prog img { width: 100%; display: block; object-fit: cover; max-height: 240px; filter: saturate(0.6); }
+.scan-beam { position: absolute; left: 0; right: 0; height: 40%; top: -40%; background: linear-gradient(180deg, transparent, rgba(34, 211, 238, 0.35), rgba(160, 240, 255, 0.9) 98%, transparent);
+  animation: scanBeam 1.6s ease-in-out infinite; }
+@keyframes scanBeam { to { top: 100%; } }
+.bar { height: 6px; border-radius: 6px; background: var(--card-b); overflow: hidden; margin: 0.8rem 0 0.3rem; }
+.bar i { display: block; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent2)); transition: width 0.3s; }
+.center { text-align: center; }
+.scan-days { display: grid; gap: 0.8rem; max-height: 46vh; overflow-y: auto; margin: 0.8rem 0; padding-right: 0.2rem; }
+.scan-day h3 { font-size: 0.95rem; margin: 0 0 0.35rem; }
+.scan-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 0.5rem; align-items: center; padding: 0.35rem 0; border-bottom: 1px dashed var(--card-b); }
+.scan-row.off { opacity: 0.45; }
+.scan-read { font-size: 0.85rem; color: var(--muted); overflow-wrap: anywhere; }
+.scan-read em { font-style: normal; margin-left: 0.3rem; }
+@media (max-width: 560px) { .scan-row { grid-template-columns: 1fr; } }

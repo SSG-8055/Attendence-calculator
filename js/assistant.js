@@ -21,7 +21,7 @@ function initials(name) {
 }
 
 // Common short forms students use, mapped to words that appear in subject names.
-const ALIASES = {
+export const ALIASES = {
   dbms: "database", db: "database", os: "operating", cn: "networks", dsa: "data structures", ds: "data structures", daa: "algorithms", ada: "algorithms",
   coa: "organization", toc: "computation", flat: "automata", oop: "object", oops: "object", se: "software", ai: "artificial", ml: "machine learning",
   dl: "deep learning", nlp: "natural language", cv: "vision", cd: "compiler", dld: "digital logic", de: "digital electronics", dsp: "digital signal", vlsi: "vlsi",

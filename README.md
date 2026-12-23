@@ -6,7 +6,7 @@
 
 <img src="https://img.shields.io/badge/B.Tech-Attendance%20Calculator-7c5cff?style=for-the-badge&labelColor=0b0a1f" alt="B.Tech attendance calculator">
 <img src="https://img.shields.io/badge/Colleges-98-22d3ee?style=for-the-badge&labelColor=0b0a1f" alt="98 colleges">
-<img src="https://img.shields.io/badge/Official%20syllabi-584%20branches-34d399?style=for-the-badge&labelColor=0b0a1f" alt="584 official branch syllabi">
+<img src="https://img.shields.io/badge/Official%20syllabi-652%20branches-34d399?style=for-the-badge&labelColor=0b0a1f" alt="652 official branch syllabi">
 <img src="https://img.shields.io/badge/Works-Offline-f472b6?style=for-the-badge&labelColor=0b0a1f" alt="Works offline">
 
 <h3>The attendance app B.Tech students actually wanted.<br>Subject-wise. Net. Bunk-proof. Brutally honest.</h3>
@@ -94,8 +94,10 @@ The college portal is slow, updates late, and shows one number. Bunkwise answers
 
 | | Feature | What it does |
 |---|---|---|
-| 🏛️ | College directory | 23 IITs, 31 NITs, 30 IIITs, all 3 BITS campuses, GFTIs and top state/private colleges, searchable |
+| 🏛️ | College directory | 23 IITs, 31 NITs, 17 IIITs, all 3 BITS campuses, 4 GFTIs and 20 top state/private colleges, searchable |
 | 📚 | Official syllabi | Exact course list, codes and credits from 95 colleges' own curricula, with source link |
+| 📷 | Timetable from a photo | Snap your timetable; it is read on your device, matched to your subjects, and you review every slot before saving |
+| 🌗 | Dark and light | One tap toggle on every screen |
 | 🧩 | Elective picker | Elective slots show that college's real elective list |
 | ✍️ | Honest setup | Enter *attended & held*, *missed & held*, *portal % & held*, or start fresh |
 | 📊 | Subject + net % | Classes-based or credit-weighted net attendance |
@@ -160,7 +162,7 @@ The USP: pick your college and branch, and Bunkwise loads **your actual semester
 |:---:|:---:|:---:|:---:|
 | Madras · Delhi · Bombay<br>Roorkee · Guwahati · Kharagpur<br>BHU · Indore · Hyderabad | Trichy · Surathkal · Warangal<br>Rourkela · Calicut · MNIT · MANIT<br>SVNIT · Kurukshetra · Delhi<br>+ 10 more | IIIT Hyderabad · Delhi · Bangalore<br>IIITDM Kancheepuram<br>BITS Pilani · Goa · Hyderabad | DTU · Thapar · PEC<br>BIT Mesra · IIEST · CEG<br>COEP · VJTI · Manipal |
 
-**95 colleges · 584 branches** · every list links to its source · full list in [COVERAGE.md](COVERAGE.md)
+**95 colleges · 652 branches** · every list links to its source · full list in [COVERAGE.md](COVERAGE.md)
 
 </div>
 

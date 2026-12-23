@@ -1,5 +1,5 @@
 COLLEGE|NIT Raipur
-BATCH|CBCS scheme (first year 24+24 credits; semesters V-VIII per 49th Senate modification / department schemes on nitrr.ac.in/syllabus.php); semester VIII shown for the regular (8A) option, not Major Internship
+BATCH|CBCS scheme (first year 24+24 credits; semesters V-VIII per 49th Senate modification / department schemes on nitrr.ac.in/syllabus.php); semester VIII shown for the regular (8A) option, not Major Internship; MME semesters III-IV from the signed "2nd Year CBCS Scheme" (nitrr.ac.in/downloads/syl_new/2nd%20Year_CBCS_Scheme_digitally_signed%20(1).pdf)
 URL|https://www.nitrr.ac.in/syllabus.php
 B|CSE|Computer Science and Engineering
 S1|MA10I001MA|Mathematics I|4
@@ -882,6 +882,22 @@ S2|CY10I409CY|Environment and Ecology Lab|1
 S2|IT10I425IT|Data Structure Lab|1
 S2|ME10I423ME|Engineering Mechanics Lab|1
 S2|HS10I410HS|NCC/NSS|0
+S3|MM103101MM|Metallurgical Thermodynamics & Kinetics|4
+S3|MM103102MM|Minerals, Ore Beneficiation and Refractories|4
+S3|MM103103MM|Transport Phenomena in Metallurgical Processes|4
+S3|MM103104MM|Physical Metallurgy|4
+S3|MM103105MM|Casting and Solidification|4
+S3|MM103001MA|Mathematics-III|4
+S3|MM103401MM|Physical Metallurgy Laboratory|1|L
+S3|MM103402MM|Casting and Solidification Laboratory|1|L
+S4|MM104101MM|Mechanical Behavior of Materials|4
+S4|MM104102MM|Heat Treatment and Phase Transformation|4
+S4|MM104103MM|Non Ferrous Metal Extraction|4
+S4|MM104104MM|Iron and Steel Making|4
+S4|MM104105MM|Testing of Materials|4
+S4|MM104001MA|Mathematics-IV|4
+S4|MM104401MM|Testing of Materials Laboratory|1|L
+S4|MM104402MM|Heat Treatment and Phase Transformation Laboratory|1|L
 S5|MM105101MM|Materials Characterization|4
 S5|MM105102MM|Metals Joining|4
 S5|MM105103MM|Physics of Materials|4

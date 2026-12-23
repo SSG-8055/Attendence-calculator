@@ -587,3 +587,70 @@ S8|MA499|Project II|10|P
 S8|HS2xx|HSS Elective II (Level II)|6
 S8|-|Minor Course V|6
 
+URL|https://www.iitg.ac.in/dsai/dsai_btech_courses.html
+BATCH|Students admitted 2021 to 2024 (2025 onwards follow a revised curriculum)
+B|AIDS|Data Science and Artificial Intelligence
+S1|CH101|Chemistry|8
+S1|EE101|Basic Electronics|8
+S1|MA101|Mathematics-I|8
+S1|PH101|Physics-I|6
+S1|CH110|Chemistry Lab|3
+S1|CE101|Engineering Drawing|7
+S1|PH110 / ME110|Physics Lab / Workshop|3
+S2|BT101|Introduction to Biology|6
+S2|CS101|Introduction to Computing|6
+S2|MA102|Mathematics-II|8
+S2|PH102|Physics-II|6
+S2|ME101|Engineering Mechanics|8
+S2|CS110|Computing Lab|3
+S2|EE102|Basic Electronics Lab|3
+S2|ME110 / PH110|Workshop/Physics Lab|3
+S2|-|Student Activity Course-I|0
+S3|DA231|Introduction to Data Science|6
+S3|DA241|Statistical Foundations for Data Science|6
+S3|DA242|Discrete Mathematics|6
+S3|DA211|Algorithms & Data Structures|6
+S3|DA212|Algorithms and Data Structures Lab|3
+S3|DA251|Signals, Systems & Networks|6
+S3|-|Student Activity Course-II|0
+S3|-|Minor I|6
+S3|HS200|Sustainable Development Goals|0
+S4|-|HSS Elective I Level I|6
+S4|DA243|Introduction to Optimization|6
+S4|DA221|Introduction to Artificial Intelligence|6
+S4|DA213|Python Programming Lab|3
+S4|DA214|Database Management Systems|6
+S4|DA215|Database Management Systems Lab|3
+S4|DA244|Applied Probability & Random Processes|6
+S4|-|Student Activity Course-III|0
+S4|-|Minor II|6
+S5|DA321|Multi-modal Data Processing & Learning - I|6
+S5|DA351|Computer Systems|6
+S5|DA322|Machine Learning|6
+S5|DA311|Machine Learning Laboratory|3
+S5|DA341|Applied Time Series Analysis|6
+S5|DA331|Big Data Analytics: Tools & Techniques|6
+S5|-|HSS Elective II Level I|6
+S5|-|Student Activity Course-IV|0
+S5|-|Minor III|6
+S6|DA323|Multi-modal Data Processing & Learning - II|6
+S6|DA324|Data Mining|6
+S6|DA325|Deep Learning|6
+S6|DA352|Privacy and Information Security|6
+S6|DA312|Advanced Machine Learning Laboratory|3
+S6|DA353|Internet of Things|6
+S6|DA332|Data Visualization|5
+S6|-|Minor IV|6
+S7|DA461|Bioinformatics|6
+S7|DA462|Data Analytics for Finance|6
+S7|-|HSS Elective I Level II|6
+S7|DA421|FATE in AI Models|6
+S7|-|Department Elective I|6
+S7|DA498|BTP Project I|12
+S7|-|Minor V|6
+S8|-|Open Elective|6
+S8|-|Department Elective II|6
+S8|-|Department Elective III|6
+S8|-|Department Elective IV/Open Elective|6
+S8|-|HSS Elective II Level II|6
+S8|DA499|BTP Project II|12

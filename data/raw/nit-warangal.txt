@@ -1,5 +1,5 @@
 COLLEGE|NIT Warangal
-URL|https://nitw.ac.in/api/static/files/1_B.Tech_Computer_Science_and_Engineering-Curriculum-new-2024-25_2024-7-19-15-40-32.pdf
+URL|https://www.nitw.ac.in/media/media_library/files/1_B.Tech_Computer_Science_and_Engineering-Curriculum-new-2024-25_2024-7-19-15-40-32.pdf
 BATCH|Curriculum effective from AY 2024-25
 B|CSE|Computer Science and Engineering
 S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
@@ -7,106 +7,59 @@ S1|PH1161|Engineering Physics|4
 S1|HS1161|English for Technical Communication|3
 S1|CS1101|Programming and Data Structures|3
 S1|BT1161|Biology for Engineers|2
-S1|CS1103|Programming and Data Structures Lab|2
+S1|CS1103|Programming and Data Structures Lab|2|L
+S1|IC1101|EAA–I (Games & Sports / Y oga & Wellness)|0
 S2|MA1162|Integral and Vector Calculus, Laplace and Fourier Transforms|3
 S2|EE1161|Basic Electrical & Electronics Engineering|3
 S2|CS1102|Design Thinking|3
 S2|CS1104|Optimization Techniques|3
 S2|CS1106|Data Structures and Algorithms|4
-S2|CS1108|Web Programming Lab|2
+S2|CS1108|Web Programming Lab|2|L
 S2|CS1110|Mathematical Foundations of CS|3
+S2|IC1102|EAA–II (Games & Sport s / Y oga & Wellness)|0
 S3|MA1264|Probability and Statistics|3
 S3|EC1263|Computer Organization and Architecture|4
 S3|CS1201|Theory of Computation|4
 S3|CS1203|Design and Analysis of Algorithms|3
 S3|CS1205|Object Oriented Programming|3
-S3|CS1207|Object Oriented Programming Laboratory|2
-S3|CS1209|Statistical Tools Practice|2|L
+S3|CS1207|Object Oriented Programming Laboratory|2|L
+S3|CS1209|Statistical Tools Practice|2
 S4|MS1262|Business Essentials for Engineers|3
 S4|CS1202|Compiler Design|4
 S4|CS1204|Software Engineering|4
 S4|CS1206|Database Management Systems|3
 S4|CS1208|Operating Systems|3
-S4|CS1210|Database Systems Laboratory|2
-S4|CS1212|Operating Systems Laboratory|2
+S4|CS1210|Database Systems Laboratory|2|L
+S4|CS1212|Operating Systems Laboratory|2|L
 S5|CS1301|Data Warehousing and Data Mining|4
 S5|CS1303|Full Stack Development|4
 S5|CS1305|Computer Networks|3
 S5|CS1307|Distributed Computing|3
-S5|-|Professional Elective I|3|E
-S5|CS1381|Fractal Course I|0.5
-S5|CS1309|Computer Networks Laboratory|2
-S5|CS1311|Knowledge Engineering Laboratory|2
+S5|-|Professional Elective - I|3|E
+S5|CS1381|Fractal Course - I|0.5
+S5|CS1309|Computer Networks Laboratory|2|L
+S5|CS1311|Knowledge Engineering Laboratory|2|L
 S6|CS1302|Cryptography and Network Security|4
 S6|CS1304|Machine Learning|3
-S6|-|Professional Elective II|3|E
-S6|-|Professional Elective III|3|E
+S6|-|Professional Elective - II|3|E
+S6|-|Professional Elective - III|3|E
 S6|CS1306|Product Development|3
-S6|CS1382|Fractal Course II|0.5
-S6|CS1308|Cryptography and Network Security Laboratory|2
-S6|CS1310|Machine Learning Laboratory|2
+S6|CS1382|Fractal Course - II|0.5
+S6|CS1308|Cryptography and Network Security Laboratory|2|L
+S6|CS1310|Machine Learning Laboratory|2|L
 S7|CS1401|High Performance Computing|3
-S7|-|Professional Elective IV|3|E
-S7|-|Professional Elective V|3|E
-S7|-|Open Elective I|2|E
-S7|CS1403|High Performance Computing Laboratory|2
+S7|-|Professional Elective-IV|3|E
+S7|-|Professional Elective-V|3|E
+S7|-|Open Elective - I|2|E
+S7|CS1403|High Performance Computing Laboratory|2|L
 S7|CS1489|Seminar and Technical Writing|2|P
 S7|CS1495|Minor Project|2|P
 S7|CS1491|Short Term Industrial/EPICS/Research Experience|2|P
-S8|-|Professional Elective VI|3|E
-S8|-|Professional Elective VII|3|E
-S8|-|Professional Elective VIII|3|E
+S8|-|Professional Elective - VI|3|E
+S8|-|Professional Elective - VII|3|E
+S8|-|Professional Elective - VIII|3|E
 S8|CS1498|Major Project|6|P
-POOL|CS1321|Advanced Algorithms
-POOL|CS1323|Advanced Computer Architecture
-POOL|CS1325|Artificial Intelligence
-POOL|CS1327|Computational Number Theory
-POOL|CS1329|Programming Language Concepts
-POOL|CS1331|Software Testing
-POOL|CS1322|Advanced Data Mining
-POOL|CS1324|Advanced Databases
-POOL|CS1326|Bio-Informatics
-POOL|CS1328|Computer Vision and Image Processing
-POOL|CS1330|Data Networks
-POOL|CS1332|Design Patterns
-POOL|CS1334|Foundations of Blockchain Technology
-POOL|CS1336|Information Retrieval
-POOL|CS1338|Mobile Computing
-POOL|CS1340|Natural Language Processing
-POOL|CS1342|Program Analysis and Verification
-POOL|CS1344|Software Metrics and Software Project Management
-POOL|CS1421|Cloud Computing
-POOL|CS1423|Data Science
-POOL|CS1425|Deep Learning
-POOL|CS1427|Design of Secure Protocols
-POOL|CS1429|Internet of Things
-POOL|CS1431|Intrusion Detection Systems
-POOL|CS1433|Quantum Computing
-POOL|CS1435|Real Time Systems
-POOL|CS1437|Secure Software Engineering
-POOL|CS1439|Security and Privacy
-POOL|CS1441|Service Oriented Architecture
-POOL|CS1443|Software Reliability Techniques
-POOL|CS1422|Advanced Theoretical Computer Science
-POOL|CS1424|Agri Bioinformatics
-POOL|CS1426|Algorithmic Game Theory
-POOL|CS1428|Algorithmic Techniques for Big Data
-POOL|CS1430|Computational Neuro Science
-POOL|CS1432|Cyber Laws and IPR
-POOL|CS1434|Cyber Security
-POOL|CS1436|Fog and Edge Computing
-POOL|CS1438|Formal Methods in Software Engineering
-POOL|CS1440|Game Theory
-POOL|CS1442|GPU Architecture and Computing
-POOL|CS1444|Heterogeneous Computing
-POOL|CS1446|Human Computer Interaction
-POOL|CS1448|IoT Security
-POOL|CS1450|Medical Image Processing
-POOL|CS1452|Semantic Web
-POOL|CS1454|Social Networks
-POOL|CS1456|Software Defined Networks
-POOL|CS1458|Virtual Reality and Augmented Reality
-URL|https://nitw.ac.in/api/static/files/1_B.Tech_Electronics_and_Communication_Engineering-Curriculum-new-2024-25_2024-7-19-15-43-2.pdf
+URL|https://www.nitw.ac.in/media/media_library/files/1_B.Tech_Electronics_and_Communication_Engineering-Curriculum-new-2024-25_2024-7-19-15-43-2.pdf
 BATCH|Curriculum effective from AY 2024-25
 B|ECE|Electronics and Communication Engineering
 S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
@@ -114,88 +67,59 @@ S1|PY1161|Engineering Physics|4
 S1|HS1161|English for Technical Communication|3
 S1|MA1163|Computer Programming|4
 S1|BT1161|Biology for Engineers|2
-S1|EC1101|Programming Languages Lab|2
+S1|EC1101|Programming Languages Lab|2|L
+S1|IC1101|EAA-I (Games & Sports / Yoga Wellness)|0
 S2|MA1162|Integral Calculus, Vector Calculus and Laplace Transforms|3
 S2|CY1161|Engineering Chemistry|4
 S2|EE1163|Network Analysis|3
 S2|CS1162|Data Structures and Practice|4
 S2|EC1102|Design Thinking|3
 S2|EC1104|Electronic Devices and Circuits|3
-S2|EC1106|Electronic Devices and Circuits Laboratory|2
+S2|EC1106|Electronic Devices and Circuits Laboratory|2|L
+S2|IC1102|EAA–II (Games & Sports / Yoga & Wellness)|0
 S3|MA1265|Complex Variables and Special Functions|3
 S3|EC1201|Electronic Circuits and Analysis|4
 S3|EC1203|Signals and Systems|4
 S3|EC1205|Digital Circuit Design|3
 S3|EC1207|Networks and Transmission Lines|3
-S3|EC1209|Electronic Circuits and Analysis Lab|2
-S3|EC1211|Digital Circuit Design Lab|2
+S3|EC1209|Electronic Circuits and Analysis Lab|2|L
+S3|EC1211|Digital Circuit Design Lab|2|L
 S4|MS1262|Business Essentials for Engineers|3
 S4|EC1202|Digital System Design|3
 S4|EC1204|Probability Theory and Stochastic Processes|4
 S4|EC1206|Electromagnetic Fields and Waves|3
 S4|EC1208|Linear IC Applications|3
-S4|EC1210|IC Applications Lab|2
-S4|EC1212|Digital System Design Lab|2
+S4|EC1210|IC Applications Lab|2|L
+S4|EC1212|Digital System Design Lab|2|L
 S5|EC1301|Data Networks|4
 S5|EC1303|Analog Communications|3
 S5|EC1305|Digital Signal Processing|3
 S5|EC1307|Microcontrollers|3
-S5|-|Professional Elective I|3|E
-S5|EC1381|Fractal Course I|0.5
-S5|EC1309|Microcontrollers Lab|2
-S5|EC1311|Digital Signal Processing Lab|2
+S5|-|Professional Elective – I|3|E
+S5|EC1381|Fractal Course – I|0.5
+S5|EC1309|Microcontrollers Lab|2|L
+S5|EC1311|Digital Signal Processing Lab|2|L
 S6|EC1302|Antennas and Propagation|4
 S6|EC1304|Digital Communications|3
 S6|EC1306|Product Development|3
-S6|-|Professional Elective II|3|E
-S6|-|Professional Elective III|3|E
-S6|EC1382|Fractal Course II|0.5
-S6|EC1308|Electronic Measurements and Instrumentation Lab|2
-S6|EC1310|Analog and Digital Communications Lab|2
+S6|-|Professional Elective – II|3|E
+S6|-|Professional Elective – III|3|E
+S6|EC1382|Fractal Course – II|0.5
+S6|EC1308|Electronic Measurements and Instrumentation Lab|2|L
+S6|EC1310|Analog and Digital Communications Lab|2|L
 S7|EC1401|Microwave and Lightwave Technologies|3
-S7|-|Professional Elective IV|3|E
-S7|-|Professional Elective V|3|E
-S7|-|Open Elective I|2|E
-S7|EC1403|Microwave and Lightwave Technologies Laboratory|2
+S7|-|Professional Elective – IV|3|E
+S7|-|Professional Elective – V|3|E
+S7|-|Open Elective – I|2|E
+S7|EC1403|Microwave and Lightwave Technologies|2
 S7|EC1489|Seminar and Technical Writing|2|P
 S7|EC1495|Minor Project|2|P
-S7|EC1491|Short-Term Industrial/EPICS/Research Experience|2
-S8|-|Professional Elective VI|3|E
-S8|-|Professional Elective VII|3|E
-S8|-|Professional Elective VIII|3|E
+S7|EC1491|Short-Term Industrial/EPICS/Research|2
+S8|-|Professional Elective – VI|3|E
+S8|-|Professional Elective – VII|3|E
+S8|-|Professional Elective – VIII|3|E
 S8|EC1498|Major Project|6|P
-POOL|EC1321|CMOS VLSI Design
-POOL|EC1323|Organic Electronics
-POOL|EC1325|Electronic Instrumentation
-POOL|EC1322|Introduction to Artificial Intelligence and Machine Learning
-POOL|EC1324|Embedded and Real Time Operating Systems
-POOL|EC1326|Web Technologies
-POOL|EC2322|Low Power VLSI
-POOL|EC1328|Internet of Things
-POOL|EC1330|Cellular and Mobile Communications
-POOL|EC2302|Verification and Testing
-POOL|EE1262|Control System Engineering
-POOL|EC1421|Digital Image Processing and Computer Vision
-POOL|EC1423|Hardware and Software Co-Design
-POOL|EC1425|Satellite Communications
-POOL|EC2423|Electronics System Packaging
-POOL|EC1427|Computer Architecture and Organization
-POOL|EC1429|Cryptography and Network Security
-POOL|EC2427|Introduction to ASIC Design
-POOL|EC2429|RF Microelectronics
-POOL|EC1422|Advanced Digital Signal Processing
-POOL|EC1424|Wireless Communication-5G Use Cases
-POOL|EC1426|Telecom Switching
-POOL|EC1428|Speech Processing
-POOL|EC1430|Optimization Techniques
-POOL|EC1432|Radar Engineering
-POOL|EC1434|Software Defined Radio
-POOL|EC2428|CAD for IC Design
-POOL|EC1436|Cloud Based Technologies
-POOL|EC1438|Adhoc Networks
-POOL|EC1440|Biomedical Instrumentation and Signal Processing
-POOL|EC1442|IPR and Cyber Laws
-URL|https://nitw.ac.in/api/static/files/B.Tech_Electrical_and_Electronics_Engineering-Curriculum-new-2024-25_2024-7-19-15-44-57.pdf
+URL|https://www.nitw.ac.in/media/media_library/files/B.Tech_Electrical_and_Electronics_Engineering-Curriculum-new-2024-25_2024-7-19-15-44-57.pdf
 BATCH|Curriculum effective from AY 2024-25
 B|EE|Electrical and Electronics Engineering
 S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
@@ -203,87 +127,60 @@ S1|PH1161|Engineering Physics|4
 S1|EE1101|Electric and Magnetic Fields|3
 S1|CS1101|Programming and Data Structures|3
 S1|BT1161|Biology for Engineers|2
-S1|CS1103|Programming and Data Structures Lab|2
+S1|CS1103|Programming and Data Structures Lab|2|L
+S1|IC1101|EAA – I (Games & Sports / Yoga & Wellness)|0
 S2|MA1162|Integral Calculus, Vector Calculus and Laplace Transforms|3
 S2|CY1161|Engineering Chemistry|4
 S2|HS1161|English for Technical Communication|3
 S2|CE1164|Basic Engineering Mechanics|3
 S2|EE1102|Design Thinking|3
-S2|EE1104|Electrical Circuits I|3
+S2|EE1104|Electrical Circuits – I|3
 S2|ME1165|Engineering Workshop Practice|2
+S2|IC1102|EAA – II (Games & Sports / Yoga & Wellness)|0
 S3|MA1261|Fourier Series, Partial Differential Equations and Complex Variables|3
-S3|EE1201|Electrical Circuits II|3
-S3|EE1203|Electrical Machines I|3
-S3|EE1205|Power Systems I|3
-S3|EC1261|Analog Electronics|3
-S3|EE1207|Electrical Circuits Lab|2
-S3|EC126X|Analog Electronics Lab|2
-S4|EE1202|Electrical Machines II|3
-S4|EE1204|Power System II|3
+S3|EE1201|Electrical Circuits – II|3
+S3|EE1203|Electrical Machines – I|3
+S3|EE1209|Electrical Measurements & Instrumentation|4
+S3|EC1261|A n a lo g E l e c t ronics|3
+S3|EC1265|A n a lo g E l e c t ronics Lab|2|L
+S4|EE1202|Electrical Machines – II|3
 S4|EE1206|Control Systems|3
-S4|EE1208|Electrical Measurements and Instrumentation|4
+S4|EE1212|Artificial Intelligence and Machine Learning|3
+S4|EE1214|Power Systems – I|3
 S4|EC1262|Switching Theory and Logic Design|3
-S4|EE1210|Electrical Machines Lab I|2
-S4|EC1264|IC Applications Lab|2
+S4|EE1216|Electrical Circuits Lab|2|L
+S4|EC1264|IC Applications Lab|2|L
 S5|EE1301|Power Electronics|3
 S5|EE1303|Microprocessors & Microcontrollers|4
-S5|EE1305|Power System Operation & Control|3
-S5|MS1262|Business Essentials for Engineers|3
-S5|-|Professional Elective I|3|E
-S5|EE1307|Electrical Machines Lab II|2
-S5|EE1309|Control Systems Lab|2
-S5|EE1381|Fractal Course I|0.5
-S6|EE1302|Power System Protection|3
-S6|EE1304|Digital Signal Processing|3
-S6|-|Professional Elective II|3|E
-S6|-|Professional Elective III|3|E
+S5|EE1313|Power Systems – II|3
+S5|EE1315|Digital Signal Processing|3
+S5|MS1369|Principles and Practices of Management for Electrical Engineers|3
+S5|EE1309|Control Systems Lab|2|L
+S5|EE1311|Electrical Machines Lab|2|L
+S5|EE1381|Fractal Course – I|1
+S6|EE1312|Electric Drives|3
+S6|EE1314|Power System Operation & Control|3
+S6|-|Program Elective – I|3|E
+S6|-|Program Elective – II|3|E
 S6|EE1306|Product Development|3
-S6|EE1308|Power Systems Lab|2
-S6|EE1310|Electrical Simulation Lab|2
-S6|EE1382|Fractal Course II|0.5
-S7|EE1401|Electric Drives|3
-S7|-|Professional Elective IV|3|E
-S7|-|Professional Elective V|3|E
+S6|EE1310|Electrical Simulation Lab|2|L
+S6|EE1316|Digital Signal Processing Lab|2|L
+S6|EE1382|Fractal Course – II|1
+S7|EE1407|Power System Protection|3
+S7|-|Program Elective – III|3|E
+S7|-|Program Elective – IV|3|E
 S7|-|Open Elective|2|E
-S7|EE1403|Power Electronics & Drives Lab|2
-S7|EE1405|Digital Signal Processing Lab|2
+S7|EE1403|Power Electronics & Drives Lab|2|L
+S7|EE1409|Power Systems Lab|2|L
 S7|EE1489|Seminar & Technical Writing|2|P
-S7|EE1491|Short Term Industrial / EPICS / Research Experience|2
+S7|EE1491|Short Term Industrial / EPICS / Research Experience|2|P
 S7|EE1495|Minor Project|2|P
-S8|-|Professional Elective VI|3|E
-S8|-|Professional Elective VII|3|E
-S8|-|Professional Elective VIII|3|E
+S8|-|Program Elective – V|3|E
+S8|-|Program Elective – VI|3|E
+S8|-|Program Elective – VII|3|E
 S8|EE1498|Major Project|6|P
-POOL|EE1321|Utilization of Electrical Energy
-POOL|EE1323|Industrial Instrumentation and Automation
-POOL|EE1325|IoT in Electrical Engineering
-POOL|EE1327|Special Machines
-POOL|EE1329|Python Programming
-POOL|EE1322|Design of Electrical Systems
-POOL|EE1324|AI Techniques in Electrical Engineering
-POOL|EE1326|Computer Methods in Power Systems
-POOL|EE1328|High Voltage Engineering
-POOL|EE1330|Modelling & Analysis of Electrical Machines
-POOL|EC1364|Synthesis of Digital Systems
-POOL|EE1421|Switched Mode Power Conversion
-POOL|EE1423|Planning an Entrepreneurial Venture
-POOL|EE1425|Illumination Engineering
-POOL|EE1427|Power Quality
-POOL|EE16025|Electric Vehicles
-POOL|EE36021|Restructured Power Systems
-POOL|EE46001|Linear Control System
-POOL|EE1422|HVDC & FACTS
-POOL|EE1424|Smart Grid Technologies
-POOL|EE1426|Advanced Electrical Drive Systems
-POOL|EE1428|State Space Approach to Control Systems
-POOL|EC1462|VLSI
-POOL|EE16026|Control and Integration of Renewable Energy Sources
-POOL|EE16034|Advanced Control Techniques for Power Converters
-POOL|EE26022|Real-Time Control of Power Systems
-POOL|EE26024|Distribution System Planning and Automation
-POOL|EE26030|Evolutionary Algorithms Applications in Power Engineering
-URL|https://nitw.ac.in/api/static/files/B.Tech_Mechanical_Engineering-Curriculum-new-2024-25_2024-7-19-15-47-3.pdf
-BATCH|Curriculum effective from AY 2024-25
+URL|https://www.nitw.ac.in/media/media_library/files/CURRICULUM_%26_SYLLABI_B.Tech.MECHANICAL_ENGINEERING__Revised_2026-1-5-16-54-18.pdf
+BATCH|Curriculum effective from AY 2024-25 (revised document)
 B|ME|Mechanical Engineering
 S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
 S1|CY1161|Engineering Chemistry|4
@@ -291,167 +188,119 @@ S1|EE1161|Basic Electrical and Electronics Engineering|3
 S1|ME1101|Design Thinking|3
 S1|ME1103|Engineering Graphics|3
 S1|ME1165|Engineering Workshop Practice|2
+S1|-|EAA-I (Games & Sports / Yoga & Wellness)|0
 S2|MA1164|Integral and Vector Calculus & Laplace and Fourier Transforms|3
 S2|PH1161|Engineering Physics|4
 S2|CS1101|Programming and Data Structures|3
 S2|HS1161|English for Technical Communication|3
 S2|BT1161|Biology for Engineers|2
-S2|CS1103|Programming and Data Structures Lab|2
+S2|CS1103|Programming and Data Structures Lab|2|L
 S2|ME1102|Engineering Mechanics|3
+S2|-|EAA-II (Games & Sports / Yoga & Wellness)|0
 S3|ME1201|Mechanics of Solids|3
 S3|ME1203|Kinematics of Machinery|4
 S3|MM1213|Materials Engineering|3
 S3|ME1205|Thermodynamics|4
 S3|ME1207|Fluid Mechanics and Hydraulic Machines|3
-S3|ME1209|Strength of Materials Lab|2
-S3|ME1211|Fluid Mechanics and Hydraulic Machines Lab|2
+S3|ME1209|Strength of Materials Lab|2|L
+S3|ME1211|Fluid Mechanics and Hydraulic Machines Lab|2|L
 S4|MS1262|Business Essentials for Engineers|3
 S4|ME1202|Dynamics of Machinery|4
-S4|MA1263|Partial Differential Equations, Statistics and Numerical Methods|3
+S4|MA1261|Fourier Series, Partial Differential Equations and Complex Variables|3
 S4|ME1204|Manufacturing Science|3
 S4|ME1206|Fundamentals of Prime Movers|4
-S4|ME1208|Manufacturing Science Lab|2
+S4|ME1208|Manufacturing Science Lab|2|L
 S4|ME1210|Computer Aided Machine Drawing|2
 S5|ME1301|Machine Design|4
 S5|ME1303|Machine Tools and Metrology|3
 S5|ME1305|Heat Transfer|3
 S5|ME1307|Management Science and Productivity|3
-S5|-|Professional Elective I|3|E
-S5|ME1381|Fractal Course I|0.5
-S5|ME1309|Machine Tools and Metrology Lab|2
-S5|ME1311|Heat Transfer and Energy Systems Lab|2
-S6|ME1302|Refrigeration & Air Conditioning|3
+S5|-|Professional Elective – I|3|E
+S5|ME1381|Fractal Course - I|0.5
+S5|ME1309|Machine Tools and Metrology Lab|2|L
+S5|ME1311|Heat Transfer and Energy Systems Lab|2|L
+S6|ME1302|Refrigeration & Air conditioning|3
 S6|ME1304|Machining Science|4
-S6|-|Professional Elective II|3|E
-S6|-|Professional Elective III|3|E
+S6|-|Professional Elective – II|3|E
+S6|-|Professional Elective - III|3|E
 S6|ME1306|Product Development|3
-S6|ME1383|Fractal Course II|0.5
-S6|ME1308|Thermal Engineering Lab|2
-S6|ME1310|CAE Laboratory|2
+S6|ME1383|Fractal Course - II|0.5
+S6|ME1308|Thermal Engineering Lab|2|L
+S6|ME1310|CAE Laboratory|2|L
 S7|ME1401|CAD/CAM – Theory and Practice|4
-S7|-|Professional Elective IV|3|E
-S7|-|Professional Elective V|3|E
+S7|-|Professional Elective - IV|3|E
+S7|-|Professional Elective - V|3|E
 S7|-|Open Elective|2|E
-S7|ME1403|CFD Laboratory|2
+S7|ME1403|CFD Laboratory|2|L
 S7|ME1489|Seminar & Technical Writing|2|P
 S7|ME1495|Minor Project|2|P
-S7|ME1491|Short Term Industrial / EPICS / Research Experience|2
-S8|-|Professional Elective VI|3|E
-S8|-|Professional Elective VII|3|E
-S8|-|Professional Elective VIII|3|E
+S7|ME1491|Short Term Industrial / Epics / Research Experience|2|P
+S8|-|Professional Elective - VI|3|E
+S8|-|Professional Elective -VII|3|E
+S8|-|Professional Elective - VIII|3|E
 S8|ME1498|Major Project|6|P
-POOL|ME1321|Computational Fluid Dynamics
-POOL|ME1323|Automobile Engineering
-POOL|ME1325|Advanced Welding Technology
-POOL|ME1327|Mechatronics
-POOL|ME1329|Mechanical Vibrations
-POOL|ME1331|Geometric Modelling for CAD
-POOL|ME1322|Mechanical Measurements
-POOL|ME1324|Alternate Fuels
-POOL|ME1326|Advanced Metal Casting and NDT
-POOL|ME1328|Advanced Metal Forming
-POOL|ME1330|Finite Element Method
-POOL|ME1332|Optimization for Engineering Design
-POOL|ME1334|Gas Dynamics
-POOL|ME1336|Non-Conventional Energy Sources
-POOL|ME1338|Operations Planning and Control
-POOL|ME1340|Operation Research
-POOL|ME1342|Mechanics of Composite Materials
-POOL|ME1344|Design of Mechanical Elements
-POOL|ME1421|Convective Heat Transfer
-POOL|ME1423|Automotive Safety
-POOL|ME1425|Design and Analysis of Experiments
-POOL|ME1427|Computer Control of Manufacturing Systems
-POOL|ME1429|Robotics
-POOL|ME1431|Condition Monitoring
-POOL|ME1433|Two-Phase Heat Transfer
-POOL|ME1435|Power Plant Engineering
-POOL|ME1437|Aerodynamics
-POOL|ME1439|Artificial Intelligence for Cyber-Physical Systems
-POOL|ME1441|Tool Design
-POOL|ME1443|Total Quality Management
-POOL|ME1445|Micro and Nano Manufacturing
-POOL|ME1447|Tribology
-POOL|ME1449|Fracture Mechanics
-POOL|ME1422|Introduction to Turbulence
-POOL|ME1424|Hybrid Electric Vehicles
-POOL|ME1426|Flexible Manufacturing System
-POOL|ME1428|Supply Chain Management
-POOL|ME1430|Additive Manufacturing Processes and Applications
-POOL|ME1432|Project Management
-POOL|ME1434|Reliability Engineering
-POOL|ME1436|Material Characterization
-POOL|ME1438|Heating Ventilation and Air-Conditioning
-POOL|ME1440|Fuel Cell Technology
-POOL|ME1442|Design for Manufacturing and Assembly
-POOL|ME1444|Advanced Material Processing
-POOL|ME1446|Lean Manufacturing and Six Sigma
-POOL|ME1448|Surface Coating Technology
-POOL|ME1450|Lubrication and Rotor Dynamics
-POOL|ME1452|Jet Propulsion and Rocketry
-POOL|ME1454|Applied Heat Transfer
-URL|https://nitw.ac.in/api/static/files/B.Tech_MME_2024_2024-7-8-20-11-30.pdf
+URL|https://www.nitw.ac.in/media/media_library/files/B.Tech_Metallurgical_and_Materials_Engineering-Curriculum-new-2024-25_2024-7-19-15-48-4.pdf
 BATCH|Curriculum effective from AY 2024-25
 B|MME|Metallurgical and Materials Engineering
 S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
 S1|CY1161|Engineering Chemistry|4
-S1|MM1101|Introduction to Materials Science and Engineering|3
-S1|-|Design Thinking|3
-S1|ME1161|Engineering Graphics|3
-S1|ME1165|Engineering Workshop Practice|2|L
-S1|IC1101|Extra Academic Activity - I|0
+S1|MM1101|Design Thinking|3
+S1|MM1103|Introduction to Materials Science and Engineering|3
+S1|ME1161|Engineering Drawing|3
+S1|ME1165|Engineering Workshop Practice|2
+S1|IC1101|EAA-I (Games & Sports / Y oga & Wellness)|0
 S2|MA1162|Integral and Vector Calculus, Laplace Transforms|3
 S2|PH1161|Engineering Physics|4
 S2|HS1161|English for Technical Communication|3
 S2|CS1101|Programming and Data Structures|3
-S2|CS1103|Programming and Data Structures Laboratory|2
-S2|EE1161|Basic Electrical & Electronics Engineering|3
+S2|CS1103|Programming and Data Structures laboratory|2
+S2|EE1161|Basic Electrical & Electronics Engg.|3
 S2|BT1161|Biology for Engineers|2
-S2|IC1102|Extra Academic Activity - II|0
+S2|IC1102|EAA-II (Games & Sports / Y oga & Wellness)|0
 S3|MM1201|Physical Metallurgy|3
 S3|MM1203|Metallurgical Thermodynamics|4
 S3|MM1205|Unit Processes in Extractive Metallurgy|3
 S3|MM1207|Transport Phenomena|4
-S3|MM1213|Electronic and Magnetic Materials|3
-S3|MM1209|Physical Metallurgy and Metallography Laboratory|2
-S3|MM1211|Unit Processes in Extractive Metallurgy Laboratory|2
+S3|MM1209|Electronic and Magnetic Materials|3
+S3|MM1211|Physical Metallurgy and Metallography Laboratory|2|L
+S3|MM1213|Unit Processes in Extractive Metallurgy Laboratory|2|L
 S4|MA1263|Partial Differential Equations, Statistics and Numerical Methods|3
 S4|MM1202|Phase Transformations and Heat Treatment|4
 S4|MM1204|Ferrous Extractive Metallurgy|4
-S4|MM1208|Casting and Solidification Processing|3
-S4|MM1210|Ceramics and Composites Technology|3
-S4|MM1212|Phase Transformations and Heat Treatment Laboratory|2
-S4|MM1214|Solidification Processing Laboratory|2
+S4|MM1206|Casting and Solidification Processing|3
+S4|MM1208|Ceramics and Composites Technology|3
+S4|MM1210|Phase Transformations and Heat Treatment Laboratory|2|L
+S4|MM1212|Solidification Processing Laboratory|2|L
 S5|MS1262|Business Essentials for Engineers|3
 S5|MM1301|Corrosion Engineering|4
 S5|MM1303|Powder Metallurgy|3
 S5|MM1305|Mechanical Metallurgy|3
-S5|-|Professional Elective I|3
+S5|-|Professional Elective – I|3|E
 S5|MM1381|Fractal Course - I|0.5
-S5|MM1307|Powder Metallurgy Laboratory|2
-S5|MM1309|Mechanical Metallurgy Laboratory|2
+S5|MM1307|Powder Metallurgy Laboratory|2|L
+S5|MM1309|Mechanical Metallurgy Laboratory|2|L
 S6|MM1302|Computational Materials Engineering|3
 S6|MM1304|Non-Ferrous Extractive Metallurgy|4
-S6|-|Professional Elective II|3
-S6|-|Professional Elective III|3
+S6|-|Professional Elective – II|3|E
+S6|-|Professional Elective - III|3|E
 S6|MM1306|Product Development|3
 S6|MM1382|Fractal Course - II|0.5
-S6|MM1308|Computational Materials Engineering Laboratory|2
-S6|MM1310|Materials Characterization Laboratory|2
+S6|MM1308|Computational Materials Engineering Laboratory|2|L
+S6|MM1310|Materials Characterization Laboratory|2|L
 S7|MM1401|Metal Joining|3
-S7|-|Professional Elective IV|3
-S7|-|Professional Elective V|3
-S7|MM1473|Open Elective - I|2|E
-S7|MM1403|Metal Joining Laboratory|1
-S7|MM1405|Materials Processing Laboratory|1
+S7|-|Professional Elective - IV|3|E
+S7|-|Professional Elective - V|3|E
+S7|-|Open Elective – I|2|E
+S7|MM1403|Metal Joining Laboratory|1|L
+S7|MM1405|Materials Processing Laboratory|1|L
 S7|MM1489|Seminar & Technical Writing|2|P
 S7|MM1491|Short Term Industrial / Research Experience|2|P
 S7|MM1495|Minor Project|2|P
-S8|-|Professional Elective VI|3
-S8|-|Professional Elective VII|3
-S8|-|Professional Elective VIII / Open Elective II / Innovation and Entrepreneurship|3
+S8|-|Professional Elective - VI|3|E
+S8|-|Professional Elective - VII|3|E
+S8|-|Professional Elective – VIII/Open Elective II / Innovation and Entrepreneurship|3|E
 S8|MM1498|Major Project|6|P
-URL|https://nitw.ac.in/api/static/files/B.Tech_Biotechnology-Curriculum-new-2024-25_2024-7-19-15-36-41.pdf
+URL|https://www.nitw.ac.in/media/media_library/files/B.Tech_Biotechnology-Curriculum-new-2024-25_2024-7-19-15-36-41.pdf
 BATCH|Curriculum effective from AY 2024-25
 B|BT|Biotechnology
 S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
@@ -459,56 +308,418 @@ S1|CY1161|Engineering Chemistry|4
 S1|EE1161|Basic Electrical & Electronics Engineering|3
 S1|BT1101|Design Thinking|3
 S1|ME1161|Engineering Drawing|3
-S1|EE1263|Basic Electrical & Electronics Engineering Lab|2
-S1|IC1101|Extra Academic Activity - I|0
+S1|EE1263|Basic Electrical & Electronics Engineering Lab|2|L
+S1|IC1101|EAA-I ( Games & Sports / Yoga & Wellness)|0
 S2|MA1162|Integral and Vector Calculus, Laplace and Fourier Transforms|3
 S2|PH1161|Engineering Physics|4
 S2|CS1101|Programming and Data Structures|3
 S2|BT1161|Biology for Engineers|2
 S2|HS1161|English for Technical Communication|3
 S2|BT1102|Bioprocess Calculations|3
-S2|CS1103|Programming and Data Structures Lab|2
-S2|IC1102|Extra Academic Activity - II|0
+S2|CS1103|Programming and Data Structures Lab|2|L
+S2|IC1102|EAA-II ( Games & Sports / Yoga & Wellness)|0
 S3|BT1201|Biocomputing|3
 S3|BT1203|Biochemical Thermodynamics|3
 S3|BT1205|Microbiology|3
 S3|BT1207|Biochemistry|3
 S3|BT1209|Biostatistics|3
-S3|BT1211|Microbiology Lab|2
-S3|BT1213|Biochemistry Lab|2
+S3|BT1211|Microbiology Lab|2|L
+S3|BT1213|Biochemistry Lab|2|L
 S4|MA1261|Fourier Series, Partial Differential Equations and Complex Variables|3
 S4|BT1202|Biological Reaction Engineering|3
 S4|BT1204|Bioinformatics|4
 S4|BT1206|Cell Biology|3
 S4|BT1208|Molecular Biology and Genetics|4
-S4|BT1210|Biocomputing Lab|2
-S4|BT1212|Cell Biology and Molecular Biology Lab|2
+S4|BT1210|Biocomputing Lab|2|L
+S4|BT1212|Cell Biology and Molecular Biology Lab|2|L
 S5|MS1262|Business Essentials for Engineers|3
 S5|BT1301|Bioprocess Engineering|3
 S5|BT1303|Genetic Engineering|3
 S5|BT1305|Immunology|3
-S5|-|Professional Elective I|3
-S5|BT1381|Fractal Course I|0.5
-S5|BT1307|Bioprocess and Bioreaction Engineering Lab|2
-S5|BT1309|Genetic Engineering and Immunology Lab|2
+S5|-|Professional Elective - I|3|E
+S5|BT1381|Fractal Course – I|0.5
+S5|BT1307|Bioprocess and Bioreaction Engineering Lab|2|L
+S5|BT1309|Genetic Engineering and Immunology Lab|2|L
 S6|BT1302|Downstream Processing|4
 S6|BT1304|Bioprocess Instrumentation and Control|3
-S6|-|Professional Elective II|3
-S6|-|Professional Elective III|3
+S6|-|Professional Elective – II|3|E
+S6|-|Professional Elective – III|3|E
 S6|BT1306|Product Development|3
-S6|BT1382|Fractal Course II|0.5
-S6|BT1308|Bioprocess Instrumentation and Control Lab|2
-S6|BT1310|Computational Methods in Drug Discovery Lab|2
+S6|BT1382|Fractal Course – II|0.5
+S6|BT1308|Bioprocess Instrumentation and Control Lab|2|L
+S6|BT1310|Computational Methods in Drug Discovery Lab|2|L
 S7|BT1401|Modelling Simulation and Optimization of Bioprocesses|3
-S7|-|Professional Elective IV|3
-S7|-|Professional Elective V|3
-S7|-|Open Elective I|2
-S7|BT1403|Modelling Simulation and Optimization of Bioprocesses Lab|1
-S7|BT1405|Instrumentation Methods in Biotechnology Lab|1
+S7|-|Professional Elective – IV|3|E
+S7|-|Professional Elective – V|3|E
+S7|-|Open Elective - I|2|E
+S7|BT1403|Modelling Simulation and Optimization of Bioprocesses Lab|1|L
+S7|BT1405|Instrumentation Methods in Biotechnology Lab|1|L
 S7|BT1489|Seminar & Technical Writing|2|P
 S7|BT1491|Short Term Industrial / EPICS / Research Experience|2|P
 S7|BT1495|Minor Project|2|P
-S8|-|Professional Elective VI|3
-S8|-|Professional Elective VII|3
-S8|-|Professional Elective VIII|3
+S8|-|Professional Elective – VI|3|E
+S8|-|Professional Elective – VII|3|E
+S8|-|Professional Elective – VIII|3|E
 S8|BT1498|Major Project|6|P
+URL|https://www.nitw.ac.in/media/media_library/files/B.Tech_Civil_Engineering-Curriculum-new-2024-25_2024-7-19-15-39-22.pdf
+BATCH|Curriculum effective from AY 2024-25
+B|CE|Civil Engineering
+S1|MA1161|Linear Algebra, Calculus, and Ordinary Differential Equations|3
+S1|CY1161|Engineering Chemistry|4
+S1|HS1161|English for Technical Communication|3
+S1|CS1101|Programming and Data Structures|3
+S1|CE1101|Design Thinking|3
+S1|CS1103|Programming and Data Structures Lab|2|L
+S1|IC1101|EAA – I (Games &Sports / Yoga & Wellness)|0
+S2|MA1162|Integral and Vector Calculus, Laplace Transforms|3
+S2|PH1161|Engineering Physics|4
+S2|CE1102|Engineering Mechanics|3
+S2|CE1104|Building Planning & Drawing|3
+S2|BT1161|Biology for Engineers|2
+S2|ME1165|Engineering Workshop Practice|2
+S2|CE1108|Civil Engineering Materials|3
+S2|IC1102|EAA – II (Games &Sports / Yoga & Wellness)|0
+S3|MS1261|Business Essentials for Engineers|3
+S3|CE1201|Surveying|4
+S3|CE1203|Fluid Mechanics & Hydraulic Engineering|4
+S3|CE1205|Strength of Materials|3
+S3|CE1207|Geotechnical Engineering|3
+S3|CE1209|Surveying Laboratory|2|L
+S3|CE1211|Geotechnical Engineering Laboratory|2|L
+S4|MA1363|Fourier Series, Partial Differential Equations and Complex Variables|3
+S4|CE1202|Structural Mechanics|4
+S4|CE1204|Hydrology and Irrigation Engineering|4
+S4|CE1206|Design of Steel Structures|3
+S4|CE1208|Foundation Engineering|3
+S4|CE1210|Fluid Mechanics Laboratory|2|L
+S4|CE1212|Strength of Materials Laboratory|2|L
+S5|CE1301|Environmental Engineering|4
+S5|CE1303|Theory of Structures|4
+S5|CE1305|Design of Concrete Structures|3
+S5|CE1307|Highway Engineering|3
+S5|-|Professional Elective – I|3|E
+S5|CE1381|Fractal Course - I|0.5
+S5|CE1309|Environmental Engineering Laboratory|2|L
+S5|CE1311|Concrete Laboratory|2|L
+S6|CE1302|Construction Technology & Project Management|4|P
+S6|CE1304|Airport and Railway Engineering|3
+S6|-|Professional Elective -II|3|E
+S6|-|Professional Elective -III|3|E
+S6|CE1306|Product development|3
+S6|CE1382|Fractal Course - II|0.5
+S6|CE1308|Civil Engineering Software Lab|2|L
+S6|CE1310|Transportation Engineering Laboratory|2|L
+S7|CE1401|Hydraulic structures|3
+S7|-|Professional Elective – IV|3|E
+S7|-|Professional Elective – V|3|E
+S7|-|Open Elective – I|2|E
+S7|CE1403|Quantity Surveying & Public works Laboratory|1|L
+S7|CE1405|RS & GIS Lab|1|L
+S7|CE1489|Seminar & Technical Writing|2|P
+S7|CE1491|Short Term Industrial / Research Experience|2|P
+S7|CE1495|Minor Project|2|P
+S8|-|Professional Elective – VI|3|E
+S8|-|Professional Elective – VII|3|E
+S8|-|Professional Elective – VIII|3|E
+S8|CE1498|Major Project|6|P
+URL|https://www.nitw.ac.in/media/media_library/files/B.Tech_Chemical_Curriculum_Book_24082025_2025-8-29-9-58-19.pdf
+BATCH|Curriculum effective from AY 2024-25 (curriculum book 24.08.2025)
+B|CHE|Chemical Engineering
+S1|MA1161|Linear algebra, Calculus and Ordinary Differential Equations|3
+S1|CY1161|Engineering Chemistry|4
+S1|EE1161|Basic Electrical & Electronics Engineering|3
+S1|ME1161|Engineering Drawing|3
+S1|CH1101|Design Thinking|3
+S1|ME1165|Engineering Workshop Practice|2
+S1|IC1101|EAA1 (Games & Sports / Yoga & Wellness)|0
+S2|MA1162|Integral and Vector Calculus, Laplace Transforms|3
+S2|PH1161|Engineering Physics|4
+S2|HS1161|English for Technical Communication|3
+S2|CS1101|Programming and Data Structures|3
+S2|BT1161|Biology for Engineers|2
+S2|CH1102|Chemical Process Calculations|3
+S2|CS1103|Programming and Data Structures Laboratory|2|L
+S2|IC1102|EAA2 (Games & Sports / Yoga & Wellness)|0
+S3|CY1271|Industrial Organic Chemistry|3
+S3|CH1201|Fluid and Particle Mechanics|4
+S3|CH1203|Mechanical Operations|3
+S3|CH1205|Chemical Engineering Thermodynamics|3
+S3|CH1207|Heat Transfer|3
+S3|CH1209|Mechanical Operations Laboratory|2|L
+S3|CH1211|Fluid and Particle Mechanics Laboratory|2|L
+S4|MA1263|Partial differential equations, Statistics and Numerical methods|3
+S4|MM1262|Material Science and Engineering|3
+S4|CH1202|Solution thermodynamics and Phase Equilibria|4
+S4|CH1206|Fundamentals of Mass Transfer|3
+S4|CH1208|Chemical Reaction Engineering|4
+S4|CH1210|Heat Transfer Laboratory|2|L
+S4|CH1212|Chemical Reaction Engineering Laboratory|2|L
+S5|MS1262|Business Essentials for Engineers|3
+S5|CH1301|Mass Transfer Operations|4
+S5|CH1303|Elements of Transport Phenomena|4
+S5|CH1305|Heterogeneous Reaction Engineering|3
+S5|-|Professional Elective - I|3|E
+S5|CH1307|Mass Transfer Laboratory|2|L
+S5|CH1309|Computational Methods in Chemical Engineering Laboratory|2|L
+S5|CH1381|Fractal Course - I|0.5
+S6|CH1302|Instrumentation and Process Control|4
+S6|CH1304|Chemical Technology|3
+S6|-|Professional Elective - II|3|E
+S6|-|Professional Elective - III|3|E
+S6|CH1306|Product Development|3
+S6|CH1308|Design and Simulation Laboratory|2|L
+S6|CH1310|Chemical Processing Laboratory|2|L
+S6|CH1382|Fractal Course - II|0.5
+S7|CH1401|Process Equipment Design and Economics|4
+S7|-|Professional Elective – IV|3|E
+S7|-|Professional Elective – V|3|E
+S7|-|Open Elective – I|2|E
+S7|CH1403|Instrumentation and Process Control Laboratory|2|L
+S7|CH1489|Seminar & Technical Writing|2|P
+S7|CH1491|Short Term Industrial / EPICS / Research Experience|2|P
+S7|CH1495|Minor Project|2|P
+S8|-|Professional Elective – VI|3|E
+S8|-|Professional Elective – VII|3|E
+S8|-|Professional Elective – VIII|3|E
+S8|CH1498|Major Project|6|P
+URL|https://www.nitw.ac.in/media/media_library/files/2_B.Tech_Computer_Science_and_Engineering_(AI%26DS)-Curriculum-new-2024-25_2024-7-19-15-41-56.pdf
+BATCH|Curriculum effective from AY 2024-25
+B|AIDS|Computer Science and Engineering (Artificial Intelligence & Data Science)
+S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
+S1|PH1161|Engineering Physics|4
+S1|HS1161|English for Technical Communication|3
+S1|CS1101|Programming and Data Structures|3
+S1|BT1161|Biology for Engineers|2
+S1|CS1103|Programming and Data Structures Lab|2|L
+S1|IC1101|EAA–I (Games & Sports / Y oga & Wellness)|0
+S2|MA1162|Integral and Vector Calculus. Laplace and Fourier Transforms|3
+S2|EE1161|Basic Electrical & Electronics Engineering|3
+S2|CS2102|Design Thinking|3
+S2|CS1104|Optimization Techniques|3
+S2|CS1106|Data Structures and Algorithms|4
+S2|CS1108|Web Programming Lab|2|L
+S2|CS2104|Discrete Mathematics|3
+S2|IC1102|EAA–II (Games & Sport s / Y oga & Wellness)|0
+S3|MA1264|Probability and Statistics|3
+S3|EC1263|Computer Organization and Architecture|4
+S3|CS2201|Theory of Automata and Compiler Design|4
+S3|CS2203|Python Programming|3
+S3|CS2205|Algorithm Design|3
+S3|CS2207|Python Programming Lab|2|L
+S3|CS2209|Statistical Tools Practice|2
+S4|MS1262|Business Essentials for Engineers|3
+S4|CS2202|Artificial Intelligence|4
+S4|CS2204|Machine Learning|4
+S4|CS2206|Database Systems|3
+S4|CS2208|Operating Systems Design|3
+S4|CS2210|Database Systems Lab|2|L
+S4|CS2212|Operating Systems Lab|2|L
+S5|CS2301|Software Engineering|4
+S5|CS2303|Data Science Fundamentals|4
+S5|CS2305|Computer Networks|3
+S5|CS2307|Data Visualization Techniques and Design|3
+S5|-|Professional Elective - I|3|E
+S5|CS2381|Fractal Course I|0.5
+S5|CS2309|Computer Networks Lab|2|L
+S5|CS2311|Data Science Lab|2|L
+S6|CS2302|Deep Learning|4
+S6|CS2304|Natural Language Processing|3
+S6|-|Professional Elective - II|3|E
+S6|-|Professional Elective - III|3|E
+S6|CS2306|Product Development|3
+S6|CS2382|Fractal Course II|0.5
+S6|CS2308|Deep Learning Lab|2|L
+S6|CS2310|Natural Language Processing Lab|2|L
+S7|CS2401|High Performance Computing|3
+S7|-|Professional Elective-IV|3|E
+S7|-|Professional Elective-V|3|E
+S7|-|Open Elective-1|2|E
+S7|CS2403|High Performance Computing Lab|2|L
+S7|CS2489|Seminar and Technical Writing|2|P
+S7|CS2495|Minor Project|2|P
+S7|CS2491|Short Term Industrial/EPICS/Research Experience|2|P
+S8|-|Professional Elective - VI|3|E
+S8|-|Professional Elective - VII|3|E
+S8|-|Professional Elective - VIII|3|E
+S8|CS2498|Major Project|6|P
+URL|https://www.nitw.ac.in/media/media_library/files/B.Tech-MathComp-10-July-2025_2025-7-16-15-52-42.pdf
+BATCH|Curriculum effective from AY 2025-26
+B|MNC|Mathematics and Computing
+S1|MA1171|Calculus and Ordinary Differential Equations|4
+S1|PH1161|Engineering Physics|4
+S1|HS1161|English for Technical Communication|3
+S1|CS1101|Programming & Data Structures|3
+S1|BT1161|Biology for Engineers|2
+S1|CS1103|Programming and Data Structures Lab|2|L
+S1|IC1101|EAA-I (Games & Sports / Yoga & Wellness)|0
+S2|MA1172|Transformation Techniques and Partial Differential Equations|4
+S2|EE1162|Basic Electrical and Electronics Engineering|3
+S2|CD1102|Design Thinking|3
+S2|CD1104|Linear Algebra|3
+S2|CD1106|Mathematical Foundations of Computer Science|3
+S2|CD1108|Data Structures and Algorithms|4
+S2|EE1164|Basic Electrical and Electronics Engineering Lab|2|L
+S2|IC1102|EAA-II (Games & Sports / Yoga & Wellness)|0
+S3|MA1264|Probability and Statistics|4
+S3|CD1201|Algebraic Structures|3
+S3|CD1203|Computer Oriented Numerical Methods|3
+S3|CD1205|Design and Analysis of Algorithms|4
+S3|CD1207|Computer Organization and Architecture|3
+S3|CD1209|Python Programming Lab|2|L
+S3|CD1211|Computer Oriented Numerical Methods Lab|1|L
+S4|MA1271|Mathematical Analysis|4
+S4|CD1202|Optimization Techniques and Queuing Theory|4
+S4|CD1204|Operating Systems|3
+S4|CD1206|Database Management Systems|3
+S4|CD1208|Software Engineering|3
+S4|CD1210|Operating Systems Lab|2|L
+S4|CD1212|Database Management Systems Lab|2|L
+S5|CD1301|Convex Optimization and Applications|3
+S5|CD1303|Theory of Computation|4
+S5|CD1305|Computer Networks|3
+S5|CD1307|Machine Learning|3
+S5|-|Professional Elective – I|3|E
+S5|CD1381|Fractal Course – I|0.5
+S5|CD1309|Computer Networks Lab|2|L
+S5|CD1311|Machine Learning Lab|2|L
+S6|CD1302|Deep Learning|3
+S6|CD1304|Parallel and Distributed Computing|3
+S6|CD1306|Product Development|3
+S6|-|Professional Elective – II|3|E
+S6|-|Professional Elective – III|3|E
+S6|CD1382|Fractal Course – II|0.5
+S6|CD1308|Deep Learning Lab|2|L
+S6|CD1310|Parallel and Distributed Computing Lab|2|L
+S7|MS1262|Business Essentials for Engineers|3
+S7|-|Professional Elective – IV|3|E
+S7|-|Professional Elective – V|3|E
+S7|-|Open Elective-I|2|E
+S7|CD1401|Agentic AI Lab|2|L
+S7|CD1489|Seminar & Technical Writing|2|P
+S7|CD1491|Short-Term Industrial/ EPICS/ Research Experience|2|P
+S7|CD1495|Minor Project|2|P
+S8|-|Professional Elective – VI|3|E
+S8|-|Professional Elective–VII|3|E
+S8|-|Professional Elective–VIII|3|E
+S8|CD1498|Major Project|6|P
+URL|https://www.nitw.ac.in/media/media_library/files/2_B.Tech_Electronics_and_Communication_Engineering_(VLSIDT)-Curriculum-new-2024-25_2024-7-19-15-43-53.pdf
+BATCH|Curriculum effective from AY 2024-25
+B|VLSI|Electronics and Communication Engineering (VLSI Design and Technology)
+S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
+S1|PY1161|Engineering Physics|4
+S1|HS1161|English for Technical Communication|3
+S1|MA1163|Computer Programming|4
+S1|BT1161|Biology for Engineers|2
+S1|EC1101|Programming Languages Lab|2|L
+S1|IC1101|EAA-I (Games & Sports/ Yoga wellness)|0
+S2|MA1162|Integral Calculus, Vector Calculus and Laplace Transforms|3
+S2|CY1161|Engineering Chemistry|4
+S2|EE1163|Network Analysis|3
+S2|CS1162|Data Structures and Practice|4
+S2|EC2102|Design Thinking|3
+S2|EC2104|Solid State Electronic Devices|3
+S2|EC2106|Electronic Devices Lab|2|L
+S2|IC1102|EAA-II (Games & Sports / Yoga & Wellness)|0
+S3|MA1265|Complex Variables and Special Functions|3
+S3|EC1203|Signals and Systems|4
+S3|EC1205|Digital Circuit Design|3
+S3|EC2201|VLSI Technology|3
+S3|EC2203|Electronic Circuit Design|3
+S3|EC1211|Digital Circuit Design Lab|2|L
+S3|EC2205|Electronic Circuit Design Lab|2|L
+S4|EC1204|Probability Theory and Stochastic Processes|4
+S4|EC1206|Electromagnetic Fields and Waves|3
+S4|EC1208|Linear IC Applications|3
+S4|EC2202|CMOS Analog IC Design|3
+S4|EC2204|CMOS Digital IC Design|3
+S4|EC2206|CMOS Analog IC Design Lab|2|L
+S4|EC2208|CMOS Digital IC Design Lab|2|L
+S5|MS1262|Business Essentials for Engineers|3
+S5|EC1305|Digital Signal Processing|3
+S5|EC1307|Microcontrollers|3
+S5|EC2301|Mixed Signal circuits|3
+S5|-|Professional Elective – I|3|E
+S5|EC2381|Fractal Course – I|0.5
+S5|EC1309|Microcontrollers Lab|2|L
+S5|EC2303|Mixed Signal Circuits Lab|2|L
+S6|EC2302|Verification and Testing|3
+S6|EC2304|Analog and Digital Communications|3
+S6|EC2306|Product Development|3
+S6|-|Professional Elective – II|3|E
+S6|-|Professional Elective – III|3|E
+S6|EC2382|Fractal Course – II|0.5
+S6|EC1310|Analog and Digital Communications Lab|2|L
+S6|EC2308|Verification and Testing Lab|2|L
+S7|EC2401|Semiconductor Materials Synthesis and Characterization|3
+S7|-|Professional Elective – IV|3|E
+S7|-|Professional Elective – V|3|E
+S7|-|Open Elective – I|2|E
+S7|EC2403|Semiconductor Device Characterization Lab|1|L
+S7|EC2405|Low Power IC Design Lab|1|L
+S7|EC2489|Seminar and Technical Writing|2|P
+S7|EC2495|Minor Project|2|P
+S7|EC2491|Short-Term Industrial /EPICS/ Research Experience|2|P
+S8|-|Professional Elective – VI|3|E
+S8|-|Professional Elective – VII|3|E
+S8|-|Professional Elective – VIII|3|E
+S8|EC2498|Major Project|6|P
+URL|https://www.nitw.ac.in/media/media_library/files/ee_ElectricMobility_2026-8-20-19-32-8.pdf
+BATCH|Curriculum effective from AY 2026-27
+B|EV|Electrical and Electronics Engineering (Electric Mobility)
+S1|MA1161|Linear Algebra, Calculus and Ordinary Differential Equations|3
+S1|PH1161|Engineering Physics|4
+S1|EE1101|Electric and Magnetic Fields|3
+S1|CS1101|Programming and Data Structures|3
+S1|BT1161|Biology for Engineers|2
+S1|CS1103|Programming and Data Structures Lab|2|L
+S1|IC1101|EAA-I (Games & Sports / Yoga & Wellness)|0
+S2|MA1162|Integral Calculus, Vector Calculus and Laplace Transforms|3
+S2|CY1161|Engineering Chemistry|4
+S2|HS1161|English for Technical Communication|3
+S2|CE1164|Basic Engineering Mechanics|3
+S2|EE2102|Design Thinking|3
+S2|EE1104|Electrical Circuits–I|3
+S2|ME1165|Engineering Workshop Practice|2
+S2|IC1102|EAA-II (Games & Sports / Yoga & Wellness)|0
+S3|MA1261|Fourier Series, Partial Differential Equations and Complex Variables|3
+S3|EE1201|Electrical Circuits–II|3
+S3|EE1203|Electrical Machines–I|3
+S3|EE2201|Electrical Measurements and Safety|4
+S3|EC1261|Analog Electronics|3
+S3|EC1265|Analog Electronics Lab|2|L
+S4|EE1202|Electrical Machines–II|3
+S4|EE2202|Power Generation and Transmission|4
+S4|EE1206|Control Systems|3
+S4|EE1212|Artificial Intelligence and Machine Learning|3
+S4|EC1262|Switching Theory and Logic Design|3
+S4|EE1216|Electrical Circuits Lab|2|L
+S4|EC1264|IC Applications Lab|2|L
+S5|EE2301|Elements of E-Mobility|3
+S5|EE2303|Power Converters for E-Mobility|3
+S5|EE2305|Microcontrollers and Digital Signal Processors|4
+S5|EE2307|Operation and Control of Power Systems|3
+S5|MS1369|Principles and Practices of Management for Electrical Engineers|3
+S5|EE1309|Control Systems Lab|2|L
+S5|EE1311|Electrical Machines Lab|2|L
+S5|EE2381|Fractal Course - I|1
+S6|EE2302|FPGA Design|3
+S6|EE2304|Battery Management System|3
+S6|-|Program Elective – I|3|E
+S6|-|Program Elective – II|3|E
+S6|EE2306|Product Development|3
+S6|EE2308|EV & Charging Infrastructure Lab|2|L
+S6|EE2310|Microcontrollers and DSP Application Lab|2|L
+S6|EE2382|Fractal Course – II|1
+S7|EE2401|Motor Drives for EV|3
+S7|-|Program Elective – III|3|E
+S7|-|Program Elective – IV|3|E
+S7|-|Open Elective|2|E
+S7|EE2403|Power Converters & Drives Lab for E-Mobility|2|L
+S7|EE1409|Power Systems Lab|2|L
+S7|EE2489|Seminar & Technical Writing|2|P
+S7|EE2491|Short Term Industrial/EPICS/Research Experience|2|P
+S7|EE2495|Minor Project|2|P
+S8|-|Program Elective – V|3|E
+S8|-|Program Elective – VI|3|E
+S8|-|Program Elective – VII|3|E
+S8|EE2498|Major Project|6|P

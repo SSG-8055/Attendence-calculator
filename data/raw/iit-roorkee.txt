@@ -789,3 +789,55 @@ POOL|DAL-581|Advanced Applications of Pattern Recognition
 POOL|DAL-582|Recommended Systems
 POOL|DAL-583|Data-Driven Analytics for Smart Transportation Systems
 POOL|-|AI for Fluid Mechanics
+URL|https://iitr.ac.in/Academics/static/Notifications/UG%20Notifications/99.11_BTech_Energy_Engg.pdf
+BATCH|From academic session 2024-25 (Senate 99th meeting, 03.01.2024); Open Elective and MSC/DHC slots printed as 3/4 credits
+B|ENERGY|B.Tech. Energy Engineering
+S1|HSI-101|Soft Skills|3
+S1|MAI-101|Mathematics-I|4
+S1|PHI-101|Physics-I|4
+S1|ECE-101|Fundamentals of Electronics|4
+S1|TMI-101|Tinkering and Mentoring|4
+S1|HRC-101|Computer Programming|4
+S2|HSI-102|Indian Knowledge System|2
+S2|MAI-102|Mathematics-II|4
+S2|ESS-101|Environmental Science and Sustainability|3
+S2|MIE-103|Engineering Thermodynamics|4
+S2|EEE-102|Basic Electrical Engineering|4
+S2|HRC-102|Energy Resources, Economics and Environment|3
+S2|HRC-104|Renewable Energy Resources, Development and Technology|3
+S3|-|Open Elective Course-I|3/4|E
+S3|HRC-201|Solid and Fluid Mechanics|4
+S3|DAI-101|Data Science|4
+S3|HRC-203|Heat and Mass Transfer|4
+S3|HRC-205|Materials for Energy Applications|4
+S3|EEE-101|Control Systems|4
+S4|MSI-101|Fundamentals of Management|3
+S4|HRC-202|Power Systems and Network Analysis|4
+S4|HRC-204|Energy Conservation and Management|3
+S4|HRC-206|Hydropower Engineering|4
+S4|-|Open Elective Course-II|3/4|E
+S4|-|HSS Elective Course-I|3|E
+S5|HRC-351|AI/ML Applications in Energy Systems|2
+S5|HRC-301|Power Electronics and Electrical Machines|4
+S5|HRC-303|Energy Economics, Policy, and Regulations|3
+S5|HRC-399|Community Outreach|2|P
+S5|-|Talent Enhancement Course-I|3
+S5|-|Programme Elective Course-I|4|E
+S5|-|Open Elective Course-III|3/4|E
+S6|-|Talent Enhancement Course-II|3
+S6|HRC-302|Energy Systems Modelling and Simulation|4
+S6|HRC-304|Energy Storage Systems|3
+S6|HRC-300|Engineering Analysis and Design|4|P
+S6|-|HSS Elective Course-II|3|E
+S6|HRC-391|Technical Communication|2
+S6|-|Minor Specialization Course-I / Departmental Honours Course-I (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Programme Elective Course-II|4|E
+S7|-|Programme Elective Course-III|4|E
+S7|-|Programme Elective Course-IV|4|E
+S7|-|Programme Elective Course-V|4|E
+S7|-|Minor Specialization Course-II / Departmental Honours Course-II (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S7|-|Minor Specialization Course-III / Departmental Honours Course-III (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|HRP-400|BTP/Project/Internship/Entrepreneurship/PEC|6|P
+S8|-|Programme Elective Course-VI|4|E
+S8|-|Minor Specialization Course-IV / Departmental Honours Course-IV (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E
+S8|-|Minor Specialization Course-V / Departmental Honours Course-V (optional: only for Minor/Honours, credited over and above the B.Tech total)|3/4|E

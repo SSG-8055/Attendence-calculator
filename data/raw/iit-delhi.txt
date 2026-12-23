@@ -1,7 +1,857 @@
 COLLEGE|IIT Delhi
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=CS1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|CSE|B.Tech. Computer Science and Engineering (CS1)
+S1|COL1000|Introduction to Programming|4
+S1|MEP1000|Engineering Visualization|2
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|PYL1001|Introduction to Electrodynamics|3
+S1|PYP1000|Physics Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|ELL1205|Signals and Systems|4
+S2|CMP1000|Chemistry Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|COL1002|Discrete Mathematical Structures|4
+S2|-|English Language Course (Non-Graded)|1
+S2|-|Chemistry course|3|E
+S3|COL1101|Programming with Data Structures|4
+S3|COL2015|Digital Logic and System Design|4
+S3|MTL2006|Introduction to Probability and Stochastic Processes|4
+S3|COL2010|Data Science|4
+S3|-|General Engineering Elective|4|E
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|COL2090|Design Practices|4
+S4|COL2051|Algorithm Design and Analysis|4
+S4|COL2016|Computer Architecture|4
+S4|COL2026|Foundations of Programming Languages|4
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|SBP1100|Experimental Biology for Engineers|1
+S4|-|Humanities and Social Sciences Elective|3|E
+S4|-|Biology Course|2|E
+S5|COL2034|Introduction to Computer Networks|4
+S5|COL2031|Operating Systems|4
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|SDT course|4|E
+S5|-|SDT course|4|E
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Basic Science Elective|3|E
+S6|-|Open Category Elective|3|E
+S6|-|SDT course|4|E
+S6|-|SDT course|3|E
+S6|-|SDT course|3|E
+S7|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S7|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S7|-|CS1 capstone or B.Tech. project|3|P
+S8|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S8|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Open Category Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=EE1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|EE|B.Tech. Electrical Engineering (EE1)
+S1|COL1000|Introduction to Programming|4
+S1|ELL1401|Digital Electronics|4
+S1|CML1001|Structural Insights into Atoms and Molecules|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|MEP1000|Engineering Visualization|2
+S2|MEP1001|Manufacturing for Product Innovation|2
+S2|ELL1001|Circuit Theory|4
+S2|PYL1001|Introduction to Electrodynamics|3
+S2|PYP1000|Physics Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|-|English Language Course (Non-Graded)|1
+S3|ELL2303|Semiconductor Materials and Interfaces|3
+S3|ELL1205|Signals and Systems|4
+S3|ELL2500|Electromechanical Energy Conversion|4
+S3|ELP1001|Circuits Laboratory|1
+S3|MTL2006|Introduction to Probability and Stochastic Processes|4
+S3|COL1101|Programming with Data Structures|4
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|ELL2400|Electromagnetic Fields and Waves|3
+S4|ELL2304|Semiconductor Devices|3
+S4|ELL2100|Systems and Control|4
+S4|ELL2501|Power Electronics|3
+S4|ELP2500|Electromechanical Energy Conversion Laboratory|1.5
+S4|ELL2201|Optimization and Machine Learning|3
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|-|Humanities and Social Sciences Elective|3|E
+S5|ELL3305|Analog Systems I|1.5
+S5|ELL3402|Computer Architecture|3
+S5|ELP2400|Electromagnetic Fields and Waves Laboratory|1.5
+S5|ELP2100|Systems and Control Laboratory|1
+S5|ELP3305|Analog Systems Laboratory|1.5
+S5|ELL3401|Communication Systems|4
+S5|-|General Engineering Elective|4|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S5|-|Analog Circuits Applications Basket|1.5|E
+S6|ELL3101|Sensing, Measurement & Estimation|3
+S6|ELL2600|Power Systems|4
+S6|ELP3000|EE DIY I|1.5
+S6|ELP3401|Communication Systems Laboratory|1.5
+S6|ELP3402|Computer Architecture Laboratory|1.5
+S6|-|Basic Science Elective|3|E
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Open Category Elective|3|E
+S6|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S7|SBP1100|Experimental Biology for Engineers|1
+S7|-|ES|2|E
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Biology Course|2|E
+S7|-|BTech or Capstone Project|3|P
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=EE3
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|EE_PA|B.Tech. Electrical Engineering (Power and Automation) (EE3)
+S1|COL1000|Introduction to Programming|4
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|MEP1000|Engineering Visualization|2
+S1|CML1001|Structural Insights into Atoms and Molecules|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|ELL1401|Digital Electronics|4
+S2|ELL1001|Circuit Theory|4
+S2|PYL1001|Introduction to Electrodynamics|3
+S2|PYP1000|Physics Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|-|English Language Course (Non-Graded)|1
+S3|ELL1205|Signals and Systems|4
+S3|ELL2500|Electromechanical Energy Conversion|4
+S3|ELP1001|Circuits Laboratory|1
+S3|MTL2006|Introduction to Probability and Stochastic Processes|4
+S3|COL1101|Programming with Data Structures|4
+S3|-|General Engineering Elective|4|E
+S4|ELL2600|Power Systems|4
+S4|ELL2100|Systems and Control|4
+S4|ELL2501|Power Electronics|3
+S4|ELP2500|Electromechanical Energy Conversion Laboratory|1.5
+S4|ELL2201|Optimization and Machine Learning|3
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|-|Basic Science Elective|3|E
+S4|-|Humanities and Social Sciences Elective|3|E
+S5|ELL3502|e-Mobility Systems|3
+S5|ELL3305|Analog Systems I|1.5
+S5|ELL3403|Embedded Systems|3
+S5|ELL3601|Renewable Grid Operation and Control|3
+S5|ELP2600|Power Systems Laboratory|1.5
+S5|ELP2501|Power Electronics Laboratory|1.5
+S5|ELP2100|Systems and Control Laboratory|1
+S5|ELP3305|Analog Systems Laboratory|1.5
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S5|-|Analog Circuits Applications Basket|1.5|E
+S6|ELL3101|Sensing, Measurement & Estimation|3
+S6|ELP3000|EE DIY I|1.5
+S6|ELP3403|Embedded Systems Laboratory|1.5
+S6|ELP3502|e-Mobility Systems Laboratory|1.5
+S6|ELL3602|Power Systems Protection|3
+S6|-|Open Category Elective|3|E
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S7|SBP1100|Experimental Biology for Engineers|1
+S7|-|Open Category Elective|3|E
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Biology Course|2|E
+S7|-|BTech or Capstone Project|3|P
+S8|-|ES|2|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Open Category Elective|3|E
+S8|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=ME1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|ME|B.Tech. Mechanical Engineering (ME1)
+S1|MTL1001|Mathematics I Calculus|4
+S1|PYL1001|Introduction to Electrodynamics|3
+S1|PYP1000|Physics Laboratory|2
+S1|COL1000|Introduction to Programming|4
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|CML1001|Structural Insights into Atoms and Molecules|3
+S2|CMP1000|Chemistry Laboratory|2
+S2|MEP1000|Engineering Visualization|2
+S2|MEP1001|Manufacturing for Product Innovation|2
+S2|MEL1002|Engineering Mechanics|4
+S2|-|English Language Course (Non-Graded)|1
+S3|MLL1001|Introduction to Materials Science and Engineering|4
+S3|MEL2001|Solid Mechanics|4
+S3|MEL2002|Kinematics and Dynamics of Machines|4
+S3|MEL2011|Engineering Thermodynamics|4
+S3|MEL2012|Fluid Mechanics|4
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|MEL2003|Mechanical Engineering Design and Drawing|3
+S4|MEL2014|Energy Systems|4
+S4|MEL2015|Manufacturing Processes - I|4
+S4|MEL2004|Operations Research|3
+S4|MTL2008|Introduction to Probability and Statistics|4
+S4|MEP2013|Thermofluids Laboratory|1
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|-|General Engineering Elective|4|E
+S5|MEL3012|Heat and Mass Transfer|4
+S5|MEL3015|Manufacturing Processes II|4
+S5|MEP3014|Heat Transfer and Thermal Systems Laboratory|1
+S5|SBL1100|Introduction to Biology|2
+S5|SBP1100|Experimental Biology for Engineers|1
+S5|MEL3001|Design of Machines|4
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S6|MEL3011|Control Systems Engineering|4
+S6|MEL3013|Renewable Energy Systems and Sustainability|3
+S6|MEL3003|Manufacturing and Service System Design|3
+S6|MEL3002|Machine Learning for Mechanical Engineering|3
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S6|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|MED4001|B.Tech Project (BTP) - I|3
+S7|-|Basic Science Elective|3|E
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S7|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 6 (DE 6) - credits per course chosen||E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=CE1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|CE|B.Tech. Civil Engineering (CE1)
+S1|MTL1001|Mathematics I Calculus|4
+S1|AML1000|Engineering Mechanics|4
+S1|PYP1000|Physics Laboratory|2
+S1|PYL1003|Mechanics and Special Theory of Relativity|3
+S1|COL1000|Introduction to Programming|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|CVL1501|Mechanics of Solids|2
+S2|CVL1701|Mechanics of Fluids|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|CML1001|Structural Insights into Atoms and Molecules|3
+S2|ELL1000|Introduction to Electrical Engineering|4
+S2|CMP1000|Chemistry Laboratory|2
+S2|DAN1200|Life Skills 2 (Non-Graded)|0.25
+S2|-|English Language Course (Non-Graded)|1
+S3|CVL2502|Analysis of Determinate Structures|3
+S3|CVP2502|Solid Mechanics and Structural Analysis Laboratory|1
+S3|CVL2702|Hydraulics|3
+S3|CVP2702|Fluid Mechanics and Hydraulics Lab|1
+S3|CVL2601|Traffic and Transportation Planning|2
+S3|CVP2601|Traffic Engineering and Transportation Planning Laboratory|1
+S3|CVL2401|Geological Engineering|2
+S3|CVP2401|Geological Engineering Lab|1
+S3|CVL1301|Surveying and Remote Sensing|2
+S3|CVL2001|Climate Change and Adaptation|2
+S3|MEP1000|Engineering Visualization|2
+S4|CVL2503|Analysis of Indeterminate Structures|2
+S4|CVL2201|Sustainable Water and Sewerage Systems|3
+S4|CVL2402|Geotechnical Engineering - I|3
+S4|CVP2402|Soil Mechanics Lab|1
+S4|CVP1301|Surveying and Remote Sensing Laboratory|1
+S4|SBL1100|Introduction to Biology|2
+S4|SBP1100|Experimental Biology for Engineers|1
+S4|-|General Engineering Elective|4|E
+S4|-|Humanities and Social Sciences Elective|3|E
+S5|CVL3504|Design of Reinforced Concrete Structures|3
+S5|CVP3504|Construction Materials Laboratory|1
+S5|CVL3703|Engineering Hydrology|2
+S5|CVP3703|Hydrology Lab|1
+S5|CVL3403|Geotechnical Engineering II|3
+S5|CVP3403|Geotechnical Engineering Lab|1
+S5|CVL3202|Air Pollution and Solid Waste Management|2
+S5|MEP1001|Manufacturing for Product Innovation|2
+S5|-|Basic Science Elective|3|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S6|CVL3505|Design of Steel Structures|3
+S6|CVP3505|Concrete and Steel Structural Elements Lboratory|1
+S6|CVL3704|Design of Irrigation and Hydraulic Structures|3
+S6|CVP3704|Design of Irrigation and Hydraulic Structures Laboratory|1
+S6|CVL3601|Introduction to Highway Engineering|3
+S6|CVP3601|Highway Materials Laboratory|1
+S6|CVL3101|Construction Contract and Practices|2
+S6|CVL3001|Disaster Mitigation and Management|2
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Open Category Elective|3|E
+S7|CVL4102|Modern Construction Management|3
+S7|-|BTP Part I / Capstone project|3
+S7|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S7|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S7|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 6 (DE 6) - credits per course chosen||E
+S8|-|Departmental Elective 7 (DE 7) - credits per course chosen||E
+S8|-|Departmental Elective 8 (DE 8) - credits per course chosen||E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+S8|-|Humanities and Social Sciences Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=CH1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|CHE|B.Tech. Chemical Engineering (CH1)
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|MEP1000|Engineering Visualization|2
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|CML1002|The Art and Science of Building Molecules and Materials|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|COL1000|Introduction to Programming|4
+S2|PYL1001|Introduction to Electrodynamics|3
+S2|PYP1000|Physics Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|CHL1001|Transport Phenomena|4
+S2|-|English Language Course (Non-Graded)|1
+S3|CHL1000|Introduction to Chemical Engineering|1
+S3|CHL1002|Material and Energy Balances|3
+S3|CHL2001|Numerical Analysis for Chemical Engineers|4
+S3|CHL2002|Chemical Engineering Thermodynamics|4
+S3|SBL1100|Introduction to Biology|2
+S3|SBP1100|Experimental Biology for Engineers|1
+S3|MTL2008|Introduction to Probability and Statistics|4
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|CHL2003|Fluid Mechanics|3
+S4|CHL2004|Heat and Mass Transfer|4
+S4|CHL2005|Introduction to Chemical Reaction Engineering|4
+S4|COL1101|Programming with Data Structures|4
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|-|Basic Science Elective|3|E
+S4|-|CH1 technology basket|3|E
+S5|CHL3003|Fluid Particle Mechanics|3
+S5|CHL3004|Mass Transfer Operations|3
+S5|CHL3005|Reaction Engineering for Environment and Sustainability|3
+S5|CHL3001|Data Analysis and Machine Learning for Process Systems|4
+S5|CHP3101|Chemical Engineering Laboratory-I|1.5
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S6|CHL3006|Process Dynamics and Control|4
+S6|CHL3007|Process Technology and Economics|3
+S6|CHL3008|Equipment and Plant Design|2
+S6|CHP3102|Chemical Engineering Laboratory-II|1.5
+S6|CHP3103|Chemical Engineering Laboratory-III|1.5
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|CH1 capstone or B.Tech project|3|P
+S7|CHP3104|Chemical Engineering Laboratory-IV|1.5
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|General Engineering Elective|4|E
+S7|-|Open Category Elective|3|E
+S7|-|Open Category Elective|3|E
+S7|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Open Category Elective|3|E
+S8|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S8|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=MS1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|MME|B.Tech. Materials Engineering (MS1)
+S1|COL1000|Introduction to Programming|4
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|CML1001|Structural Insights into Atoms and Molecules|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|MEP1000|Engineering Visualization|2
+S2|MEP1001|Manufacturing for Product Innovation|2
+S2|PYL1001|Introduction to Electrodynamics|3
+S2|PYP1000|Physics Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|MLL1001|Introduction to Materials Science and Engineering|4
+S2|-|English Language Course (Non-Graded)|1
+S3|MLL2001|Introduction to Thermodynamics of Materials|4
+S3|MLL2002|Structure and Characterization of Materials|4
+S3|MLL2003|Introduction to Polymeric Materials|4
+S3|AML1000|Engineering Mechanics|4
+S3|SBL1100|Introduction to Biology|2
+S3|SBP1100|Experimental Biology for Engineers|1
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|MLL2004|Phase Equilibria and Transformation|3
+S4|MLL2005|Mechanical Behaviour of Materials|4
+S4|MLL2006|Modern Data Analytics in Materials Science|3
+S4|MLP2007|Characterization Lab|2
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|COL1101|Programming with Data Structures|4
+S4|-|Humanities and Social Sciences Elective|3|E
+S5|MLL3001|Electronic, Optical and Magnetic Properties of Materials|4
+S5|MLL3002|Materials Modeling|3
+S5|MLL3002|Materials Processing|3
+S5|MLP3004|Mechanical Behaviour of Materials Laboratory|1.5
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|General Engineering Elective|4|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S6|MLL3005|Corrosion and Degradation of Materials|4
+S6|MLL3006|Materials Selection and Design|3
+S6|MLL3007|Metals Extraction and Urban Mining|4
+S6|MLP3008|Functional Materials Laboratory|1.5
+S6|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|MS1 capstone or B.Tech project|3|P
+S7|MLL4002|Energy Materials|3
+S7|MLL4003|Materials and Sustainable Developments|2
+S7|-|Basic Science Elective|3|E
+S7|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+S8|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S8|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=BB1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|BT|B.Tech. Biochemical Engineering and Biotechnology (BB1)
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|MEP1000|Engineering Visualization|2
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|CML1001|Structural Insights into Atoms and Molecules|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|COL1000|Introduction to Programming|4
+S2|PYL1001|Introduction to Electrodynamics|3
+S2|PYP1000|Physics Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|BBL1201|Mass and Energy Balances in Biochemical Engineering|4
+S2|-|English Language Course (Non-Graded)|1
+S3|MTL2008|Introduction to Probability and Statistics|4
+S3|SBL1100|Introduction to Biology|2
+S3|BBL2102|Microbiology|4
+S3|BBL2103|Fluid Mechanics for Biochemical Engineers|4
+S3|MEL1140|Thermodynamics|4
+S3|SBP1100|Experimental Biology for Engineers|1
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|BBL2204|Heat and Mass Transfer|4
+S4|BBL2205|Biochemical Thermodynamics|3
+S4|BBL2206|Enzyme Science and Engineering|4
+S4|BBL2207|Molecular Biology and Genetics|4.5
+S4|BBL2208|Biochemistry|4
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|-|Basic Science Elective|3|E
+S5|BBL3213|Bioreaction Engineering|4.5
+S5|BBL3214|Bioseparation Engineering|4.5
+S5|BBL3111|Recombinant DNA Technology|3.5
+S5|BBL3112|Systems Biology|3
+S5|BBL3110|Bioinformatics|4
+S5|-|Humanities and Social Sciences Elective|3|E
+S6|BBL2061|Biochemical Process Dynamics and Control|3
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S6|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S6|-|Open Category Elective|3|E
+S6|-|BB1 BTech or Capstone Project|3|P
+S7|BBL4115|Biotech Product Development|2
+S7|BBL4116|Bioprocess Plant Design|4
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S8|-|General Engineering Elective|4|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S8|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S8|-|Open Category Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=AM1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|ECM|B.Tech. Engineering and Computational Mechanics (AM1)
+S1|AML1000|Engineering Mechanics|4
+S1|CML1001|Structural Insights into Atoms and Molecules|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|MEP1000|Engineering Visualization|2
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|-|English Language Course (Non-Graded)|1
+S2|AML1050|Engineering Thermodynamics|4
+S2|COL1000|Introduction to Programming|4
+S2|PYL1001|Introduction to Electrodynamics|3
+S2|PYP1000|Physics Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|-|English Language Course (Non-Graded)|1
+S3|AML2010|Solid Mechanics|4
+S3|AML2020|Fluid Mechanics|4
+S3|COL1101|Programming with Data Structures|4
+S3|MLL1001|Introduction to Materials Science and Engineering|4
+S3|SBL1100|Introduction to Biology|2
+S3|SBP1100|Experimental Biology for Engineers|1
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|AML2050|Applied Mathematics for Engineers|3
+S4|AML2060|Experimental Methods|4
+S4|AML2070|Biomechanics|3
+S4|AML2080|Heat Transfer|3
+S4|AMP2090|Experiments in Solid and Fluid Mechanics|2
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|ELL1000|Introduction to Electrical Engineering|4
+S4|-|Basic Science Elective|3|E
+S5|AML3000|Numerical Methods for Engineers|4
+S5|AML3030|Machine Learning for Mechanics|4
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S5|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S5|-|AM1 Stream-core 1|3|E
+S6|AML3050|Basics of Product Design|4
+S6|AML3080|Dynamics of Mechanical Systems|4
+S6|-|General Engineering Elective|4|E
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S6|-|AM1 Stream-core 2|4|E
+S7|AMD4000|BTP (Part - 1)|3
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|ES|2|E
+S7|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S7|-|AM1 Stream-core 3|2|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S8|-|Departmental Elective 6 (DE 6) - credits per course chosen||E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=MT1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|MNC|B.Tech. Mathematics and Computing (MT1)
+S1|COL1000|Introduction to Programming|4
+S1|MEP1000|Engineering Visualization|2
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|PYL1001|Introduction to Electrodynamics|3
+S1|PYP1000|Physics Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|ELL1000|Introduction to Electrical Engineering|4
+S2|CML1001|Structural Insights into Atoms and Molecules|3
+S2|CMP1000|Chemistry Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|MTL1080|Discrete Mathematical Structures|4
+S2|-|English Language Course (Non-Graded)|1
+S3|MTL2003|Optimization Methods and Applications|4
+S3|MTL2006|Introduction to Probability and Stochastic Processes|4
+S3|MTL2005|Algebra|4
+S3|COL1101|Programming with Data Structures|4
+S3|-|ES|2|E
+S4|MTL2007|Numerical Analysis and Computation|4
+S4|MTL2042|Analysis and Design of Algorithms|4
+S4|MTL2022|Introduction to Analysis|4
+S4|AIL2001|Introductory Data Science|4
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|-|ES|3|E
+S4|-|Humanities and Social Sciences Elective|3|E
+S5|MTL3075|Partial Differential Equations and Applications|4
+S5|MTP3090|Numerical Analysis Computing Laboratory|2
+S5|SBP1100|Experimental Biology for Engineers|1
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S5|-|Biology Course|2|E
+S5|-|MT Flexible Core|4|E
+S6|-|General Engineering Elective|4|E
+S6|-|Basic Science Elective|3|E
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S6|-|MT Flexible Core|4|E
+S6|-|MT Flexible Core|4|E
+S7|MTD4050|BTech Project|3
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S8|-|Departmental Elective 6 (DE 6) - credits per course chosen||E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=PH1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|EP|B.Tech. Engineering Physics (PH1)
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|MEL1140|Thermodynamics|4
+S1|PYL1002|Waves and Oscillations|3
+S1|PYP1000|Physics Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|COL1000|Introduction to Programming|4
+S2|CML1002|The Art and Science of Building Molecules and Materials|3
+S2|CMP1000|Chemistry Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|PYL1012|Mathematical Physics|4
+S2|-|English Language Course (Non-Graded)|1
+S3|PYL2003|Classical Mechanics|4
+S3|ELL1401|Digital Electronics|4
+S3|PYL2013|Quantum Mechanics I|4
+S3|PYL2023|Electrodynamics|4
+S3|PYP2003|Engineering Physics Laboratory-I|3
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|PYL2004|Optics and Photonics|4
+S4|PYL2014|Statistical Physics|4
+S4|PYL2024|Quantum Mechanics II|4
+S4|MEP1000|Engineering Visualization|2
+S4|PYP2004|Engineering Physics Laboratory - II|3
+S4|SBP1100|Experimental Biology for Engineers|1
+S4|SBL1100|Introduction to Biology|2
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|-|Basic Science Elective|3|E
+S5|PYL3005|Artificial Intelligence and its Applications in Physics|4
+S5|PYL3015|Condensed Matter Physics|4
+S5|PYL3025|Computational Physics|4
+S5|PYL3035|Experimental Methods in Physics|3
+S5|PYP3005|Engineering Physics Laboratory - III|3
+S5|-|Humanities and Social Sciences Elective|3|E
+S6|PYL3006|Nuclear and Elementary Particle Physics|4
+S6|PYP3006|Engineering Physics Laboratory - IV|3
+S6|MEP1001|Manufacturing for Product Innovation|2
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|General Engineering Elective|4|E
+S6|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S6|-|PH1 capstone or B.Tech. project|3|P
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S7|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S8|-|Departmental Elective 6 (DE 6) - credits per course chosen||E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=TT1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|TXT|B.Tech. Textile and Fibre Engineering (TT1)
+S1|MTL1001|Mathematics I Calculus|4
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|MEP1000|Engineering Visualization|2
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|CML1002|The Art and Science of Building Molecules and Materials|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|TXL1101|Structure and Properties of Fibres|4
+S2|COL1000|Introduction to Programming|4
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|PYL1002|Waves and Oscillations|3
+S2|PYP1000|Physics Laboratory|2
+S2|-|English Language Course (Non-Graded)|1
+S3|SBL1100|Introduction to Biology|2
+S3|SBP1100|Experimental Biology for Engineers|1
+S3|MTL2008|Introduction to Probability and Statistics|4
+S3|TXL2201|Yarn Manufacture I|3
+S3|TXP2201|Yarn Manufacture Laboratory-I|1
+S3|TXL2101|Chemistry and Physics of Polymers|3
+S3|-|Basic Science Elective|3|E
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|TXL2202|Yarn Manufacture II|3
+S4|TXL2301|Fabric Manufacture I|3
+S4|TXP2202|Yarn Manufacture Laboratory-II|1
+S4|TXP2301|Fabric Manufacture Laboratory-I|1
+S4|TXL2401|Preparation and Colouration of Textiles I|3
+S4|TXP2401|Textile Preparation and Dyeing Lab|1
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|COL1101|Programming with Data Structures|4
+S4|-|General Engineering Elective|4|E
+S4|-|Humanities and Social Sciences Elective|3|E
+S5|TXL3301|Fabric Manufacture II|3
+S5|TXP3301|Fabric Manufacture Laboratory-II|1
+S5|TXL3401|Preparation and Colouration of Textiles-II|3
+S5|TXL3402|Technology of Textile Finishing|3
+S5|TXL3101|Polymer to Fibre Engineering|3
+S5|TXP3101|Polymer to Fiber Engineering Lab|1
+S5|TXP3401|Textile Printing and Finishing Lab|1
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Open Category Elective|3|E
+S6|TXL4301|Mechanics and Generative Design of Fabrics|3
+S6|TXL3202|Yarn Structure and Characterization|3
+S6|TXD3501|Major Project-I|3
+S6|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S6|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S6|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S7|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S7|-|Departmental Elective 6 (DE 6) - credits per course chosen||E
+S7|-|Departmental Elective 7 (DE 7) - credits per course chosen||E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+S8|-|Departmental Elective 8 (DE 8) - credits per course chosen||E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=ES1
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|ENERGY|B.Tech. Energy Engineering (ES1)
+S1|COL1000|Introduction to Programming|4
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|CML1001|Structural Insights into Atoms and Molecules|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|MEP1000|Engineering Visualization|2
+S2|MEP1001|Manufacturing for Product Innovation|2
+S2|PYL1001|Introduction to Electrodynamics|3
+S2|PYP1000|Physics Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|ESL1000|Energy Resources and Utilization|4
+S2|-|English Language Course (Non-Graded)|1
+S3|MEL1140|Thermodynamics|4
+S3|MLL1001|Introduction to Materials Science and Engineering|4
+S3|ESL2020|Semiconductors for Energy Systems|3
+S3|ESL2060|Circuit Analysis and Control Systems|3
+S3|ESL2061|Electrical Machines|3
+S3|-|Basic Science Elective|3|E
+S4|ESL2044|Thermo-Fluids for Energy Systems|4
+S4|ESL2100|Fundamentals of Energy Engineering|4
+S4|ESL2462|Electronics and Embedded Systems|3
+S4|ESL2463|Power Electronics and Motor Drives|4
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|-|General Engineering Elective|4|E
+S4|-|Humanities and Social Sciences Elective|3|E
+S5|ESL3464|Power System Modelling, Analysis and Control|4
+S5|ESL3500|Plasmas Concepts for Energy Applications|3
+S5|ESL3641|Energy Storage|3
+S5|ESL3790|Economics, Planning and Financing of Energy Systems|3
+S5|ESL3873|Computational Methods for Energy Systems|3
+S5|ESP3100|Energy Engineering Lab|1.5
+S5|ESP3460|Electrical Energy Laboratory|1.5
+S5|-|Humanities and Social Sciences Elective|3|E
+S6|ESL3100|Energy Efficiency and Demand Side Management|3
+S6|ESL3171|Design and Analysis of Energy Systems|3
+S6|ESL3172|Artificial Intelligence for Energy Systems|3
+S6|ESL3752|Hydrogen Economy|3
+S6|ESP3110|Energy Innovation Laboratory|2
+S6|SBL1100|Introduction to Biology|2
+S6|SBP1100|Experimental Biology for Engineers|1
+S6|-|Humanities and Social Sciences Elective|3|E
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S7|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S7|-|ES1 BTech or Capstone Project|3|P
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S8|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=ME2
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|PIE|B.Tech. Production and Industrial Engineering (ME2)
+S1|MTL1001|Mathematics I Calculus|4
+S1|PYL1001|Introduction to Electrodynamics|3
+S1|PYP1000|Physics Laboratory|2
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|MEP1000|Engineering Visualization|2
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|CML1001|Structural Insights into Atoms and Molecules|3
+S2|CMP1000|Chemistry Laboratory|2
+S2|COL1000|Introduction to Programming|4
+S2|MEL1002|Engineering Mechanics|4
+S2|-|English Language Course (Non-Graded)|1
+S3|MLL1001|Introduction to Materials Science and Engineering|4
+S3|MEL2001|Solid Mechanics|4
+S3|MEL2002|Kinematics and Dynamics of Machines|4
+S3|MEL2021|Near Net Shape Manufacturing|3.5
+S3|MEL2024|Thermal Science for Manufacturing|4
+S3|-|Humanities and Social Sciences Elective|3|E
+S4|MEL2003|Mechanical Engineering Design and Drawing|3
+S4|MEL2022|Metal Forming and Press Tools|3.5
+S4|MEL2023|Welding and Allied Processes|3.5
+S4|MEL2004|Operations Research|3
+S4|MTL2008|Introduction to Probability and Statistics|4
+S4|SBL1100|Introduction to Biology|2
+S4|SBP1100|Experimental Biology for Engineers|1
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S5|MEL3021|Material Removal Processes|3.5
+S5|MEL3025|Stochastic Modeling and Simulation|3
+S5|MEP3027|Operations Research Laboratory|1.5
+S5|-|Design of Machines|4
+S5|-|General Engineering Elective|4|E
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S6|MEL3024|Sustainable Manufacturing|2
+S6|MEL3003|Manufacturing and Service System Design|3
+S6|MEL3002|Machine Learning for Mechanical Engineering|3
+S6|MEL3022|Introduction to Metrology|2.5
+S6|MEL3023|Micro and Nano Manufacturing|3
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S7|MEP4021|Industrial Engineering Laboratory|1
+S7|MED4001|B.Tech Project (BTP) - I|3
+S7|-|Industrial Automation and Controls|4
+S7|-|Basic Science Elective|3|E
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|-|Open Category Elective|3|E
+S8|-|Humanities and Social Sciences Elective|3|E
+S8|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S8|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S8|-|Open Category Elective|3|E
+S8|-|Open Category Elective|3|E
+URL|https://curriculum.iitd.ac.in/view_program.php?program_code=DD2
+BATCH|New curriculum, 2025 admission onwards (curriculum.iitd.ac.in semester-wise schedule)
+B|DES|B.Tech. in Design (DD2)
+S1|ELL1000|Introduction to Electrical Engineering|4
+S1|MEP1000|Engineering Visualization|2
+S1|MEP1001|Manufacturing for Product Innovation|2
+S1|CML1002|The Art and Science of Building Molecules and Materials|3
+S1|CMP1000|Chemistry Laboratory|2
+S1|MTL1001|Mathematics I Calculus|4
+S1|DAN1100|Life Skills 1 (Non-Graded)|0.75
+S1|-|English Language Course (Non-Graded)|1
+S2|COL1000|Introduction to Programming|4
+S2|PYL1002|Waves and Oscillations|3
+S2|PYP1000|Physics Laboratory|2
+S2|MTL1002|Mathematics II Linear Algebra and Differential Equations|4
+S2|DDP1026|Introduction to Design|4
+S2|-|English Language Course (Non-Graded)|1
+S3|AML1000|Engineering Mechanics|4
+S3|SBP1100|Experimental Biology for Engineers|1
+S3|DDL2001|Methods for Design Thinking|3
+S3|DDP2110|Aesthetics in Design|3
+S3|DDL2111|Understanding Design and Environment|3
+S3|-|Humanities and Social Sciences Elective|3|E
+S3|-|Basic Science Elective|3|E
+S3|-|Biology Course|2|E
+S4|DDP2121|Computer Aided Design|3
+S4|DDP2201|Materials and Prototyping|3
+S4|DDL2120|Behavioural Design|3
+S4|DDP2280|Art and Craft Practicum|1
+S4|DDT2900|Social Immersion|1
+S4|DAN2100|Life Skills 2 (Non-Graded)|0.25
+S4|DDL2000|Ergonomics and Human Factors|3
+S4|-|General Engineering Elective|4|E
+S4|-|Humanities and Social Sciences Elective|3|E
+S5|DDP3008|Design Communication and Presentation|3
+S5|DDL3001|Systems and Lifecycle Perspectives in Design|3
+S5|DDP3195|Design Project 1 on Sustainable Development Goals|3
+S5|-|General Engineering Elective|4|E
+S5|-|Humanities and Social Sciences Elective|3|E
+S5|-|Departmental Elective 1 (DE 1) - credits per course chosen||E
+S5|-|Departmental Elective 2 (DE 2) - credits per course chosen||E
+S6|DDL3299|Emerging Trends and Technologies in Design|3
+S6|DDP3006|UX Design for Contemporary Technologies|3
+S6|DDP3295|Design Project-2|3
+S6|-|Humanities and Social Sciences Elective|3|E
+S6|-|Open Category Elective|3|E
+S6|-|Open Category Elective|3|E
+S6|-|Departmental Elective 3 (DE 3) - credits per course chosen||E
+S7|DDL4004|Design Management and Entrepreneurship|3
+S7|DDP4195|Design Project-3|3
+S7|-|Humanities and Social Sciences Elective|3|E
+S7|-|Open Category Elective|3|E
+S7|-|Departmental Elective 4 (DE 4) - credits per course chosen||E
+S7|-|Departmental Elective 5 (DE 5) - credits per course chosen||E
+S8|DDP4295|Design Project cum Thesis-4|9
 URL|https://home.iitd.ac.in/uploads/Course%20Descriptions/CoS%202024__Course%20Descriptions%20Changed.pdf
 BATCH|Courses of Study 2024-25 (programme structures)
-B|CSE|B.Tech. Computer Science and Engineering (CS1)
+B|CSE_2024|B.Tech. Computer Science and Engineering (CS1) - 2024 and earlier batches
 S1|ELL101|Introduction to Electrical Engineering|4
 S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
 S1|MCP100|Introduction to Engineering Visualization|2
@@ -49,7 +899,7 @@ S8|-|Open Category Elective 2 (OC 2)|4|E
 S8|-|Open Category Elective 3 (OC 3)|3|E
 S8|-|Departmental Elective 3 (DE 3)|4|E
 S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
-B|EE|B.Tech. Electrical Engineering (EE1)
+B|EE_2024|B.Tech. Electrical Engineering (EE1) - 2024 and earlier batches
 S1|ELL101|Introduction to Electrical Engineering|4
 S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
 S1|MCP100|Introduction to Engineering Visualization|2
@@ -103,7 +953,7 @@ S8|-|Departmental Elective 3 (DE 3)|3|E
 S8|-|Open Category Elective 2 (OC 2)|3|E
 S8|-|Open Category Elective 3 (OC 3)|3|E
 S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
-B|EE_PA|B.Tech. Electrical Engineering (Power and Automation) (EE3)
+B|EE_PA_2024|B.Tech. Electrical Engineering (Power and Automation) (EE3) - 2024 and earlier batches
 S1|ELL101|Introduction to Electrical Engineering|4
 S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
 S1|MCP100|Introduction to Engineering Visualization|2
@@ -157,7 +1007,7 @@ S8|-|Departmental Elective 3 (DE 3)|3|E
 S8|-|Open Category Elective 2 (OC 2)|3|E
 S8|-|Open Category Elective 3 (OC 3)|3|E
 S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
-B|CE|B.Tech. Civil Engineering (CE1)
+B|CE_2024|B.Tech. Civil Engineering (CE1) - 2024 and earlier batches
 S1|ELL101|Introduction to Electrical Engineering|4
 S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
 S1|MCP100|Introduction to Engineering Visualization|2
@@ -209,7 +1059,7 @@ S8|-|Departmental Elective 4 (DE 4)|3|E
 S8|-|Departmental Elective 5 (DE 5)|3|E
 S8|-|Open Category Elective 2 (OC 2) / Departmental Elective 3 (DE 3)|3|E
 S8|-|Open Category Elective 3 (OC 3)|4|E
-B|CHE|B.Tech. Chemical Engineering (CH1)
+B|CHE_2024|B.Tech. Chemical Engineering (CH1) - 2024 and earlier batches
 S1|ELL101|Introduction to Electrical Engineering|4
 S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
 S1|MCP100|Introduction to Engineering Visualization|2
@@ -262,7 +1112,7 @@ S8|-|Open Category Elective 1 (OC 1) / Departmental Elective 3 (DE 3)|3|E
 S8|-|Departmental Elective 4 (DE 4)|3|E
 S8|-|Open Category Elective 3 (OC 3)|3|E
 S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
-B|MME|B.Tech. Materials Engineering (MS1)
+B|MME_2024|B.Tech. Materials Engineering (MS1) - 2024 and earlier batches
 S1|ELL101|Introduction to Electrical Engineering|4
 S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
 S1|MCP100|Introduction to Engineering Visualization|2
@@ -317,7 +1167,7 @@ S8|-|Departmental Elective 4 (DE 4)|3|E
 S8|-|Open Category Elective 2 (OC 2)|3|E
 S8|-|Open Category Elective 3 (OC 3)|4|E
 S8|-|Humanities and Social Sciences Elective (HUL3XX)|3|E
-B|BT|B.Tech. Biochemical Engineering and Biotechnology (BB1)
+B|BT_2024|B.Tech. Biochemical Engineering and Biotechnology (BB1) - 2024 and earlier batches
 S1|ELL101|Introduction to Electrical Engineering|4
 S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
 S1|MCP100|Introduction to Engineering Visualization|2
@@ -371,7 +1221,7 @@ S8|-|Departmental Elective 2 (DE 2)|3|E
 S8|-|Departmental Elective 3 (DE 3)|3|E
 S8|-|Open Category Elective 2 (OC 2)|3|E
 S8|-|Open Category Elective 3 (OC 3)|3|E
-B|ECM|B.Tech. Engineering and Computational Mechanics (AM1)
+B|ECM_2024|B.Tech. Engineering and Computational Mechanics (AM1) - 2024 and earlier batches
 S1|ELL101|Introduction to Electrical Engineering|4
 S1|ELP101|Introduction to Electrical Engineering (Lab.)|1
 S1|MCP100|Introduction to Engineering Visualization|2

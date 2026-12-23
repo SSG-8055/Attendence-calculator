@@ -1,216 +1,173 @@
 COLLEGE|IIT (BHU) Varanasi
-URL|https://iitbhu.ac.in/contents/cse/doc/cse_btech_course_2024-25.pdf
-BATCH|UG Course Structure for CSE (2024-25 onwards) - latest CSE scheme published on iitbhu.ac.in; credits on the document's older scale (e.g. 3-1-0 = 11, total ~432-449); unlike ECE/EE/ME/CE, CSE has not published a 2025-26 scheme on the new scale
-B|CSE|B.Tech. Computer Science and Engineering
-S1|BL101|Biology|11
-S1|PHY101|Physics I: Classical, Quantum & Relativistic Mechanics|13
-S1|MA101|Engineering Mathematics-I|11
-S1|CSO101|Computer Programming|13
-S1|ME106|Manufacturing Practices-II|3|L
-S1|H101|Universal Human Values - I: Self and Family|6
-S1|PE101|Elementary Physical Education|5
-S1|CP101|Creative Practices|5
-S1|HL101|Basic English (if required after diagnostic test)|7
-S2|MA102|Engineering Mathematics-II|11
-S2|EO101|Fundamentals of Electrical Engineering|13
-S2|CSE102|Data Structures|11
-S2|CSE103|Information Technology Workshop (ITW)|9|L
-S2|ME104|Engineering Drawing|6
-S2|ME105|Manufacturing Practices-I|3|L
-S2|H105 / H106|Philosophy (H105) or Education & Self (H106)|8
-S3|MA202|Probability and Statistics|11
-S3|ME102|Engineering Mechanics|11
-S3|CSE201|Computer System Organization|11
-S3|CSE202|Digital Logic Design and Microprocessors|11
-S3|CSE203|Discrete Maths|9
-S3|H103 / H104|Development of Societies (H103) or History & Civilization (H104)|8
-S4|MA203|Mathematical Methods|11
-S4|CSE204|Algorithms|11
-S4|CSE205|Operating Systems|11
-S4|CSE206|Computer Networks|11
-S4|CSE207|Exploratory Project|5|P
-S5|MO201|Materials Science and Engineering|11
-S5|CSE301|Computer Graphics|11
-S5|CSE302|Database Management System|11
-S5|-|Open Elective 1|9|E
-S5|-|Department Elective 1|9|E
-S6|CSE303|Computer Architecture|11
-S6|CSE304|Theory of Computation|9
-S6|CSE305|Software Engineering|11
-S6|CSE306|UG Project|10|P
-S6|-|Department Elective 2|9|E
-S6|-|Open Elective 2|9|E
-S7|CSE393|Project / Industrial Project / Industrial Training (Summer Term after VI Sem.)|5|P
-S7|CSE401|Compiler Design|11
-S7|-|Department Elective 3|9|E
-S7|-|Open Elective 3|9|E
-S7|-|Language / Management Course|9|E
-S7|CSE402|UG Project|10|P
-S8|CSE403|Artificial Intelligence|11
-S8|-|Department Elective 4|9|E
-S8|-|Open Elective 4|9|E
-S8|-|Language / Management Course|9|E
-S8|CSE404|Seminar|3|P
-URL|https://www.iitbhu.ac.in/sites/default/files/ece/doc/ece_final_ug_courses.pdf
-BATCH|UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elective + 15-credit internship; optional B.Tech Honours stream projects not listed)
-B|ECE|B.Tech. Electronics Engineering
+URL|https://www.iitbhu.ac.in/sites/default/files/cer/doc/cer_syllabus_btech.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|CER|B.Tech. Ceramic Engineering
 S1|HLM101|Universal Human Values|2
 S1|PE101|Elementary Physical Education|2.5
 S1|CP101|Creative Practices|2.5
 S1|HLM102|English|2
 S1|PHY102|Introduction to Engineering Electromagnetics|5
-S1|MA101|Engineering Mathematics-I|4
+S1|CY101|Chemistry - I|4
+S1|MA101|Engineering Mathematics - I|4
 S1|CSO101|Computer Programming|5
-S1|ME106|Manufacturing Practice-II|1.5|L
 S1|ME104|Engineering Drawing|2.5
-S2|PHY101|Classical, Relativistic & Quantum Mechanics|5
-S2|MA102|Engineering Mathematics-II|4
+S1|ME105|Manufacturing Practice - I|1.5
+S2|PHY101|Classical, Quantum & Relativistic Mechanics|5
+S2|MA102|Engineering Mathematics - II|4
+S2|ME103|Engineering Thermodynamics|4
+S2|MCR101|Introduction to Ceramics|2
+S2|MCR102|Basic Ceramic Practice|2.5
+S2|ME106|Manufacturing Practice - II|1.5
+S2|-|HLM 1|3
+S3|EO101|Fundamental of Electrical Engineering|4
+S3|MCR201|Ceramic Raw Materials|4
+S3|MCR202|Thermodynamics of Materials|3
+S3|MCR203|Structure and Properties of Materials|3
+S3|MCR204|Materials Processing I|3
+S3|-|HLM 2|3
+S4|CHO101|Heat and Mass Transfer|4
+S4|EO103|Basic Electrical Engineering Lab|1
+S4|MCR205|Particle Mechanics and Rheology|3
+S4|MCR206|Phase Diagrams and Phase Transformation|3
+S4|MCR207|Mechanics of Materials|3
+S4|MCR208|Materials Processing II|4
+S4|MCR291|Exploratory Project|3
+S5|MCR301|Techniques for Materials Characterization|3
+S5|MCR302|Glass Science and Engineering|4
+S5|MCR303|Refractories|4
+S5|MCR304|Electrical and Electronic Ceramics|4
+S5|-|Open Elective - 1|3
+S6|MCR305|Internship|15
+S6|MCR306|NPTEL/SWAYAM|3
+S7|MCR401|Bio Ceramics|4
+S7|-|Department Elective 2|3
+S7|-|Department Elective 3|3
+S7|-|Department Elective 4|3
+S7|-|Open Elective - 2|3
+S8|MCR402|Advanced Materials for Energy Devices|3
+S8|MCR492|Industrial Ceramic Lab|2
+S8|-|Department Elective 5|3
+S8|-|Department Elective 6|3
+S8|-|Department Elective 7|3
+S8|-|HLM 3|3
+POOL|MCR403|Composite Materials
+POOL|MCR404|Advanced Coating Technology
+POOL|MCR405|Electronic Materials and Devices
+POOL|MCR406|Steel Plant Refractories
+POOL|MCR407|Advanced Glass Technology
+POOL|MCR408|Advanced Electro-ceramics
+POOL|MCR409|Ceramic Whitewares
+POOL|MCR410|Sustainable Materials and Circular Economy
+POOL|MCR411|Materials for Extreme Environment
+POOL|MCR412|Computational Ceramic Materials
+POOL|MCR413|Semiconductor Packaging
+POOL|MCR414|Nanostructured Ceramics
+POOL|MCR415|Artificial Intelligence/Machine learning for Ceramic Materials
+POOL|MCR416|Cement and Sustainable Building Materials
+URL|https://www.iitbhu.ac.in/sites/default/files/che/doc/che_course_structure_2025-26.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|CHE|B.Tech. Chemical Engineering
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY101|Physics - I: Classical, Relativistic & Quantum Mechanics|5
+S1|CY101|Chemistry - I|4
+S1|MA101|Engineering Mathematics - I|4
+S1|CHO101|Process Calculations|3
+S1|ME105|Manufacturing Practice - I|1.5
+S2|MA102|Engineering Mathematics - II|4
 S2|EO101|Fundamentals of Electrical Engineering|4
-S2|CSO102|Data Structures|3
-S2|EC171|Electronic Circuit Workshop|2.5
-S2|-|HLM Course|3|E
-S3|MA201|Mathematical Methods|4
-S3|MO201|Material Science|4
-S3|EO201|Network Analysis & Synthesis|4
-S3|EC201|Solid State Electronic Devices|3
-S3|EC202|Signals & Systems|3
-S3|EO103|Basic Electrical Engineering Lab|1
-S3|EC203|Digital Circuits & Systems|3
-S4|ME101|Fundamentals of Mechanical Engineering|4
-S4|ME105|Manufacturing Practice-I|1.5|L
-S4|EC204|Analog Circuits & Systems|3
-S4|EC211|Communication Systems|4
-S4|EC241|Electromagnetic Waves & Transmission Lines|3
-S4|EC271|Electronic Devices & Circuits Lab|1
-S4|EC272|Digital Circuits & Systems Lab|1
-S4|EC273|Communication Systems Lab|1
-S4|EC291|Exploratory Project|3|P
-S5|EC341|Antennas & Propagation|3
-S5|EC331|Microelectronics|3
-S5|EC311|Digital Signal Processing|3
-S5|EC321|Microprocessor Engineering|3
-S5|-|Department Elective 1|3|E
-S5|-|Open Elective 1|3|E
-S5|EC371|Microprocessor Engineering Lab|1
-S6|-|Swayam/NPTEL Course|3|E
-S6|EC391|Internship|15|P
-S7|EC441|Microwave Engineering|3
-S7|EC431|Digital VLSI Design|3
-S7|-|Department Elective 2|3|E
-S7|-|Department Elective 3|3|E
-S7|-|Open Elective 2|3|E
-S7|-|HLM Course|3|E
-S8|EC412|Wireless Communication|3
-S8|-|Department Elective 4|3|E
-S8|-|Department Elective 5|3|E
-S8|-|Department Elective 6|3|E
-S8|EC471|Computer Aided Design and Simulation|1.5|L
-S8|-|HLM Course|3|E
-S8|EC472|Microwave Engineering Lab|1.5
-URL|https://iitbhu.ac.in/sites/default/files/eee/doc/eee_btech_course.pdf
-BATCH|UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elective + 15-credit internship; optional B.Tech Honours stream projects not listed)
-B|EE|B.Tech. Electrical Engineering
-S1|HLM101|Universal Human Values|2
-S1|PE101|Elementary Physical Education|2.5
-S1|CP101|Creative Practices|2.5
-S1|HLM102|English|2
-S1|PHY102|Introduction to Engineering Electromagnetics|5
-S1|CY101|Chemistry-I|4
-S1|MA101|Engineering Mathematics-I|4
-S1|CSO101|Computer Programming|5
-S1|ME105|Manufacturing Practice-I|1.5|L
-S2|ME104|Engineering Drawing|2.5
-S2|-|HLM Course|3|E
-S2|EO102|Fundamentals of Electronics Engineering|5
-S2|EE101|Electrical Circuits & Measurements|4
-S2|EE102|Electrical Engineering Laboratory|1.5
-S2|MA202|Probability and Statistics|4
-S3|-|HLM Course|3|E
-S3|MA201|Mathematical Methods|4
-S3|ME101|Fundamentals of Mechanical Engineering|4
-S3|EO201|Network Analysis and Synthesis|4
-S3|EE203|Fundamentals of Signals and Systems|4
-S4|MA203|Numerical Techniques|4
-S4|EE204|Electrical Engineering Practice|1.5|L
-S4|MO201|Material Science|4
-S4|EE221|Electrical Machines-I|5
-S4|EO202|Digital Circuits|3
-S4|EE291|Exploratory Project|3|P
-S5|EE341|Power System I|5
-S5|EE311|Control System I|4
-S5|EE312|Control System Practice|1|L
-S5|EE331|Power Electronics-I|5
-S5|EO274|Digital Circuit Lab|1
-S5|-|Open Elective 1|3|E
-S5|-|Open Elective 2|3|E
-S6|-|Department Elective 1 (through NPTEL/SWAYAM)|3|E
-S6|EE391/EE392/EE393|Industrial Internship / Research Internship / Start-up & Entrepreneurship|15|P
-S7|EE442|Power System II|4
-S7|EE413|Control System II|3
-S7|EE422|Electrical Machine II|4
-S7|EE432|Power Electronics II|4
-S7|-|Department Elective 2|3|E
-S8|-|Department Elective 3|3|E
-S8|-|Department Elective 4|3|E
-S8|-|Department Elective 5|3|E
-S8|-|Department Elective 6|3|E
-S8|-|Department Elective 7|3|E
-S8|-|HLM Course|3|E
-URL|https://www.iitbhu.ac.in/sites/default/files/mec/doc/mec_btech_2025-26.pdf
-BATCH|UG Course Structure 2025-26 (semester VI is the internship semester; optional B.Tech Honours stream projects not listed)
-B|ME|B.Tech. Mechanical Engineering
-S1|PE101|Elementary Physical Education|2.5
-S1|CP101|Creative Practices|2.5
-S1|HLM101|Universal Human Values|2
-S1|HLM102|English|2
-S1|PHY101|Classical, Relativistic & Quantum Mechanics|5
-S1|MA101|Engineering Mathematics-I|4
-S1|CY101|Chemistry-I|4
-S1|ME103|Engineering Thermodynamics|4
-S1|ME105|Manufacturing Practice-I|1.5|L
-S1|ME104|Engineering Drawing|2.5
-S2|MA102|Engineering Mathematics-II|4
-S2|ME102|Engineering Mechanics|4
 S2|CSO101|Computer Programming|5
-S2|ME106|Manufacturing Practice-II|1.5|L
-S2|ME111|Machine Drawing|1.5
-S2|-|Humanistic Department Course (HLM)|3|E
-S2|ME108|Materials for Mechanical Engineering|2
-S3|EO101|Fundamentals of Electrical Engineering|4
-S3|ME201|Mechanics of Material|3
-S3|ME203|Fluid Mechanics and Fluid Machinery|4
-S3|ME205|Manufacturing Technology|4
-S3|ME207|Mechanical Measurements|2
-S3|-|Humanistic Department Course (HLM)|3|E
-S4|MA203|Numerical Techniques|4
-S4|ME202|Kinematics of Machines|3
-S4|ME204|Mechanics of Deformable Solids|4
-S4|ME206|Heat and Mass Transfer|4
-S4|ME208|Metal Machining and Machine Tools|4
-S4|ME212|Exploratory Project|3|P
-S5|-|Open Elective 1|3|E
-S5|ME301|Fundamentals of Machine Design|3
-S5|ME303|Dynamics of Machines|3
-S5|ME305|Industrial Management|3
-S5|MA202|Probability and Statistics|4
-S5|EO103|Basic Electrical Engineering Lab|1
-S5|-|Departmental Elective 1|3|E
-S6|-|Internship|15|P
-S6|-|Swayam/NPTEL Course|3|E
-S7|ME401|Design of Machine Elements|4
-S7|ME403|Energy Conversion Systems|4
-S7|ME405|Tool Design and Metrology|4
-S7|-|Open Elective 2|3|E
-S7|-|Departmental Elective 3|3|E
-S7|-|Departmental Elective 4|3|E
-S8|ME402|Turbomachines|3
-S8|-|Humanities, Social Science, Language and Management Course|3|E
-S8|-|Departmental Elective 5|3|E
-S8|-|Departmental Elective 6|3|E
-S8|-|Departmental Elective 7|3|E
-S8|ME412|Computational Mechanics Lab|1
-URL|https://www.iitbhu.ac.in/contents/civ/doc/civ_ug_course.pdf
-BATCH|UG Course Structure 2025-26 onwards (semester VI is the internship semester: NPTEL elective + 15-credit internship; optional B.Tech Honours stream projects not listed)
+S2|ME104|Engineering Drawing|2.5
+S2|ME106|Manufacturing Practices - II|1.5
+S2|CHE101|Chemical Engineering Thermodynamics|4
+S3|MA201|Mathematical Methods|4
+S3|CHO201|Fluid Mechanics|4
+S3|MO201|Material Science|3
+S3|CHE201|Fluid Particle Mechanics|2
+S3|CHE202|Chemical Reaction Engineering|3
+S3|CHE203|Heat Transfer Operations|3
+S3|CHE291|Exploratory Project|3
+S4|MA203|Numerical Techniques|3
+S4|CHE204|Mass Transfer Operations I|3
+S4|CHE205|Process Dynamics & Control|3
+S4|CHE221|Industrial Pollution and Control|3
+S4|CHE222|Computational Chemical Engineering|2
+S4|CHE281|Fluid Particle Mechanics Lab|1
+S4|CHE282|Chemical Reaction Engineering Lab|1
+S4|-|Department Elective 1|3
+S4|-|HLM-2|3
+S5|CHE311|Mass Transfer Operations II|3
+S5|CHE312|Transport Phenomena|3
+S5|CHE313|Process Instrumentation|2
+S5|CHE314|Energy Resource Utilization|3
+S5|CHE381|Heat Transfer Operations Lab|1
+S5|CHE382|Instrumentation and Process Control Lab|1
+S5|CHE383|Industrial Pollution and Control Lab|1
+S5|CHE384|Energy Resource Utilization Lab|1
+S5|-|Open Elective - 1|3
+S6|CHE391/CHE392/CHE393|Internship|15
+S6|-|Department Elective 2 (SWAYAM/NPTEL)|3
+S7|CHE481|Mass Transfer Operations Lab|1
+S7|CHE401|Chemical Technology|2
+S7|CHE482|Chemical Technology & Instrumental Analysis Lab|1
+S7|-|Department Elective 3|3
+S7|-|Department Elective 4|3
+S7|-|Department Elective 5|3
+S7|-|Open Elective - 2|3
+S7|-|HLM-3|3
+S8|CHE421|Process Equipment Design|3
+S8|CHE422|Process Plant Design & Economics|3
+S8|-|Department Elective 6|3
+S8|-|Department Elective 7|3
+S8|-|Department Elective 8|3
+S8|-|HLM-4|3
+POOL|CHE231|Biochemical Engineering
+POOL|CHE241|Fluidization Engineering
+POOL|CHE251|Safety and Hazard Analysis
+POOL|CHE232|Advanced Chemical Reaction Engineering
+POOL|CHE551|Solar Energy Engineering
+POOL|CHE531|Heterogeneous Catalysis
+POOL|CHE541|New Separation Processes
+POOL|CHE441|Petroleum Refinery Engineering
+POOL|CHE532|Kinetics of Complex Reactions
+POOL|CHE533|Corrosion Engineering
+POOL|CHE502|Chemical Process Design
+POOL|CHE542|Membrane Separation Processes
+POOL|CHE534|Applied Biochemical Engineering
+POOL|CHE543|Advanced Fluidization Engineering
+POOL|CHE552|Renewable Energy Technology
+POOL|CHE553|Air Pollution Control Technology
+POOL|CHE561|Polymer Rheology
+POOL|CHE562|Fundamentals of Microfluidics
+POOL|CHE563|Molecular Simulations
+POOL|CY441|Waste Management Technology
+POOL|CY442|Green Chemistry
+POOL|CY511|Bioinspired Energy Conversion
+POOL|CY532|Statistical Thermodynamics
+POOL|CHE503|Advanced Process Dynamics and Control
+POOL|CHE564|Modeling and Simulation
+POOL|CHE544|Multi Component Separation
+POOL|CHE554|Fuel Cell Technology
+POOL|CHE555|Solid Waste Management and Utilization
+POOL|CHE504|Chemical Reactor Design and Analysis
+POOL|CHE565|Nanoscience and Technology
+POOL|CHE556|Water Pollution Control Technology
+POOL|CHE521|Polymer Science & Technology
+POOL|CHE566|Computational Fluid Dynamics
+POOL|CHE535|Electrochemical Engineering
+POOL|CHE567|Artificial Intelligence in Chemical Engineering
+POOL|CHE557|Reliability and Risk Analysis in Process Industries
+POOL|CHE571|Instrumental Analysis and Analytical Techniques
+POOL|CHE572|Research Methodology
+POOL|CHE545|Multi-phase Flow
+POOL|CHE536|Design and Analysis of Bioreactor
+POOL|CY438|Electrochemistry and Surface Phenomena
+POOL|CY447|Instrumental Methods of Chemical Analysis
+POOL|CY449|Environmental Impact and Risk Assessment
+URL|https://www.iitbhu.ac.in/sites/default/files/civ/doc/civ_ug_course.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
 B|CE|B.Tech. Civil Engineering
 S1|HLM101|Universal Human Values|2
 S1|PE101|Elementary Physical Education|2.5
@@ -221,7 +178,7 @@ S1|CY101|Chemistry-I|4
 S1|MA101|Engineering Mathematics-I|4
 S1|ME102|Engineering Mechanics|4
 S1|ME104|Engineering Drawing|2.5
-S1|ME106|Manufacturing Practices-II|1.5|L
+S1|ME106|Manufacturing Practices-II|1.5
 S2|MA102|Engineering Mathematics-II|4
 S2|CSO101|Computer Programming|5
 S2|CE101|Basic Surveying|3
@@ -229,15 +186,14 @@ S2|CE102|Surveying Laboratory|1.5
 S2|CE103|Building Materials and Construction|2
 S2|CE104|Concrete Laboratory|1
 S2|CE105|Building Planning, Drawing and Estimation|1.5
-S2|-|HLM Course|3|E
+S2|-|HLM Course|3
 S3|CE201|Mechanics of Solids|3
 S3|CE202|Engineering Geology|3
 S3|EO101|Fundamentals of Electrical Engineering|4
 S3|CE203|Engineering Geology Laboratory|1
-S3|MA201|Mathematical Methods|4
-S3|BC102|Biology for Engineers|3
+S3|MA201|Mathematical Methods (or BC102 Biology for Engineers, 3 credits - study only one)|4
 S3|CE211|Fluid Mechanics and Hydraulics|3
-S3|-|HLM Course|3|E
+S3|-|HLM Course|3
 S4|MA203|Numerical Techniques|4
 S4|CE221|Geotechnical Engineering - I|3
 S4|CE231|Structural Mechanics - I|2
@@ -247,28 +203,1065 @@ S4|CE222|Geotechnical Engineering Laboratory|1
 S4|CE242|Environmental Engineering Laboratory|1
 S4|CE252|Transportation Engineering Laboratory|1
 S4|EO103|Basic Electrical Engineering Laboratory|1
-S4|CE291|Exploratory Project|3|P
+S4|CE291|Exploratory Project|3
 S5|CE321|Geotechnical Engineering - II|2
 S5|CE351|Transportation Engineering - II|2
 S5|CE331|Structural Mechanics - II|2
 S5|CE341|Environmental Engineering - II|2
-S5|CE333|Drawing & Detailing of RC Structures|1|L
+S5|CE333|Drawing & Detailing of RC Structures|1
 S5|CE332|Design of RC Structures|3
-S5|-|Open Elective I|3|E
-S5|-|Open Elective II|3|E
-S6|-|Internship Semester|15|P
-S6|-|Department Elective 1 (NPTEL)|3|E
+S5|-|Open Elective I|3
+S5|-|Open Elective II|3
+S6|-|Internship Semester|15
+S6|-|Department Elective 1 (NPTEL)|3
 S7|CE431|Design of Steel Structure|2
-S7|CE432|Drawing & Detailing of Steel Structures|1|L
+S7|CE432|Drawing & Detailing of Steel Structures|1
 S7|CE411|Open Channel Flow|3
 S7|CE412|Hydraulics Laboratory|1
 S7|CE401|Construction Economics and Management|3
-S7|-|Department Elective 2|3|E
+S7|-|Department Elective 2|3
 S7|CE433|Structural Engineering Laboratory|1
-S7|-|HLM Course|3|E
+S7|-|HLM Course|3
 S8|CE413|Engineering Hydrology|2
-S8|-|Department Elective 3|3|E
-S8|-|Department Elective 4|3|E
-S8|-|Department Elective 5|3|E
-S8|-|Department Elective 6|3|E
-S8|-|Department Elective 7|3|E
+S8|-|Department Elective 3|3
+S8|-|Department Elective 4|3
+S8|-|Department Elective 5|3
+S8|-|Department Elective 6|3
+S8|-|Department Elective 7|3
+POOL|CE434|Prestressed Concrete Design
+POOL|CE426|Introduction to FEM in Civil Engineering Applications
+POOL|CE451|Traffic Engineering
+POOL|CE404|Fundamental of Structural Dynamics
+POOL|CE416|Irrigation Engineering
+POOL|CE435|Introduction to Composite Materials
+POOL|CE453|Airport Engineering
+POOL|CE442|Advanced Water & Waste Water Treatment Engineering
+POOL|CE425|Geotechnical Engineering Design
+POOL|CE414|Design of Hydraulic Structure
+POOL|CE423|Introduction to Geotechnical Earthquake Engineering
+POOL|CE436|Matrix Analysis of Structures
+POOL|CE443|Environmental Pollution & Control
+POOL|CE437|Bridge Engineering
+POOL|CE415|River Engineering
+POOL|CE424|Applications of Geosynthetics in Civil Engineering
+POOL|CE438|Advanced Design of RC Structures
+POOL|CE444|Solid and Hazardous Waste management
+POOL|CE452|Advanced Transportation Engineering
+POOL|CE417|Urban Hydrology and Hydraulics
+POOL|CE422|Ground Modification and soil stabilisation
+POOL|CE441|Conveyance of Water and Waste Water
+POOL|CE402|Optimization Method
+POOL|CE439|Structural Health Monitoring
+POOL|CE454|Pavement Material
+POOL|CE418|Hydraulic Modeling
+POOL|CE421|Introductory Rock Mechanics
+POOL|CE461|Geoinformatics
+POOL|CE430|Repair, retrofitting, and rehabilitation of Structures
+POOL|CE403|Disaster Management
+POOL|CE455|Transportation and Sustainability
+URL|https://www.iitbhu.ac.in/contents/cse/doc/cse_ug_25-26.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|CSE|B.Tech. Computer Science and Engineering
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY101|Classical, Quantum & Relativistic Mechanics|5
+S1|MA101|Engineering Mathematics - I|4
+S1|CSO101|Computer Programming|5
+S1|ME104|Engineering Drawing|2.5
+S2|MA102|Engineering Mathematics - II|4
+S2|EO101|Fundamentals of Electrical Engineering|4
+S2|CSE101|Data Structures|4
+S2|EO201|Digital Circuits|3
+S2|-|HLM Course 1|3
+S3|MA201|Mathematical Methods|4
+S3|EO102|Fundamentals of Electronics Engineering|5
+S3|CSE201|Information Technology Workshop|4
+S3|CSE202|Computer Organization and Architecture|4
+S3|MA251|Discrete Mathematics|3
+S3|EO103|Basic Electrical Engineering Lab|1
+S3|EO207|Digital Circuits Lab|1
+S4|MA202|Probability and Statistics|4
+S4|CSE203|Algorithms|4
+S4|CSE204|Operating Systems|4
+S4|CSE205|Theory of Computation|3
+S4|CSE206|Exploratory Project|3
+S4|-|Department Elective 1|3
+S5|CSE301|Database Management System|4
+S5|CSE302|Computer Networks|4
+S5|CSE303|Compiler Design|4
+S5|-|Department Elective 2|3
+S5|-|Open Elective 1|3
+S6|CSE304|Project / Industrial Project / Industrial Training|15
+S6|-|Department Elective 3|3
+S7|MA441|Mathematical Modeling and Simulation|4
+S7|CSE401|Scientific Computing Lab-1|2.5
+S7|MA341|Graph Theory & Applications|3
+S7|-|Department Elective 4|3
+S7|-|Department Elective 5|3
+S7|-|HLM Course 2|3
+S8|CSE402|Software Engineering|3
+S8|CSE403|Scientific Computing Lab-II|3
+S8|MA453|Optimization Techniques|4
+S8|-|Department Elective 6|3
+S8|-|HLM Course 3|3
+S8|-|Open Elective 2|3
+POOL|CSE207|Artificial Intelligence
+POOL|CSE208|Advanced Data Structures
+POOL|CSE209|Image and Video Processing
+POOL|CSE210|Introduction to High Performance Computing
+POOL|CSE305|Parallel Computing
+POOL|CSE306|Wireless Body Area Network
+POOL|CSE307|Web Science
+POOL|CSE308|Software Engineering Project Management
+POOL|CSE309|Information Retrieval
+POOL|CSE310|Robotics
+POOL|CSE311|Software Architecture
+POOL|CSE312|Indian Traditions of Mathematics and Astronomy
+POOL|CSE313|Computer Vision
+POOL|CSO314|Powers of AI
+POOL|MA452|Operations Research
+POOL|CSE314|NPTEL/SWAYAM
+POOL|CSE404|Intelligent Computing
+POOL|CSE405|Data Mining
+POOL|CSE406|Computer Graphics
+POOL|CSE407|Quantum Computing
+POOL|CSE408|Ubiquitous Computing
+POOL|CSE409|Biometrics
+POOL|CSE410|Deep Learning
+POOL|CSE411|Cyber Physical Systems
+POOL|CSE412|Introduction to Cryptography
+POOL|CSE414|Introduction to Natural Language Processing
+POOL|CSE415|Pattern Recognition
+POOL|CSE416|Game Theory
+POOL|CSE417|Distributed Computing
+POOL|CSE418|Neural Networks
+POOL|CSE419|Fault Tolerant Computing
+POOL|CSE420|Advanced Software Engineering
+POOL|CSE421|Bio-Informatics Algorithms
+POOL|CSE422|Parallel Algorithms
+POOL|CSE423|Network Security
+POOL|CSE424|Cloud Computing
+POOL|CSE425|Modern Cryptography
+POOL|CSE426|Learning with Graphs
+POOL|CSE427|Machine Learning
+POOL|CSE428|Soft Computing
+POOL|CSE429|Advanced Database Management Systems
+POOL|CSE430|Offensive and Defensive Security
+POOL|CSE431|Approximation Algorithms
+POOL|CSO432|AI for Programmers
+URL|https://www.iitbhu.ac.in/sites/default/files/eee/doc/eee_btech_course.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|EE|B.Tech. Electrical Engineering
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY102|Introduction to Engineering Electromagnetics|5
+S1|CY101|Chemistry-I|4
+S1|MA101|Engineering Mathematics-I|4
+S1|CSO101|Computer Programming|5
+S1|ME105|Manufacturing Practice-I|1.5
+S2|ME104|Engineering Drawing|2.5
+S2|-|HLM Course|3
+S2|EO102|Fundamentals of Electronics Engineering|5
+S2|EE101|Electrical Circuits & Measurements|4
+S2|EE102|Electrical Engineering Laboratory|1.5
+S2|MA202|Probability and Statistics|4
+S3|-|HLM Course|3
+S3|MA201|Mathematical Methods|4
+S3|ME101|Fundamentals of Mechanical Engineering|4
+S3|EO201|Network Analysis and Synthesis|4
+S3|EE203|Fundamentals of Signals and Systems|4
+S4|MA203|Numerical Techniques|4
+S4|EE204|Electrical Engineering Practice|1.5
+S4|MO201|Material Science|4
+S4|EE221|Electrical Machines-I|5
+S4|EO202|Digital Circuits|3
+S4|EE291|Exploratory Project|3
+S5|EE341|Power System I|5
+S5|EE311|Control System I|4
+S5|EE312|Control System Practice|1
+S5|EE331|Power Electronics-I|5
+S5|EO274|Digital Circuit Lab|1
+S5|-|Open Elective 1|3
+S5|-|Open Elective 2|3
+S6|-|Department Elective 1 (through NPTEL/SWAYAM)|3
+S6|EE391/EE392/EE393|Industrial Internship / Research Internship / Start-up & Entrepreneurship|15
+S7|EE442|Power System II|4
+S7|EE413|Control System II|3
+S7|EE422|Electrical Machine II|4
+S7|EE432|Power Electronics II|4
+S7|-|Department Elective 2|3
+S8|-|Department Elective 3|3
+S8|-|Department Elective 4|3
+S8|-|Department Elective 5|3
+S8|-|Department Elective 6|3
+S8|-|Department Elective 7|3
+S8|-|HLM Course|3
+POOL|EE423|Fundamentals of Electrical Drives
+POOL|EE443|Reliability Analysis of Modern Power System
+POOL|EE414|Multiagent Systems
+POOL|EE405|Electromagnetic Field Analysis and Insulation Design
+POOL|EE406|Optimization Techniques in Electrical Engineering
+POOL|EC322|Embedded Systems
+POOL|EE444|Power Quality
+POOL|EE424|Electric Vehicle Technologies
+POOL|EE407|Physical Significance of Mathematical Methods
+POOL|EE408|AI Applications in Electrical Engineering
+POOL|EE445|High Voltage Engineering
+POOL|EE415|Optimal Control
+POOL|EE425|Special Electrical Machines
+POOL|EE426|Power Semiconductor Controlled Drives
+POOL|EE433|Advanced Power Electronics
+POOL|EE446|Advanced Power System Protection
+POOL|EE416|Adaptive Control
+POOL|EE447|Smart Grid
+POOL|EE409|Machine Learning In Electrical Engineering
+POOL|EE448|Condition Monitoring for Power Apparatus Insulation
+POOL|EE417|Digital Control
+POOL|EE449|EHV AC & DC Power Transmission
+URL|https://www.iitbhu.ac.in/sites/default/files/ece/doc/ece_final_ug_courses.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|ECE|B.Tech. Electronics Engineering
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY102|Introduction to Engineering Electromagnetics|5
+S1|MA101|Engineering Mathematics-I|4
+S1|CSO101|Computer Programming|5
+S1|ME106|Manufacturing Practice-II|1.5
+S1|ME104|Engineering Drawing|2.5
+S2|PHY101|Classical, Relativistic & Quantum Mechanics|5
+S2|MA102|Engineering Mathematics-II|4
+S2|EO101|Fundamentals of Electrical Engineering|4
+S2|CSO102|Data Structures|3
+S2|EC171|Electronic Circuit Workshop|2.5
+S2|-|HLM Course|3
+S3|MA201|Mathematical Methods|4
+S3|MO201|Material Science|4
+S3|EO201|Network Analysis & Synthesis|4
+S3|EC201|Solid State Electronic Devices|3
+S3|EC202|Signals & Systems|3
+S3|EO103|Basic Electrical Engineering Lab|1
+S3|EC203|Digital Circuits & Systems|3
+S4|ME101|Fundamentals of Mechanical Engineering|4
+S4|ME105|Manufacturing Practice-I|1.5
+S4|EC204|Analog Circuits & Systems|3
+S4|EC211|Communication Systems|4
+S4|EC241|Electromagnetic Waves & Transmission Lines|3
+S4|EC271|Electronic Devices & Circuits Lab|1
+S4|EC272|Digital Circuits & Systems Lab|1
+S4|EC273|Communication Systems Lab|1
+S4|EC291|Exploratory Project|3
+S5|EC341|Antennas & Propagation|3
+S5|EC331|Microelectronics|3
+S5|EC311|Digital Signal Processing|3
+S5|EC321|Microprocessor Engineering|3
+S5|-|Department Elective 1|3
+S5|-|Open Elective 1|3
+S5|EC371|Microprocessor Engineering Lab|1
+S6|-|Swayam/NPTEL Course|3
+S6|EC391|Internship|15
+S7|EC441|Microwave Engineering|3
+S7|EC431|Digital VLSI Design|3
+S7|-|Department Elective 2|3
+S7|-|Department Elective 3|3
+S7|-|Open Elective 2|3
+S7|-|HLM Course|3
+S8|EC412|Wireless Communication|3
+S8|-|Department Elective 4|3
+S8|-|Department Elective 5|3
+S8|-|Department Elective 6|3
+S8|EC471|Computer Aided Design and Simulation|1.5
+S8|-|HLM Course|3
+S8|EC472|Microwave Engineering Lab|1.5
+POOL|EC312|Communication Networks
+POOL|EC322|Embedded System Design
+POOL|EC332|Optoelectronic Devices
+POOL|EE311|Control Systems
+POOL|PHY201|Quantum Physics
+POOL|EC411|Optical Communication
+POOL|EC421|Advanced Digital Design
+POOL|EC401|Artificial Intelligence
+POOL|EC402|Internet of Things
+POOL|EC432|Advanced VLSI Technology
+POOL|EC442|RF Circuit Design
+POOL|EC443|Applications of Microwave
+POOL|EC593|MIC & MMIC
+POOL|EC597|Microwave Solid State Devices & Applications
+POOL|EC599|Radar System
+POOL|EC585|Computational Signal Processing
+POOL|EC587|Advanced Wireless Sensor Networks
+POOL|EC591|Modern Coding Theory
+POOL|EC565|Physics of Nano-Devices
+POOL|EC567|Hybrid Integrated Circuits
+POOL|EC577|FPGA Design Fundamentals
+POOL|EC583|5G and Beyond Wireless Technology
+POOL|EC413|Information Theory
+POOL|EC414|Stochastic Processes
+POOL|EC415|Optimization Methods for Signal Processing
+POOL|EC422|Digital Image Processing
+POOL|EC423|Robotics and Autonomous Systems
+POOL|EC424|Logic Design of Digital Systems
+POOL|EC425|Switching Theory, Finite Machines & Automata
+POOL|EC433|Advanced Field Effect Devices
+POOL|EC434|Analog IC Design
+POOL|EC435|Memory Technology & Neuromorphic Computing
+POOL|EC444|Microwave Tubes
+POOL|EC592|Microwave Communication Systems
+POOL|EC594|Milli-meter Wave Devices and Systems
+POOL|EC437|Semiconductor Characterization and Metrology
+POOL|EC417|Advanced Signal Processing
+POOL|EC596|Electromagnetic Metamaterials and Metasurfaces
+POOL|EC598|Advanced Satellite Communication
+POOL|EC580|MIMO Signal Processing
+POOL|EC584|Data Communication Network
+POOL|EC566|Hetrojunction Devices and Technology
+POOL|EC572|Cyber-Physical Systems Design
+URL|https://www.iitbhu.ac.in/sites/default/files/mec/doc/mec_btech_2025-26.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|ME|B.Tech. Mechanical Engineering
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY101|Classical, Relativistic & Quantum Mechanics|5
+S1|MA101|Engineering Mathematics-I|4
+S1|CY101|Chemistry-I|4
+S1|ME103|Engineering Thermodynamics|4
+S1|ME105|Manufacturing Practice-I|1.5
+S1|ME104|Engineering Drawing|2.5
+S2|MA102|Engineering Mathematics-II|4
+S2|ME102|Engineering Mechanics|4
+S2|CSO101|Computer Programming|5
+S2|ME106|Manufacturing Practice-II|1.5
+S2|ME111|Machine Drawing|1.5
+S2|-|Humanistic Department Course (HLM)|3
+S2|ME108|Materials for Mechanical Engineering|2
+S3|EO101|Fundamentals of Electrical Engineering|4
+S3|ME201|Mechanics of Material|3
+S3|ME203|Fluid Mechanics and Fluid Machinery|4
+S3|ME205|Manufacturing Technology|4
+S3|ME207|Mechanical Measurements|2
+S3|-|Humanistic Department Course (HLM)|3
+S4|MA203|Numerical Techniques|4
+S4|ME202|Kinematics of Machines|3
+S4|ME204|Mechanics of Deformable Solids|4
+S4|ME206|Heat and Mass Transfer|4
+S4|ME208|Metal Machining and Machine Tools|4
+S4|ME212|Exploratory Project|3
+S5|-|Open Elective 1|3
+S5|ME301|Fundamentals of Machine Design|3
+S5|ME303|Dynamics of Machines|3
+S5|ME305|Industrial Management|3
+S5|MA202|Probability and Statistics|4
+S5|EO103|Basic Electrical Engineering Lab|1
+S5|-|Department Elective 1|3
+S6|-|Internship|15
+S6|-|Department Elective 2 (Swayam/NPTEL)|3
+S7|ME401|Design of Machine Elements|4
+S7|ME403|Energy Conversion Systems|4
+S7|ME405|Tool Design and Metrology|4
+S7|-|Open Elective 2|3
+S7|-|Department Elective 3|3
+S7|-|Department Elective 4|3
+S8|ME402|Turbomachines|3
+S8|-|Humanities, Social Science, Language and Management Course|3
+S8|-|Department Elective 5|3
+S8|-|Department Elective 6|3
+S8|-|Department Elective 7|3
+S8|ME412|Computational Mechanics Lab|1
+POOL|ME321|Operations Research
+POOL|ME322|Engineering Economics
+POOL|ME331|Computer-aided Design
+POOL|ME332|Mechanical Vibrations
+POOL|ME333|Composite Materials
+POOL|ME334|Tribology
+POOL|ME335|Control Systems Engineering
+POOL|ME341|Robotics
+POOL|ME342|Welding Engineering
+POOL|ME343|Unconventional Machining Processes
+POOL|ME344|Metallurgy of Casting and welding
+POOL|ME351|Refrigeration & Air-conditioning
+POOL|ME352|Automobile Engineering
+POOL|ME353|Internal Combustion Engine
+POOL|ME354|Computational Fluid Dynamics
+POOL|ME421|Production Planning and Control
+POOL|ME422|Management Information System
+POOL|ME423|Applied Evolutionary Algorithms for Optimization Problems
+POOL|ME431|Mechatronics
+POOL|ME432|Finite Element Method
+POOL|ME433|Experimental Mechanics & NDT
+POOL|ME434|Theory of elasticity
+POOL|ME435|Elasticity and Plasticity of large deformations
+POOL|ME441|Principles of Materials Selection
+POOL|ME442|Mechanical Behaviour of Engineering Materials
+POOL|ME443|Materials for Tribological Applications
+POOL|ME444|Characterization of Engineering Materials
+POOL|ME445|Solid State Joining Techniques
+POOL|ME451|Combustion Technology
+POOL|ME452|Power Generation
+POOL|ME453|Non-Conventional Energy Resources
+POOL|ME454|Intellectual Property Rights
+POOL|ME461|Forecasting and Time Series Analysis
+POOL|ME462|Facility Planning : Layout and Location
+POOL|ME463|Simulation for Decision Making
+POOL|ME464|Supply Chain Management
+POOL|ME465|Design of Production System
+POOL|ME466|Total Quality Management
+POOL|ME471|Biomaterials
+POOL|ME472|Smart Materials and Structures
+POOL|ME473|Fracture Mechanics
+POOL|ME474|Vehicle Dynamics
+POOL|ME475|Theory of Plasticity
+POOL|ME476|Impact Dynamics and Crashworthiness
+POOL|ME477|Continuum Mechanics
+POOL|ME478|Product Design
+POOL|ME479|Micro-Electro-Mechanical Systems
+POOL|ME481|Lasers in Manufacturing Technology
+POOL|ME482|Tribology of Manufacturing Processes
+POOL|ME483|Theory of Abrasive Machining
+POOL|ME484|Green Manufacturing
+POOL|ME485|Additive Manufacturing
+POOL|ME491|Thermal Management of Electronic System
+POOL|ME492|Sustainable Energy Technologies
+POOL|ME493|Bio Transport Mechanism
+POOL|ME494|Wind Power Meteorology
+URL|https://www.iitbhu.ac.in/sites/default/files/met/doc/met_ug.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed; Universal Human Values is printed in both semester I and semester VII (the printed total of 159 matches counting it once)
+B|MET|B.Tech. Metallurgical Engineering
+S1|H101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HL101|English|2.5
+S1|PHY102|Physics - II: Introduction to Electromagnetics|5
+S1|MA101|Engineering Mathematics - I|4
+S1|CY101|Chemistry-1|4
+S1|CSO101|Computer Programming|5
+S1|ME105|Manufacturing Practices - I|1.5
+S1|MT101|Introduction to Metallurgy and Materials Engineering|2
+S2|PHY101|Physics I: Classical, Quantum & Relativistic Mechanics|5
+S2|MA102|Engineering Mathematics - II|4
+S2|EO102|Fundamentals of Electronics Engineering|5
+S2|MT201|Structure of Materials|3
+S2|MT102|Metallurgical Thermodynamics and Kinetics|3
+S2|ME104|Engineering Drawing|2.5
+S3|MO102|Transport Phenomena|3
+S3|ME214|Mechanics of Materials|4
+S3|MT202|Principles of Extractive Metallurgy|3
+S3|MT203|Materials Testing|3
+S3|MT205|Phase Diagrams|3
+S3|MT206|Materials Testing Practical|1.5
+S3|MT204|Extractive Metallurgy Practical|1.5
+S3|MT291|Exploratory Project|3
+S4|MT321|Phase Transformations|3
+S4|MT211|Iron Making Technologies|3
+S4|MT221|Metallography Techniques|3
+S4|MT301|Mechanics of Deformation and Fracture|3
+S4|MT302|Non-Ferrous Extractive Metallurgy|3
+S4|MT313|Ferrous Metallurgy Practical|1.5
+S4|MT206|Transport Phenomena Practical|1.5
+S4|MT222|Metallography Techniques Practical|1.5
+S5|MT311|Steel Making Technologies|3
+S5|MT304|Heat Treatment|3
+S5|MT323|Mechanical Behaviour of Materials|3
+S5|MT314|Materials Processing Technologies|3
+S5|MT305|Heat Treatment Practical|1.5
+S5|MT411|Materials Processing Practical|1.5
+S5|-|Open Elective (OE) - 1|3
+S5|-|Open Elective (OE) - 2|3
+S6|-|Industrial/Research Internship|15
+S6|-|HLM-1 from NPTEL/SWAYAM|3
+S7|-|Department Elective (DE)-1|3
+S7|-|Department Elective (DE)-2|3
+S7|-|Department Elective (DE)-3|3
+S7|-|HLM-2|3
+S7|MT404|Modelling and Simulation in Metallurgy|3
+S7|IH101|Universal Human Values|2
+S8|-|HLM-3|3
+S8|-|Department Elective (DE) - 4|3
+S8|-|Department Elective (DE) - 5|3
+S8|-|Department Elective (DE) - 6|3
+S8|-|Department Elective (DE) - 7|3
+S8|MT402|Electrometallurgy and Corrosion Practical|1
+S8|MT409|Modelling and Simulation in Metallurgy Practical|1.5
+POOL|MT541|Solidification Processing
+POOL|MT583|Stainless Steel Technologies
+POOL|MT425|Powder Metallurgy
+POOL|MT324|Electronic and Magnetic Materials
+POOL|MT401|Electrometallurgy and Corrosion
+POOL|MT552|Failure Analysis
+POOL|MT502|Advanced X-ray and Electron Metallography
+POOL|MT322|Instrumental Analysis
+POOL|MT303|Nuclear Metallurgy
+POOL|MT413|Computational Thermodynamics of Materials
+POOL|MT312|Fuels and Refractories
+POOL|MT524|Physical Metallurgy of Alloy Steels
+POOL|MT406|Advanced Processing Technologies
+POOL|MT522|Heat Treatment of Advanced Ferrous Alloys
+POOL|MT542|Near-Net Shape Processing of Materials
+POOL|MT306|Composite Materials
+POOL|MT315|Alternative Routes of Iron and Steel Making
+POOL|MT568|Metal Joining Technologies
+POOL|MT413|Non-metallic Materials
+POOL|MT423|Computational Design of Materials
+POOL|MT426|Machine Learning in Material and Metallurgical Engineering
+URL|https://www.iitbhu.ac.in/sites/default/files/min/doc/min_btech_coursce.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|MIN|B.Tech. Mining Engineering
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY101|Physics - I: Classical, Quantum & Relativistic Mechanics|5
+S1|CY101|Chemistry - I|4
+S1|MA101|Engineering Mathematics - I|4
+S1|ME105|Manufacturing Practice - I|1.5
+S1|ME102|Engineering Mechanics|4
+S1|MN111|Mine Development|3
+S2|MA102|Engineering Mathematics - II|4
+S2|ME104|Engineering Drawing|2.5
+S2|CSO101|Computer Programming|5
+S2|MN121|Mining Geology|4
+S2|MN122|Mining Machinery|3
+S2|-|HLM-1 Humanities, Language and Management Course|3
+S3|MN231|Rock Mechanics|4
+S3|EO101|Fundamentals of Electrical Engineering|4
+S3|ME106|Manufacturing Practice - II|1.5
+S3|CHO102|Fluid Mechanics|4
+S3|MN233|Drilling & Blasting Technology|3
+S3|-|HLM-2 Humanities, Language and Management Course|3
+S4|MN232|Practices of Mine Design|2.5
+S4|EO103|Basic Electrical Engineering Lab|1
+S4|MA202|Probability and Statistics|4
+S4|MN241|Underground Mine Environment & Ventilation|4
+S4|MN242|Mine Surveying|5
+S4|MN245|Exploratory Project|3
+S5|MN351|Ground Control|4
+S5|MN352|Surface Mining|4
+S5|MN353|Underground Metalliferous Mining|4
+S5|MN354|Underground Coal Mining|3
+S5|-|Open Elective - 1|3
+S5|-|Open Elective - 2|3
+S6|-|Internship|15
+S6|-|NPTEL/SWAYAM Department Elective 2|3
+S7|MN471|Mine Legislations|3
+S7|MN472|Operations Research in Mining|4
+S7|-|Department Elective (DE) - 1|4
+S7|-|Department Elective (DE) - 2|4
+S7|-|HLM-3 Humanities, Language and Management Course|3
+S8|MN481|Mineral Processing|4
+S8|MN482|Mine Planning|3
+S8|-|Department Elective (DE) - 3|3
+S8|-|Department Elective (DE) - 4|4
+S8|-|Department Elective (DE) - 5|3
+POOL|MN473|Industrial Safety Engineering
+POOL|MN474|Mine Disasters
+POOL|MN475|Numerical methods in geomechanics
+POOL|MN476|Data Analytics
+POOL|MN483|Mineral Economics
+POOL|MN484|Project Management
+POOL|MN485|AI-ML Application in Mining
+POOL|MN486|Env Management in Mines
+POOL|MN487|Rock Instrumentation
+POOL|MN488|Principles of Mechanical Excavation in Rockmass
+URL|https://www.iitbhu.ac.in/sites/default/files/phe/doc/btech_phe_course.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|PHE|B.Tech. Pharmaceutical Engineering and Technology
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PH101|Biology|4
+S1|CY101|Chemistry - I|4
+S1|PHY102|Introduction to Engineering Electromagnetics|5
+S1|ME103|Engineering Thermodynamics|4
+S1|PH103|Essentials of Biochemistry|4
+S1|ME105|Manufacturing Practice - I|1.5
+S2|ME104|Engineering Drawing|2.5
+S2|MA202|Probability and Statistics|4
+S2|PH102|Basics of Pharmaceutical Sciences|3.5
+S2|CSO101|Computer Programming|5
+S2|ME106|Manufacturing Practice - II|1.5
+S2|-|HLM Course|3
+S3|MO201|Materials Science|4
+S3|PH202|Human Physiology|3
+S3|MA101|Engineering Mathematics - I|4
+S3|PH211|Physical Pharmaceutics|3.5
+S3|PH221|Pharmaceutical Chemistry|3.5
+S3|-|HLM Course|3
+S4|CHO208|Heat and Mass Transfer|4
+S4|PH231|General Pharmacology|4
+S4|PH241|General Pharmacognosy|4
+S4|PH251|Pharmaceutical Analysis|3
+S4|PH201|Microbiology and Biotechnology|3
+S4|PH291|Exploratory Project|3
+S5|PH320|Bioorganic and Medicinal Chemistry|3
+S5|PH311|Pharmaceutical Technology|3
+S5|PH331|General Pharmacotherapeutics|2
+S5|PH301|Pharmaceutical Jurisprudence|2
+S5|-|Department Elective - 1|3
+S5|-|Department Elective - 2|3
+S6|PH391|Industrial/research internship/Start-up or Entrepreneurship|15
+S6|-|NPTEL/SWAYAM course|2
+S7|PH451|Pharmaceutical Instrumental Analysis|4
+S7|PH440|Natural Drugs and Excipients|3.5
+S7|-|Department Elective - 3|3
+S7|-|Department Elective - 4|3
+S7|-|HLM Course|3
+S7|-|Open Elective - 1|3
+S8|PH412|Dosage Formulation Design|4
+S8|PH413|Nanotechnology in Drug Delivery|4
+S8|-|Department Elective - 5|3
+S8|-|Department Elective - 6|3
+S8|-|Open Elective - 2|3
+POOL|PH321|Chemistry of Synthetic Drugs
+POOL|PH342|Traditional Drugs and Phytotherapy
+POOL|PH312|Hospital and Clinical Pharmacy
+POOL|PH401|Drug Discovery Technology
+POOL|PH411|Biopharmaceutics
+POOL|PH441|Herbal Drug Technology
+POOL|PH521|Advanced Medicinal Chemistry
+POOL|PH534|Applied Pharmacology
+POOL|PH515|Industrial Pharmacy
+POOL|PH443|Nutraceuticals and Herbal Cosmetics
+POOL|PH525|Computational Drug Design
+POOL|PH536|Toxicology
+URL|https://www.iitbhu.ac.in/sites/default/files/mst/doc/mst_idd_prog_2025_25.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed; B.Tech. structure printed in the School's IDD programme document
+B|MST|B.Tech. Materials Science and Technology
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|CY101|Chemistry - I|4
+S1|MA101|Engineering Mathematics - I|4
+S1|CSO101|Computer Programming|5
+S1|MS101|Introduction to Engineering Materials|3
+S1|ME105|Manufacturing Practice - I|1.5
+S1|ME104|Engineering Drawing|2.5
+S2|CY102|Chemistry - II|4
+S2|MA102|Engineering Mathematics - II|4
+S2|ME103|Engineering Thermodynamics|4
+S2|PHY101|Physics-I (Classical, Quantum & Relativistic Mechanics)|5
+S2|ME106|Manufacturing Practice - II|1.5
+S2|-|HLM Course|3
+S3|EO102|Fundamentals of Electronics Engineering|5
+S3|PHY201|Quantum Physics|4
+S3|MS201|Phase Diagrams & Phase Transformations|3
+S3|MS251|Microstructure of Engineering Materials|1
+S3|MS204|Synthesis and Processing of Engineering Materials|3
+S3|MS254|Materials Synthesis Lab|1
+S3|-|HLM Course|3
+S4|MA203|Numerical Techniques|4
+S4|MO102|Transport Phenomenon|4
+S4|CY232|Quantum Chemistry|3
+S4|MS202|Polymeric Materials|3
+S4|MS253|Polymer Synthesis and Characterization Lab|1
+S4|MS221|Crystallography & Crystal Structures|3
+S4|MS291|Exploratory Project|3
+S5|MS311|Polymer Processing|3
+S5|MS351|Processing of Polymers Lab|1
+S5|MS331|Physical Behaviour of Materials|3
+S5|MS352|Physical Behaviour of Materials Lab|1
+S5|MS321|Materials Characterization|3
+S5|MS353|Materials Characterizations Lab|1
+S5|MS304|Introduction to Metal and Alloys|3
+S5|-|Open Elective - 1|3
+S6|MS393|Industrial/Research internship/Start-ups or Entrepreneurship|15
+S7|MS432|Mechanical Behaviour of Materials|3
+S7|MS451|Mechanical Characterizations of Materials|1
+S7|MS539|Computational Materials Science|3
+S7|-|Department Elective (DE) - 1|3
+S7|-|Department Elective (DE) - 2|3
+S7|-|Open Elective - 2|3
+S7|-|HLM Course|3
+S8|MS506|Composite Materials|3
+S8|MS332|Industrial Polymers|3
+S8|-|Department Elective (DE) - 3|3
+S8|-|Department Elective (DE) - 4|3
+S8|-|Department Elective (DE) - 5|3
+S8|-|Department Elective (DE) - 6|3
+POOL|MS533|Nanostructured Materials
+POOL|MS534|Functional Materials
+POOL|MS532|Magnetism & Magnetic Materials
+POOL|MS301|Science of Ceramics
+POOL|CY431|Solid State Chemistry
+POOL|MS333|Semiconducting Materials & Devices
+POOL|MS431|Advanced Ceramics
+POOL|MS337|Biomaterials
+POOL|MS538|Introduction to Quantum Materials
+POOL|CHI461|Instrumental Methods of Chemical Analysis
+POOL|MS412|Thin Films, Interfaces & Multilayers
+POOL|MS504|Organic Electronics & Organic Conductors
+POOL|EP452|Fuel Cell
+POOL|MS422|Diffraction Techniques in Materials Science
+POOL|MS505|Energy Materials
+POOL|MS541|Artificial Intelligence in Materials Science
+POOL|MS537|Photonics Materials
+URL|https://www.iitbhu.ac.in/sites/default/files/bce/doc/bce_idd_2025_26.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed; B.Tech. structure printed in the School's IDD document; some new courses have no code assigned yet
+B|BCE|B.Tech. Biochemical Engineering
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY102|Introduction to Engineering Electromagnetics|5
+S1|CY101|Chemistry - I|4
+S1|MA101|Engineering Mathematics - I|4
+S1|ME103|Engineering Thermodynamics|4
+S1|BC102|Biology for Engineers|3
+S1|ME105|Manufacturing Practice - I|1.5
+S2|PHY101|Classical, Relativistic & Quantum Mechanics|5
+S2|MA102|Engineering Mathematics - II|4
+S2|ME104|Engineering Drawing|2.5
+S2|CSO101|Computer Programming|5
+S2|BC101|Biochemical Engineering Practice|2.5
+S2|ME106|Manufacturing Practice - II|1.5
+S3|CHO201|Fluid Mechanics|4
+S3|EO102|Fundamentals of Electronics Engineering|5
+S3|BC201|Advances in Biochemistry|4
+S3|BC221|Fundamentals of Microbiology|4
+S3|-|HLM Course|3
+S4|BC212|Bioprocess Calculations|3
+S4|-|Bioinformatics and Computational Biology|4
+S4|-|Molecular Biology & Genetic Engineering|4
+S4|BC291|Exploratory Project|3
+S4|-|Department Elective (DE) - 1|3
+S4|-|Department Elective (DE) - 2|4
+S5|BC311|Microbial Engineering|3
+S5|BC323|Enzyme Engineering|4
+S5|BC301|Bioinstrumentation & Control|3
+S5|BC314|Bioreactor Design|4
+S5|-|Open Elective - 1|3
+S6|BC393|Industrial/research internship/Start-up or Entrepreneurship|15
+S6|-|NPTEL/Swayam (DE-3)|3
+S7|BC401|Downstream Processing|3
+S7|-|Department Elective (DE) - 4|4
+S7|-|Department Elective (DE) - 5|3
+S7|-|Omics and Biotechniques|3
+S7|-|HLM Course|3
+S8|BC403|Bioprocess Plant Design|3
+S8|BC435|rDNA Technology|3
+S8|-|Department Elective (DE) - 6|3
+S8|-|Department Elective (DE) - 7|3
+S8|-|Open Elective - 2|3
+S8|-|HLM Course|3
+POOL|BC315|Fermentation Technology
+POOL|BC333|Structural Biology
+POOL|-|Biostatistics
+POOL|BC331|Waste Water Engineering
+POOL|BC325|Biofuels & Bio Energy
+POOL|BC402|Food Engineering & Technology
+POOL|-|Bionanotechnology
+POOL|BC424|Animal Cell Culture
+POOL|BC426|Medical Textiles
+POOL|BC417|Bioprocess simulation
+POOL|BC425|Cell & tissue Engineering
+POOL|BC427|Textile Biotechnology
+POOL|BC416|Advance Bio Reactor Design
+URL|https://www.iitbhu.ac.in/sites/default/files/bme/doc/bme_idd_course.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed; B.Tech. structure printed in the School's IDD document
+B|BME|B.Tech. Bioengineering (Biomedical Engineering)
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|EO101|Fundamentals of Electrical Engineering|4
+S1|MA101|Engineering Mathematics - I|4
+S1|BM102|Biomedical Engineering Practice|2.5
+S1|BC102|Biology for Engineers|3
+S1|PH103|Essentials of Biochemistry|4
+S1|ME105|Manufacturing Practice - I|1.5
+S2|PHY101|Classical Relativistic & Quantum Mechanics|5
+S2|ME104|Engineering Drawing|2.5
+S2|CSO101|Computer Programming|5
+S2|ME102|Engineering Mechanics|4
+S2|EO103|Basic Electrical Engineering Lab|1
+S2|ME106|Manufacturing Practice - II|1.5
+S2|-|HLM Course|3
+S3|CHO102|Fluid Mechanics|4
+S3|BM205|Human Physiology|4
+S3|BM202|Cell Mechanobiology|4
+S3|MA201|Mathematical Methods|4
+S3|BM201|Molecular Biology and Genetics|3
+S3|-|HLM Course|3
+S4|EO102|Fundamentals of Electronics Engineering|5
+S4|BM204|Biomaterials|4.5
+S4|BM291|Exploratory Project|3
+S4|BM208|Linear Control Theory and its Application to Physiological System|3
+S4|-|Department Elective (DE) - 1|3
+S4|-|Department Elective (DE) - 2|3
+S5|BM301|Electronic Measurement and Instrumentation for Biomedical Applications|3
+S5|-|Department Elective (DE) - 3|3
+S5|BM302|Biomechanics|4.5
+S5|-|Open Elective - 1|3
+S5|-|Open Elective - 2|3
+S5|BM303|Electronic Measurement and Instrumentation Lab|1.5
+S6|BM391/BM392/BM393|Industrial Internship / Research Internship / Start-Up or Entrepreneurship|15
+S6|-|NPTEL/SWAYAM Department Elective 4|3
+S7|-|Department Elective (DE) - 5|3
+S7|BM401|Bioinstrumentation and Medical Imaging Modalities|4.5
+S7|BM501|BioMEMS and Biosensors|3
+S7|BM403|Cancer Biology|4.5
+S7|BM404|Computer Application to Biomedical Engineering Lab|1.5
+S8|-|Department Elective (DE) - 6|3
+S8|-|Department Elective (DE) - 7|3
+S8|-|HLM Course|3
+S8|BM332|Specialty Polymers Science & Technology for Biomedical Applications|4.5
+S8|BM502|Biomedical Signal and Image Processing|4.5
+POOL|BM209|Bio-Thermodynamics
+POOL|BM322|Introduction to Neuro and Cognitive Technology
+POOL|BM206|Signals Systems and Circuits
+POOL|BM306|Safety Ethics and Clinical Trial
+POOL|BM422|Bioinformatics
+POOL|BM321|Sports Biomechanics
+POOL|BM421|Biotransport Processes
+POOL|BM323|Ergonomics
+POOL|BM512|Radiation Biology and its Biomedical Application
+POOL|BM531|Tissue Engineering
+POOL|BM521|Rehabilitation Engineering
+POOL|BM511|Artificial Intelligence and its Application to Biomedical Engineering
+URL|https://www.iitbhu.ac.in/sites/default/files/phy/doc/btech_course_physics_2025-26.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|EP|B.Tech. Engineering Physics
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY102|Introduction to Engineering Electromagnetics|5
+S1|CY101|Chemistry - I|4
+S1|MA101|Engineering Mathematics - I|4
+S1|CSO101|Computer Programming|5
+S1|ME106|Manufacturing Practice - II|1.5
+S1|ME104|Engineering Drawing|2.5
+S2|PHY101|Classical, Relativistic & Quantum Mechanics|5
+S2|MA102|Engineering Mathematics - II|4
+S2|PHY103|Modern Physics|2
+S2|PHY104|Electromagnetic Radiation and Optics|3
+S2|EP101|Practices of Engineering Physics and Instrumentation|3.5
+S2|ME105|Manufacturing Practice I|1.5
+S2|-|HLM - 1|3
+S3|EO101|Fundamentals of Electrical Engineering|4
+S3|EO102|Fundamentals of Electronics Engineering|5
+S3|PHY201|Quantum Physics|4
+S3|PHY202|Classical Mechanics|3
+S3|PHY203|Condensed Matter Physics|3
+S3|PHY291|Engineering Physics Lab I|1.5
+S3|PHY292|Engineering Physics Lab II|1.5
+S4|MA202|Probability and Statistics|4
+S4|EO202|Digital Circuits|3
+S4|PHY204|Semiconducting Electronic Devices|3
+S4|PHY205|Mathematical and Computational Physics|5
+S4|EO103|Basic Electrical Engineering Lab|1
+S4|PHY293|Engineering Physics Lab III|1.5
+S4|PHY294|Engineering Physics Lab IV|1.5
+S4|DP291|Exploratory Project|3
+S5|PHY301|Atomic and Molecular Physics|3
+S5|PHY302|Nuclear and Particle Physics|3
+S5|PHY303|Thermodynamics and Statistical Physics|4
+S5|EO274|Digital Circuits Lab|1
+S5|-|Department Elective - 1|3
+S5|-|Open Elective - 1|3
+S6|-|Internship|15
+S6|-|Department Elective - 2 from SWAYAM/NPTEL|3
+S7|-|Department Elective - 3|3
+S7|-|Department Elective - 4|3
+S7|-|Department Elective - 5|3
+S7|-|Open Elective - 2|3
+S7|-|HLM-2|3
+S8|-|Department Elective - 6|3
+S8|-|Department Elective - 7|3
+S8|-|Department Elective - 8|3
+S8|-|Department Elective - 9|3
+S8|-|HLM-3|3
+POOL|PHY305|Physics of Oscillations
+POOL|PHY311|Solar and Space Plasma Physics
+POOL|PHY312|Elements of Astronomy
+POOL|PHY321|Physics of Materials
+POOL|PHY331|Fibre Optics
+POOL|EP341|Biophysics
+POOL|EP361|Remote Sensing
+POOL|PHY401|Introduction to Quantum Computation
+POOL|PHY501|Relativistic Electrodynamics
+POOL|PHY502|Introduction to Quantum Field Theory
+POOL|PHY503|Phase Transition & Critical Phenomena
+POOL|PHY511|Introduction to Astronomy & Astrophysics
+POOL|PHY512|Space Weather
+POOL|PHY513|Magnetohydrodynamics
+POOL|PHY514|General Theory of Relativity and Cosmology
+POOL|PHY521|Condensed Matter Physics-II
+POOL|PHY531|Integrated Optics
+POOL|PHY532|Fourier Optics and Imaging
+POOL|PHY533|Laser Physics
+POOL|PHY541|Nanoscience and Nanotechnology
+POOL|PHY551|Non-Conventional Energy Sources
+POOL|PHY561|Satellite Image Processing
+POOL|PHY504|Nonlinear Dynamics
+POOL|PHY505|Advanced Quantum Mechanics
+POOL|PHY506|Advanced Mathematical Methods
+POOL|PHY507|Advanced Quantum Field Theory
+POOL|PHY508|Advanced Nuclear Physics
+POOL|PHY509|Nuclear Technologies for Industrial Applications
+POOL|PHY571|Simulation Methods in Statistical Physics
+POOL|PHY515|Physics of the Sun and Stars
+POOL|PHY516|Astronomical Techniques
+POOL|PHY517|Astrophysical Fluids and Plasmas
+POOL|PHY522|Advanced Condensed Matter Physics
+POOL|PHY523|Materials Characterization Techniques
+POOL|PHY524|Spintronics and Quantum Circuits
+POOL|PHY534|Photonics & Optoelectronics
+POOL|PHY535|Quantum Optics
+POOL|PHY541|Biophysical Techniques
+POOL|PHY552|Fuel Cell
+POOL|PHY553|Renewable Energy Sources
+POOL|PHY562|Antenna & Radar Engineering
+POOL|PHY563|Microwave Remote Sensing
+URL|https://www.iitbhu.ac.in/contents/mat/doc/corurse_btech.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed
+B|MNC|B.Tech. Mathematics and Computing
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|PHY102|Introduction to Engineering Electromagnetics|5
+S1|MA101|Engineering Mathematics - I|4
+S1|MA111|Algebra|4
+S1|CSO101|Computer Programming|5
+S1|ME106|Manufacturing Practice II|1.5
+S1|ME104|Engineering Drawing|2.5
+S2|MA102|Engineering Mathematics - II|4
+S2|CSE101|Data Structures|4
+S2|EO102|Fundamentals of Electronics Engg.|5
+S2|MA104|Information Technology and Computing Workshop|2.5
+S2|ME105|Manufacturing Practice-I|1.5
+S2|-|HLM-1|3
+S3|MA201|Mathematical Methods|4
+S3|MA221|Real and Complex Analysis|3
+S3|MA212|Linear Algebra|3
+S3|ME102|Engineering Mechanics|4
+S3|MA251|Discrete Mathematics|3
+S3|MA231|Differential Equations|3
+S4|MA202|Probability and Statistics|4
+S4|MA203|Numerical Techniques|4
+S4|CSE205|Theory of Computation|3
+S4|CSE203|Algorithms|4
+S4|CSE204|Operating Systems|4
+S4|MA291|Exploratory Project|3
+S5|CSE301|Database Management System|4
+S5|CSE302|Computer Networks|4
+S5|MA341|Graph Theory and Applications|3
+S5|-|Open Elective - 1|3
+S5|-|Open Elective - 2|3
+S6|MA391|Internship|15
+S6|-|NPTEL/SWAYAM - Department Elective (DE) - 1|3
+S7|MA431|Numerical Solution of PDEs|4
+S7|-|Department Elective (DE) - 2|3
+S7|-|Department Elective (DE) - 3|3
+S7|-|Department Elective (DE) - 4|3
+S7|-|HLM-2|3
+S8|MA422|Topology and Functional Analysis|3
+S8|-|Department Elective (DE) - 5|3
+S8|-|Department Elective (DE) - 6|3
+S8|-|Department Elective (DE) - 7|3
+S8|-|HLM-3|3
+POOL|MA411|Cryptography
+POOL|MA412|Information and Coding Theory
+POOL|MA421|Approximation Theory
+POOL|MA441|Mathematical Modeling and Simulation
+POOL|MA442|Fluid Dynamics
+POOL|MA443|Digital Image Processing
+POOL|MA451|Stochastic Processes
+POOL|MA452|Operations Research
+POOL|MA413|Number Theory
+POOL|MA414|Finite Field
+POOL|MA423|Complex Analysis
+POOL|MA424|Hilbert Space Techniques
+POOL|MA425|Distribution Theory
+POOL|MA426|Measure Theory
+POOL|MA432|Integral Equations and Calculus of Variation
+POOL|MA444|Finite Element Analysis
+POOL|MA453|Optimization Techniques
+POOL|MA454|Financial Mathematics
+POOL|MA461|Algebraic Graph Theory
+POOL|MA462|Discrete Optimization and Networks
+URL|https://www.iitbhu.ac.in/sites/default/files/chy/doc/chy_course_idd.pdf
+BATCH|UG Course Structure 2025-26 onwards; semester VI is the internship semester; HLM102 English is only for students advised to take it after the diagnostic test; printed degree totals exclude Basic English, Creative Practices and Physical Education; optional Honours stream projects not listed; B.Tech. structure printed in the Department's IDD document
+B|IC|B.Tech. Industrial Chemistry
+S1|HLM101|Universal Human Values|2
+S1|PE101|Elementary Physical Education|2.5
+S1|CP101|Creative Practices|2.5
+S1|HLM102|English|2
+S1|CY101|Chemistry-I|4
+S1|PHY101|Physics-I|5
+S1|MA101|Engineering Mathematics-I|4
+S1|ME103|Engineering Thermodynamics|4
+S1|CHE103|Process Calculations|3
+S1|ME105|Manufacturing Practice-I|1.5
+S2|CY102|Chemistry-II|4
+S2|MA102|Engineering Mathematics-II|4
+S2|CSO101|Computer Programming|5
+S2|ME104|Engineering Drawing|2.5
+S2|CY191|Industrial Chemistry Laboratory-I|2
+S2|ME106|Manufacturing Practice-II|1.5
+S2|-|HLM-2|3
+S3|CHE203|Chemical Reaction Engineering|3
+S3|CHE202|Fluid Particle Mechanics|4
+S3|CY231|Classical Thermodynamics|3
+S3|CY291|Industrial Chemistry Laboratory-II|1
+S3|CY292|Exploratory Project|3
+S3|-|HLM-3|3
+S4|EO102|Fundamentals of Electronics and Instrumentation|5
+S4|CHE281|Fluid Particle Mechanics Lab|1
+S4|CHE211|Mass Transfer Operation-1|3
+S4|CHE208|Heat and Mass Transfer|3
+S4|CHE282|Chemical Reaction Engineering Lab|1
+S4|CY232|Quantum Chemistry|3
+S4|CY211|Chemistry of Coordination Compounds|3
+S5|CY311|Chemistry of Transition and Inner Transition Elements|3
+S5|-|Open Elective - 1|3
+S5|-|Open Elective - 2|3
+S5|CY321|Spectroscopic Identification of Organic Compounds|3
+S5|-|Department Elective - 1|3
+S5|-|Department Elective - 2|3
+S6|-|Internship|15
+S6|-|Department Elective - 3 (NPTEL-Swayam)|3
+S7|CY411|Organometallic Chemistry|3
+S7|CY431|Solid State Chemistry|3
+S7|CY434|Group Theory and Molecular Spectroscopy|3
+S7|-|Department Elective - 4|3
+S7|CY443|Nuclear and Radiation Chemistry|3
+S7|-|Department Elective - 5|3
+S8|CY435|Molecular Simulation|3
+S8|CY512|Bioinorganic Chemistry|3
+S8|CY421|Synthesis and Mechanism in Organic Chemistry|3
+S8|-|Department Elective - 6|3
+S8|-|Department Elective - 7|3
+S8|-|HLM-4|3
+POOL|CY332|Petrochemicals and Polymers
+POOL|CY341|Environmental Chemistry
+POOL|CY342|Bioremediation
+POOL|MS221|Crystallography and Crystal Structure
+POOL|MS311|Polymer Processing
+POOL|CY322|Chemistry of Heterocyclic compounds
+POOL|CY343|Analytical Chemistry
+POOL|CY312|Main Group Chemistry
+POOL|MS304|Synthesis and Processing of Engineering Materials
+POOL|CY441|Waste Management Technology
+POOL|CY442|Green Chemistry
+POOL|CY443|Advanced Treatment Processes for Water and Wastewater
+POOL|MS533|Nanostructured Materials
+POOL|CY511|Bioinspired Energy Conversion
+POOL|CY433|LASERs and Their Application in Chemistry and Biology
+POOL|CY532|Statistical Thermodynamics
+POOL|CY447|Instrumental Method of Chemical Analysis
+POOL|CY445|Electroanalytical Chemistry
+POOL|CY422|Chemistry of Biomolecules
+POOL|CY546|Supramolecular Chemistry
+POOL|CY436|Adsorption and Heterogeneous Catalysis
+POOL|CY438|Electrochemistry and Surface Phenomena
+POOL|CY449|Environmental Impact and Risk Assessment Technology
+POOL|MS502|Composite Materials

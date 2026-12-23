@@ -8,6 +8,8 @@ S1|CY1001|Chemistry 1|10
 S1|CS1111|Problem Solving using Computers|12
 S1|GN1101|Life Skills I|4
 S1|WS1301|Workshop-I|3
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|MA2101|Linear Algebra via Matrices|9
 S2|CS1200|Discrete Mathematics for Computer Science|10
 S2|ME1480|Engineering Drawing|7
@@ -16,6 +18,8 @@ S2|CY1002|Chemistry Lab I|3
 S2|PH1030|Physics Laboratory I|4
 S2|GN1102|Life Skills 2|2
 S2|WS1302|Workshop-2|3
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|CS2300|Foundations of Computer Systems Design|9
 S3|CS2310|Foundations of Computer Systems Design Lab|4
 S3|CS2700|Programming and Data Structures|10
@@ -57,12 +61,16 @@ S1|DA1301|Programming Lab|6
 S1|GN1101|Life Skills I|4
 S1|ID1200|Ecology and Environment|2
 S1|DA1200|Basics of Engineering Principles|9
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|DA1100|Introduction to Computational Chemistry|9
 S2|DA1004|Probability & Statistics for Engineers|10
 S2|DA1002|Optimization for Engineers|9
 S2|DA1302|Computational Methods for DS|10
 S2|DA1003|Optimization Lab|6
 S2|GN1102|Life Skills 2|2
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|-|Machine Learning I|9
 S3|-|Introduction to Computational Physics|9
 S3|-|Introduction to Computational Biology|9
@@ -97,6 +105,8 @@ S8|HS3050|Professional Ethics|2
 S8|-|Humanities Elective 3|9
 S8|-|Project II / Elective|18
 S8|-|Free Elective 5|9
+URL|https://ee.iitm.ac.in/assets/documents/2024-btech-DD-EE-Curriculum-July2026.pdf
+BATCH|2024 batch curriculum (EE revision of July 2026)
 B|EE|Electrical Engineering
 S1|MA1101|Calculus|10
 S1|PH1010|Physics I|10
@@ -105,6 +115,8 @@ S1|ME1100|Thermodynamics|10
 S1|PH1030|Physics Lab|4
 S1|WS1301|Workshop I|3
 S1|GN1101|Life Skills|4
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|MA2101|Linear Algebra via Matrices|9
 S2|PH1020|Physics II (Electromagnetism)|10
 S2|EE2002|Digital Systems|10
@@ -112,6 +124,8 @@ S2|EE2702|Digital Systems Lab|5
 S2|EE1101|Signals & Systems|10
 S2|WS1302|Workshop II|3
 S2|GN1102|Life Skills|2
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|EE2021|Materials Science for Electrical Engineers|10
 S3|EE2015|Electric Circuits & Networks|10
 S3|EE2016|Microprocessor Theory + Lab|11
@@ -130,7 +144,7 @@ S5|EE3004|Control Engineering|10
 S5|EE3006|Principles of Measurement & Lab|8
 S5|-|EE Stream Elective 1|10
 S5|-|EE Stream Elective 2|10
-S5|CY|Chemistry Core|10
+S5|CY4050|Electrochemical Technology: Fundamentals and Contemporary Applications|10
 S5|-|Humanities Elective 1|9
 S5|HS3050|Professional Ethics|2
 S6|-|EE Stream Elective 3|10
@@ -146,6 +160,8 @@ S8|-|Free Elective 3|9
 S8|-|Free Elective 4|9
 S8|-|Free Elective 5|9
 S8|-|Free Elective 6|9
+URL|https://www.iitm.ac.in/sites/default/files/Academic%20Curricula%20Files/Curriculum_-_2024_Batch_B.Tech_Version_1.pdf
+BATCH|2024 batch curriculum
 B|ME|Mechanical Engineering
 S1|ME1480|Engineering Drawing|7
 S1|-|Computing|9
@@ -154,6 +170,8 @@ S1|ME1100|Thermodynamics|10
 S1|CY1002|Chemistry Lab I|3
 S1|GN1101|Life Skills I|4
 S1|WS1301|Workshop I|3
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|MA1101|Calculus|10
 S2|PH1010|Physics I|10
 S2|PH1030|Physics Laboratory I|4
@@ -163,6 +181,8 @@ S2|ID1200|Ecology and Environment|2
 S2|GN1102|Life Skills II|2
 S2|HS3050|Professional Ethics|2
 S2|WS1302|Workshop II|3
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|AM2200|Strength of Materials|10
 S3|AM2530|Foundations of Fluid Mechanics|10
 S3|AM2540|Applied Mechanics / Fluid Mechanics Lab|3
@@ -184,18 +204,15 @@ S5|ME3305|Manufacturing Technology II|11
 S5|ME3483|Mechanical Engineering Lab|3
 S5|ME3283|Computer Aided Machine Drawing|6|L
 S5|-|Free Elective 1|9
-S5|-|Honors Elective 1|9
 S6|-|Humanities Elective 2|9
 S6|-|Professional Elective 1|9
 S6|-|Free Elective 2|9
 S6|-|Free Elective 3|9
 S6|-|Professional Elective 2|9
-S6|-|Honors Elective 2|9
 S7|-|Professional Elective 3 / Unallocated Elective 4|9
 S7|-|Professional Elective 4 / Unallocated Elective 5|9
 S7|-|Professional Elective 5 / Unallocated Elective 6|9
 S7|-|Humanities Elective 3|9
-S7|-|Honors Elective 3|9
 S8|-|Unallocated Elective 4 / Professional Elective 3|9
 S8|-|Unallocated Elective 5 / Professional Elective 4|9
 S8|-|Unallocated Elective 6 / Professional Elective 5|9
@@ -209,6 +226,8 @@ S1|CV1030|Building Drawing and Visualization|6|L
 S1|WS1301|Workshop I|3
 S1|GN1101|Life Skills 1|4
 S1|ID1200|Ecology and Environment|2
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|MA1101|Functions of Several Variables|10
 S2|PH1010|Physics I|10
 S2|PH1030|Physics Laboratory I|4
@@ -216,11 +235,12 @@ S2|CV1020|Solid and Fluid Mechanics|12
 S2|-|Humanities Elective 1|9
 S2|WS1302|Workshop II|3
 S2|GN1102|Life Skills 2|2
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|CV2050|Environmental Engineering|12
 S3|CV2070|Hydraulics and Water Resources Engineering|12
 S3|CV2010|Structural Mechanics and Analysis|12
-S3|CV2090|Probability & Statistics for CE|12
-S3|MA2103|Probability, Stochastic Processes & Statistics|9
+S3|CV2090|Probability & Statistics for CE (alternative: MA2103, 9 credits)|12
 S3|CV2030|Measurement and Sensing|12
 S4|CV2020|Construction Engineering|12
 S4|CV2040|Geotechnical Engineering|12
@@ -255,6 +275,8 @@ S1|BT1010|Life Sciences|9
 S1|PH1030|Physics Laboratory I|4
 S1|WS1301|Workshop I|3
 S1|GN1101|Life Skills 1|4
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|-|Mathematics (Elective Basket)|9
 S2|PH1010|Physics I|10
 S2|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
@@ -263,6 +285,8 @@ S2|ID1200|Ecology and Environment|2
 S2|CY1002|Chemistry Lab I|3
 S2|WS1302|Workshop II|3
 S2|GN1102|Life Skills 2|2
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|CH2061|Computational Techniques|10
 S3|EE1100|Basic Electrical Engineering|10
 S3|CH2010|Chemical Engineering Thermodynamics|10
@@ -305,6 +329,8 @@ S1|AM1100|Engineering Mechanics|10
 S1|CS1100|Introduction to Programming|12
 S1|WS1301|Workshop I|3
 S1|GN1101|Life Skills 1|4
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|MA2102|Differential Equations|9
 S2|PH1020|Physics II|10
 S2|PH1030|Physics Laboratory I|4
@@ -313,9 +339,10 @@ S2|AS1020|Fluid Mechanics|9
 S2|AS2101|Introduction to Aerospace Engineering|5
 S2|WS1302|Workshop II|3
 S2|GN1102|Life Skills 2|2
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|MA2104|Complex Analysis|9
-S3|EE1100|Basic Electrical Engineering|10
-S3|EE1101|Signals and Systems|10
+S3|EE1100/EE1101|Basic Electrical Engineering / Signals and Systems|10
 S3|AS2050|Aerodynamics|9
 S3|AS2030|Gas Dynamics|9
 S3|AS2010|Basic Strength of Materials|9
@@ -340,11 +367,14 @@ S5|ID1200|Ecology and Environment|2
 S6|-|Humanities Elective 1|9
 S6|-|Design Elective|12
 S6|-|Department Elective 1|9
+S6|-|Unallotted Credits (electives)|18|E
 S7|-|Humanities Elective 2|9
 S7|-|Department Elective 2|9
 S7|-|Department Elective 3|9
+S7|-|Unallotted Credits (electives)|18|E
 S8|-|Humanities Elective 3|9
 S8|-|Department Elective 4|9
+S8|-|Unallotted Credits (electives)|18|E
 B|MME|Metallurgical and Materials Engineering
 S1|MM1004|Introduction to Mathematical Computing|6
 S1|MA1101|Calculus|10
@@ -353,6 +383,8 @@ S1|PH1030|Physics Lab I|4
 S1|GN1101|Life Skills I|4
 S1|ID1200|Ecology and Environment|2
 S1|WS1301|Workshop I|3
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|AM1100|Engineering Mechanics|10
 S2|PH1010|Physics I|10
 S2|ME1480|Engineering Drawing|7|L
@@ -361,6 +393,8 @@ S2|MA2101/MA2102|Linear Algebra via Matrices / Differential Equations|9
 S2|CY1002|Chemistry Lab I|3
 S2|GN1102|Life Skills II|2
 S2|WS1302|Workshop II|3
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|MM2010|Principles of Physical Metallurgy|9
 S3|-|Physical and Mechanical Metallurgy Lab|6|L
 S3|MM2020|Deformation and Failure of Materials|9
@@ -398,6 +432,8 @@ S1|PH1080|Thermodynamics & Kinetic Theory|10
 S1|GN1101|Life Skills I|4
 S1|ID1200|Ecology and Environment|2
 S1|WS1301|Workshop I|3
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
 S2|CY1002|Chemistry Lab|3
 S2|EE1101|Signals & Systems|10
@@ -406,6 +442,8 @@ S2|EE2702|Digital Systems Lab|5
 S2|PH1020|Physics II|10
 S2|GN1102|Life Skills II|2
 S2|WS1302|Workshop II|3
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|EE2015|Electric Circuits & Networks|10
 S3|EP2090|EP Lab 1|4|L
 S3|EP2102|Classical Dynamics|9
@@ -448,6 +486,8 @@ S1|PH1030|Physics Laboratory I|4
 S1|WS1301|Workshop I|3
 S1|GN1101|Life Skills 1|4
 S1|ID1200|Ecology and Environment|2
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|-|Mathematics Elective|9
 S2|-|Physics Elective|9
 S2|CY1051|Chemistry II: Introduction to Spectroscopic Methods|9
@@ -456,6 +496,8 @@ S2|CY1002|Chemistry Lab I|3
 S2|ME1480|Engineering Drawing|7|L
 S2|WS1302|Workshop II|3
 S2|GN1102|Life Skills 2|2
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|-|Mathematics Elective|9
 S3|-|Humanities Elective 1|9
 S3|AM1101|Engineering Mechanics|10
@@ -476,12 +518,14 @@ S5|BT3041|Analysis and Interpretation of Biological Data|9
 S5|BT3121|Bioprocess Engineering Laboratory|8
 S6|-|Professional Elective 1|9
 S6|-|Professional Elective 2|9
+S6|-|Unallocated Credits (electives)|18|E
 S7|-|Humanities Elective 3|9
 S7|BT5011|Biomaterials Engineering|9
 S7|BT4111|Cell, Tissue, and Biomaterials Engineering Lab|8
 S7|-|Professional Elective 3|9
 S7|-|Professional Elective 4|9
 S8|HS3050|Professional Ethics|2
+S8|-|Unallocated Credits (electives)|39|E
 B|NAOE|Naval Architecture and Ocean Engineering
 S1|MA1101|Calculus|10
 S1|PH1010|Physics I|10
@@ -490,6 +534,8 @@ S1|ME1100|Thermodynamics|10
 S1|OE1101|Introduction to Naval Architecture & Ocean Engineering|6
 S1|GN1101|Life Skills I|4
 S1|WS1301|Workshop I|3
+S1|ID1300|Recreation Course|2
+S1|-|NCC / NSO / NSS / NCA|2
 S2|CS1100|Introduction to Programming|12
 S2|CY1001|Chemistry I: Structure, Bonding & Reactivity|10
 S2|CY1002|Chemistry Lab|3
@@ -498,6 +544,8 @@ S2|OE1012|Ship Hydrostatics and Stability|10
 S2|GN1102|Life Skills II|2
 S2|ID1200|Ecology and Environment|2
 S2|WS1302|Workshop II|3
+S2|ID1300|Recreation Course|2
+S2|-|NCC / NSO / NSS / NCA|2
 S3|MA2101|Linear Algebra via Matrices|9
 S3|OE2015|Basic Electrical Circuits and Instruments|10
 S3|-|Management Elective|9
@@ -524,12 +572,119 @@ S7|OE3036|Maneuvering & Control of Marine Vehicles|10
 S7|-|Free Elective V|9
 S7|-|Professional Elective I|9
 S7|-|Professional Elective II / Project|9
-S7|-|Honours Elective 1|9
-S7|-|Honours Elective 2|9
 S8|HS3050|Professional Ethics|2
 S8|-|Humanities Elective II|9
 S8|-|Professional Elective III / Project|9
 S8|-|Professional Elective IV / Project|9
 S8|-|Free Elective VI|9
 S8|-|Free Elective VII|9
-S8|-|Honours Elective 3|9
+URL|https://apm.iitm.ac.in/programs/undergraduate/btech-cem/
+BATCH|Programme started AY 2025-26 (department programme page)
+B|CEM|Computational Engineering and Mechanics
+S1|MA1101|Calculus|10
+S1|ME1100|Thermodynamics|10
+S1|AM1100|Engineering Mechanics|10
+S1|WS1301|Workshop - 1|3
+S1|AM1105|Problem Solving and Computation|9
+S1|AM1106|Problem Solving and Computation: Programming Lab|6
+S1|GN1101|Life Skills - 1|4
+S1|-|Recreation Elective - 1|2
+S1|-|NCC / NSO / NSS|2
+S2|MA2102|Differential Equations|9
+S2|PH1020|Physics - 2|10
+S2|CY1001|Chemistry: Principles, Structure, Reactivity and Applications|10
+S2|AM2200|Strength of Materials|10
+S2|EE1100|Basic Electrical Engineering|10
+S2|WS1302|Workshop - 2|3
+S2|GN1102|Life Skills - 2|2
+S2|-|Recreation Elective - 2|2
+S2|-|NCC / NSO / NSS|2
+S3|MA2103|Probability, Stochastic Processes & Statistics|9
+S3|EE1101|Introduction to Signals & Systems|10
+S3|AM2900|Numerical Methods: Theory & Practice|15
+S3|AM2540|Applied Mechanics Lab|6
+S3|AM2550|Materials & Mechanics|9
+S3|AM2530|Foundations of Fluid Mechanics|9
+S4|MA2101|Linear Algebra|9
+S4|ID5060|First Principles Thinking|9
+S4|AM2002|Data Science & Applications|9
+S4|AM2560|Foundations of Heat Transfer|9
+S4|AM2300|Foundations of Digital Signal Processing|10
+S4|-|Professional Elective - 1|9
+S4|ID1200|Ecology and Environment|2
+S5|AM5051|Digital Twins: Theory & Applications|9
+S5|AM5390|Advanced Solid Mechanics|9
+S5|AM5530|Advanced Fluid Mechanics|9
+S5|-|Professional Elective - 2 (Computational Engg-1)|9
+S5|-|Professional Elective - 3 (Computational Engg-2)|9
+S5|HS3050|Professional Ethics|2
+S6|-|Science Elective - 1|9
+S6|-|Professional Elective - 4|9
+S6|-|Intro to Entrepreneurship / MS Elective|9
+S6|-|Humanities Elective - 1|9
+S7|-|Professional Elective - 5 (Computational Engg-3)|9
+S7|-|Humanities Elective - 2|9
+S7|-|Professional Elective - 6|9
+S7|-|Free Elective - 1|9
+S7|-|Free Elective - 2|9
+S8|-|Humanities Elective - 3|9
+S8|-|Free Elective - 3|9
+S8|-|Free Elective - 4|9
+S8|-|Free Elective - 5|9
+S8|-|Free Elective - 6|9
+URL|https://apm.iitm.ac.in/programs/undergraduate/btech-ibme/
+BATCH|Programme started AY 2025-26 (department programme page)
+B|IBME|Instrumentation and Biomedical Engineering
+S1|AM1010|Intro to Physiology for Engineers (Anatomy & Physiology I)|9
+S1|PH1010|Physics I|10
+S1|MA1101|Calculus I|10
+S1|GN1101|Life Skills I|4
+S1|WS1010|Workshop I|3
+S1|-|Recreation I|2
+S1|-|NSS / NCC / NSO|2
+S1|AM1100|Engineering Mechanics|10
+S1|AM1011|Introductory Physiology Lab|5
+S2|EE1100|Basic Electrical Engineering|10
+S2|PH1020|Physics II|10
+S2|MA2102|Differential Equations|9
+S2|ID1200|Ecology and Environment|2
+S2|ME1480|Engineering Drawing|7
+S2|GN1102|Life Skills II|2
+S2|-|Recreation II|2
+S2|-|NSS / NCC / NSO|2
+S2|CY1001|Chemistry I|10
+S3|EE1101|Signals and Systems|10
+S3|AM1001|Biomedical Sensors & Measurements|9
+S3|MA2103|Probability, Stochastic Processes and Statistics|9
+S3|AM2001|Fundamentals of Biomaterials|9
+S3|-|Humanities I|9
+S3|-|Intro to Entrepreneurship / MS Elective|9
+S4|AM2002|Data Science & Applications|9
+S4|MA2101|Linear Algebra & Matrices|9
+S4|AM2300|Foundations of Digital Signal Processing|10
+S4|AM2100|Digital Systems for Biomedical Engineering|9
+S4|AM2140|Biomedical Instrumentation|9
+S4|AM2141|Biomedical Measurements & Instrumentation Laboratory|5
+S5|-|Foundations of Biomedical Imaging|9
+S5|AM5070|IoT Medical Device Development Using Microcontrollers|9
+S5|AM5010|Biomechanics|9
+S5|AM5015|Regulations & Standards in Medical Device Technology|9
+S5|-|Biomechanics Lab|5
+S5|-|Biomedical Modeling & Simulation Lab|5
+S5|-|Professional Elective - 1|9
+S6|-|Humanities II|9
+S6|-|Professional Elective - 2|9
+S6|-|Professional Elective - 3|9
+S6|-|Free Elective|9
+S7|-|Humanities III|9
+S7|-|Professional Elective - 4|9
+S7|-|Professional Elective - 5|9
+S7|-|Professional Elective - 6|9
+S7|-|Free Elective|9
+S7|-|Free Elective|9
+S8|HS3050|Professional Ethics|2
+S8|-|Free Elective|9
+S8|-|Free Elective|9
+S8|-|Free Elective|9
+S8|-|Free Elective|9
+S8|-|Free Elective|9
